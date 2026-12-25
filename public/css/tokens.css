@@ -1,0 +1,102 @@
+:root {
+  /* Ocean & Coral Palette */
+  --bg: #F8FAFC;
+  --surface: #FFFFFF;
+  --surface-tint: #F1F5F9;
+  --ocean: #02678A;
+  --ocean-dark: #014D68;
+  --ocean-deep: #06283D;
+  --ocean-soft: rgba(2, 103, 138, 0.09);
+  --ocean-ring: rgba(2, 103, 138, 0.22);
+
+  --coral: #EF4444;
+  --coral-soft: rgba(239, 68, 68, 0.1);
+  --teal: #0D9488;
+  --teal-soft: rgba(13, 148, 136, 0.11);
+
+  /* Semantic 4-Tier Price Heatmap */
+  --price-1: #10B981;
+  --price-1-soft: rgba(16, 185, 129, 0.12);
+  --price-2: #F59E0B;
+  --price-2-soft: rgba(245, 158, 11, 0.14);
+  --price-3: #EA580C;
+  --price-3-soft: rgba(234, 88, 12, 0.12);
+  --price-4: #EF4444;
+  --price-4-soft: rgba(239, 68, 68, 0.12);
+
+  /* Typography & Ink */
+  --ink: #0F172A;
+  --ink-muted: #475569;
+  --ink-subtle: #64748B;
+  --border: #E2E8F0;
+  --border-strong: #CBD5E1;
+
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Geometry & Elevation */
+  --radius-card: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 20px rgba(15, 23, 42, 0.035);
+  --shadow-elevated: 0 12px 32px rgba(6, 40, 61, 0.12), 0 2px 6px rgba(6, 40, 61, 0.06);
+
+  /* Layout */
+  --max-w: 1180px;
+  --topbar-h: 64px;
+  --mobile-nav-h: 68px;
+}
+
+/* Base Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible {
+  outline: 2px solid var(--ocean);
+  outline-offset: 2px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#02678A">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="AtlasLab">
+  <title>AtlasLab — Global Michelin, Luxury Hotel &amp; Attractions Explorer</title>
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2302678A'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23FFFFFF' stroke-width='3.2'/%3E%3Cellipse cx='32' cy='32' rx='9' ry='18' fill='none' stroke='%23FFFFFF' stroke-width='2.4'/%3E%3Cline x1='14' y1='32' x2='50' y2='32' stroke='%23FFFFFF' stroke-width='2.4'/%3E%3Ccircle cx='41' cy='23' r='4.2' fill='%23EF4444'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/itinerary.css">
+
+  <!-- D3 v7 + TopoJSON for Interactive 3D Orthographic Globe -->
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js" defer></script>
+  <!-- html2pdf.js for A4 PDF Export -->
+  <script src="https://cdn.jsdelivr.net/npm/html2pdf.js@0.10.2/dist/html2pdf.bundle.min.js" defer></script>
+</head>
+<body>
+  <!-- Sticky Top Navigation Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <button id="brandHomeBtn" class="brand" type="button" aria-label="AtlasLab Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <ellipse cx="12" cy="12" rx="4.2" ry="9"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <circle cx="16.5" cy="7.5" r="2" fill="#EF4444" stroke="none"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">AtlasLab</span>
+          <span class="brand-sub">Global Curated Index</span>
+        </span>
+      </button>
+
+      <!-- Desktop Segmented Switcher -->
+      <nav class="nav-segmented desktop-only" aria-label="Primary Views">
+        <button class="nav-seg-btn active" data-view="explore" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+          </svg>
+          <span>Explore</span>
+        </button>
+        <button class="nav-seg-btn" data-view="itinerary" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+          </svg>
+          <span>Itinerary Studio</span>
+          <span id="desktopShortlistBadge" class="nav-badge">0</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="openSourcesBtn" class="btn btn-sm desktop-only" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+          </svg>
+          <span>Data Sources &amp; CSV</span>
+        </button>
+        <button id="mobileExportQuickBtn" class="btn btn-sm btn-primary mobile-only" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>
+          </svg>
+          <span>Dossier</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- EXPLORE VIEW -->
+  <main id="exploreView" class="view-section active">
+    <div class="container">
+      <!-- Hero: 3D Globe + Global Search + Verdict Card -->
+      <section class="hero-grid" aria-label="Destination Explorer">
+        <div class="globe-card">
+          <div class="globe-topbar">
+            <div class="globe-mode-toggle" role="tablist" aria-label="Globe city filter">
+              <button class="globe-mode-btn active" data-hub-mode="popular" type="button">Popular Hubs</button>
+              <button class="globe-mode-btn" data-hub-mode="all" type="button">All Cities</button>
+            </div>
+            <button id="globeSpinBtn" class="globe-spin-btn" type="button" aria-pressed="false">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12a9 9 0 1 1-6.219-8.56"/>
+              </svg>
+              <span>Auto-Spin</span>
+            </button>
+          </div>
+
+          <div class="globe-stage">
+            <canvas id="globeCanvas" aria-label="Interactive 3D world globe"></canvas>
+            <div id="globeTooltip" class="globe-tooltip" role="tooltip"></div>
+          </div>
+
+          <div class="globe-footer">
+            <span id="globeStatsLabel">Loading global index...</span>
+            <span>Drag to rotate &middot; Click pin</span>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <!-- Global City Autocomplete Search -->
+          <div class="city-search-wrap">
+            <div class="city-search-capsule">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input
+                id="citySearchInput"
+                class="city-search-input"
+                type="text"
+                autocomplete="off"
+                placeholder="Search any city or country (e.g. Tokyo, Paris, Kyoto)..."
+                aria-label="Search destinations"
+                aria-autocomplete="list"
+                aria-controls="cityDropdown">
+              <button id="citySearchClear" class="city-search-clear" type="button" aria-label="Clear search">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+              </button>
+            </div>
+            <div id="cityDropdown" class="city-dropdown" role="listbox"></div>
+          </div>
+
+          <!-- Quick-Jump Hubs Pill Strip -->
+          <div class="hubs-strip-wrap">
+            <div id="hubsStrip" class="hubs-strip" aria-label="Quick-jump destinations"></div>
+          </div>
+
+          <!-- City Verdict Card -->
+          <div id="verdictCard" class="card verdict-card">
+            <div class="verdict-head">
+              <div>
+                <span id="verdictKicker" class="verdict-kicker">Popular Hub</span>
+                <h1 id="verdictCity" class="verdict-city">Loading...</h1>
+                <div id="verdictCoords" class="verdict-coords">&mdash;</div>
+              </div>
+              <div class="verdict-total">
+                <div id="verdictTotalNum" class="verdict-total-num">0</div>
+                <div class="verdict-total-lbl">Curated Picks</div>
+              </div>
+            </div>
+
+            <div id="verdictHighlight" class="verdict-highlight">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+              <span>Loading destination highlights...</span>
+            </div>
+
+            <div class="breakdown-wrap">
+              <div class="breakdown-bar" role="img" aria-label="Category breakdown bar">
+                <div id="barHotels" class="breakdown-seg hotels" style="width:0%"></div>
+                <div id="barRestaurants" class="breakdown-seg restaurants" style="width:0%"></div>
+                <div id="barAttractions" class="breakdown-seg attractions" style="width:0%"></div>
+              </div>
+              <div class="breakdown-legend">
+                <div class="legend-stat">
+                  <span class="legend-dot hotels"></span>
+                  <span class="legend-text">
+                    <span id="cntHotels" class="legend-val">0</span>
+                    <span class="legend-lbl">Hotels</span>
+                  </span>
+                </div>
+                <div class="legend-stat">
+                  <span class="legend-dot restaurants"></span>
+                  <span class="legend-text">
+                    <span id="cntRestaurants" class="legend-val">0</span>
+                    <span class="legend-lbl">Dining</span>
+                  </span>
+                </div>
+                <div class="legend-stat">
+                  <span class="legend-dot attractions"></span>
+                  <span class="legend-text">
+                    <span id="cntAttractions" class="legend-val">0</span>
+                    <span class="legend-lbl">Sights</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-Row Bidirectional Cross-Filter Bar -->
+      <section class="filter-bar" aria-label="Cross-Filter Places">
+        <!-- Row 1: Category Pills + Inline Search + Sort -->
+        <div class="filter-row-1">
+          <div id="categoryPills" class="cat-pills" role="tablist" aria-label="Filter by category"></div>
+          <div class="filter-controls-right">
+            <div class="inline-search-box">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input id="placeSearchInput" class="inline-search-input" type="text" placeholder="Filter name, cuisine, area..." aria-label="Filter places by text">
+            </div>
+            <select id="sortSelect" class="sort-select" aria-label="Sort places">
+              <option value="distinction">Highest Distinction</option>
+              <option value="price_asc">Price: Low to High</option>
+              <option value="price_desc">Price: High to Low</option>
+              <option value="name_asc">Name A&ndash;Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Row 2: Price Tier -->
+        <div class="filter-dim-row">
+          <div class="filter-dim-head">
+            <span class="filter-dim-label">Price Tier</span>
+            <button id="clearPriceBtn" class="filter-clear-link" type="button" style="display:none;">Clear Price</button>
+          </div>
+          <div class="filter-scroll-wrap">
+            <div id="pricePills" class="filter-pills-row" role="group" aria-label="Filter by price tier"></div>
+          </div>
+        </div>
+
+        <!-- Row 3: Guide Tier -->
+        <div class="filter-dim-row">
+          <div class="filter-dim-head">
+            <span class="filter-dim-label">Guide Tier</span>
+            <button id="clearGuideBtn" class="filter-clear-link" type="button" style="display:none;">Clear Guide</button>
+          </div>
+          <div class="filter-scroll-wrap">
+            <div id="guidePills" class="filter-pills-row" role="group" aria-label="Filter by guide tier"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Results Count & Clear All -->
+      <div class="results-meta">
+        <div id="resultsCount" class="results-count">Loading places...</div>
+        <button id="resetFiltersBtn" class="btn btn-sm" type="button" style="display:none;">Reset All Filters</button>
+      </div>
+
+      <!-- 2-Column Place Cards Grid -->
+      <section id="placesGrid" class="places-grid" aria-live="polite"></section>
+      <div id="loadMoreWrap" class="load-more-wrap" style="display:none;">
+        <button id="loadMoreBtn" class="btn" type="button">Load More Places</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- ITINERARY STUDIO VIEW (FULL-PAGE KANBAN BOARD) -->
+  <section id="itineraryView" class="view-section" aria-label="Itinerary Studio">
+    <div class="container">
+      <div class="studio-header">
+        <div class="studio-header-top">
+          <div class="trip-meta-inputs">
+            <span class="verdict-kicker">Itinerary Studio</span>
+            <input id="tripTitleInput" class="trip-title-input" type="text" value="My Curated Journey" aria-label="Trip title">
+            <div class="trip-dates-row">
+              <label class="mono" style="font-size:11px;color:var(--ink-subtle);">
+                Start <input id="tripStartInput" class="trip-date-input" type="date">
+              </label>
+              <label class="mono" style="font-size:11px;color:var(--ink-subtle);">
+                End <input id="tripEndInput" class="trip-date-input" type="date">
+              </label>
+            </div>
+          </div>
+          <div class="studio-actions">
+            <button id="addDayBtn" class="btn btn-sm" type="button">+ Add Day</button>
+            <button id="autoArrangeBtn" class="btn btn-sm" type="button">Auto-Arrange</button>
+            <button id="previewPdfBtn" class="btn btn-sm btn-primary" type="button">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+              <span>Preview &amp; Export PDF</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="studioMetrics" class="studio-metrics"></div>
+      </div>
+
+      <!-- Mobile Day Tab Strip -->
+      <div id="mobileDayTabs" class="mobile-day-tabs" role="tablist" aria-label="Select itinerary day"></div>
+
+      <!-- Kanban Columns -->
+      <div id="kanbanBoard" class="kanban-board"></div>
+    </div>
+  </section>
+
+  <!-- MOBILE FIXED BOTTOM NAVIGATION BAR -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+    <button class="mobile-nav-btn active" data-view="explore" type="button">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+      </svg>
+      <span>Explore</span>
+    </button>
+    <button class="mobile-nav-btn" data-view="itinerary" type="button">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+      </svg>
+      <span>Itinerary</span>
+      <span id="mobileShortlistBadge" class="mobile-nav-badge" style="display:none;">0</span>
+    </button>
+    <button class="mobile-nav-btn" id="mobileSourcesBtn" type="button">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+      </svg>
+      <span>Sources</span>
+    </button>
+  </nav>
+
+  <!-- DATA SOURCES & CSV UPLOAD MODAL -->
+  <div id="sourcesModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="sourcesModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="sourcesModalTitle">Data Sources &amp; Live CSV Override</h2>
+        <button class="modal-close" data-close-modal="sourcesModal" type="button" aria-label="Close">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div id="manifestSummary">Loading manifest...</div>
+
+        <div>
+          <div class="filter-dim-label" style="margin-bottom:8px;">Merge Custom Local CSV (Live In-Browser)</div>
+          <div id="csvDropzone" class="csv-dropzone" tabindex="0" role="button" aria-label="Upload custom Michelin CSV">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#02678A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/>
+            </svg>
+            <p style="margin:8px 0 4px;font-weight:700;">Drag &amp; drop a custom <code>michelin_my_maps.csv</code> here</p>
+            <p style="margin:0;font-size:12px;color:var(--ink-subtle);">Or click to browse &middot; Parses instantly client-side and merges into the active index</p>
+            <input id="csvFileInput" type="file" accept=".csv,text/csv" class="sr-only">
+          </div>
+          <div id="csvUploadStatus" style="margin-top:8px;font-size:12px;color:var(--ocean-dark);font-weight:600;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDITORIAL A4 PDF PREVIEW & EXPORT MODAL -->
+  <div id="pdfModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle">
+    <div class="modal-dialog pdf-modal-dialog">
+      <div class="modal-header">
+        <h2 id="pdfModalTitle">Editorial A4 Travel Dossier</h2>
+        <button class="modal-close" data-close-modal="pdfModal" type="button" aria-label="Close">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="pdf-toolbar">
+        <div class="pdf-theme-toggle" role="tablist" aria-label="PDF visual theme">
+          <button class="pdf-theme-btn active" data-pdf-theme="ocean" type="button">Ocean Editorial</button>
+          <button class="pdf-theme-btn" data-pdf-theme="monochrome" type="button">Monochrome Print</button>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button id="nativePrintBtn" class="btn btn-sm" type="button">Print / Save PDF</button>
+          <button id="downloadPdfBtn" class="btn btn-sm btn-primary" type="button">Download A4 PDF</button>
+        </div>
+      </div>
+      <div class="pdf-preview-scroll">
+        <article id="dossierSheet" class="dossier-sheet"></article>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/explorer.js"></script>
+</body>
+</html>

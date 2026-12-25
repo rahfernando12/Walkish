@@ -1,0 +1,18 @@
+# Raw & duplicated processed datasets (public/data/ is tracked for static hosting)
+data/raw/
+data/processed/
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets, logs & OS/editor clutter
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+.vscode/

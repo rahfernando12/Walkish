@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "built_at": "2026-12-25T15:53:45.235685+00:00",
+  "fetched_at": "2026-12-25T15:49:15.718483+00:00",
+  "spatial_match_km": 35.0,
+  "popular_hubs_count": 25,
+  "total_cities": 6200,
+  "total_places": 22520,
+  "sources": {
+    "michelin-my-maps": {
+      "label": "Michelin Restaurants",
+      "raw_rows": 20055,
+      "indexed_rows": 20055,
+      "file": "michelin_my_maps.csv"
+    },
+    "pearl_matches": {
+      "label": "Pearl Michelin Keys + Forbes Matches",
+      "raw_rows": 74,
+      "indexed_rows": 61,
+      "file": "pearl_matches.csv"
+    },
+    "pearl_cities": {
+      "label": "Pearl Keys vs Forbes (City Index)",
+      "raw_rows": 12667,
+      "indexed_rows": 5727,
+      "file": "pearl_cities.csv"
+    },
+    "svami": {
+      "label": "Luxury Hotels (SVAMI Agentic ID)",
+      "raw_rows": 2425,
+      "indexed_rows": 1320,
+      "file": "svami_hotels.csv"
+    },
+    "unesco": {
+      "label": "UNESCO World Heritage Sites",
+      "raw_rows": 1273,
+      "indexed_rows": 1084,
+      "file": "unesco_whc.csv"
+    },
+    "wikivoyage": {
+      "label": "Wikivoyage Curated Listings",
+      "raw_rows": 0,
+      "indexed_rows": 0,
+      "file": "wikivoyage_en.csv (skipped - mirror unreachable)"
+    }
+  }
+}
