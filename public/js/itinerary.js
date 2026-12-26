@@ -75,7 +75,7 @@ export function haversineKm(lat1, lon1, lat2, lon2) {
   return 2 * R * Math.asin(Math.sqrt(Math.min(1, a)));
 }
 
-export function computeLegConnector(fromPlace, toPlace) {
+export function computeLegConnector(fromPlace, toPlace, { sameSlot = false } = {}) {
   if (!hasRealCoords(fromPlace) || !hasRealCoords(toPlace)) return null;
   const rawKm = haversineKm(
     Number(fromPlace.lat),
@@ -95,7 +95,9 @@ export function computeLegConnector(fromPlace, toPlace) {
   return {
     streetKm,
     isWalk,
-    isFar: !isWalk && mins > 25,
+    sameSlot: Boolean(sameSlot),
+    // Only show the subtle amber "across town" nudge for jumps inside the same time block
+    isFar: Boolean(sameSlot) && !isWalk && mins > 25,
     mins,
     label: isWalk ? `${mins} min walk` : `${mins} min transit`,
     shortLabel: isWalk ? `${mins}m walk` : `${mins}m transit`,
@@ -133,6 +135,45 @@ export function computeDayWalkKm(day) {
     if (leg && leg.isWalk) km += leg.streetKm;
   }
   return km;
+}
+
+export function computeDayMovementSummary(day) {
+  const ordered = getOrderedDayStops(day);
+  const stopCount = ordered.length;
+  let walkKm = 0;
+  let walkLegs = 0;
+  let transitLegs = 0;
+
+  for (let i = 1; i < ordered.length; i++) {
+    const leg = computeLegConnector(ordered[i - 1].place, ordered[i].place);
+    if (!leg) continue;
+    if (leg.isWalk) {
+      walkKm += leg.streetKm;
+      walkLegs++;
+    } else {
+      transitLegs++;
+    }
+  }
+
+  let label = "";
+  let mode = "stops";
+  if (stopCount === 0) {
+    label = "";
+  } else if (walkLegs > 0 && transitLegs === 0) {
+    label = `${walkKm.toFixed(1)} km walk`;
+    mode = "walk";
+  } else if (walkLegs > 0 && walkLegs >= transitLegs) {
+    label = `${walkKm.toFixed(1)} km walk · ${transitLegs} transit`;
+    mode = "mixed";
+  } else if (transitLegs > 0) {
+    label = `${stopCount} stops · ${transitLegs} transit`;
+    mode = "transit";
+  } else {
+    label = `${stopCount} ${stopCount === 1 ? "stop" : "stops"}`;
+    mode = "stops";
+  }
+
+  return { stopCount, walkKm, walkLegs, transitLegs, label, mode };
 }
 
 export function computeStaysTotal() {
@@ -273,11 +314,163 @@ function nearestNeighborOrder(places) {
   return ordered;
 }
 
+/* ==========================================================================
+   FOOD PACING CLASSIFICATION (SAVORY MEAL VS. DESSERT / CAFE / BAR)
+   ========================================================================== */
+const DESSERT_LIGHT_PRIMARY_RX = /\b(dessert|desserts|gelato|ice cream|bakery|pastry|patisserie|sweets|cake|cakes|chocolate|cafe|café|coffee|tea|teahouse|tea house|matcha|donut|donuts|doughnut|waffle|waffles|crepe|crêpe|crêpes|bar|bars|cocktail|cocktails|wine bar|rooftop|speakeasy)\b/i;
+const DESSERT_LIGHT_SUMMARY_RX = /\b(dessert shop|desserts?|gelato|ice cream|bakery|patisserie|sweets|cake shop|chocolate|caf[eé]|coffee shop|tea house|teahouse|matcha|donuts?|doughnuts?|waffles?|cr[eê]pes?|wine bar|cocktail bar|rooftop bar|speakeasy)\b/i;
+const BREAKFAST_PRIMARY_RX = /\b(breakfast|brunch|dim sum|congee|jok|porridge|pancakes?|eggs|bagels?|banh mi|bánh mì)\b/i;
+const BREAKFAST_SUMMARY_RX = /\b(breakfast|brunch|dim sum|congee|jok)\b/i;
+const BAR_EVENING_RX = /\b(bar|bars|cocktail|cocktails|wine bar|rooftop|speakeasy|izakaya|pub)\b/i;
+const CAFE_MORNING_RX = /\b(cafe|café|coffee|bakery|pastry|patisserie|tea|teahouse|tea house|matcha|donut|donuts|doughnut|waffle|waffles|crepe|crêpe)\b/i;
+
+export function isDiningPlace(place) {
+  return Boolean(place && (place.category === "restaurant" || place.category === "dining"));
+}
+
+export function getFoodPacingType(place) {
+  if (!isDiningPlace(place)) return null;
+  if (place.customCategory === "cafe_bar" || place.customMedallionId === "cafe_bakery" || place.customMedallionId === "bar_wine") {
+    return "dessert_or_light";
+  }
+
+  const primaryText = `${place.subtype || ""} ${place.cuisine_or_type || ""} ${place.name || ""}`;
+  if (DESSERT_LIGHT_PRIMARY_RX.test(primaryText)) {
+    return "dessert_or_light";
+  }
+
+  const tier = String(place.guide_tier || "").toLowerCase();
+  const isStarredDining = ["3_stars", "2_stars", "1_star"].includes(tier);
+  const summaryText = String(place.summary || "");
+  if (!isStarredDining && DESSERT_LIGHT_SUMMARY_RX.test(summaryText)) {
+    return "dessert_or_light";
+  }
+
+  return "savory_meal";
+}
+
+function isBreakfastSavory(place) {
+  const primary = `${place?.subtype || ""} ${place?.cuisine_or_type || ""} ${place?.name || ""}`;
+  if (BREAKFAST_PRIMARY_RX.test(primary)) return true;
+  const tier = String(place?.guide_tier || "").toLowerCase();
+  if (["3_stars", "2_stars", "1_star"].includes(tier)) return false;
+  return BREAKFAST_SUMMARY_RX.test(String(place?.summary || ""));
+}
+
+function getSavoryPreferredSlots(place) {
+  if (isBreakfastSavory(place)) return ["Morning", "Afternoon"];
+  const tier = String(place?.guide_tier || "").toLowerCase();
+  const text = `${place?.cuisine_or_type || ""} ${place?.name || ""}`.toLowerCase();
+  const isDinnerLeaning =
+    ["3_stars", "2_stars", "1_star"].includes(tier) ||
+    (Number(place?.price_tier) || 2) >= 3 ||
+    /fine dining|tasting|omakase|contemporary|gastronomic|izakaya|steak/.test(text);
+  return isDinnerLeaning ? ["Evening", "Afternoon"] : ["Afternoon", "Evening"];
+}
+
+function getLightTreatPreferredSlots(place) {
+  const text = `${place?.subtype || ""} ${place?.cuisine_or_type || ""} ${place?.name || ""} ${place?.summary || ""}`;
+  if (BAR_EVENING_RX.test(text)) return ["Evening", "Afternoon"];
+  if (CAFE_MORNING_RX.test(text)) return ["Morning", "Afternoon", "Evening"];
+  return ["Evening", "Afternoon", "Morning"];
+}
+
+function mealPlacementPriority(place) {
+  const tierRank = {
+    "3_stars": 100,
+    "2_stars": 92,
+    "1_star": 84,
+    "bib_gourmand": 70,
+    "selected": 60
+  }[String(place?.guide_tier || "").toLowerCase()] || 50;
+  return tierRank + (Number(place?.price_tier) || 2) * 8 + (isBreakfastSavory(place) ? 12 : 0);
+}
+
+function minDistanceKmToList(place, list) {
+  if (!hasRealCoords(place) || !list || !list.length) return null;
+  let best = Infinity;
+  for (const other of list) {
+    if (!hasRealCoords(other)) continue;
+    const d = haversineKm(Number(place.lat), Number(place.lon), Number(other.lat), Number(other.lon));
+    if (d < best) best = d;
+  }
+  return Number.isFinite(best) ? best : null;
+}
+
+function avgDistanceKmToList(place, list) {
+  if (!hasRealCoords(place) || !list || !list.length) return null;
+  let sum = 0;
+  let count = 0;
+  for (const other of list) {
+    if (!hasRealCoords(other)) continue;
+    sum += haversineKm(Number(place.lat), Number(place.lon), Number(other.lat), Number(other.lon));
+    count++;
+  }
+  return count > 0 ? sum / count : null;
+}
+
+function clusterGeoSights(geoSights, maxClusters) {
+  if (!geoSights.length) return [];
+  const K = Math.min(maxClusters, Math.max(1, Math.ceil(geoSights.length / 2)));
+  let clusters = Array.from({ length: K }, () => []);
+
+  if (geoSights.length <= K) {
+    geoSights.forEach((p, i) => clusters[i % K].push(p));
+    return clusters.filter((c) => c.length > 0);
+  }
+
+  const sortedGeo = [...geoSights].sort((a, b) => Number(a.lat) - Number(b.lat) || Number(a.lon) - Number(b.lon));
+  const centroids = [{ lat: Number(sortedGeo[0].lat), lon: Number(sortedGeo[0].lon) }];
+
+  while (centroids.length < K) {
+    let farItem = sortedGeo[0];
+    let farDist = -1;
+    for (const item of sortedGeo) {
+      const minD = Math.min(
+        ...centroids.map((c) => haversineKm(c.lat, c.lon, Number(item.lat), Number(item.lon)))
+      );
+      if (minD > farDist) {
+        farDist = minD;
+        farItem = item;
+      }
+    }
+    centroids.push({ lat: Number(farItem.lat), lon: Number(farItem.lon) });
+  }
+
+  for (let iter = 0; iter < 10; iter++) {
+    const nextClusters = Array.from({ length: K }, () => []);
+    for (const p of geoSights) {
+      let bestK = 0;
+      let bestD = Infinity;
+      for (let k = 0; k < K; k++) {
+        const d = haversineKm(centroids[k].lat, centroids[k].lon, Number(p.lat), Number(p.lon));
+        if (d < bestD) { bestD = d; bestK = k; }
+      }
+      nextClusters[bestK].push(p);
+    }
+    clusters = nextClusters;
+    for (let k = 0; k < K; k++) {
+      if (clusters[k].length) {
+        centroids[k] = {
+          lat: clusters[k].reduce((s, p) => s + Number(p.lat), 0) / clusters[k].length,
+          lon: clusters[k].reduce((s, p) => s + Number(p.lon), 0) / clusters[k].length
+        };
+      }
+    }
+  }
+
+  return clusters.filter((c) => c.length > 0).sort((a, b) => b.length - a.length);
+}
+
 /**
- * Geographic K-Means Neighborhood Auto-Arrange:
- * - Keeps stays anchored in "Where You're Staying" (never scattered into Day 1 slots)
- * - Clusters geocoded dining & sights into K compact neighborhood days (~1.5 km locality)
- * - Sequences stops logically across Morning -> Afternoon -> Evening in walking order
+ * Deterministic Pacing & Walkability Auto-Arrange:
+ * 1. Keeps stays anchored in "Where You're Staying".
+ * 2. Clusters sights geographically into compact same-slot walking blocks.
+ * 3. Places savory meals with hard pacing rules:
+ *    - Max 1 savory_meal per slot (Afternoon Lunch / Evening Dinner; Morning only if breakfast/brunch/dim sum).
+ *    - Spreads same cuisine subtype across distinct days whenever open slots exist.
+ *    - Excess savory meals remain cleanly in Unassigned (never crammed into full slots or empty gaps).
+ * 4. Pairs dessert/cafe/bar stops cleanly after savory meals (max 1 treat/drink per slot), favoring walkable pairings.
  */
 export function autoArrangeItinerary() {
   const activities = getShortlistedActivities();
@@ -290,107 +483,237 @@ export function autoArrangeItinerary() {
   }
 
   const days = appState.itinerary.days;
+  const numDays = days.length;
   for (const d of days) d.itemIds = [];
 
-  const geoItems = activities.filter(hasRealCoords);
-  const nonGeoItems = activities.filter((p) => !hasRealCoords(p));
-  const K = Math.min(days.length, Math.max(1, Math.ceil(activities.length / 2)));
+  // Create clean per-day slot buckets
+  const plan = Array.from({ length: numDays }, () => ({
+    Morning: { sights: [], savory: null, light: null },
+    Afternoon: { sights: [], savory: null, light: null },
+    Evening: { sights: [], savory: null, light: null }
+  }));
 
-  let dayClusters = Array.from({ length: K }, () => []);
+  const getSlotPlaces = (dayIdx, slot) => {
+    const cell = plan[dayIdx][slot];
+    return [
+      ...cell.sights,
+      ...(cell.savory ? [cell.savory] : []),
+      ...(cell.light ? [cell.light] : [])
+    ];
+  };
 
-  if (geoItems.length <= K) {
-    geoItems.forEach((p, i) => dayClusters[i % K].push(p));
-  } else {
-    // Deterministic farthest-first seeding for clean geographic neighborhood clusters
-    const sortedGeo = [...geoItems].sort((a, b) => Number(a.lat) - Number(b.lat) || Number(a.lon) - Number(b.lon));
-    const centroids = [{ lat: Number(sortedGeo[0].lat), lon: Number(sortedGeo[0].lon) }];
+  const getDayPlaces = (dayIdx) => [
+    ...getSlotPlaces(dayIdx, "Morning"),
+    ...getSlotPlaces(dayIdx, "Afternoon"),
+    ...getSlotPlaces(dayIdx, "Evening")
+  ];
 
-    while (centroids.length < K) {
-      let farItem = sortedGeo[0];
-      let farDist = -1;
-      for (const item of sortedGeo) {
-        const minD = Math.min(
-          ...centroids.map((c) => haversineKm(c.lat, c.lon, Number(item.lat), Number(item.lon)))
-        );
-        if (minD > farDist) {
-          farDist = minD;
-          farItem = item;
-        }
-      }
-      centroids.push({ lat: Number(farItem.lat), lon: Number(farItem.lon) });
-    }
+  const getDaySavoryMeals = (dayIdx) =>
+    MATRIX_SLOTS.map((s) => plan[dayIdx][s].savory).filter(Boolean);
 
-    // 10 iterations of geographic K-means refinement
-    let assignments = new Array(geoItems.length).fill(0);
-    for (let iter = 0; iter < 10; iter++) {
-      const nextClusters = Array.from({ length: K }, () => []);
-      for (let i = 0; i < geoItems.length; i++) {
-        const p = geoItems[i];
-        let bestK = 0;
-        let bestD = Infinity;
-        for (let k = 0; k < K; k++) {
-          const d = haversineKm(centroids[k].lat, centroids[k].lon, Number(p.lat), Number(p.lon));
-          if (d < bestD) { bestD = d; bestK = k; }
-        }
-        assignments[i] = bestK;
-        nextClusters[bestK].push(p);
-      }
-      dayClusters = nextClusters;
-      for (let k = 0; k < K; k++) {
-        if (dayClusters[k].length) {
-          centroids[k] = {
-            lat: dayClusters[k].reduce((s, p) => s + Number(p.lat), 0) / dayClusters[k].length,
-            lon: dayClusters[k].reduce((s, p) => s + Number(p.lon), 0) / dayClusters[k].length
-          };
-        }
-      }
+  const getDayLightCount = (dayIdx) =>
+    MATRIX_SLOTS.reduce((n, s) => n + (plan[dayIdx][s].light ? 1 : 0), 0);
+
+  // Partition activities into sights, savory meals, and dessert/cafe/bar treats
+  const sightsAndOther = [];
+  const savoryMeals = [];
+  const lightTreats = [];
+
+  for (const p of activities) {
+    if (isDiningPlace(p)) {
+      if (getFoodPacingType(p) === "dessert_or_light") lightTreats.push(p);
+      else savoryMeals.push(p);
+    } else {
+      sightsAndOther.push(p);
     }
   }
 
-  // Distribute non-geocoded items into the lightest day clusters
-  for (const p of nonGeoItems) {
-    let minK = 0;
-    for (let k = 1; k < dayClusters.length; k++) {
-      if (dayClusters[k].length < dayClusters[minK].length) minK = k;
-    }
-    dayClusters[minK].push(p);
-  }
+  // Stage 1: Cluster & place sights into compact neighborhood days/slots
+  const geoSights = sightsAndOther.filter(hasRealCoords);
+  const nonGeoSights = sightsAndOther.filter((p) => !hasRealCoords(p));
+  const sightClusters = clusterGeoSights(geoSights, numDays);
 
-  // Filter empty clusters and sort days largest-first (classic Day 1 anchors)
-  const populated = dayClusters.filter((c) => c.length > 0).sort((a, b) => b.length - a.length);
-
-  populated.forEach((cluster, dayIdx) => {
-    const day = days[dayIdx];
-    if (!day) return;
-
-    const buckets = { Morning: [], Afternoon: [], Evening: [] };
+  sightClusters.forEach((cluster, dayIdx) => {
+    if (dayIdx >= numDays) return;
     for (const p of cluster) {
       const slot = normalizeMatrixSlot(defaultSlotForPlace(p), p);
-      buckets[slot].push(p);
+      plan[dayIdx][slot].sights.push(p);
+    }
+    // Keep Morning/Afternoon balanced if 3+ sights stacked in Morning while Afternoon is empty
+    if (plan[dayIdx].Morning.sights.length >= 3 && plan[dayIdx].Afternoon.sights.length === 0) {
+      const orderedM = nearestNeighborOrder(plan[dayIdx].Morning.sights);
+      plan[dayIdx].Afternoon.sights.push(orderedM.pop());
+      plan[dayIdx].Morning.sights = orderedM;
+    }
+  });
+
+  for (const p of nonGeoSights) {
+    let bestDayIdx = 0;
+    for (let d = 1; d < numDays; d++) {
+      if (getDayPlaces(d).length < getDayPlaces(bestDayIdx).length) bestDayIdx = d;
+    }
+    const slot = normalizeMatrixSlot(defaultSlotForPlace(p), p);
+    plan[bestDayIdx][slot].sights.push(p);
+  }
+
+  // Stage 2: Place savory meals (Hard cap: max 1 per slot, Morning only for breakfast/brunch/dim sum)
+  const orderedSavory = [...savoryMeals].sort(
+    (a, b) => mealPlacementPriority(b) - mealPlacementPriority(a) || String(a.name).localeCompare(String(b.name))
+  );
+  const overflowDining = [];
+
+  for (const meal of orderedSavory) {
+    const eligibleSlots = getSavoryPreferredSlots(meal);
+    const mealSubType = getPlaceSubType(meal);
+    let bestChoice = null;
+    let bestScore = Infinity;
+
+    for (let d = 0; d < numDays; d++) {
+      const daySavory = getDaySavoryMeals(d);
+      const hasSameSubTypeOnDay = daySavory.some((m) => getPlaceSubType(m) === mealSubType);
+      const dayAll = getDayPlaces(d);
+      const dayAvgDist = avgDistanceKmToList(meal, dayAll);
+
+      for (let sIdx = 0; sIdx < eligibleSlots.length; sIdx++) {
+        const slot = eligibleSlots[sIdx];
+        if (plan[d][slot].savory) continue; // HARD CAP: max 1 savory_meal per slot
+
+        const sameSlotPlaces = getSlotPlaces(d, slot);
+        const sameSlotDist = minDistanceKmToList(meal, sameSlotPlaces);
+
+        let score = 0;
+        // 1. Cuisine variety across days: strongly avoid two restaurants with the same subtype on the same day
+        if (hasSameSubTypeOnDay) score += 1000;
+        // 2. Spread meals naturally across days rather than crowding Day 1
+        score += daySavory.length * 75;
+        // 3. Respect natural Lunch (Afternoon) vs Dinner (Evening) preference
+        score += sIdx * 18;
+        // 4. Prioritize walkability with stops in the SAME time block
+        if (sameSlotDist !== null) {
+          score += sameSlotDist <= 1.8 ? (-24 + sameSlotDist * 8) : Math.min(35, sameSlotDist * 6);
+        }
+        // 5. Gentle geographic cohesion with the day's neighborhood (relaxed across dayparts)
+        if (dayAvgDist !== null) {
+          score += Math.min(18, dayAvgDist * 1.8);
+        } else if (dayAll.length === 0) {
+          score += 4;
+        }
+        // Deterministic tie-breaker: earlier day index
+        score += d * 0.1;
+
+        if (score < bestScore) {
+          bestScore = score;
+          bestChoice = { d, slot };
+        }
+      }
     }
 
-    // Smooth out heavily skewed single-slot clusters (e.g., 4 Evening restaurants -> move 1 to Afternoon lunch)
-    if (buckets.Evening.length >= 3 && buckets.Afternoon.length === 0) {
-      buckets.Afternoon.push(buckets.Evening.pop());
+    if (bestChoice) {
+      plan[bestChoice.d][bestChoice.slot].savory = meal;
+    } else {
+      overflowDining.push(meal);
     }
-    if (buckets.Morning.length >= 3 && buckets.Afternoon.length === 0) {
-      buckets.Afternoon.push(buckets.Morning.pop());
+  }
+
+  // Stage 3: Place dessert / cafe / bar spots (max 1 per slot, naturally paired after a savory meal)
+  const orderedTreats = [...lightTreats].sort((a, b) => String(a.name).localeCompare(String(b.name)));
+
+  for (const treat of orderedTreats) {
+    const preferredSlots = getLightTreatPreferredSlots(treat);
+    let bestChoice = null;
+    let bestScore = Infinity;
+
+    for (let d = 0; d < numDays; d++) {
+      const dayLightCount = getDayLightCount(d);
+      const dayAll = getDayPlaces(d);
+
+      for (let sIdx = 0; sIdx < preferredSlots.length; sIdx++) {
+        const slot = preferredSlots[sIdx];
+        if (plan[d][slot].light) continue; // HARD CAP: max 1 dessert/light stop per slot
+
+        const cell = plan[d][slot];
+        let score = 0;
+        score += sIdx * 16;
+        score += dayLightCount * 24;
+
+        // Reward walkable pairing right after a savory meal in the same time block
+        if (cell.savory) {
+          const distToMeal = minDistanceKmToList(treat, [cell.savory]);
+          if (distToMeal !== null) {
+            score += distToMeal <= 1.8 ? (-48 + distToMeal * 10) : (distToMeal <= 4 ? (-12 + distToMeal * 4) : (18 + Math.min(24, distToMeal * 2)));
+          } else {
+            score -= 18;
+          }
+        } else if (cell.sights.length) {
+          const distToSight = minDistanceKmToList(treat, cell.sights);
+          if (distToSight !== null && distToSight <= 1.8) {
+            score += -26 + distToSight * 8;
+          }
+        } else if (dayAll.length === 0) {
+          score += 14;
+        }
+
+        score += d * 0.1;
+
+        if (score < bestScore) {
+          bestScore = score;
+          bestChoice = { d, slot };
+        }
+      }
     }
+
+    if (bestChoice) {
+      plan[bestChoice.d][bestChoice.slot].light = treat;
+    } else {
+      overflowDining.push(treat);
+    }
+  }
+
+  // Stage 4: Commit ordered slots to days (Sights -> Savory Meal -> Dessert/Light)
+  let scheduledCount = 0;
+  let activeDaysCount = 0;
+
+  for (let d = 0; d < numDays; d++) {
+    const day = days[d];
+    let dayHasItems = false;
 
     for (const slot of MATRIX_SLOTS) {
-      const ordered = nearestNeighborOrder(buckets[slot]);
-      for (const p of ordered) {
+      const cell = plan[d][slot];
+      const orderedSights = nearestNeighborOrder(cell.sights);
+      const slotSequence = [];
+
+      if (slot === "Morning" && cell.light && !cell.savory) {
+        // Morning coffee/bakery naturally kicks off the morning before sights
+        slotSequence.push(cell.light, ...orderedSights);
+      } else {
+        slotSequence.push(...orderedSights);
+        if (cell.savory) slotSequence.push(cell.savory);
+        // Always place dessert/light immediately after a savory meal in the same slot
+        if (cell.light) slotSequence.push(cell.light);
+      }
+
+      for (const p of slotSequence) {
         day.itemIds.push(p.id);
         appState.itinerary.itemMeta[p.id] = {
           ...(appState.itinerary.itemMeta[p.id] || {}),
           slot
         };
+        scheduledCount++;
+        dayHasItems = true;
       }
     }
-  });
+
+    if (dayHasItems) activeDaysCount++;
+  }
 
   persistItinerary();
-  showToast(`Clustered ${activities.length} nearby stops across ${populated.length} ${populated.length === 1 ? "day" : "days"}.`);
+
+  if (overflowDining.length > 0) {
+    const n = overflowDining.length;
+    showToast(`Arranged your days with no back-to-back meals — ${n} extra dining ${n === 1 ? "pick" : "picks"} kept in Unassigned`);
+  } else {
+    showToast(`Arranged ${scheduledCount} stops across ${activeDaysCount} ${activeDaysCount === 1 ? "day" : "days"} with balanced meal pacing.`);
+  }
 }
 
 /* ==========================================================================
@@ -558,9 +881,12 @@ function renderConnectorHtml(leg) {
   if (!leg) return "";
   const icon = leg.isWalk ? ICON_WALK : ICON_TRANSIT;
   const cls = leg.isWalk ? "walk-connector" : (leg.isFar ? "walk-connector transit far" : "walk-connector transit");
+  const titleHint = leg.isFar
+    ? `Across town inside same time block (${leg.streetKm.toFixed(1)} km) — click for Google Maps directions`
+    : `Open Google Maps directions (${leg.streetKm.toFixed(1)} km)`;
   return `
     <div class="connector-row">
-      <a class="${cls}" href="${leg.mapsUrl}" target="_blank" rel="noopener noreferrer" title="Open Google Maps directions (${leg.streetKm.toFixed(1)} km)">
+      <a class="${cls}" href="${leg.mapsUrl}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(titleHint)}">
         ${icon}
         <span>${escapeHtml(leg.label)}</span>
       </a>
@@ -822,19 +1148,21 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange } = {}) {
       ${itin.days.map((day, dIdx) => {
         const buckets = getDaySlotBuckets(day);
         const dayCost = computeDayCost(day.itemIds);
-        const walkKm = computeDayWalkKm(day);
+        const move = computeDayMovementSummary(day);
         const mobVisible = itin.mobileActiveCol === "all" || itin.mobileActiveCol === day.id;
 
-        // Track previous stop across Morning -> Afternoon -> Evening for cross-slot walking connectors
+        // Track previous stop across Morning -> Afternoon -> Evening for cross-slot connectors
         let prevStopInDay = null;
 
         const cellsHtml = MATRIX_SLOTS.map((slot) => {
           const list = buckets[slot];
           let inner = "";
           if (list.length) {
-            list.forEach(({ place, meta }) => {
+            list.forEach(({ place, meta }, idxInSlot) => {
               if (prevStopInDay) {
-                inner += renderConnectorHtml(computeLegConnector(prevStopInDay, place));
+                inner += renderConnectorHtml(
+                  computeLegConnector(prevStopInDay, place, { sameSlot: idxInSlot > 0 })
+                );
               }
               inner += renderWalklistCardHtml(place, meta, day.id, slot);
               prevStopInDay = place;
@@ -854,6 +1182,14 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange } = {}) {
           `;
         }).join("");
 
+        const movePillHtml = move.label
+          ? (move.mode === "walk" || move.mode === "mixed")
+            ? `<span class="day-stat-pill walk">${ICON_WALK}<span class="telemetry-num">${escapeHtml(move.label)}</span></span>`
+            : move.mode === "transit"
+              ? `<span class="day-stat-pill transit">${ICON_TRANSIT}<span class="telemetry-num">${escapeHtml(move.label)}</span></span>`
+              : `<span class="day-stat-pill stops telemetry-num">${escapeHtml(move.label)}</span>`
+          : "";
+
         return `
           <article class="day-band ${mobVisible ? "mob-visible" : ""}" data-day-band="${escapeHtml(day.id)}">
             <div class="day-band-head">
@@ -867,7 +1203,7 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange } = {}) {
                   value="${escapeHtml(day.theme || "")}">
               </div>
               <div class="day-band-meta">
-                ${walkKm > 0.05 ? `<span class="day-stat-pill walk">${ICON_WALK}<span class="telemetry-num">${walkKm.toFixed(1)} km walk</span></span>` : ""}
+                ${movePillHtml}
                 <span class="day-stat-pill cost telemetry-num">$${dayCost.toLocaleString()} est.</span>
                 <div class="day-band-actions">
                   <button class="wl-icon-btn" data-day-move="${escapeHtml(day.id)}" data-delta="-1" type="button" ${dIdx === 0 ? "disabled" : ""} title="Move day up" aria-label="Move day up">&uarr;</button>
@@ -944,20 +1280,54 @@ function bindWorkspaceInteractions(root) {
     });
   });
 
-  // Quick Assign from Unassigned Rail -> assigns to lightest day in its natural time slot
+  // Quick Assign from Unassigned Rail -> respects meal pacing when possible
   root.querySelectorAll("[data-quick-assign]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const pid = btn.dataset.quickAssign;
       const place = getShortlistPlaceById(pid);
       if (!place) return;
-      let bestDay = itin.days[0];
-      for (const d of itin.days) {
-        if (d.itemIds.length < bestDay.itemIds.length) bestDay = d;
+      const pacing = getFoodPacingType(place);
+      let chosenDay = itin.days[0];
+      let chosenSlot = normalizeMatrixSlot(defaultSlotForPlace(place), place);
+
+      if (pacing === "savory_meal") {
+        const preferred = getSavoryPreferredSlots(place);
+        const subType = getPlaceSubType(place);
+        let found = null;
+        for (const allowSameSubType of [false, true]) {
+          for (const d of itin.days) {
+            const buckets = getDaySlotBuckets(d);
+            const daySavories = MATRIX_SLOTS.flatMap((s) => buckets[s].map((x) => x.place)).filter((x) => getFoodPacingType(x) === "savory_meal");
+            if (!allowSameSubType && daySavories.some((x) => getPlaceSubType(x) === subType)) continue;
+            for (const s of preferred) {
+              const hasSavoryInSlot = buckets[s].some((x) => getFoodPacingType(x.place) === "savory_meal");
+              if (!hasSavoryInSlot) {
+                found = { day: d, slot: s };
+                break;
+              }
+            }
+            if (found) break;
+          }
+          if (found) break;
+        }
+        if (found) {
+          chosenDay = found.day;
+          chosenSlot = found.slot;
+        } else {
+          for (const d of itin.days) {
+            if (d.itemIds.length < chosenDay.itemIds.length) chosenDay = d;
+          }
+          chosenSlot = preferred[0];
+        }
+      } else {
+        for (const d of itin.days) {
+          if (d.itemIds.length < chosenDay.itemIds.length) chosenDay = d;
+        }
       }
-      const slot = normalizeMatrixSlot(defaultSlotForPlace(place), place);
-      moveItemToCell(pid, bestDay.id, slot);
+
+      moveItemToCell(pid, chosenDay.id, chosenSlot);
       renderItineraryStudio(lastCallbacks);
-      showToast(`Added "${place.name}" to ${bestDay.label} ${slot}`);
+      showToast(`Added "${place.name}" to ${chosenDay.label} ${chosenSlot}`);
     });
   });
 

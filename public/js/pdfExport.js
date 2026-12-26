@@ -18,7 +18,7 @@ import {
 import {
   computeWalklistBudget,
   computeDayCost,
-  computeDayWalkKm,
+  computeDayMovementSummary,
   getDaySlotBuckets,
   computeLegConnector
 } from "./itinerary.js";
@@ -89,7 +89,7 @@ export function renderDossierPreview() {
   const dayRowsHtml = itin.days.map((day) => {
     const buckets = getDaySlotBuckets(day);
     const dayCost = computeDayCost(day.itemIds);
-    const walkKm = computeDayWalkKm(day);
+    const move = computeDayMovementSummary(day);
     let prevStop = null;
 
     const cellsHtml = MATRIX_SLOTS.map((slot) => {
@@ -97,8 +97,8 @@ export function renderDossierPreview() {
       if (!list.length) {
         return `<div class="pdf-grid-cell empty">&mdash;</div>`;
       }
-      const itemsHtml = list.map(({ place, meta }) => {
-        const leg = prevStop ? computeLegConnector(prevStop, place) : null;
+      const itemsHtml = list.map(({ place, meta }, idxInSlot) => {
+        const leg = prevStop ? computeLegConnector(prevStop, place, { sameSlot: idxInSlot > 0 }) : null;
         prevStop = place;
         const connHtml = leg ? `
           <div class="pdf-walk-conn ${leg.isWalk ? "" : "transit"}">
@@ -139,7 +139,7 @@ export function renderDossierPreview() {
           ${day.theme ? `<div class="pdf-day-theme">${escapeHtml(day.theme)}</div>` : ""}
           <div class="pdf-day-stats telemetry-num">
             <span>$${dayCost.toLocaleString()}</span>
-            ${walkKm > 0.05 ? `<span>${walkKm.toFixed(1)} km walk</span>` : ""}
+            ${move.label ? `<span>${escapeHtml(move.label)}</span>` : ""}
           </div>
         </div>
         ${cellsHtml}

@@ -498,6 +498,8 @@
 }
 
 .day-stat-pill.walk { color: var(--brand-pine); background: var(--brand-pine-soft); border-color: rgba(30, 77, 64, 0.16); }
+.day-stat-pill.transit { color: var(--ink-secondary); background: var(--bg-subtle); border-color: var(--border-soft); }
+.day-stat-pill.stops { color: var(--ink-muted); background: var(--bg-surface); border-color: var(--border-soft); }
 .day-band-actions { display: inline-flex; align-items: center; gap: 4px; }
 
 /* 3 Horizontal Drop-Zone Cells per Day */
