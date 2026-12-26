@@ -2133,6 +2133,9 @@ body.has-city .topbar-search {
   font-size: 13px;
   font-weight: 600;
   box-shadow: var(--shadow-md);
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
   opacity: 0;
   transform: translateY(10px);
   pointer-events: none;
@@ -2140,12 +2143,36 @@ body.has-city .topbar-search {
 }
 
 .toast.visible { opacity: 1; transform: translateY(0); }
+.toast.visible.has-action { pointer-events: auto; }
+
+.toast-action-btn {
+  padding: 4px 12px;
+  min-height: 28px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: var(--brand-terracotta);
+  color: #FFFFFF;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.14s ease, transform 0.1s ease;
+}
+
+.toast-action-btn:hover { background: var(--brand-terracotta-hover); }
 
 @media (max-width: 767px) {
   .toast {
     bottom: calc(var(--mobile-nav-h) + env(safe-area-inset-bottom) + 12px);
     left: 16px;
     right: 16px;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .toast:not(.has-action) {
+    justify-content: center;
     text-align: center;
   }
 }

@@ -220,6 +220,11 @@ function setActiveView(view) {
       onShortlistChange: () => {
         updateShortlistBadges();
         if (appState.selectedCitySlug) renderPlacesAndFilters();
+        if (activeDrawerPlace) openDetailDrawer(activeDrawerPlace);
+      },
+      onReturnToGlobe: () => {
+        setActiveView("explore");
+        returnToGlobe();
       }
     });
   } else {
@@ -1256,6 +1261,10 @@ async function boot() {
       updateShortlistBadges();
       if (appState.selectedCitySlug) renderPlacesAndFilters();
       if (activeDrawerPlace) openDetailDrawer(activeDrawerPlace);
+    },
+    onReturnToGlobe: () => {
+      setActiveView("explore");
+      returnToGlobe();
     }
   });
   updateShortlistBadges();

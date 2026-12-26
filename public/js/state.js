@@ -274,6 +274,43 @@ export function persistItinerary() {
   try { localStorage.setItem(LS_ITINERARY, JSON.stringify(appState.itinerary)); } catch { /* ignore */ }
 }
 
+export function snapshotWalklistState() {
+  return {
+    shortlist: JSON.parse(JSON.stringify(appState.shortlist || [])),
+    itinerary: JSON.parse(JSON.stringify(appState.itinerary || defaultItinerary())),
+    selectedCitySlug: appState.selectedCitySlug || null
+  };
+}
+
+export function restoreWalklistState(snapshot) {
+  if (!snapshot) return;
+  appState.shortlist = JSON.parse(JSON.stringify(snapshot.shortlist || []));
+  appState.itinerary = JSON.parse(JSON.stringify(snapshot.itinerary || defaultItinerary()));
+  syncStayNightsDefaults(false);
+  persistShortlist();
+  persistItinerary();
+}
+
+export function clearWalklist({ clearSelectedCity = false } = {}) {
+  appState.shortlist = [];
+  appState.itinerary = defaultItinerary();
+
+  // Respect user's onboarding trip length if set, otherwise 3 empty days
+  const profileDays = Number(appState.tripProfile?.days || 0);
+  if (profileDays >= 2) {
+    syncItineraryDaysToProfile(profileDays);
+  }
+
+  if (clearSelectedCity) {
+    setSelectedCitySlug(null);
+  }
+
+  appState.itinerary.titleCustomized = false;
+  refreshAutoTripTitle();
+  persistShortlist();
+  persistItinerary();
+}
+
 export function saveOnboardedStatus(status) {
   appState.onboarded = status;
   try { localStorage.setItem(LS_ONBOARDED, status); } catch { /* ignore */ }
@@ -680,11 +717,27 @@ export function escapeHtml(str) {
 }
 
 let toastTimer = null;
-export function showToast(msg) {
+export function showToast(msg, { duration = 2600, actionLabel = null, onAction = null } = {}) {
   const el = document.getElementById("toast");
   if (!el) return;
-  el.textContent = msg;
-  el.classList.add("visible");
   if (toastTimer) clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => el.classList.remove("visible"), 2600);
+
+  if (actionLabel && typeof onAction === "function") {
+    el.classList.add("has-action");
+    el.innerHTML = `<span class="toast-msg">${escapeHtml(msg)}</span><button class="toast-action-btn" type="button">${escapeHtml(actionLabel)}</button>`;
+    const btn = el.querySelector(".toast-action-btn");
+    btn?.addEventListener("click", () => {
+      if (toastTimer) clearTimeout(toastTimer);
+      el.classList.remove("visible", "has-action");
+      onAction();
+    }, { once: true });
+  } else {
+    el.classList.remove("has-action");
+    el.textContent = msg;
+  }
+
+  el.classList.add("visible");
+  toastTimer = setTimeout(() => {
+    el.classList.remove("visible", "has-action");
+  }, duration);
 }

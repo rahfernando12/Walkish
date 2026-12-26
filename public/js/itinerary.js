@@ -20,6 +20,9 @@ import {
   refreshAutoTripTitle,
   persistItinerary,
   persistShortlist,
+  snapshotWalklistState,
+  restoreWalklistState,
+  clearWalklist,
   getShortlistPlaceById,
   getUnassignedItemIds,
   defaultSlotForPlace,
@@ -53,7 +56,8 @@ let dayMapVisible = false;
 let activeDayMapId = null;
 let openNoteCardId = null;
 let openMoveCardId = null;
-let lastCallbacks = { onOpenPdf: null, onShortlistChange: null };
+let lastUndoSnapshot = null;
+let lastCallbacks = { onOpenPdf: null, onShortlistChange: null, onReturnToGlobe: null };
 
 /* ==========================================================================
    GEOGRAPHIC DISTANCE, WALK / TRANSIT CONNECTORS & ACCURATE COST MATH
@@ -964,8 +968,12 @@ function renderWalklistCardHtml(place, meta, colDayId, slotName) {
   `;
 }
 
-export function renderItineraryStudio({ onOpenPdf, onShortlistChange } = {}) {
-  lastCallbacks = { onOpenPdf, onShortlistChange };
+export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnToGlobe } = {}) {
+  lastCallbacks = {
+    onOpenPdf: onOpenPdf || lastCallbacks.onOpenPdf,
+    onShortlistChange: onShortlistChange || lastCallbacks.onShortlistChange,
+    onReturnToGlobe: onReturnToGlobe || lastCallbacks.onReturnToGlobe
+  };
   syncStayNightsDefaults(false);
   refreshAutoTripTitle();
 
@@ -979,12 +987,25 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange } = {}) {
   const railEl = document.getElementById("unassignedRail");
   const matrixWrap = document.getElementById("scheduleMatrixWrap");
   const workspaceEl = document.getElementById("walklistWorkspace");
+  const emptyStateEl = document.getElementById("walklistEmptyState");
+  const clearBtn = document.getElementById("clearWalklistBtn");
 
   if (!matrixWrap || !railEl) return;
 
   titleInput.value = itin.title || "Your Trip, On Foot";
   startInput.value = itin.startDate || "";
   endInput.value = itin.endDate || "";
+
+  const stays = getShortlistedStays();
+  const unassignedIds = getUnassignedItemIds();
+  const scheduledCount = (itin.days || []).reduce((n, d) => n + (d.itemIds?.length || 0), 0);
+  const isWalklistEmpty = stays.length === 0 && scheduledCount === 0 && unassignedIds.length === 0;
+
+  // Automatically hide & disable Clear Walklist when Walklist is empty
+  if (clearBtn) {
+    clearBtn.disabled = isWalklistEmpty;
+    clearBtn.style.display = isWalklistEmpty ? "none" : "inline-flex";
+  }
 
   // 1. Top 4 Telemetry Metrics (Accurate Multi-Night Stay Math)
   const b = computeWalklistBudget();
@@ -1007,8 +1028,31 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange } = {}) {
     </div>
   `;
 
+  // Calm Walklist Empty State when 0 stays, 0 scheduled stops, and 0 unassigned items
+  if (isWalklistEmpty) {
+    dayMapVisible = false;
+    const dayMapPanel = document.getElementById("dayMapPanel");
+    if (dayMapPanel) dayMapPanel.style.display = "none";
+    if (staysEl) staysEl.style.display = "none";
+    if (mobileTabsEl) mobileTabsEl.style.display = "none";
+    if (workspaceEl) workspaceEl.style.display = "none";
+    if (emptyStateEl) emptyStateEl.style.display = "flex";
+    const toggleBtn = document.getElementById("toggleDayMapBtn");
+    if (toggleBtn) {
+      toggleBtn.setAttribute("aria-expanded", "false");
+      toggleBtn.classList.remove("btn-primary");
+      const span = toggleBtn.querySelector("span");
+      if (span) span.textContent = "Show Day Map";
+    }
+    return;
+  }
+
+  if (emptyStateEl) emptyStateEl.style.display = "none";
+  if (staysEl) staysEl.style.display = "";
+  if (mobileTabsEl) mobileTabsEl.style.display = "";
+  if (workspaceEl) workspaceEl.style.display = "";
+
   // 2. Dedicated "Where You're Staying" Anchor Strip
-  const stays = getShortlistedStays();
   if (staysEl) {
     staysEl.innerHTML = `
       <div class="stays-anchor-head">
@@ -1072,7 +1116,6 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange } = {}) {
   }
 
   // 3. Mobile Horizontal Day Pill Selector (< 1024px)
-  const unassignedIds = getUnassignedItemIds();
   const validMobileTabs = ["all", "unassigned", ...itin.days.map((d) => d.id)];
   if (!validMobileTabs.includes(itin.mobileActiveCol)) itin.mobileActiveCol = "all";
 
@@ -1424,8 +1467,63 @@ function bindWorkspaceInteractions(root) {
   });
 }
 
-export function bindItineraryToolbar({ onOpenPdf, onShortlistChange }) {
-  lastCallbacks = { onOpenPdf, onShortlistChange };
+function buildClearSummaryText() {
+  const staysCount = getShortlistedStays().length;
+  const stopsCount = getShortlistedActivities().length;
+  const parts = [];
+  if (stopsCount > 0) parts.push(`${stopsCount} ${stopsCount === 1 ? "stop" : "stops"}`);
+  if (staysCount > 0) parts.push(`${staysCount} ${staysCount === 1 ? "stay" : "stays"}`);
+  if (parts.length === 2) {
+    return `This will remove ${parts[0]}, ${parts[1]}, and any custom notes from your Walklist.`;
+  }
+  if (parts.length === 1) {
+    return `This will remove ${parts[0]} and any custom notes from your Walklist.`;
+  }
+  return "This will clear all saved stops, stays, and custom notes from your Walklist.";
+}
+
+function openClearWalklistModal() {
+  const modal = document.getElementById("clearWalklistModal");
+  const summaryEl = document.getElementById("clearWalklistSummary");
+  const checkEl = document.getElementById("clearReturnGlobeCheck");
+  if (!modal) return;
+  if (summaryEl) summaryEl.textContent = buildClearSummaryText();
+  if (checkEl) checkEl.checked = false;
+  modal.classList.add("open");
+}
+
+function executeClearWalklistWithUndo(shouldReturnToGlobe) {
+  lastUndoSnapshot = snapshotWalklistState();
+  openNoteCardId = null;
+  openMoveCardId = null;
+  dayMapVisible = false;
+
+  clearWalklist({ clearSelectedCity: shouldReturnToGlobe });
+
+  if (lastCallbacks.onShortlistChange) lastCallbacks.onShortlistChange();
+  renderItineraryStudio(lastCallbacks);
+
+  if (shouldReturnToGlobe && lastCallbacks.onReturnToGlobe) {
+    lastCallbacks.onReturnToGlobe();
+  }
+
+  const snapshotRef = lastUndoSnapshot;
+  showToast("Walklist cleared — ready for a new trip", {
+    duration: 6000,
+    actionLabel: "Undo",
+    onAction: () => {
+      if (!snapshotRef) return;
+      restoreWalklistState(snapshotRef);
+      lastUndoSnapshot = null;
+      if (lastCallbacks.onShortlistChange) lastCallbacks.onShortlistChange();
+      renderItineraryStudio(lastCallbacks);
+      showToast("Walklist restored.");
+    }
+  });
+}
+
+export function bindItineraryToolbar({ onOpenPdf, onShortlistChange, onReturnToGlobe }) {
+  lastCallbacks = { onOpenPdf, onShortlistChange, onReturnToGlobe };
   const titleInput = document.getElementById("tripTitleInput");
   const startInput = document.getElementById("tripStartInput");
   const endInput = document.getElementById("tripEndInput");
@@ -1442,6 +1540,21 @@ export function bindItineraryToolbar({ onOpenPdf, onShortlistChange }) {
   endInput?.addEventListener("change", () => {
     appState.itinerary.endDate = endInput.value;
     persistItinerary();
+  });
+
+  document.getElementById("clearWalklistBtn")?.addEventListener("click", openClearWalklistModal);
+  document.getElementById("confirmClearWalklistBtn")?.addEventListener("click", () => {
+    const checkEl = document.getElementById("clearReturnGlobeCheck");
+    const shouldReturn = Boolean(checkEl?.checked);
+    document.getElementById("clearWalklistModal")?.classList.remove("open");
+    executeClearWalklistWithUndo(shouldReturn);
+  });
+
+  document.getElementById("emptyExploreGlobeBtn")?.addEventListener("click", () => {
+    if (lastCallbacks.onReturnToGlobe) lastCallbacks.onReturnToGlobe();
+  });
+  document.getElementById("emptyAddCustomBtn")?.addEventListener("click", () => {
+    openCustomStopModal({});
   });
 
   document.getElementById("openCustomStopBtn")?.addEventListener("click", () => {
