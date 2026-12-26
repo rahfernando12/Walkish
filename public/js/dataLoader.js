@@ -41,6 +41,44 @@ export async function loadCityPlaces(slug) {
   return list;
 }
 
+export async function loadHostelsIndex() {
+  try {
+    const res = await fetch("./data/hostels/index.json", { cache: "no-cache" });
+    if (!res.ok) return new Set();
+    const rows = await res.json();
+    const set = new Set((Array.isArray(rows) ? rows : []).map((r) => r.slug).filter(Boolean));
+    appState.hostelCitiesSet = set;
+    return set;
+  } catch {
+    return new Set();
+  }
+}
+
+export async function loadCityHostels(slug) {
+  if (!slug) return [];
+  if (appState.hostelCache.has(slug)) {
+    return appState.hostelCache.get(slug);
+  }
+  if (appState.hostelCitiesSet.size > 0 && !appState.hostelCitiesSet.has(slug)) {
+    appState.hostelCache.set(slug, []);
+    return [];
+  }
+  try {
+    const res = await fetch(`./data/hostels/${encodeURIComponent(slug)}.json`, { cache: "no-cache" });
+    if (!res.ok) {
+      appState.hostelCache.set(slug, []);
+      return [];
+    }
+    const data = await res.json();
+    const list = Array.isArray(data) ? data : [];
+    appState.hostelCache.set(slug, list);
+    return list;
+  } catch {
+    appState.hostelCache.set(slug, []);
+    return [];
+  }
+}
+
 /**
  * RFC-4180 CSV parser supporting quoted fields, embedded commas, and newlines.
  */

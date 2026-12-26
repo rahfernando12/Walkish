@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "barcelona",
+    "name": "Barcelona",
+    "country": "Spain",
+    "lat": 41.38975,
+    "lon": 2.15757,
+    "hostel_count": 81,
+    "hoscar_count": 15
+  },
+  {
+    "slug": "tokyo",
+    "name": "Tokyo",
+    "country": "Japan",
+    "lat": 35.67029,
+    "lon": 139.73309,
+    "hostel_count": 71,
+    "hoscar_count": 5
+  },
+  {
+    "slug": "london",
+    "name": "London",
+    "country": "United Kingdom",
+    "lat": 51.50958,
+    "lon": -0.13454,
+    "hostel_count": 69,
+    "hoscar_count": 15
+  },
+  {
+    "slug": "bangkok",
+    "name": "Bangkok",
+    "country": "Thailand",
+    "lat": 13.73746,
+    "lon": 100.53651,
+    "hostel_count": 61,
+    "hoscar_count": 1
+  },
+  {
+    "slug": "singapore",
+    "name": "Singapore",
+    "country": "Singapore",
+    "lat": 1.30496,
+    "lon": 103.83742,
+    "hostel_count": 58,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "madrid",
+    "name": "Madrid",
+    "country": "Spain",
+    "lat": 40.43129,
+    "lon": -3.693,
+    "hostel_count": 54,
+    "hoscar_count": 5
+  },
+  {
+    "slug": "paris",
+    "name": "Paris",
+    "country": "France",
+    "lat": 48.86345,
+    "lon": 2.33426,
+    "hostel_count": 47,
+    "hoscar_count": 9
+  },
+  {
+    "slug": "istanbul",
+    "name": "Istanbul",
+    "country": "Türkiye",
+    "lat": 41.04056,
+    "lon": 29.00079,
+    "hostel_count": 38,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "kuala-lumpur",
+    "name": "Kuala Lumpur",
+    "country": "Malaysia",
+    "lat": 3.14896,
+    "lon": 101.68824,
+    "hostel_count": 36,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "milan",
+    "name": "Milan",
+    "country": "Italy",
+    "lat": 45.46754,
+    "lon": 9.18728,
+    "hostel_count": 34,
+    "hoscar_count": 5
+  },
+  {
+    "slug": "kyoto",
+    "name": "Kyoto",
+    "country": "Japan",
+    "lat": 35.0131,
+    "lon": 135.76445,
+    "hostel_count": 33,
+    "hoscar_count": 3
+  },
+  {
+    "slug": "sao-paulo",
+    "name": "São Paulo",
+    "country": "Brazil",
+    "lat": -23.56825,
+    "lon": -46.67128,
+    "hostel_count": 32,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "san-francisco",
+    "name": "San Francisco",
+    "country": "USA",
+    "lat": 37.7797,
+    "lon": -122.42119,
+    "hostel_count": 30,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "seoul",
+    "name": "Seoul",
+    "country": "South Korea",
+    "lat": 37.5367,
+    "lon": 127.00588,
+    "hostel_count": 30,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "new-york",
+    "name": "New York",
+    "country": "USA",
+    "lat": 40.74087,
+    "lon": -73.9888,
+    "hostel_count": 29,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "osaka",
+    "name": "Osaka",
+    "country": "Japan",
+    "lat": 34.69117,
+    "lon": 135.50408,
+    "hostel_count": 29,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "los-angeles",
+    "name": "Los Angeles",
+    "country": "USA",
+    "lat": 34.05834,
+    "lon": -118.30134,
+    "hostel_count": 28,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "taipei",
+    "name": "Taipei",
+    "country": "Taiwan Region",
+    "lat": 25.05334,
+    "lon": 121.53965,
+    "hostel_count": 26,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "hong-kong",
+    "name": "Hong Kong",
+    "country": "Hong Kong",
+    "lat": 22.29643,
+    "lon": 114.16283,
+    "hostel_count": 25,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "nara",
+    "name": "Nara",
+    "country": "Japan",
+    "lat": 34.63489,
+    "lon": 135.79689,
+    "hostel_count": 17,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "toronto",
+    "name": "Toronto",
+    "country": "Canada",
+    "lat": 43.66048,
+    "lon": -79.3976,
+    "hostel_count": 17,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "lyon",
+    "name": "Lyon",
+    "country": "France",
+    "lat": 45.76313,
+    "lon": 4.83776,
+    "hostel_count": 16,
+    "hoscar_count": 2
+  },
+  {
+    "slug": "washington",
+    "name": "Washington",
+    "country": "USA",
+    "lat": 38.90509,
+    "lon": -77.04894,
+    "hostel_count": 16,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "chengdu",
+    "name": "Chengdu",
+    "country": "Chinese Mainland",
+    "lat": 30.62928,
+    "lon": 104.0642,
+    "hostel_count": 12,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "chicago",
+    "name": "Chicago",
+    "country": "USA",
+    "lat": 41.90412,
+    "lon": -87.65897,
+    "hostel_count": 12,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "beijing",
+    "name": "Beijing",
+    "country": "Chinese Mainland",
+    "lat": 39.93154,
+    "lon": 116.4274,
+    "hostel_count": 11,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "dubai",
+    "name": "Dubai",
+    "country": "Dubai",
+    "lat": 25.16689,
+    "lon": 55.22807,
+    "hostel_count": 11,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "hangzhou",
+    "name": "Hangzhou",
+    "country": "Chinese Mainland",
+    "lat": 30.24152,
+    "lon": 120.1506,
+    "hostel_count": 2,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "shanghai",
+    "name": "Shanghai",
+    "country": "Chinese Mainland",
+    "lat": 31.22379,
+    "lon": 121.4596,
+    "hostel_count": 2,
+    "hoscar_count": 0
+  },
+  {
+    "slug": "guangzhou",
+    "name": "Guangzhou",
+    "country": "Chinese Mainland",
+    "lat": 23.11816,
+    "lon": 113.30028,
+    "hostel_count": 1,
+    "hoscar_count": 0
+  }
+]

@@ -1,0 +1,415 @@
+/* ==========================================================================
+   Walkish — Frictionless Zero-Login 3-Step Entry Flow Overlay
+   Layered softly over the live ambient 3D globe with permanent Skip to Globe
+   ========================================================================== */
+
+.onboarding-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(14, 36, 31, 0.34);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.onboarding-backdrop.open {
+  display: flex;
+  animation: obFadeIn 0.24s ease both;
+}
+
+@keyframes obFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.onboarding-card {
+  width: 100%;
+  max-width: 560px;
+  max-height: calc(100vh - 36px);
+  overflow-y: auto;
+  background: rgba(249, 248, 246, 0.94);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 24px;
+  box-shadow: 0 24px 64px rgba(14, 36, 31, 0.34);
+  padding: 22px 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  animation: obCardRise 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes obCardRise {
+  from { transform: translateY(14px) scale(0.985); opacity: 0.4; }
+  to { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+.onboarding-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.onboarding-brand-logo {
+  height: 26px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.onboarding-skip-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: rgba(255, 255, 255, 0.88);
+  color: var(--ink-primary);
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.14s ease;
+}
+
+.onboarding-skip-btn:hover {
+  background: #FFFFFF;
+  border-color: var(--brand-pine);
+  color: var(--brand-pine);
+}
+
+.onboarding-progress-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 24px;
+}
+
+.onboarding-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: none;
+  background: transparent;
+  padding: 4px 2px;
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  cursor: pointer;
+}
+
+.onboarding-back-btn:hover { color: var(--brand-pine); }
+.onboarding-back-btn.hidden { visibility: hidden; pointer-events: none; }
+
+.onboarding-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.ob-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--radius-pill);
+  background: rgba(24, 34, 31, 0.18);
+  transition: width 0.2s ease, background-color 0.2s ease;
+}
+
+.ob-dot.active {
+  width: 22px;
+  background: var(--brand-pine);
+}
+
+.ob-dot.done {
+  background: var(--brand-terracotta);
+}
+
+.onboarding-step-head {
+  text-align: left;
+}
+
+.onboarding-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+  color: var(--ink-primary);
+}
+
+.onboarding-sub {
+  margin: 5px 0 0;
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+}
+
+/* Visual Tap-Card Grids */
+.ob-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ob-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.ob-option-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  text-align: left;
+  padding: 14px 14px 13px;
+  border-radius: 16px;
+  border: 1.5px solid var(--border-soft);
+  background: var(--bg-surface);
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.ob-option-card:hover {
+  border-color: var(--brand-pine);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.ob-option-card.selected {
+  border-color: var(--brand-pine);
+  background: var(--brand-pine-soft);
+  box-shadow: 0 0 0 2px var(--brand-pine-ring);
+}
+
+.ob-card-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ob-card-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--bg-subtle);
+  color: var(--brand-pine);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ob-option-card.selected .ob-card-icon {
+  background: var(--brand-pine);
+  color: #FFFFFF;
+}
+
+.ob-card-tier {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  background: var(--bg-canvas);
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-soft);
+}
+
+.ob-card-title {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  line-height: 1.2;
+}
+
+.ob-card-rate {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--brand-pine);
+}
+
+.ob-card-desc {
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+}
+
+/* Compact Scope Toggle (Step 2) */
+.ob-scope-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+}
+
+.ob-scope-lbl {
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.ob-scope-toggle {
+  display: inline-flex;
+  background: var(--bg-subtle);
+  border-radius: var(--radius-pill);
+  padding: 3px;
+  gap: 2px;
+}
+
+.ob-scope-btn {
+  min-height: 30px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: none;
+  background: transparent;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  cursor: pointer;
+}
+
+.ob-scope-btn.active {
+  background: var(--brand-pine);
+  color: #FFFFFF;
+}
+
+/* Footer CTA Row */
+.onboarding-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 2px;
+}
+
+.onboarding-cta {
+  min-height: 44px;
+  padding: 0 22px;
+  border-radius: var(--radius-pill);
+  border: none;
+  background: var(--brand-pine);
+  color: #FFFFFF;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 8px 22px rgba(30, 77, 64, 0.26);
+  transition: background-color 0.14s ease, transform 0.12s ease;
+}
+
+.onboarding-cta:hover {
+  background: var(--brand-pine-hover);
+  transform: translateY(-1px);
+}
+
+/* Topbar Compact Trip Vibe Pill */
+.vibe-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.14s ease;
+}
+
+.vibe-pill-btn:hover {
+  border-color: var(--brand-pine);
+  color: var(--brand-pine);
+  background: var(--brand-pine-soft);
+}
+
+.vibe-pill-btn.has-profile {
+  background: var(--brand-pine-soft);
+  border-color: rgba(30, 77, 64, 0.28);
+  color: var(--brand-pine);
+}
+
+.vibe-edit-tag {
+  color: var(--brand-terracotta);
+  font-weight: 700;
+}
+
+/* Hostels Opt-In Row Inside Guide Filters Popover */
+.hostels-opt-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-soft);
+}
+
+.hostels-opt-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 30px;
+  padding: 0 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  cursor: pointer;
+}
+
+.hostels-opt-chip.active {
+  background: var(--brand-pine);
+  border-color: var(--brand-pine);
+  color: #FFFFFF;
+}
+
+@media (max-width: 600px) {
+  .onboarding-backdrop { padding: 12px; }
+  .onboarding-card { padding: 18px 16px 18px; border-radius: 20px; gap: 14px; }
+  .onboarding-title { font-size: 20px; }
+  .ob-grid-2 { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .ob-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .ob-option-card { padding: 12px; }
+  .onboarding-skip-btn { min-height: 40px; }
+  .onboarding-cta { width: 100%; justify-content: center; }
+  .vibe-pill-btn { padding: 0 10px; font-size: 11.5px; }
+}

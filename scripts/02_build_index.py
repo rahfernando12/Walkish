@@ -1597,14 +1597,18 @@ def main() -> int:
         encoding="utf-8",
     )
 
-    # Mirror ONLY published data (cities_index.json, manifest.json, cities/) -> public/data/
-    # Explicitly NEVER copy data/processed/staged/ into public/data/
+    # Mirror published data (cities_index.json, manifest.json, cities/) -> public/data/
+    # Copy separated hostel JSONs to public/data/hostels/ for lazy Backpacker / opt-in loading
     if PUBLIC_DATA_DIR.exists():
         shutil.rmtree(PUBLIC_DATA_DIR)
     PUBLIC_DATA_DIR.mkdir(parents=True, exist_ok=True)
     shutil.copy2(PROCESSED_DIR / "manifest.json", PUBLIC_DATA_DIR / "manifest.json")
     shutil.copy2(PROCESSED_DIR / "cities_index.json", PUBLIC_DATA_DIR / "cities_index.json")
     shutil.copytree(CITIES_DIR, PUBLIC_DATA_DIR / "cities")
+    if STAGED_HOSTELS_DIR.exists():
+        shutil.copytree(STAGED_HOSTELS_DIR, PUBLIC_DATA_DIR / "hostels")
+        if (STAGED_DIR / "hostels_index.json").exists():
+            shutil.copy2(STAGED_DIR / "hostels_index.json", PUBLIC_DATA_DIR / "hostels" / "index.json")
 
     log.info(
         "ETL complete: %d published places across %d cities (%d Popular Hubs; %d stay dups merged; %d hostels staged privately).",

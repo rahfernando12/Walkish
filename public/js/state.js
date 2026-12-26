@@ -7,6 +7,8 @@ import { getPlaceSubType, SUBTYPE_FILTERS_BY_CATEGORY, getSubTypeMeta } from "./
 
 const LS_SHORTLIST = "walkish_shortlist_v1";
 const LS_ITINERARY = "walkish_itinerary_v1";
+const LS_ONBOARDED = "walkish_onboarded";
+const LS_TRIP_PROFILE = "walkish_trip_profile";
 
 function migrateLegacyStorage() {
   // Automatically migrate prior namespace keys into walkish_* without losing saved trips
@@ -16,7 +18,9 @@ function migrateLegacyStorage() {
   ];
   const targets = [
     ["shortlist_v1", LS_SHORTLIST],
-    ["itinerary_v1", LS_ITINERARY]
+    ["itinerary_v1", LS_ITINERARY],
+    ["onboarded", LS_ONBOARDED],
+    ["trip_profile", LS_TRIP_PROFILE]
   ];
   try {
     for (const [suffix, newKey] of targets) {
@@ -53,6 +57,8 @@ export const GUIDE_TIERS = [
   { id: "luxury_guide",        label: "Luxury Guide",        rank: 76 },
   { id: "boutique_collection", label: "Boutique Collection", rank: 71 },
   { id: "budget_gem",          label: "Budget Gem",          rank: 65 },
+  { id: "hoscar_award",        label: "HOSCAR Winner",       rank: 62 },
+  { id: "hostel_pick",         label: "Curated Hostel",      rank: 52 },
   { id: "unesco",              label: "UNESCO Heritage",     rank: 96 },
   { id: "iconic_landmark",     label: "Iconic Landmark",     rank: 91 },
   { id: "top_attraction",      label: "Top Attraction",      rank: 78 },
@@ -136,9 +142,14 @@ export const appState = {
   selectedCitySlug: null, // Strictly null on default landing -> Empty 100% 3D Globe
   mobileExploreMode: "list",
   mapExpanded: false,
+  onboarded: (() => { try { return localStorage.getItem(LS_ONBOARDED) || ""; } catch { return ""; } })(),
+  tripProfile: readJSON(LS_TRIP_PROFILE, null),
+  activeRegion: "global",
   manifest: null,
   cities: [],
   cityCache: new Map(),
+  hostelCache: new Map(),
+  hostelCitiesSet: new Set(),
   customPlacesByCity: new Map(),
   filters: {
     category: "all",
@@ -146,6 +157,7 @@ export const appState = {
     priceTiers: [],
     guideTier: null,
     source: null,
+    includeHostels: false,
     query: "",
     mapBounds: null,
     sort: "distinction"
@@ -170,6 +182,67 @@ export function persistItinerary() {
   try { localStorage.setItem(LS_ITINERARY, JSON.stringify(appState.itinerary)); } catch { /* ignore */ }
 }
 
+export function saveOnboardedStatus(status) {
+  appState.onboarded = status;
+  try { localStorage.setItem(LS_ONBOARDED, status); } catch { /* ignore */ }
+}
+
+export function saveTripProfile(profile) {
+  appState.tripProfile = profile || null;
+  try {
+    if (profile) localStorage.setItem(LS_TRIP_PROFILE, JSON.stringify(profile));
+    else localStorage.removeItem(LS_TRIP_PROFILE);
+  } catch { /* ignore */ }
+}
+
+export function getSoftBudgetTiersForProfile(profile) {
+  if (!profile) return [];
+  if (profile.budget === "backpacker") return [1];
+  if (profile.budget === "mid_range") return [2];
+  if (profile.budget === "luxury") return [3, 4];
+  return [];
+}
+
+export function shouldIncludeHostels() {
+  return appState.tripProfile?.budget === "backpacker" || Boolean(appState.filters.includeHostels);
+}
+
+export function syncItineraryDaysToProfile(targetDays) {
+  const count = Math.max(2, Math.min(14, Number(targetDays || 3)));
+  const current = appState.itinerary.days || [];
+  const defaultThemes = [
+    "Arrival & Neighborhood Stroll",
+    "Icons & Signature Dining",
+    "Local Markets & Hidden Gems",
+    "Cultural Deep Dive",
+    "Parks, Views & Tasting Menu",
+    "Day Trip & Waterfront",
+    "Slow Morning & Farewell Dinner",
+    "Design District & Galleries",
+    "Culinary Trail & Evening Drinks",
+    "Final Walks & Souvenirs"
+  ];
+
+  // Expand up to target count
+  while (current.length < count) {
+    const idx = current.length;
+    current.push({
+      id: `day_${idx + 1}`,
+      label: `Day ${idx + 1}`,
+      theme: defaultThemes[idx % defaultThemes.length],
+      itemIds: []
+    });
+  }
+
+  // Only trim trailing EMPTY days if shrinking (never drop scheduled stops)
+  while (current.length > count && current[current.length - 1].itemIds.length === 0) {
+    current.pop();
+  }
+
+  appState.itinerary.days = current;
+  persistItinerary();
+}
+
 export function setSelectedCitySlug(slug) {
   appState.selectedCitySlug = slug || null;
   try {
@@ -190,14 +263,21 @@ export function getActiveCityPlaces() {
   if (!slug) return [];
   const base = appState.cityCache.get(slug) || [];
   const custom = appState.customPlacesByCity.get(slug) || [];
-  let combined = base;
-  if (custom.length) {
-    const map = new Map();
-    for (const p of base) map.set(p.id, p);
-    for (const p of custom) map.set(p.id, p);
-    combined = Array.from(map.values());
+  const hostels = shouldIncludeHostels() ? (appState.hostelCache.get(slug) || []) : [];
+
+  const map = new Map();
+  for (const p of base) {
+    if (p && p.visibility !== "staged") map.set(p.id, p);
   }
-  return combined.filter((p) => p && p.visibility !== "staged");
+  for (const p of custom) {
+    if (p && p.visibility !== "staged") map.set(p.id, p);
+  }
+  if (hostels.length) {
+    for (const h of hostels) {
+      if (h && !map.has(h.id)) map.set(h.id, h);
+    }
+  }
+  return Array.from(map.values());
 }
 
 export function isShortlisted(placeId) {

@@ -18,27 +18,73 @@ import {
   isShortlisted,
   toggleShortlist,
   computeCrossFilteredState,
+  saveOnboardedStatus,
+  saveTripProfile,
+  getSoftBudgetTiersForProfile,
+  shouldIncludeHostels,
+  syncItineraryDaysToProfile,
   escapeHtml,
   showToast
 } from "./state.js";
 import {
   loadManifest,
   loadCitiesIndex,
+  loadHostelsIndex,
   loadCityPlaces,
+  loadCityHostels,
   mergeCustomMichelinCsv
 } from "./dataLoader.js";
 import { WalkishGlobe } from "./globe.js";
 import { WalkishCityMap, MAPLIBRE_VERSION, OPENFREEMAP_LIBERTY_STYLE } from "./cityMap.js";
+import { WalkishOnboarding, formatProfileSummary } from "./onboarding.js";
 import { renderMedallionHtml, getPlaceSubType, getSubTypeMeta } from "./icons.js";
 import { renderItineraryStudio, bindItineraryToolbar } from "./itinerary.js";
 import { openPdfPreviewModal, bindPdfModalControls } from "./pdfExport.js";
 
 let globe = null;
 let cityMap = null;
+let onboarding = null;
 let activeDrawerPlace = null;
 let lastFilteredPlaces = [];
 let activeCardHighlightId = null;
 let mapMovedByUser = false;
+
+const REGION_BOUNDS = {
+  europe:        { latMin: 35,  latMax: 72, lonMin: -12,  lonMax: 42 },
+  east_asia:     { latMin: 20,  latMax: 52, lonMin: 105,  lonMax: 150 },
+  se_asia:       { latMin: -12, latMax: 23, lonMin: 92,   lonMax: 142 },
+  north_america: { latMin: 14,  latMax: 72, lonMin: -168, lonMax: -52 },
+  middle_east:   { latMin: 12,  latMax: 42, lonMin: 32,   lonMax: 65 }
+};
+
+function cityMatchesRegion(city, regionKey) {
+  if (!regionKey || regionKey === "global") return true;
+  const b = REGION_BOUNDS[regionKey];
+  if (!b) return true;
+  const lat = Number(city.lat);
+  const lon = Number(city.lon);
+  return lat >= b.latMin && lat <= b.latMax && lon >= b.lonMin && lon <= b.lonMax;
+}
+
+function updateTripVibePill() {
+  const btn = document.getElementById("tripVibeBtn");
+  const lbl = document.getElementById("tripVibeLabel");
+  const editTag = document.getElementById("tripVibeEditTag");
+  if (!btn || !lbl || !editTag) return;
+
+  const hasProfile = Boolean(appState.tripProfile);
+  btn.classList.toggle("has-profile", hasProfile);
+  lbl.textContent = formatProfileSummary(appState.tripProfile);
+  editTag.style.display = hasProfile ? "inline" : "none";
+}
+
+function setActiveRegionUI(regionKey) {
+  appState.activeRegion = regionKey || "global";
+  document.querySelectorAll("[data-region]").forEach((b) => {
+    b.classList.toggle("active", b.dataset.region === appState.activeRegion);
+  });
+  renderGlobeDiscoveryStrip(appState.activeRegion);
+}
 
 window.__WALKISH_MAP_META__ = {
   maplibreVersion: MAPLIBRE_VERSION,
@@ -188,10 +234,27 @@ function setActiveView(view) {
 /* ==========================================================================
    STATE 1: MINIMAL BOTTOM DISCOVERY STRIP ON EMPTY 3D GLOBE
    ========================================================================== */
-function renderGlobeDiscoveryStrip() {
+function renderGlobeDiscoveryStrip(regionKey = appState.activeRegion) {
   const strip = document.getElementById("globeDiscoveryStrip");
   if (!strip) return;
-  const topHubs = appState.cities.filter((c) => c.is_popular).slice(0, 6);
+
+  const allPopular = appState.cities.filter((c) => c.is_popular);
+  let hubs = regionKey && regionKey !== "global"
+    ? allPopular.filter((c) => cityMatchesRegion(c, regionKey))
+    : allPopular;
+
+  // If a region has fewer than 4 popular hubs (e.g. Middle East), fill from top regional cities
+  if (hubs.length < 4 && regionKey && regionKey !== "global") {
+    const seen = new Set(hubs.map((c) => c.slug));
+    for (const c of appState.cities) {
+      if (hubs.length >= 6) break;
+      if (!seen.has(c.slug) && cityMatchesRegion(c, regionKey)) {
+        seen.add(c.slug);
+        hubs.push(c);
+      }
+    }
+  }
+  const topHubs = (hubs.length ? hubs : allPopular).slice(0, 6);
 
   strip.innerHTML = topHubs.map((c) => {
     const cnt = c.counts || {};
@@ -220,16 +283,18 @@ async function openCity(slug) {
   closeDetailDrawer();
 
   const loadPromise = loadCityPlaces(city.slug);
+  const hostelPromise = shouldIncludeHostels() ? loadCityHostels(city.slug) : Promise.resolve([]);
   const animPromise = wasGlobe && globe
     ? globe.flyToCityForHandoff(city, 350)
     : Promise.resolve();
 
-  await Promise.all([loadPromise, animPromise]);
+  await Promise.all([loadPromise, hostelPromise, animPromise]);
 
   setSelectedCitySlug(city.slug);
   appState.filters.category = "all";
   appState.filters.subType = null;
-  appState.filters.priceTiers = [];
+  // Soft pre-filtering from Trip Profile (never hard-locked; user can toggle any tier freely)
+  appState.filters.priceTiers = getSoftBudgetTiersForProfile(appState.tripProfile);
   appState.filters.guideTier = null;
   appState.filters.source = null;
   appState.filters.query = "";
@@ -559,8 +624,26 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
     });
   });
 
+  // Sync Stays count in header when hostels are unlocked
+  const cntHotelsEl = document.getElementById("cntHotels");
+  if (cntHotelsEl) {
+    cntHotelsEl.textContent = places.filter((p) => p.category === "hotel").length.toLocaleString();
+  }
+
+  // Hostels Opt-In Chip inside Guide Filters Popover (under Stays / Overview)
+  const hostelsRow = document.getElementById("hostelsOptRow");
+  const hostelsChip = document.getElementById("includeHostelsChip");
+  if (hostelsRow && hostelsChip) {
+    const showOpt = f.category === "hotel" || f.category === "all";
+    hostelsRow.style.display = showOpt ? "flex" : "none";
+    const enabled = shouldIncludeHostels();
+    hostelsChip.classList.toggle("active", enabled);
+    hostelsChip.setAttribute("aria-pressed", String(enabled));
+    hostelsChip.textContent = enabled ? "Hostels Included" : "Include Hostels";
+  }
+
   // 3. Guide Filters Popover (Guide Tiers + Data Sources)
-  const subFilterCount = (f.guideTier ? 1 : 0) + (f.source ? 1 : 0);
+  const subFilterCount = (f.guideTier ? 1 : 0) + (f.source ? 1 : 0) + (appState.filters.includeHostels ? 1 : 0);
   const moreBtn = document.getElementById("moreFiltersBtn");
   const moreLabel = document.getElementById("moreFiltersLabel");
   moreBtn.classList.toggle("has-active", subFilterCount > 0);
@@ -642,6 +725,7 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
     f.priceTiers.length > 0 ||
     f.guideTier !== null ||
     f.source !== null ||
+    f.includeHostels === true ||
     f.mapBounds !== null ||
     (f.query || "").trim() !== "";
   document.getElementById("resetFiltersBtn").style.display = hasAnyFilter ? "inline-block" : "none";
@@ -774,6 +858,7 @@ function resetAllFilters() {
   appState.filters.priceTiers = [];
   appState.filters.guideTier = null;
   appState.filters.source = null;
+  appState.filters.includeHostels = false;
   appState.filters.query = "";
   appState.filters.mapBounds = null;
   mapMovedByUser = false;
@@ -1048,10 +1133,37 @@ function bindGlobalEvents() {
     document.querySelectorAll("[data-region]").forEach((b) => b.classList.toggle("active", b.dataset.region === "global"));
   });
 
+  // Reopen 3-Step Trip Vibe Selector from Topbar Pill
+  document.getElementById("tripVibeBtn")?.addEventListener("click", () => {
+    if (!onboarding) return;
+    if (globe && appState.selectedCitySlug === null) globe.setAmbientSpin(true);
+    onboarding.open(appState.tripProfile);
+  });
+
+  // Include Hostels Toggle Chip inside Guide Filters Popover
+  document.getElementById("includeHostelsChip")?.addEventListener("click", async () => {
+    if (appState.tripProfile?.budget === "backpacker") {
+      // Allow toggling hostels off even from Backpacker mode by switching vibe budget to mix
+      saveTripProfile({ ...appState.tripProfile, budget: "mix" });
+      appState.filters.includeHostels = false;
+      updateTripVibePill();
+      renderPlacesAndFilters();
+      showToast("Hostels hidden from Stays.");
+      return;
+    }
+    const next = !appState.filters.includeHostels;
+    appState.filters.includeHostels = next;
+    if (next && appState.selectedCitySlug) {
+      await loadCityHostels(appState.selectedCitySlug);
+    }
+    renderPlacesAndFilters();
+    showToast(next ? "Curated hostels unlocked under Stays." : "Hostels hidden from Stays.");
+  });
+
   document.querySelectorAll("[data-region]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const key = btn.dataset.region;
-      document.querySelectorAll("[data-region]").forEach((b) => b.classList.toggle("active", b.dataset.region === key));
+      setActiveRegionUI(key);
       if (globe) globe.focusRegion(key);
     });
   });
@@ -1152,10 +1264,55 @@ async function boot() {
   setSelectedCitySlug(null);
   setExploreState("globe");
   setMobileExploreMode("list");
+  updateTripVibePill();
+
+  onboarding = new WalkishOnboarding(document.getElementById("onboardingBackdrop"), {
+    onSkip: () => {
+      if (globe) globe.setAmbientSpin(false);
+      saveOnboardedStatus("skipped");
+      saveTripProfile(null);
+      appState.filters.includeHostels = false;
+      updateTripVibePill();
+      setActiveRegionUI("global");
+      if (appState.selectedCitySlug) {
+        appState.filters.priceTiers = [];
+        renderPlacesAndFilters();
+      } else if (globe) {
+        globe.resetView();
+      }
+    },
+    onPreviewRegion: (regionKey) => {
+      setActiveRegionUI(regionKey);
+      if (globe && appState.selectedCitySlug === null) {
+        globe.setAmbientSpin(false);
+        globe.focusRegion(regionKey);
+      }
+    },
+    onComplete: async (profile) => {
+      if (globe) globe.setAmbientSpin(false);
+      saveOnboardedStatus("completed");
+      saveTripProfile(profile);
+      syncItineraryDaysToProfile(profile.days);
+      updateTripVibePill();
+      setActiveRegionUI(profile.region);
+
+      if (appState.selectedCitySlug) {
+        // User edited vibe while already viewing a city: update soft filters & hostels immediately
+        if (shouldIncludeHostels()) await loadCityHostels(appState.selectedCitySlug);
+        appState.filters.priceTiers = getSoftBudgetTiersForProfile(profile);
+        renderPlacesAndFilters();
+        showToast(`Updated trip vibe: ${formatProfileSummary(profile)}`);
+      } else if (globe) {
+        // Fly & zoom 3D globe smoothly to chosen region, keeping selectedCitySlug = null
+        globe.focusRegion(profile.region);
+      }
+    }
+  });
 
   try {
-    await Promise.all([loadManifest(), loadCitiesIndex()]);
-    renderGlobeDiscoveryStrip();
+    await Promise.all([loadManifest(), loadCitiesIndex(), loadHostelsIndex()]);
+    const initialRegion = appState.tripProfile?.region || "global";
+    setActiveRegionUI(initialRegion);
 
     const zoomReadout = document.getElementById("globeZoomReadout");
     globe = new WalkishGlobe(
@@ -1178,6 +1335,14 @@ async function boot() {
         }
       }
     });
+
+    // First-time visitors see the frictionless 3-step overlay over the slowly rotating 3D globe
+    if (!appState.onboarded) {
+      globe.setAmbientSpin(true);
+      onboarding.open(null);
+    } else if (appState.tripProfile?.region && appState.tripProfile.region !== "global") {
+      setTimeout(() => globe && globe.focusRegion(appState.tripProfile.region), 260);
+    }
   } catch (err) {
     console.error("[Walkish] Boot failed:", err);
     showToast("Failed to load Walkish destination index.");

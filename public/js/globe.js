@@ -31,6 +31,7 @@ export class WalkishGlobe {
     this.borders = null;
     this.rotation = [-18, -22, 0];
     this.isDragging = false;
+    this.ambientSpin = false;
     this.hoveredCity = null;
     this.animFrame = null;
     this.transitionTimer = null;
@@ -399,9 +400,16 @@ export class WalkishGlobe {
     });
   }
 
+  setAmbientSpin(enabled) {
+    this.ambientSpin = Boolean(enabled);
+  }
+
   startLoop() {
     const draw = (now) => {
       if (appState.selectedCitySlug === null) {
+        if (this.ambientSpin && !this.isDragging) {
+          this.rotation = [this.rotation[0] + 0.14, this.rotation[1], 0];
+        }
         this.render(now);
       }
       this.animFrame = requestAnimationFrame(draw);

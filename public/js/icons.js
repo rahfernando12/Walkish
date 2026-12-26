@@ -146,6 +146,17 @@ const MEDALLION_SPECS = {
       <path d="M11.3 12.2L19 4.5"/><path d="M16.5 7l2.2 2.2"/><path d="M14 9.5l1.8 1.8"/>
     </svg>`
   },
+  hostel_stay: {
+    id: "hostel_stay",
+    label: "Curated Hostels",
+    fg: "#157A6E",
+    bg: "#E8F7F4",
+    svg: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 20V5"/><path d="M20 20V8"/>
+      <path d="M4 11h16"/><path d="M4 17h16"/>
+      <path d="M7 11V8.5h4.5V11"/><path d="M7 17v-2.5h4.5V17"/>
+    </svg>`
+  },
 
   // === SIGHTS (5) ===
   museum_art: {
@@ -219,7 +230,8 @@ export const SUBTYPE_FILTERS_BY_CATEGORY = {
   hotel: [
     "luxury_stay",
     "boutique_stay",
-    "budget_stay"
+    "budget_stay",
+    "hostel_stay"
   ],
   attraction: [
     "museum_art",
@@ -241,6 +253,7 @@ export function getPlaceSubType(place) {
   const text = `${place.cuisine_or_type || ""} ${place.name || ""} ${place.summary || ""}`.toLowerCase();
 
   if (cat === "hotel") {
+    if (place.stay_segment === "hostel" || tier === "hoscar_award" || tier === "hostel_pick") return "hostel_stay";
     if (["3_keys", "2_keys", "1_key", "luxury_guide"].includes(tier)) return "luxury_stay";
     if (tier === "budget_gem" || /ryokan|guesthouse|inn|b&b|bed and breakfast|budget/.test(text)) return "budget_stay";
     return "boutique_stay";
