@@ -13,10 +13,10 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E4D40'/%3E%3Cpath d='M32 13 C24.5 13 19 18.5 19 26 C19 35.5 32 49 32 49 C32 49 45 35.5 45 26 C45 18.5 39.5 13 32 13 Z' fill='none' stroke='%23F9F8F6' stroke-width='3.5' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='26' r='5' fill='%23E86A33'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <!-- MapLibre GL JS v6.23.0 Styles -->
-  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.23.0/dist/maplibre-gl.css">
+  <!-- MapLibre GL JS v6.23.1 CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.23.1/dist/maplibre-gl.css">
 
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/app.css">
@@ -32,7 +32,7 @@
   <!-- Slim Sticky Full-Width Top Bar (56px) -->
   <header class="topbar">
     <div class="topbar-inner">
-      <button id="brandHomeBtn" class="brand" type="button" aria-label="Roamly Home">
+      <button id="brandHomeBtn" class="brand" type="button" aria-label="Roamly Home — Return to 3D Globe">
         <span class="brand-mark" aria-hidden="true">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 2.5C8.1 2.5 5 5.6 5 9.5C5 14.7 12 21.5 12 21.5C12 21.5 19 14.7 19 9.5C19 5.6 15.9 2.5 12 2.5Z"/>
@@ -40,39 +40,36 @@
             <circle cx="12" cy="9.5" r="2.8" fill="#E86A33" stroke="none"/>
           </svg>
         </span>
-        <span class="brand-text">
-          <span class="brand-name">Roamly</span>
-          <span class="brand-sub">Smart Map-First Trip Planner</span>
-        </span>
+        <span class="brand-name">Roamly</span>
       </button>
 
-      <!-- Centered Global City Autocomplete Search -->
+      <!-- Center Switch-City Search (Visible when a city is selected in State 2) -->
       <div class="topbar-search">
-        <div class="city-search-wrap">
+        <div class="city-search-wrap" data-search-scope="topbar">
           <div class="city-search-capsule">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C8B85" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7F8E88" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
             </svg>
             <input
-              id="citySearchInput"
+              id="topbarCityInput"
               class="city-search-input"
               type="text"
               autocomplete="off"
-              placeholder="Jump to any city or country (Tokyo, Paris, Kyoto)..."
-              aria-label="Search destinations"
+              placeholder="Switch city..."
+              aria-label="Switch destination city"
               aria-autocomplete="list"
-              aria-controls="cityDropdown">
-            <button id="citySearchClear" class="city-search-clear" type="button" aria-label="Clear search">
+              aria-controls="topbarCityDropdown">
+            <button id="topbarCityClear" class="city-search-clear" type="button" aria-label="Clear city search">
               <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                 <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
               </svg>
             </button>
           </div>
-          <div id="cityDropdown" class="city-dropdown" role="listbox"></div>
+          <div id="topbarCityDropdown" class="city-dropdown" role="listbox"></div>
         </div>
       </div>
 
-      <!-- Right: View Switcher + Sources Icon -->
+      <!-- Right: Segmented Switcher + Compact Sources Icon -->
       <div class="topbar-right">
         <nav id="desktopViewSwitcher" class="nav-segmented desktop-only" aria-label="Primary Views">
           <button class="nav-seg-btn active" data-view="explore" type="button">
@@ -85,121 +82,155 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
             </svg>
-            <span>Itinerary Studio</span>
+            <span>Itinerary</span>
             <span id="desktopShortlistBadge" class="nav-badge">0</span>
           </button>
         </nav>
 
-        <button id="openSourcesBtn" class="icon-btn desktop-only" type="button" aria-label="Data Sources and CSV Override" title="Data Sources &amp; CSV Override">
+        <button id="openSourcesBtn" class="icon-btn desktop-only" type="button" aria-label="Data Sources and CSV Override" title="Data Sources &amp; CSV">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
           </svg>
         </button>
 
         <button id="mobileExportQuickBtn" class="btn btn-sm btn-primary mobile-only" type="button">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>
-          </svg>
           <span>Dossier</span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- EXPLORE VIEW: EDGE-TO-EDGE 60/40 SPLIT MAP WORKSPACE -->
-  <main id="exploreView" class="view-section active" data-mobile-mode="list">
-    <div class="explore-workspace">
-      <!-- LEFT EXPLORER PANEL (38%-40% desktop, independently scrollable) -->
-      <aside id="explorerPane" class="explorer-pane" aria-label="Curated Places Explorer">
-        <!-- Sticky City & Filter Header -->
+  <!-- EXPLORE VIEW: STATE 1 (EMPTY 100% 3D GLOBE) -> STATE 2 (58% GALLERY / 42% STICKY 2D MAP) -->
+  <main id="exploreView" class="view-section active" data-explore-state="globe" data-mobile-mode="list">
+
+    <!-- STATE 1: EMPTY 100% FULL-VIEWPORT 3D GLOBE -->
+    <section id="globeLanding" class="globe-landing" aria-label="Explore Destinations on 3D Globe">
+      <canvas id="globeCanvas" aria-label="Interactive 3D world globe"></canvas>
+      <div id="globeTooltip" class="globe-tooltip" role="tooltip"></div>
+
+      <!-- Floating Top-Center Search Overlay + Region Jump Pills -->
+      <div class="globe-hero-overlay">
+        <div class="city-search-wrap" data-search-scope="hero">
+          <div class="hero-search-capsule">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#51605A" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input
+              id="heroCityInput"
+              class="hero-search-input"
+              type="text"
+              autocomplete="off"
+              placeholder="Where to next? Search any city..."
+              aria-label="Search destinations"
+              aria-autocomplete="list"
+              aria-controls="heroCityDropdown">
+            <button id="heroCityClear" class="city-search-clear" type="button" aria-label="Clear search">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+              </svg>
+            </button>
+          </div>
+          <div id="heroCityDropdown" class="city-dropdown" role="listbox"></div>
+        </div>
+
+        <div id="globeRegionBar" class="globe-region-bar" role="tablist" aria-label="Jump to region">
+          <button class="globe-region-pill active" data-region="global" type="button">Global</button>
+          <button class="globe-region-pill" data-region="europe" type="button">Europe</button>
+          <button class="globe-region-pill" data-region="east_asia" type="button">East Asia</button>
+          <button class="globe-region-pill" data-region="se_asia" type="button">SE Asia</button>
+          <button class="globe-region-pill" data-region="middle_east" type="button">Middle East</button>
+          <button class="globe-region-pill" data-region="north_america" type="button">North America</button>
+        </div>
+      </div>
+
+      <!-- Minimal Bottom-Center Popular Hub Discovery Strip (5-6 quick-pick chips) -->
+      <div id="globeDiscoveryStrip" class="globe-discovery-strip" aria-label="Popular destinations"></div>
+
+      <!-- Bottom-Right Floating Zoom Cluster -->
+      <div class="globe-zoom-controls" aria-label="Globe zoom controls">
+        <span id="globeZoomReadout" class="globe-zoom-readout">1.0x</span>
+        <button id="globeZoomInBtn" class="globe-zoom-btn" type="button" aria-label="Zoom in" title="Zoom in">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round">
+            <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+          </svg>
+        </button>
+        <button id="globeZoomOutBtn" class="globe-zoom-btn" type="button" aria-label="Zoom out" title="Zoom out">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+          </svg>
+        </button>
+        <button id="globeZoomResetBtn" class="globe-zoom-btn" type="button" aria-label="Reset globe view" title="Reset to global view">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><polyline points="3 3 3 8 8 8"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- STATE 2: BALANCED 58% SCROLLABLE GALLERY / 42% STICKY 2D MAP -->
+    <div id="cityWorkspace" class="city-workspace">
+      <!-- Left Scrollable Visual Gallery (58% desktop) -->
+      <aside id="explorerPane" class="explorer-pane" aria-label="City Curated Gallery">
         <div class="explorer-sticky-top">
-          <!-- Compact City / Global Verdict Summary -->
-          <section id="verdictCard" class="city-summary-bar" aria-label="Active Destination Summary">
-            <div class="city-summary-head">
-              <div class="city-summary-titles">
-                <span id="verdictKicker" class="verdict-kicker">Popular Hub</span>
-                <div class="city-title-row">
-                  <h1 id="verdictCity" class="verdict-city">Loading...</h1>
-                  <span id="verdictCoords" class="verdict-coords">&mdash;</span>
-                </div>
-              </div>
-              <div class="city-summary-right">
-                <div class="verdict-total">
-                  <span id="verdictTotalNum" class="verdict-total-num">0</span>
-                  <span class="verdict-total-lbl">picks</span>
-                </div>
-                <button id="openStreetMapBtn" class="street-map-cta" type="button" title="Explore this city on 2D street map">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/>
-                  </svg>
-                  <span>Street Map</span>
-                </button>
+          <!-- Calm Editorial City Header -->
+          <div class="city-header-row">
+            <div>
+              <span id="cityKicker" class="city-kicker">Curated Guide</span>
+              <div class="city-title-line">
+                <h1 id="cityTitle" class="city-title">City</h1>
+                <span id="cityCoords" class="city-coords">&mdash;</span>
               </div>
             </div>
-
-            <div class="breakdown-compact">
-              <div class="breakdown-bar" role="img" aria-label="Category breakdown bar">
-                <div id="barHotels" class="breakdown-seg stays" style="width:0%"></div>
-                <div id="barRestaurants" class="breakdown-seg dining" style="width:0%"></div>
-                <div id="barAttractions" class="breakdown-seg sights" style="width:0%"></div>
-              </div>
-              <div class="breakdown-inline-legend">
-                <span class="inline-stat"><i class="legend-dot stays"></i><strong id="cntHotels">0</strong> Stays</span>
-                <span class="inline-stat"><i class="legend-dot dining"></i><strong id="cntRestaurants">0</strong> Dining</span>
-                <span class="inline-stat"><i class="legend-dot sights"></i><strong id="cntAttractions">0</strong> Sights</span>
-                <span id="verdictHighlight" class="inline-highlight"><span></span></span>
-              </div>
+            <div class="city-header-counts">
+              <span><strong id="cntHotels">0</strong> Stays</span>
+              <span><strong id="cntRestaurants">0</strong> Dining</span>
+              <span><strong id="cntAttractions">0</strong> Sights</span>
             </div>
+          </div>
 
-            <!-- Quick-Jump Popular Hubs Strip (Compact) -->
-            <div id="hubsStrip" class="hubs-strip" aria-label="Popular destinations"></div>
-          </section>
-
-          <!-- Single-Row Sleek Filter Toolbar + More Filters Popover -->
+          <!-- Single-Row Calm Filter Toolbar + Guide Filters Popover -->
           <section class="filter-toolbar" aria-label="Filter Places">
-            <div class="toolbar-primary-row">
-              <div id="categoryPills" class="cat-pills" role="tablist" aria-label="Filter by category"></div>
-              <div id="budgetPills" class="budget-pills" role="group" aria-label="Filter by budget tier"></div>
+            <div id="categoryPills" class="cat-pills" role="tablist" aria-label="Filter by category"></div>
+            <div id="budgetPills" class="budget-pills" role="group" aria-label="Filter by budget tier"></div>
 
-              <div class="more-filters-wrap">
-                <button id="moreFiltersBtn" class="more-filters-btn" type="button" aria-expanded="false" aria-controls="moreFiltersPopover">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="4" y1="6" x2="20" y2="6"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/>
-                  </svg>
-                  <span id="moreFiltersLabel">More Filters</span>
-                </button>
+            <div class="more-filters-wrap">
+              <button id="moreFiltersBtn" class="more-filters-btn" type="button" aria-expanded="false" aria-controls="moreFiltersPopover">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="4" y1="6" x2="20" y2="6"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/>
+                </svg>
+                <span id="moreFiltersLabel">Guide Filters</span>
+              </button>
 
-                <div id="moreFiltersPopover" class="more-filters-popover" role="dialog" aria-label="Guide Tiers and Sources">
-                  <div>
-                    <div class="popover-section-head">
-                      <span class="popover-section-title">Guide Tiers &amp; Distinctions</span>
-                      <button id="clearGuideBtn" class="reset-link" type="button" style="display:none;">Clear</button>
-                    </div>
-                    <div id="guidePills" class="popover-pills" role="group" aria-label="Filter by guide tier"></div>
+              <div id="moreFiltersPopover" class="more-filters-popover" role="dialog" aria-label="Guide Tiers and Sources">
+                <div>
+                  <div class="popover-section-head">
+                    <span class="popover-section-title">Guide Distinctions</span>
+                    <button id="clearGuideBtn" class="reset-link" type="button" style="display:none;">Clear</button>
                   </div>
+                  <div id="guidePills" class="popover-pills" role="group" aria-label="Filter by guide tier"></div>
+                </div>
 
-                  <div>
-                    <div class="popover-section-head">
-                      <span class="popover-section-title">Data Sources</span>
-                      <button id="clearSourceBtn" class="reset-link" type="button" style="display:none;">Clear</button>
-                    </div>
-                    <div id="sourcePills" class="popover-pills" role="group" aria-label="Filter by data source"></div>
+                <div>
+                  <div class="popover-section-head">
+                    <span class="popover-section-title">Data Sources</span>
+                    <button id="clearSourceBtn" class="reset-link" type="button" style="display:none;">Clear</button>
                   </div>
+                  <div id="sourcePills" class="popover-pills" role="group" aria-label="Filter by data source"></div>
+                </div>
 
-                  <div class="popover-footer">
-                    <button id="popoverResetBtn" class="reset-link" type="button">Reset all filters</button>
-                    <button id="popoverDoneBtn" class="btn btn-sm btn-primary" type="button">Done</button>
-                  </div>
+                <div class="popover-footer">
+                  <button id="popoverResetBtn" class="reset-link" type="button">Reset all filters</button>
+                  <button id="popoverDoneBtn" class="btn btn-sm btn-primary" type="button">Done</button>
                 </div>
               </div>
             </div>
 
-            <div class="toolbar-search-row">
+            <div class="toolbar-inline-right">
               <div class="inline-search-box">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
                 </svg>
-                <input id="placeSearchInput" class="inline-search-input" type="text" placeholder="Filter by name, cuisine, neighborhood..." aria-label="Filter places by text">
+                <input id="placeSearchInput" class="inline-search-input" type="text" placeholder="Search places, cuisine..." aria-label="Filter places by text">
               </div>
               <select id="sortSelect" class="sort-select" aria-label="Sort places">
                 <option value="distinction">Recommended</option>
@@ -209,30 +240,26 @@
               </select>
             </div>
           </section>
+
+          <!-- Contextual Sub-Type Filter Pills (shown when drilling into Stays / Dining / Sights) -->
+          <div id="subtypeStrip" class="subtype-strip" role="group" aria-label="Filter by sub-type"></div>
         </div>
 
-        <!-- Scrollable Results Area -->
+        <!-- Scrollable Editorial Gallery (Grouped Shelves on Overview, 2-Col Grid on Category) -->
         <div class="explorer-list-body">
           <div class="results-meta">
             <div id="resultsCount" class="results-count">Loading places...</div>
-            <div class="results-meta-actions">
-              <button id="clearMapBoundsBtn" class="area-filter-pill" type="button" style="display:none;">
-                <span>Map area filtered</span>
-                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6">
-                  <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
-                </svg>
-              </button>
-              <button id="resetFiltersBtn" class="reset-link" type="button" style="display:none;">Reset Filters</button>
-            </div>
+            <button id="resetFiltersBtn" class="reset-link" type="button" style="display:none;">Reset Filters</button>
           </div>
 
-          <section id="placesGrid" class="places-grid" aria-live="polite"></section>
+          <div id="placesContainer" aria-live="polite"></div>
+
           <div id="loadMoreWrap" class="load-more-wrap" style="display:none;">
             <button id="loadMoreBtn" class="btn btn-sm" type="button">Load More Places</button>
           </div>
         </div>
 
-        <!-- Floating Bottom Shortlist Dock (Desktop left-pane sticky / Mobile floating) -->
+        <!-- Floating Bottom Shortlist Dock -->
         <div id="shortlistDockWrap" class="shortlist-dock-wrap" style="display:none;">
           <button id="shortlistDockBtn" class="shortlist-dock" type="button">
             <span id="shortlistDockCount" class="dock-count">0</span>
@@ -244,118 +271,47 @@
         </div>
       </aside>
 
-      <!-- RIGHT MAP CANVAS (60%-62% desktop, full height edge-to-edge) -->
-      <section id="mapPane" class="map-pane" data-map-mode="globe" aria-label="Interactive Globe and Street Map">
-        <!-- LAYER 1: 3D SUNLIT CARTOGRAPHY GLOBE -->
-        <div id="globeStageLayer" class="map-layer globe-layer active">
-          <canvas id="globeCanvas" aria-label="Interactive 3D world globe"></canvas>
-          <div id="globeTooltip" class="globe-tooltip" role="tooltip"></div>
+      <!-- Right Sticky 2D Street Map (42% default, 64% when expanded) -->
+      <section id="mapPane" class="map-pane" aria-label="Interactive 2D City Map">
+        <div id="cityMapCanvas" class="city-map-canvas"></div>
+        <div id="cityMapFallback" class="city-map-fallback" aria-live="polite">
+          <strong>Map tiles unavailable offline</strong>
+          <span style="font-size:12.5px;">Places and filters remain fully interactive in the Explorer gallery.</span>
+        </div>
 
-          <!-- Floating Glass Top Bar: Mode Toggle + Region Presets + Auto-Spin -->
-          <div class="globe-floating-bar">
-            <div class="globe-mode-toggle" role="tablist" aria-label="Globe city filter">
-              <button class="globe-mode-btn active" data-hub-mode="popular" type="button">Popular Hubs</button>
-              <button class="globe-mode-btn" data-hub-mode="all" type="button">All Cities</button>
-            </div>
-
-            <div class="globe-region-strip" id="globeRegionStrip" role="tablist" aria-label="Quick region zoom presets">
-              <button class="globe-region-pill active" data-region="global" type="button">Global</button>
-              <button class="globe-region-pill" data-region="europe" type="button">Europe</button>
-              <button class="globe-region-pill" data-region="east_asia" type="button">East Asia</button>
-              <button class="globe-region-pill" data-region="se_asia" type="button">SE Asia</button>
-              <button class="globe-region-pill" data-region="middle_east" type="button">Middle East</button>
-              <button class="globe-region-pill" data-region="north_america" type="button">North America</button>
-              <button class="globe-region-pill" data-region="latam" type="button">LatAm</button>
-            </div>
-
-            <button id="globeSpinBtn" class="globe-spin-btn" type="button" aria-pressed="false" title="Toggle auto-rotation">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 12a9 9 0 1 1-6.219-8.56"/>
-              </svg>
-              <span>Spin</span>
-            </button>
-          </div>
-
-          <!-- Bottom-Left Subtle Globe Stats Pill -->
-          <div class="globe-stats-pill">
-            <span id="globeStatsLabel">Loading global index...</span>
-            <span class="globe-hint-sep">&middot;</span>
-            <span>Click any pin to explore city map</span>
-          </div>
-
-          <!-- Bottom-Right Floating Zoom Cluster -->
-          <div class="globe-zoom-controls" aria-label="Globe zoom controls">
-            <span id="globeZoomReadout" class="globe-zoom-readout">1.0x</span>
-            <button id="globeZoomInBtn" class="globe-zoom-btn" type="button" aria-label="Zoom in" title="Zoom in">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
-                <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
-              </svg>
-            </button>
-            <button id="globeZoomOutBtn" class="globe-zoom-btn" type="button" aria-label="Zoom out" title="Zoom out">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
-                <line x1="5" y1="12" x2="19" y2="12"/>
-              </svg>
-            </button>
-            <button id="globeZoomResetBtn" class="globe-zoom-btn" type="button" aria-label="Reset globe view" title="Reset to global view">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><polyline points="3 3 3 8 8 8"/>
-              </svg>
-            </button>
+        <!-- Top-Left: Back to Globe Pill + Active City & Pin Count -->
+        <div class="city-map-top-left">
+          <button id="backToGlobeBtn" class="map-floating-btn back-globe-btn" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>
+            </svg>
+            <span>Back to Globe</span>
+          </button>
+          <div id="cityMapBadge" class="city-map-badge">
+            <strong id="cityMapCityName">City</strong>
+            <span>&middot;</span>
+            <span id="cityMapPinCount" class="telemetry-num">0 pins</span>
           </div>
         </div>
 
-        <!-- LAYER 2: 2D INTERACTIVE CITY STREET MAP (MapLibre GL JS + OpenFreeMap Liberty) -->
-        <div id="cityMapLayer" class="map-layer city-map-layer" aria-hidden="true">
-          <div id="cityMapCanvas" class="city-map-canvas" aria-label="Interactive 2D city street map"></div>
-
-          <!-- Top-Left: Back to 3D Globe Pill + Active City & Pin Count -->
-          <div class="city-map-top-left">
-            <button id="backToGlobeBtn" class="map-floating-btn back-globe-btn" type="button">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>
-              </svg>
-              <span>Back to 3D Globe</span>
-            </button>
-            <div id="cityMapBadge" class="city-map-badge">
-              <strong id="cityMapCityName">City</strong>
-              <span class="badge-dot">&middot;</span>
-              <span id="cityMapPinCount" class="telemetry-num">0 pins</span>
-            </div>
-          </div>
-
-          <!-- Top-Right: Search This Area + Fit All Pins + Zoom -->
-          <div class="city-map-top-right">
-            <button id="searchAreaBtn" class="map-floating-btn" type="button" title="Filter places to visible map area">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-              </svg>
-              <span>Search This Area</span>
-            </button>
-            <button id="fitPinsBtn" class="map-floating-btn" type="button" title="Fit all filtered pins in view">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/>
-              </svg>
-              <span>Fit Pins</span>
-            </button>
-          </div>
-
-          <!-- Bottom-Left Legend Key on 2D Map -->
-          <div class="city-map-legend" aria-hidden="true">
-            <span><i class="legend-dot stays"></i> Stays</span>
-            <span><i class="legend-dot dining"></i> Dining</span>
-            <span><i class="legend-dot sights"></i> Sights</span>
-            <span><i class="legend-dot saved"></i> Saved</span>
-          </div>
+        <!-- Top-Right: Expand Map Toggle (42% <-> 64%) -->
+        <div class="city-map-top-right">
+          <button id="expandMapBtn" class="map-floating-btn" type="button" aria-pressed="false" title="Expand or collapse map width">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/>
+            </svg>
+            <span id="expandMapLabel">Expand Map</span>
+          </button>
         </div>
 
-        <!-- SLIDE-OVER PLACE DETAIL DRAWER (Anchored along left edge of Map Canvas on Desktop, Bottom Sheet on Mobile) -->
+        <!-- Slide-Over Detail Drawer (Anchored over Map Edge on Desktop, Bottom Sheet on Mobile) -->
         <div id="detailDrawerBackdrop" class="drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="drawerPlaceTitle">
           <aside id="detailDrawer" class="detail-drawer"></aside>
         </div>
       </section>
     </div>
 
-    <!-- Mobile Floating Map / List Toggle Pill (< 1024px) -->
+    <!-- Mobile Floating Map / List Toggle Pill (< 1024px in State 2) -->
     <button id="mobileMapListToggle" class="mobile-map-toggle" type="button" aria-label="Switch between list and map">
       <svg id="mobileToggleIconMap" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
         <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/>
@@ -367,13 +323,13 @@
     </button>
   </main>
 
-  <!-- ITINERARY STUDIO VIEW (FULL-PAGE KANBAN BOARD + COLLAPSIBLE DAY MAP) -->
+  <!-- ITINERARY STUDIO VIEW -->
   <section id="itineraryView" class="view-section" aria-label="Itinerary Studio">
     <div class="container">
       <div class="studio-header">
         <div class="studio-header-top">
           <div class="trip-meta-inputs">
-            <span class="verdict-kicker">Itinerary Studio</span>
+            <span class="city-kicker">Itinerary Studio</span>
             <input id="tripTitleInput" class="trip-title-input" type="text" value="My Roamly Journey" aria-label="Trip title">
             <div class="trip-dates-row">
               <label style="font-size:12px;color:var(--ink-muted);">
@@ -394,9 +350,6 @@
             <button id="addDayBtn" class="btn btn-sm" type="button">+ Add Day</button>
             <button id="autoArrangeBtn" class="btn btn-sm" type="button">Auto-Arrange</button>
             <button id="previewPdfBtn" class="btn btn-sm btn-primary" type="button">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
-              </svg>
               <span>Preview &amp; Export PDF</span>
             </button>
           </div>
@@ -405,11 +358,10 @@
         <div id="studioMetrics" class="studio-metrics"></div>
       </div>
 
-      <!-- Collapsible Day Map Preview -->
       <section id="dayMapPanel" class="day-map-panel" style="display:none;" aria-label="Scheduled Day Route Preview">
         <div class="day-map-head">
           <div class="day-map-title-group">
-            <span class="verdict-kicker">Route &amp; Neighborhood Check</span>
+            <span class="city-kicker">Route &amp; Neighborhood Check</span>
             <div id="dayMapTabs" class="day-map-tabs" role="tablist" aria-label="Select day to preview on map"></div>
           </div>
           <span id="dayMapSummary" class="day-map-summary">Select a day to plot stops</span>
@@ -417,10 +369,7 @@
         <div id="dayMapCanvas" class="day-map-canvas"></div>
       </section>
 
-      <!-- Mobile Day Tab Strip -->
       <div id="mobileDayTabs" class="mobile-day-tabs" role="tablist" aria-label="Select itinerary day"></div>
-
-      <!-- Kanban Columns -->
       <div id="kanbanBoard" class="kanban-board"></div>
     </div>
   </section>
@@ -461,7 +410,6 @@
       </div>
       <div class="modal-body">
         <div id="manifestSummary">Loading manifest...</div>
-
         <div>
           <div class="popover-section-title" style="margin-bottom:8px;">Merge Custom Local CSV (Live In-Browser)</div>
           <div id="csvDropzone" class="csv-dropzone" tabindex="0" role="button" aria-label="Upload custom Michelin CSV">
@@ -469,10 +417,10 @@
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/>
             </svg>
             <p style="margin:8px 0 4px;font-weight:600;">Drag &amp; drop a custom <code>michelin_my_maps.csv</code> here</p>
-            <p style="margin:0;font-size:12px;color:var(--ink-muted);">Or click to browse &middot; Parses instantly client-side and merges into Roamly</p>
+            <p style="margin:0;font-size:12px;color:var(--ink-muted);">Or click to browse &middot; Parses client-side and merges into Roamly</p>
             <input id="csvFileInput" type="file" accept=".csv,text/csv" class="sr-only">
           </div>
-          <div id="csvUploadStatus" style="margin-top:8px;font-size:12px;color:var(--brand-primary);font-weight:600;"></div>
+          <div id="csvUploadStatus" style="margin-top:8px;font-size:12px;color:var(--brand-pine);font-weight:600;"></div>
         </div>
       </div>
     </div>

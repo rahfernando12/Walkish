@@ -1,56 +1,61 @@
+/* ==========================================================================
+   Roamly Design Tokens — Sunlit Modern Cartography
+   Typography: Outfit (Display & UI), DM Sans (Body), JetBrains Mono (Telemetry only)
+   ========================================================================== */
+
 :root {
-  /* Surfaces — Warm, Airy Cartography */
+  /* Surfaces */
   --bg-canvas: #F9F8F6;
   --bg-surface: #FFFFFF;
   --bg-subtle: #F2EFE9;
-  --border-soft: rgba(28, 37, 34, 0.09);
-  --border-strong: rgba(28, 37, 34, 0.16);
-  --shadow-panel: 0 8px 30px rgba(20, 32, 28, 0.07);
-  --shadow-card: 0 2px 10px rgba(20, 32, 28, 0.05);
-  --shadow-card-hover: 0 8px 22px rgba(20, 32, 28, 0.10);
+  --border-soft: rgba(24, 34, 31, 0.09);
+  --border-strong: rgba(24, 34, 31, 0.16);
+  --shadow-sm: 0 2px 8px rgba(20, 32, 28, 0.04);
+  --shadow-md: 0 8px 24px rgba(20, 32, 28, 0.08);
+  --shadow-lg: 0 18px 48px rgba(20, 32, 28, 0.14);
 
   /* Ink */
   --ink-primary: #18221F;
-  --ink-secondary: #4E5D57;
-  --ink-muted: #7C8B85;
+  --ink-secondary: #51605A;
+  --ink-muted: #7F8E88;
 
   /* Brand Accents */
-  --brand-primary: #1E4D40;       /* Deep Pine */
-  --brand-primary-hover: #163A30;
-  --brand-primary-soft: #E9F2EF;
-  --brand-primary-ring: rgba(30, 77, 64, 0.22);
-  --brand-warm: #E86A33;          /* Sunset Terracotta / Tangerine */
-  --brand-warm-hover: #D25824;
-  --brand-warm-soft: #FDF0EA;
+  --brand-pine: #1E4D40;
+  --brand-pine-hover: #15382E;
+  --brand-pine-soft: #EAF3F0;
+  --brand-pine-ring: rgba(30, 77, 64, 0.15);
+  --brand-terracotta: #E86A33;
+  --brand-terracotta-hover: #CF5824;
+  --brand-terracotta-soft: #FDF0EA;
 
-  /* Friendly Budget Tiers (Zero Alarm Red) */
-  --budget-1: #059669;            /* $ Backpacker — Emerald */
-  --budget-1-bg: #ECFDF5;
-  --budget-2: #2563EB;            /* $$ Mid-Range — Cobalt */
-  --budget-2-bg: #EFF6FF;
-  --budget-3: #B45309;            /* $$$ Upscale — Warm Amber */
-  --budget-3-bg: #FFFBEB;
-  --budget-4: #4F46E5;            /* $$$$ Luxury — Deep Indigo */
-  --budget-4-bg: #EEF2FF;
-
-  /* Category Pin Accents */
-  --cat-stay: #1E4D40;
-  --cat-dining: #E86A33;
-  --cat-sight: #2563EB;
+  /* Compatibility aliases for Itinerary Studio & PDF Dossier */
+  --brand-primary: var(--brand-pine);
+  --brand-primary-hover: var(--brand-pine-hover);
+  --brand-primary-soft: var(--brand-pine-soft);
+  --brand-warm: var(--brand-terracotta);
+  --brand-warm-hover: var(--brand-terracotta-hover);
+  --brand-warm-soft: var(--brand-terracotta-soft);
+  --shadow-card: var(--shadow-sm);
+  --shadow-panel: var(--shadow-md);
+  --cat-stay: var(--brand-pine);
+  --cat-dining: var(--brand-terracotta);
+  --cat-sight: #2558B8;
+  --budget-2: #2558B8;
+  --budget-2-bg: #EDF3FD;
 
   /* Typography */
   --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
   --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
-  /* Geometry & Layout */
-  --radius-card: 16px;
-  --radius-md: 12px;
+  /* Radii & Spacing */
+  --topbar-h: 56px;
+  --mobile-nav-h: 64px;
+  --max-w: 1220px;
   --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-card: 16px;
   --radius-pill: 999px;
-  --topbar-height: 56px;
-  --mobile-nav-h: 66px;
-  --max-w: 1180px;
 }
 
 *, *::before, *::after {
@@ -66,12 +71,13 @@ html, body {
   font-size: 14px;
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
 }
 
 h1, h2, h3, h4 {
   font-family: var(--font-display);
   color: var(--ink-primary);
+  letter-spacing: -0.02em;
 }
 
 button, input, select, textarea {
@@ -79,20 +85,8 @@ button, input, select, textarea {
   color: inherit;
 }
 
-button {
-  touch-action: manipulation;
-}
-
-button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible {
-  outline: 2px solid var(--brand-primary);
-  outline-offset: 2px;
-}
-
+.telemetry-num,
 .tabular {
-  font-variant-numeric: tabular-nums;
-}
-
-.telemetry-num {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
 }

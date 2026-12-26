@@ -1,18 +1,18 @@
 /**
  * Roamly State Management, Storage Migration & Strict Bidirectional Cross-Filter Engine
+ * Starts with selectedCitySlug = null (Empty 100% 3D Globe Landing).
  */
+
+import { getPlaceSubType, SUBTYPE_FILTERS_BY_CATEGORY, getSubTypeMeta } from "./icons.js";
 
 const LS_SHORTLIST = "roamly_shortlist_v1";
 const LS_ITINERARY = "roamly_itinerary_v1";
-const LS_CITY = "roamly_active_city_v1";
 
-// One-time automatic localStorage migration from previous namespace keys
 function migrateLegacyStorage() {
   const legacyPrefix = ["atlas", "lab"].join("");
   const pairs = [
     [`${legacyPrefix}_shortlist_v1`, LS_SHORTLIST],
-    [`${legacyPrefix}_itinerary_v1`, LS_ITINERARY],
-    [`${legacyPrefix}_active_city_v1`, LS_CITY]
+    [`${legacyPrefix}_itinerary_v1`, LS_ITINERARY]
   ];
   try {
     for (const [oldKey, newKey] of pairs) {
@@ -27,30 +27,30 @@ function migrateLegacyStorage() {
 migrateLegacyStorage();
 
 export const PRICE_TIERS = [
-  { tier: 1, symbol: "$",    label: "Backpacker", cls: "p1" },
-  { tier: 2, symbol: "$$",   label: "Mid-Range",  cls: "p2" },
-  { tier: 3, symbol: "$$$",  label: "Upscale",    cls: "p3" },
-  { tier: 4, symbol: "$$$$", label: "Luxury",     cls: "p4" }
+  { tier: 1, symbol: "$",    label: "Backpacker" },
+  { tier: 2, symbol: "$$",   label: "Mid-Range" },
+  { tier: 3, symbol: "$$$",  label: "Upscale" },
+  { tier: 4, symbol: "$$$$", label: "Luxury" }
 ];
 
 export const GUIDE_TIERS = [
-  { id: "3_stars",             label: "3 Michelin Stars",    badgeClass: "michelin-star", rank: 100 },
-  { id: "2_stars",             label: "2 Michelin Stars",    badgeClass: "michelin-star", rank: 92 },
-  { id: "1_star",              label: "1 Michelin Star",     badgeClass: "michelin-star", rank: 84 },
-  { id: "bib_gourmand",        label: "Bib Gourmand",        badgeClass: "bib",           rank: 72 },
-  { id: "selected",            label: "Michelin Selected",   badgeClass: "michelin-star", rank: 64 },
-  { id: "3_keys",              label: "3 Michelin Keys",     badgeClass: "hotel-key",     rank: 98 },
-  { id: "2_keys",              label: "2 Michelin Keys",     badgeClass: "hotel-key",     rank: 90 },
-  { id: "1_key",               label: "1 Michelin Key",      badgeClass: "hotel-key",     rank: 82 },
-  { id: "luxury_guide",        label: "Luxury Guide",        badgeClass: "hotel-key",     rank: 76 },
-  { id: "boutique_collection", label: "Boutique Collection", badgeClass: "boutique",      rank: 71 },
-  { id: "budget_gem",          label: "Budget Gem",          badgeClass: "budget-gem",    rank: 65 },
-  { id: "unesco",              label: "UNESCO Heritage",     badgeClass: "unesco",        rank: 96 },
-  { id: "iconic_landmark",     label: "Iconic Landmark",     badgeClass: "iconic",        rank: 91 },
-  { id: "top_attraction",      label: "Top Attraction",      badgeClass: "top-attr",      rank: 78 },
-  { id: "notable_sight",       label: "Notable Sight",       badgeClass: "notable",       rank: 66 },
-  { id: "wikivoyage",          label: "Wikivoyage Pick",     badgeClass: "wikivoyage",    rank: 58 },
-  { id: "curated_activity",    label: "Curated Activity",    badgeClass: "curated-act",   rank: 54 }
+  { id: "3_stars",             label: "3 Michelin Stars",    rank: 100 },
+  { id: "2_stars",             label: "2 Michelin Stars",    rank: 92 },
+  { id: "1_star",              label: "1 Michelin Star",     rank: 84 },
+  { id: "bib_gourmand",        label: "Bib Gourmand",        rank: 72 },
+  { id: "selected",            label: "Michelin Selected",   rank: 64 },
+  { id: "3_keys",              label: "3 Michelin Keys",     rank: 98 },
+  { id: "2_keys",              label: "2 Michelin Keys",     rank: 90 },
+  { id: "1_key",               label: "1 Michelin Key",      rank: 82 },
+  { id: "luxury_guide",        label: "Luxury Guide",        rank: 76 },
+  { id: "boutique_collection", label: "Boutique Collection", rank: 71 },
+  { id: "budget_gem",          label: "Budget Gem",          rank: 65 },
+  { id: "unesco",              label: "UNESCO Heritage",     rank: 96 },
+  { id: "iconic_landmark",     label: "Iconic Landmark",     rank: 91 },
+  { id: "top_attraction",      label: "Top Attraction",      rank: 78 },
+  { id: "notable_sight",       label: "Notable Sight",       rank: 66 },
+  { id: "wikivoyage",          label: "Wikivoyage Pick",     rank: 58 },
+  { id: "curated_activity",    label: "Curated Activity",    rank: 54 }
 ];
 
 export const SOURCE_LABELS = {
@@ -125,21 +125,20 @@ function defaultItinerary() {
 
 export const appState = {
   view: "explore",
-  mapMode: "globe", // "globe" | "city"
-  mobileExploreMode: "list", // "list" | "map"
+  selectedCitySlug: null, // Strictly null on default landing -> Empty 100% 3D Globe
+  mobileExploreMode: "list",
+  mapExpanded: false,
   manifest: null,
   cities: [],
-  hubMode: "popular",
-  activeCitySlug: new URLSearchParams(window.location.search).get("city") || localStorage.getItem(LS_CITY) || "",
   cityCache: new Map(),
   customPlacesByCity: new Map(),
   filters: {
     category: "all",
-    priceTiers: [], // Multi-select budget tiers (e.g. [1, 3])
+    subType: null,
+    priceTiers: [],
     guideTier: null,
     source: null,
     query: "",
-    mapBounds: null, // { west, south, east, north } when "Search This Area" is active
     sort: "distinction"
   },
   visibleLimit: 24,
@@ -162,22 +161,24 @@ export function persistItinerary() {
   try { localStorage.setItem(LS_ITINERARY, JSON.stringify(appState.itinerary)); } catch { /* ignore */ }
 }
 
-export function persistActiveCity(slug) {
-  appState.activeCitySlug = slug;
+export function setSelectedCitySlug(slug) {
+  appState.selectedCitySlug = slug || null;
   try {
-    localStorage.setItem(LS_CITY, slug);
     const url = new URL(window.location.href);
-    url.searchParams.set("city", slug);
+    if (slug) url.searchParams.set("city", slug);
+    else url.searchParams.delete("city");
     window.history.replaceState({}, "", url.toString());
   } catch { /* ignore */ }
 }
 
 export function getActiveCityMeta() {
-  return appState.cities.find((c) => c.slug === appState.activeCitySlug) || appState.cities[0] || null;
+  if (!appState.selectedCitySlug) return null;
+  return appState.cities.find((c) => c.slug === appState.selectedCitySlug) || null;
 }
 
 export function getActiveCityPlaces() {
-  const slug = appState.activeCitySlug;
+  const slug = appState.selectedCitySlug;
+  if (!slug) return [];
   const base = appState.cityCache.get(slug) || [];
   const custom = appState.customPlacesByCity.get(slug) || [];
   let combined = base;
@@ -249,17 +250,13 @@ function matchesSearch(place, q) {
 function applyFilters(places, filters, ignoreDim = null) {
   const q = (filters.query || "").trim().toLowerCase();
   const activePrices = Array.isArray(filters.priceTiers) ? filters.priceTiers : [];
-  const bounds = filters.mapBounds;
 
   return places.filter((p) => {
-    if (bounds) {
-      const lon = Number(p.lon);
-      const lat = Number(p.lat);
-      if (!Number.isFinite(lon) || !Number.isFinite(lat)) return false;
-      if (lon < bounds.west || lon > bounds.east || lat < bounds.south || lat > bounds.north) return false;
-    }
     if (q && !matchesSearch(p, q)) return false;
     if (ignoreDim !== "category" && filters.category !== "all" && p.category !== filters.category) return false;
+    if (ignoreDim !== "subType" && filters.subType !== null && filters.category !== "all") {
+      if (getPlaceSubType(p) !== filters.subType) return false;
+    }
     if (ignoreDim !== "priceTiers" && activePrices.length > 0 && !activePrices.includes(Number(p.price_tier))) return false;
     if (ignoreDim !== "guideTier" && filters.guideTier !== null) {
       if (!getPlaceGuideTierIds(p).includes(filters.guideTier)) return false;
@@ -278,15 +275,21 @@ function distinctionScore(p) {
   return base + viewBoost + (p.category === "hotel" ? 2 : p.category === "restaurant" ? 1 : 0);
 }
 
-/**
- * Strict Bidirectional Cross-Filter Engine:
- * Supports multi-select priceTiers + category + guideTier + source + text query.
- * Automatically hides zero-count options and clears incompatible selections cleanly.
- */
 export function computeCrossFilteredState(places) {
   const f = appState.filters;
 
-  // Step 1: Validate guideTier against other dimensions
+  // Clear subType when back on Overview or incompatible with current category
+  if (f.category === "all") {
+    f.subType = null;
+  } else if (f.subType !== null) {
+    const allowed = SUBTYPE_FILTERS_BY_CATEGORY[f.category] || [];
+    const pool = applyFilters(places, f, "subType");
+    if (!allowed.includes(f.subType) || !pool.some((p) => getPlaceSubType(p) === f.subType)) {
+      f.subType = null;
+    }
+  }
+
+  // Validate guideTier against other dimensions
   if (f.guideTier !== null) {
     const pool = applyFilters(places, f, "guideTier");
     if (!pool.some((p) => getPlaceGuideTierIds(p).includes(f.guideTier))) {
@@ -294,7 +297,7 @@ export function computeCrossFilteredState(places) {
     }
   }
 
-  // Step 2: Validate source against other dimensions
+  // Validate source against other dimensions
   if (f.source !== null) {
     const pool = applyFilters(places, f, "source");
     if (!pool.some((p) => getPlaceSources(p).includes(f.source))) {
@@ -302,51 +305,69 @@ export function computeCrossFilteredState(places) {
     }
   }
 
-  // Step 3: Prune any priceTiers that have 0 matches in the current slice
+  // Prune zero-count priceTiers
   if (Array.isArray(f.priceTiers) && f.priceTiers.length > 0) {
     const pool = applyFilters(places, f, "priceTiers");
     const avail = new Set(pool.map((p) => Number(p.price_tier)));
     f.priceTiers = f.priceTiers.filter((t) => avail.has(t));
   }
 
-  // Step 4: Compute dimension counts ignoring only that dimension
-  const poolForCat = applyFilters(places, f, "category");
-  const categoryCounts = { all: poolForCat.length, hotel: 0, restaurant: 0, attraction: 0 };
-  for (const p of poolForCat) {
+  // Category counts
+  const catPool = applyFilters(places, f, "category");
+  const categoryCounts = { all: catPool.length, hotel: 0, restaurant: 0, attraction: 0 };
+  for (const p of catPool) {
     if (categoryCounts[p.category] !== undefined) categoryCounts[p.category]++;
   }
 
-  const poolForPrice = applyFilters(places, f, "priceTiers");
+  // Sub-type options for active category drill-down
+  let subTypeOptions = [];
+  if (f.category !== "all") {
+    const stPool = applyFilters(places, f, "subType");
+    const stMap = new Map();
+    for (const p of stPool) {
+      const st = getPlaceSubType(p);
+      stMap.set(st, (stMap.get(st) || 0) + 1);
+    }
+    const ordered = SUBTYPE_FILTERS_BY_CATEGORY[f.category] || [];
+    subTypeOptions = ordered
+      .filter((id) => (stMap.get(id) || 0) > 0)
+      .map((id) => ({ id, label: getSubTypeMeta(id).label, count: stMap.get(id) }));
+  }
+
+  // Price tier options
+  const pricePool = applyFilters(places, f, "priceTiers");
   const priceMap = new Map();
-  for (const p of poolForPrice) {
+  for (const p of pricePool) {
     const t = Number(p.price_tier) || 2;
     priceMap.set(t, (priceMap.get(t) || 0) + 1);
   }
   const priceOptions = PRICE_TIERS
-    .map((pt) => ({ ...pt, count: priceMap.get(pt.tier) || 0 }))
-    .filter((pt) => pt.count > 0);
+    .filter((pt) => (priceMap.get(pt.tier) || 0) > 0)
+    .map((pt) => ({ ...pt, count: priceMap.get(pt.tier) }));
 
-  const poolForGuide = applyFilters(places, f, "guideTier");
+  // Guide tier options (strictly hides zero-count & cross-category tiers)
+  const guidePool = applyFilters(places, f, "guideTier");
   const guideMap = new Map();
-  for (const p of poolForGuide) {
-    for (const gid of getPlaceGuideTierIds(p)) {
-      guideMap.set(gid, (guideMap.get(gid) || 0) + 1);
+  for (const p of guidePool) {
+    for (const tid of getPlaceGuideTierIds(p)) {
+      guideMap.set(tid, (guideMap.get(tid) || 0) + 1);
     }
   }
   const guideOptions = GUIDE_TIERS
-    .map((gt) => ({ ...gt, count: guideMap.get(gt.id) || 0 }))
-    .filter((gt) => gt.count > 0);
+    .filter((gt) => (guideMap.get(gt.id) || 0) > 0)
+    .map((gt) => ({ ...gt, count: guideMap.get(gt.id) }));
 
-  const poolForSource = applyFilters(places, f, "source");
+  // Source options
+  const srcPool = applyFilters(places, f, "source");
   const srcMap = new Map();
-  for (const p of poolForSource) {
-    for (const s of getPlaceSources(p)) {
-      srcMap.set(s, (srcMap.get(s) || 0) + 1);
+  for (const p of srcPool) {
+    for (const sid of getPlaceSources(p)) {
+      srcMap.set(sid, (srcMap.get(sid) || 0) + 1);
     }
   }
   const sourceOptions = Array.from(srcMap.entries())
-    .map(([id, count]) => ({ id, label: SOURCE_LABELS[id] || id, count }))
-    .sort((a, b) => b.count - a.count);
+    .sort((a, b) => b[1] - a[1])
+    .map(([id, count]) => ({ id, label: SOURCE_LABELS[id] || id, count }));
 
   const filtered = applyFilters(places, f, null);
   filtered.sort((a, b) => {
@@ -359,6 +380,7 @@ export function computeCrossFilteredState(places) {
   return {
     filtered,
     categoryCounts,
+    subTypeOptions,
     priceOptions,
     guideOptions,
     sourceOptions,
@@ -366,17 +388,21 @@ export function computeCrossFilteredState(places) {
   };
 }
 
-export function escapeHtml(str = "") {
-  return String(str).replace(/[&<>"']/g, (m) => ({
-    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-  }[m]));
+export function escapeHtml(str) {
+  return String(str ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
 }
 
+let toastTimer = null;
 export function showToast(msg) {
   const el = document.getElementById("toast");
   if (!el) return;
   el.textContent = msg;
   el.classList.add("visible");
-  clearTimeout(showToast._timer);
-  showToast._timer = setTimeout(() => el.classList.remove("visible"), 2400);
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("visible"), 2600);
 }

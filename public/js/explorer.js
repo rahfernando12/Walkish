@@ -1,18 +1,18 @@
 /**
  * Roamly Main Explorer Orchestrator
- * - Edge-to-Edge 60/40 Desktop Split Map Workspace + Mobile Map/List Toggle
- * - 3D Sunlit Cartography Globe -> 2D Interactive MapLibre City Map Handoff
- * - Bidirectional Card <-> Pin Sync, Single-Row Filters + More Filters Popover
- * - Slide-Over Detail Drawer, Floating Shortlist Dock, Itinerary Studio & A4 PDF Dossier
+ * - State 1: Empty 100% Full-Viewport 3D Globe (selectedCitySlug = null)
+ * - State 2: Balanced 58% Scrollable Editorial Gallery / 42% Sticky 2D City Map
+ * - 3 Grouped Shelves on City Overview + Category Drill-Down with Sub-Type Pills
+ * - Bespoke Colored Inline SVG Medallions + Photo-Free Pure-White Cards
+ * - Shape-Differentiated MapLibre Pins + Slide-Over Detail Drawer + Floating Shortlist Dock
  */
 
 import {
   appState,
-  GUIDE_TIER_MAP,
   SOURCE_LABELS,
   getPlaceSources,
   formatAnnualViews,
-  persistActiveCity,
+  setSelectedCitySlug,
   getActiveCityMeta,
   getActiveCityPlaces,
   isShortlisted,
@@ -29,22 +29,44 @@ import {
 } from "./dataLoader.js";
 import { RoamlyGlobe } from "./globe.js";
 import { RoamlyCityMap, MAPLIBRE_VERSION, OPENFREEMAP_LIBERTY_STYLE } from "./cityMap.js";
+import { renderMedallionHtml, getPlaceSubType, getSubTypeMeta } from "./icons.js";
 import { renderItineraryStudio, bindItineraryToolbar } from "./itinerary.js";
 import { openPdfPreviewModal, bindPdfModalControls } from "./pdfExport.js";
 
 let globe = null;
 let cityMap = null;
-let dropdownHighlightIdx = -1;
-let dropdownFlatList = [];
 let activeDrawerPlace = null;
 let lastFilteredPlaces = [];
 let activeCardHighlightId = null;
 
-// Expose lightweight diagnostics for verification without touching app behavior
 window.__ROAMLY_MAP_META__ = {
   maplibreVersion: MAPLIBRE_VERSION,
   styleUrl: OPENFREEMAP_LIBERTY_STYLE
 };
+
+function formatCardPrice(place) {
+  if (place.category === "hotel" && Number(place.est_cost_usd) >= 40) {
+    return `~$${Math.round(place.est_cost_usd)}/nt`;
+  }
+  return place.price_label || "$$";
+}
+
+function extractAreaLabel(place) {
+  const subType = getSubTypeMeta(getPlaceSubType(place)).label;
+  const cuisine = String(place.cuisine_or_type || "").trim();
+  const primarySub = cuisine && cuisine.length <= 36 ? cuisine : subType;
+
+  // Extract concise neighborhood/district segment from address when available
+  const addr = String(place.address || "").trim();
+  if (addr && addr.includes(",")) {
+    const parts = addr.split(",").map((s) => s.trim()).filter(Boolean);
+    const area = parts.length >= 2 ? parts[1] : "";
+    if (area && area.length <= 24 && !/^\d+$/.test(area) && area.toLowerCase() !== String(place.city || "").toLowerCase()) {
+      return `${primarySub} · ${area}`;
+    }
+  }
+  return primarySub;
+}
 
 function updateShortlistBadges() {
   const count = appState.shortlist.length;
@@ -67,6 +89,18 @@ function updateShortlistBadges() {
   }
 }
 
+function setExploreState(state) {
+  const isCity = state === "city";
+  document.body.classList.toggle("has-city", isCity);
+  const exploreEl = document.getElementById("exploreView");
+  if (exploreEl) exploreEl.dataset.exploreState = isCity ? "city" : "globe";
+
+  requestAnimationFrame(() => {
+    if (isCity && cityMap) cityMap.resize();
+    else if (globe) globe.resize();
+  });
+}
+
 function setMobileExploreMode(mode) {
   appState.mobileExploreMode = mode === "map" ? "map" : "list";
   const exploreEl = document.getElementById("exploreView");
@@ -83,35 +117,25 @@ function setMobileExploreMode(mode) {
   }
 
   requestAnimationFrame(() => {
-    if (appState.mapMode === "city" && cityMap) cityMap.resize();
-    else if (globe) globe.resize();
+    if (appState.selectedCitySlug && cityMap) cityMap.resize();
   });
 }
 
-function setMapMode(mode) {
-  appState.mapMode = mode === "city" ? "city" : "globe";
-  const mapPane = document.getElementById("mapPane");
-  const globeLayer = document.getElementById("globeStageLayer");
-  const cityLayer = document.getElementById("cityMapLayer");
-  const streetCta = document.getElementById("openStreetMapBtn");
+function setMapExpanded(expanded) {
+  appState.mapExpanded = Boolean(expanded);
+  const ws = document.getElementById("cityWorkspace");
+  const btn = document.getElementById("expandMapBtn");
+  const lbl = document.getElementById("expandMapLabel");
+  if (ws) ws.classList.toggle("map-expanded", appState.mapExpanded);
+  if (btn) btn.setAttribute("aria-pressed", String(appState.mapExpanded));
+  if (lbl) lbl.textContent = appState.mapExpanded ? "Split View" : "Expand Map";
 
-  if (mapPane) mapPane.dataset.mapMode = appState.mapMode;
-  if (globeLayer) {
-    globeLayer.classList.toggle("active", appState.mapMode === "globe");
-    globeLayer.setAttribute("aria-hidden", String(appState.mapMode !== "globe"));
+  // Smoothly resize MapLibre across the CSS width transition
+  if (cityMap) {
+    requestAnimationFrame(() => cityMap.resize());
+    setTimeout(() => cityMap && cityMap.resize(), 160);
+    setTimeout(() => cityMap && cityMap.resize(), 310);
   }
-  if (cityLayer) {
-    cityLayer.classList.toggle("active", appState.mapMode === "city");
-    cityLayer.setAttribute("aria-hidden", String(appState.mapMode !== "city"));
-  }
-  if (streetCta) {
-    streetCta.classList.toggle("hidden", appState.mapMode === "city");
-  }
-
-  requestAnimationFrame(() => {
-    if (appState.mapMode === "city" && cityMap) cityMap.resize();
-    else if (globe) globe.resize();
-  });
 }
 
 function setActiveView(view) {
@@ -130,89 +154,108 @@ function setActiveView(view) {
       onOpenPdf: openPdfPreviewModal,
       onShortlistChange: () => {
         updateShortlistBadges();
-        renderPlacesAndFilters();
+        if (appState.selectedCitySlug) renderPlacesAndFilters();
       }
     });
   } else {
     requestAnimationFrame(() => {
-      if (appState.mapMode === "city" && cityMap) cityMap.resize();
+      if (appState.selectedCitySlug && cityMap) cityMap.resize();
       else if (globe) globe.resize();
     });
   }
   window.scrollTo({ top: 0, behavior: "instant" });
 }
 
-function renderHubsStrip() {
-  const strip = document.getElementById("hubsStrip");
-  const statsEl = document.getElementById("globeStatsLabel");
+/* ==========================================================================
+   STATE 1: MINIMAL BOTTOM DISCOVERY STRIP ON EMPTY 3D GLOBE
+   ========================================================================== */
+function renderGlobeDiscoveryStrip() {
+  const strip = document.getElementById("globeDiscoveryStrip");
   if (!strip) return;
+  const topHubs = appState.cities.filter((c) => c.is_popular).slice(0, 6);
 
-  const list = appState.hubMode === "popular"
-    ? appState.cities.filter((c) => c.is_popular)
-    : appState.cities.slice(0, 60);
+  strip.innerHTML = topHubs.map((c) => {
+    const cnt = c.counts || {};
+    const total = (cnt.hotels || 0) + (cnt.restaurants || 0) + (cnt.attractions || 0);
+    return `
+      <button class="discovery-chip" data-discovery-slug="${escapeHtml(c.slug)}" type="button">
+        <span>${escapeHtml(c.name)}</span>
+        <span class="discovery-chip-count">${total.toLocaleString()}</span>
+      </button>
+    `;
+  }).join("");
 
-  if (statsEl) {
-    const popCount = appState.cities.filter((c) => c.is_popular).length;
-    statsEl.textContent = appState.hubMode === "popular"
-      ? `${popCount} Popular Hubs · ${appState.cities.length.toLocaleString()} cities`
-      : `${appState.cities.length.toLocaleString()} Global Cities`;
-  }
-
-  strip.innerHTML = list.map((c) => `
-    <button class="hub-pill ${c.slug === appState.activeCitySlug ? "active" : ""}" data-hub-slug="${escapeHtml(c.slug)}" type="button">
-      <span>${escapeHtml(c.name)}</span>
-      <span class="hub-pill-count">${c.volume_score}</span>
-    </button>
-  `).join("");
-
-  strip.querySelectorAll("[data-hub-slug]").forEach((btn) => {
-    btn.addEventListener("click", () => selectCity(btn.dataset.hubSlug, { transitionToCityMap: true }));
+  strip.querySelectorAll("[data-discovery-slug]").forEach((btn) => {
+    btn.addEventListener("click", () => openCity(btn.dataset.discoverySlug));
   });
 }
 
-function renderVerdictCard(city) {
+/* ==========================================================================
+   STATE 1 <-> STATE 2 TRANSITIONS
+   ========================================================================== */
+async function openCity(slug) {
+  const city = appState.cities.find((c) => c.slug === slug);
+  if (!city) return;
+
+  const wasGlobe = appState.selectedCitySlug === null;
+  closeDetailDrawer();
+
+  const loadPromise = loadCityPlaces(city.slug);
+  const animPromise = wasGlobe && globe
+    ? globe.flyToCityForHandoff(city, 350)
+    : Promise.resolve();
+
+  await Promise.all([loadPromise, animPromise]);
+
+  setSelectedCitySlug(city.slug);
+  appState.filters.category = "all";
+  appState.filters.subType = null;
+  appState.filters.priceTiers = [];
+  appState.filters.guideTier = null;
+  appState.filters.source = null;
+  appState.filters.query = "";
+  appState.visibleLimit = 24;
+
+  const placeSearch = document.getElementById("placeSearchInput");
+  if (placeSearch) placeSearch.value = "";
+  const topbarInput = document.getElementById("topbarCityInput");
+  if (topbarInput) topbarInput.placeholder = `Switch city (${city.name})...`;
+
+  renderCityHeader(city);
+  setExploreState("city");
+  setMobileExploreMode("list");
+  renderPlacesAndFilters({ fitMap: true });
+
+  const pane = document.getElementById("explorerPane");
+  if (pane) pane.scrollTop = 0;
+}
+
+function returnToGlobe() {
+  closeDetailDrawer();
+  setMapExpanded(false);
+  setSelectedCitySlug(null);
+  setExploreState("globe");
+  if (globe) {
+    requestAnimationFrame(() => globe.resize());
+  }
+}
+
+function renderCityHeader(city) {
   if (!city) return;
   const cnt = city.counts || {};
-  const hotels = cnt.hotels || 0;
-  const restaurants = cnt.restaurants || 0;
-  const attractions = cnt.attractions || 0;
-  const total = hotels + restaurants + attractions;
-
-  document.getElementById("verdictKicker").textContent = city.is_popular
+  document.getElementById("cityKicker").textContent = city.is_popular
     ? `Popular Hub · ${city.country}`
-    : `Curated Destination · ${city.country}`;
-  document.getElementById("verdictCity").textContent = city.name;
-  document.getElementById("verdictCoords").textContent =
+    : `Curated Guide · ${city.country}`;
+  document.getElementById("cityTitle").textContent = city.name;
+  document.getElementById("cityCoords").textContent =
     `${Math.abs(city.lat).toFixed(2)}°${city.lat >= 0 ? "N" : "S"}, ${Math.abs(city.lon).toFixed(2)}°${city.lon >= 0 ? "E" : "W"}`;
-  document.getElementById("verdictTotalNum").textContent = total.toLocaleString();
 
-  const cityMapNameEl = document.getElementById("cityMapCityName");
-  if (cityMapNameEl) cityMapNameEl.textContent = city.name;
+  document.getElementById("cntHotels").textContent = (cnt.hotels || 0).toLocaleString();
+  document.getElementById("cntRestaurants").textContent = (cnt.restaurants || 0).toLocaleString();
+  document.getElementById("cntAttractions").textContent = (cnt.attractions || 0).toLocaleString();
 
-  const hlSpan = document.querySelector("#verdictHighlight span");
-  if (hlSpan) {
-    const parts = [];
-    if (city.pearl_highlight) parts.push(city.pearl_highlight);
-    if (cnt.stars_total > 0 && !String(city.pearl_highlight || "").includes("Star")) {
-      parts.push(`${cnt.stars_total} Michelin Stars`);
-    }
-    if (cnt.unesco_total > 0 && !String(city.pearl_highlight || "").includes("UNESCO")) {
-      parts.push(`${cnt.unesco_total} UNESCO`);
-    }
-    hlSpan.textContent = parts.join(" · ") || `${total} Curated Picks`;
-  }
-
-  const pctH = total ? (hotels / total) * 100 : 0;
-  const pctR = total ? (restaurants / total) * 100 : 0;
-  const pctA = total ? (attractions / total) * 100 : 0;
-
-  document.getElementById("barHotels").style.width = `${pctH.toFixed(1)}%`;
-  document.getElementById("barRestaurants").style.width = `${pctR.toFixed(1)}%`;
-  document.getElementById("barAttractions").style.width = `${pctA.toFixed(1)}%`;
-
-  document.getElementById("cntHotels").textContent = hotels.toLocaleString();
-  document.getElementById("cntRestaurants").textContent = restaurants.toLocaleString();
-  document.getElementById("cntAttractions").textContent = attractions.toLocaleString();
+  const mapName = document.getElementById("cityMapCityName");
+  if (mapName) mapName.textContent = city.name;
 }
 
 function highlightListCard(placeId, scrollIntoView = false) {
@@ -230,7 +273,7 @@ function highlightListCard(placeId, scrollIntoView = false) {
 }
 
 /* ==========================================================================
-   SLIDE-OVER PLACE DETAIL DRAWER
+   PHOTO-FREE SLIDE-OVER PLACE DETAIL DRAWER
    ========================================================================== */
 function openDetailDrawer(place) {
   if (!place) return;
@@ -240,7 +283,6 @@ function openDetailDrawer(place) {
   if (!backdrop || !drawer) return;
 
   const saved = isShortlisted(place.id);
-  const tierMeta = GUIDE_TIER_MAP[place.guide_tier] || {};
   const allBadges = Array.isArray(place.badges) && place.badges.length
     ? place.badges
     : [place.guide_label];
@@ -248,35 +290,28 @@ function openDetailDrawer(place) {
   const viewsLabel = formatAnnualViews(place.annual_views);
   const hasRating = place.guest_rating !== null && place.guest_rating !== undefined && Number(place.guest_rating) > 0;
   const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.lat},${place.lon}`)}`;
-  const catNice = place.category === "hotel" ? "Stay" : (place.category === "restaurant" ? "Dining" : "Sight");
-
-  const heroInner = place.image_url
-    ? `<img class="drawer-hero-photo" src="${escapeHtml(place.image_url)}" alt="${escapeHtml(place.name)}" onerror="this.remove()">`
-    : `<div class="drawer-hero-banner">
-         <span style="font-size:12px;font-weight:600;opacity:0.85;">${escapeHtml(catNice)} &middot; ${escapeHtml(place.city)}, ${escapeHtml(place.country)}</span>
-         <span style="font-family:var(--font-display);font-size:20px;font-weight:700;">${escapeHtml(place.guide_label)}</span>
-       </div>`;
 
   drawer.innerHTML = `
-    <div class="drawer-hero ${escapeHtml(place.category)}">
-      ${heroInner}
+    <div class="drawer-head">
+      <div class="drawer-head-left">
+        ${renderMedallionHtml(place, "lg")}
+        <div style="min-width:0;">
+          <h2 id="drawerPlaceTitle" class="drawer-title">${escapeHtml(place.name)}</h2>
+          <div class="drawer-subtitle">${escapeHtml(extractAreaLabel(place))}</div>
+        </div>
+      </div>
       <button id="closeDrawerBtn" class="drawer-close-btn" type="button" aria-label="Close details">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
           <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
         </svg>
       </button>
     </div>
 
     <div class="drawer-scroll">
-      <div>
-        <h2 id="drawerPlaceTitle" class="drawer-title">${escapeHtml(place.name)}</h2>
-        <div class="drawer-subtitle">${escapeHtml(place.cuisine_or_type)}</div>
-      </div>
-
       <div class="drawer-badges">
-        <span class="tier-badge ${tierMeta.badgeClass || ""}">${escapeHtml(place.guide_label)}</span>
-        ${allBadges.filter((b) => b && b !== place.guide_label).map((b) => `<span class="tier-badge secondary">${escapeHtml(b)}</span>`).join("")}
-        <span class="price-pill p${Number(place.price_tier) || 2}">${escapeHtml(place.price_label)}</span>
+        <span class="tier-badge primary-tier">${escapeHtml(place.guide_label)}</span>
+        ${allBadges.filter((b) => b && b !== place.guide_label).map((b) => `<span class="tier-badge">${escapeHtml(b)}</span>`).join("")}
+        <span class="price-tag" style="margin-left:auto;">${escapeHtml(formatCardPrice(place))}</span>
       </div>
 
       <p class="drawer-summary">${escapeHtml(place.summary)}</p>
@@ -329,9 +364,9 @@ function openDetailDrawer(place) {
 
   backdrop.classList.add("open");
   highlightListCard(place.id, false);
-  if (appState.mapMode === "city" && cityMap) {
+  if (cityMap) {
+    cityMap.setActivePlace(place.id);
     cityMap.focusPlace(place);
-    cityMap.setHoveredPlace(place.id);
   }
 
   drawer.querySelector("#closeDrawerBtn")?.addEventListener("click", closeDetailDrawer);
@@ -348,35 +383,109 @@ function closeDetailDrawer() {
   activeDrawerPlace = null;
   document.getElementById("detailDrawerBackdrop")?.classList.remove("open");
   highlightListCard(null, false);
-  if (cityMap) cityMap.setHoveredPlace(null);
+  if (cityMap) {
+    cityMap.setActivePlace(null);
+    cityMap.setHoveredPlace(null);
+  }
 }
 
 /* ==========================================================================
-   SINGLE-ROW FILTER TOOLBAR + MORE FILTERS POPOVER + CARDS + LIVE 2D MAP SYNC
+   PHOTO-FREE PLACE CARD RENDERER (SVG MEDALLION + CALM WHITE SURFACE)
+   ========================================================================== */
+function renderPlaceCardHtml(p) {
+  const shortlisted = isShortlisted(p.id);
+  const isHighlighted = activeCardHighlightId === p.id;
+  return `
+    <article class="place-card ${isHighlighted ? "map-active" : ""}" data-place-id="${escapeHtml(p.id)}" tabindex="0" role="button" aria-label="View details for ${escapeHtml(p.name)}">
+      <div class="place-card-top">
+        ${renderMedallionHtml(p)}
+        <div class="place-title-group">
+          <h3 class="place-name">${escapeHtml(p.name)}</h3>
+          <div class="place-sub">${escapeHtml(extractAreaLabel(p))}</div>
+        </div>
+        <button
+          class="heart-btn ${shortlisted ? "active" : ""}"
+          data-shortlist-id="${escapeHtml(p.id)}"
+          type="button"
+          aria-label="${shortlisted ? "Remove from shortlist" : "Save to shortlist"}"
+          aria-pressed="${shortlisted}">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="${shortlisted ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </button>
+      </div>
+      <div class="place-card-bottom">
+        <span class="tier-badge primary-tier">${escapeHtml(p.guide_label)}</span>
+        <span class="price-tag">${escapeHtml(formatCardPrice(p))}</span>
+      </div>
+    </article>
+  `;
+}
+
+function bindCardEvents(container, placeById) {
+  container.querySelectorAll("[data-shortlist-id]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const place = placeById.get(btn.dataset.shortlistId);
+      if (!place) return;
+      const added = toggleShortlist(place);
+      updateShortlistBadges();
+      renderPlacesAndFilters();
+      showToast(added ? `Saved "${place.name}" to Shortlist` : `Removed "${place.name}" from Shortlist`);
+    });
+  });
+
+  container.querySelectorAll(".place-card").forEach((card) => {
+    const pid = card.dataset.placeId;
+    const open = () => {
+      const place = placeById.get(pid);
+      if (place) openDetailDrawer(place);
+    };
+    card.addEventListener("click", open);
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        open();
+      }
+    });
+    card.addEventListener("mouseenter", () => {
+      if (cityMap) cityMap.setHoveredPlace(pid);
+    });
+    card.addEventListener("mouseleave", () => {
+      if (cityMap && (!activeDrawerPlace || activeDrawerPlace.id !== pid)) {
+        cityMap.setHoveredPlace(null);
+      }
+    });
+  });
+}
+
+/* ==========================================================================
+   SINGLE-ROW TOOLBAR + SUB-TYPE PILLS + GROUPED SHELVES / 2-COL GRID + 2D MAP
    ========================================================================== */
 function renderPlacesAndFilters({ fitMap = false } = {}) {
+  if (!appState.selectedCitySlug) return;
   const places = getActiveCityPlaces();
-  const { filtered, categoryCounts, priceOptions, guideOptions, sourceOptions, totalInCity } =
+  const { filtered, categoryCounts, subTypeOptions, priceOptions, guideOptions, sourceOptions, totalInCity } =
     computeCrossFilteredState(places);
   const f = appState.filters;
   lastFilteredPlaces = filtered;
 
-  // Live Sync to 2D City Map & Pin Counter
+  // Update 2D City Map Pins
   const pinCountEl = document.getElementById("cityMapPinCount");
   if (pinCountEl) {
     pinCountEl.textContent = `${filtered.length.toLocaleString()} ${filtered.length === 1 ? "pin" : "pins"}`;
   }
-  if (cityMap && appState.mapMode === "city") {
+  if (cityMap) {
     cityMap.setPlaces(filtered, { fit: fitMap, cityMeta: getActiveCityMeta(), animateFit: true });
   }
 
-  // 1. Category Segmented Pills
+  // 1. Category Pills (Overview, Stays, Dining, Sights)
   const catPillsEl = document.getElementById("categoryPills");
   const categories = [
-    { id: "all",        label: "All",    count: categoryCounts.all },
-    { id: "hotel",      label: "Stays",  count: categoryCounts.hotel },
-    { id: "restaurant", label: "Dining", count: categoryCounts.restaurant },
-    { id: "attraction", label: "Sights", count: categoryCounts.attraction }
+    { id: "all",        label: "Overview", count: categoryCounts.all },
+    { id: "hotel",      label: "Stays",    count: categoryCounts.hotel },
+    { id: "restaurant", label: "Dining",   count: categoryCounts.restaurant },
+    { id: "attraction", label: "Sights",   count: categoryCounts.attraction }
   ];
   catPillsEl.innerHTML = categories.map((c) => `
     <button class="cat-pill ${f.category === c.id ? "active" : ""}" data-cat="${c.id}" type="button" role="tab" aria-selected="${f.category === c.id}">
@@ -388,17 +497,18 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
   catPillsEl.querySelectorAll("[data-cat]").forEach((btn) => {
     btn.addEventListener("click", () => {
       appState.filters.category = btn.dataset.cat;
+      appState.filters.subType = null;
       appState.visibleLimit = 24;
       renderPlacesAndFilters();
     });
   });
 
-  // 2. Multi-Select Budget Pills
+  // 2. Neutral Multi-Select Budget Pills
   const budgetEl = document.getElementById("budgetPills");
   budgetEl.innerHTML = priceOptions.map((pt) => {
     const active = f.priceTiers.includes(pt.tier);
     return `
-      <button class="budget-pill ${pt.cls} ${active ? "active" : ""}" data-price="${pt.tier}" type="button" aria-pressed="${active}" title="${pt.label} (${pt.count})">
+      <button class="budget-pill ${active ? "active" : ""}" data-price="${pt.tier}" type="button" aria-pressed="${active}" title="${pt.label} (${pt.count})">
         ${pt.symbol}
       </button>
     `;
@@ -417,15 +527,15 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
     });
   });
 
-  // 3. More Filters Popover
+  // 3. Guide Filters Popover (Guide Tiers + Data Sources)
   const subFilterCount = (f.guideTier ? 1 : 0) + (f.source ? 1 : 0);
   const moreBtn = document.getElementById("moreFiltersBtn");
   const moreLabel = document.getElementById("moreFiltersLabel");
   moreBtn.classList.toggle("has-active", subFilterCount > 0);
-  moreLabel.textContent = subFilterCount > 0 ? `Filters · ${subFilterCount}` : "More Filters";
+  moreLabel.textContent = subFilterCount > 0 ? `Guide Filters · ${subFilterCount}` : "Guide Filters";
 
-  const clearGuideBtn = document.getElementById("clearGuideBtn");
-  clearGuideBtn.style.display = f.guideTier !== null ? "inline-block" : "none";
+  document.getElementById("clearGuideBtn").style.display = f.guideTier !== null ? "inline-block" : "none";
+  document.getElementById("clearSourceBtn").style.display = f.source !== null ? "inline-block" : "none";
 
   const guidePillsEl = document.getElementById("guidePills");
   guidePillsEl.innerHTML = guideOptions.length
@@ -446,9 +556,6 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
     });
   });
 
-  const clearSourceBtn = document.getElementById("clearSourceBtn");
-  clearSourceBtn.style.display = f.source !== null ? "inline-block" : "none";
-
   const sourcePillsEl = document.getElementById("sourcePills");
   sourcePillsEl.innerHTML = sourceOptions.length
     ? sourceOptions.map((src) => `
@@ -468,125 +575,134 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
     });
   });
 
-  // 4. Results Meta & Map Area Pill
+  // 4. Contextual Sub-Type Pills Strip (visible on Stays / Dining / Sights drill-down)
+  const subtypeStrip = document.getElementById("subtypeStrip");
+  if (f.category !== "all" && subTypeOptions.length > 1) {
+    subtypeStrip.classList.add("visible");
+    subtypeStrip.innerHTML = `
+      <button class="subtype-pill ${f.subType === null ? "active" : ""}" data-subtype="all" type="button">
+        <span>All</span>
+      </button>
+      ${subTypeOptions.map((st) => `
+        <button class="subtype-pill ${f.subType === st.id ? "active" : ""}" data-subtype="${escapeHtml(st.id)}" type="button">
+          <span>${escapeHtml(st.label)}</span>
+          <span class="pill-count">${st.count}</span>
+        </button>
+      `).join("")}
+    `;
+    subtypeStrip.querySelectorAll("[data-subtype]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const val = btn.dataset.subtype;
+        appState.filters.subType = val === "all" ? null : (appState.filters.subType === val ? null : val);
+        appState.visibleLimit = 24;
+        renderPlacesAndFilters();
+      });
+    });
+  } else {
+    subtypeStrip.classList.remove("visible");
+    subtypeStrip.innerHTML = "";
+  }
+
+  // 5. Results Meta
   const hasAnyFilter =
     f.category !== "all" ||
+    f.subType !== null ||
     f.priceTiers.length > 0 ||
     f.guideTier !== null ||
     f.source !== null ||
-    f.mapBounds !== null ||
     (f.query || "").trim() !== "";
   document.getElementById("resetFiltersBtn").style.display = hasAnyFilter ? "inline-block" : "none";
 
-  const clearBoundsBtn = document.getElementById("clearMapBoundsBtn");
-  if (clearBoundsBtn) clearBoundsBtn.style.display = f.mapBounds ? "inline-flex" : "none";
-  document.getElementById("searchAreaBtn")?.classList.toggle("active", Boolean(f.mapBounds));
-
   const cityMeta = getActiveCityMeta();
-  document.getElementById("resultsCount").innerHTML = `
-    <strong>${Math.min(appState.visibleLimit, filtered.length).toLocaleString()}</strong> of
-    <strong>${filtered.length.toLocaleString()}</strong> picks in ${escapeHtml(cityMeta?.name || "City")}
-    <span style="color:var(--ink-muted);">(${totalInCity.toLocaleString()} total)</span>
-  `;
+  const isOverviewShelves =
+    f.category === "all" &&
+    !(f.query || "").trim() &&
+    f.guideTier === null &&
+    f.source === null;
 
-  // 5. Decluttered Place Cards
-  const grid = document.getElementById("placesGrid");
+  const container = document.getElementById("placesContainer");
   const loadMoreWrap = document.getElementById("loadMoreWrap");
 
   if (!filtered.length) {
-    grid.innerHTML = `
+    document.getElementById("resultsCount").innerHTML = `<strong>0</strong> matching picks in ${escapeHtml(cityMeta?.name || "City")}`;
+    container.innerHTML = `
       <div class="empty-state">
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7C8B85" stroke-width="1.8">
-          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-        </svg>
         <h3>No matching curated picks</h3>
-        <p style="margin:0 0 14px;font-size:13px;">Try clearing one of your active filters or widening the map area.</p>
+        <p style="margin:0 0 14px;font-size:13px;">Try clearing one of your active filters or search terms.</p>
         <button id="emptyResetBtn" class="btn btn-primary btn-sm" type="button">Reset Filters</button>
       </div>
     `;
-    grid.querySelector("#emptyResetBtn")?.addEventListener("click", resetAllFilters);
+    container.querySelector("#emptyResetBtn")?.addEventListener("click", resetAllFilters);
     loadMoreWrap.style.display = "none";
     return;
   }
 
-  const slice = filtered.slice(0, appState.visibleLimit);
-  grid.innerHTML = slice.map((p) => {
-    const shortlisted = isShortlisted(p.id);
-    const tierMeta = GUIDE_TIER_MAP[p.guide_tier] || {};
-    const isHighlighted = activeCardHighlightId === p.id;
-    const topVisual = p.image_url
-      ? `<div class="place-thumb-wrap"><img class="place-thumb" src="${escapeHtml(p.image_url)}" alt="${escapeHtml(p.name)}" loading="lazy" onerror="this.closest('.place-thumb-wrap').outerHTML='<div class=&quot;place-accent-strip ${escapeHtml(p.category)}&quot;></div>'"></div>`
-      : `<div class="place-accent-strip ${escapeHtml(p.category)}"></div>`;
+  // 6A. Grouped Shelves on City Overview (Where to Stay / Where to Eat / What to See & Do)
+  if (isOverviewShelves) {
+    const stays = filtered.filter((p) => p.category === "hotel");
+    const dining = filtered.filter((p) => p.category === "restaurant");
+    const sights = filtered.filter((p) => p.category === "attraction");
 
-    return `
-      <article class="place-card ${shortlisted ? "shortlisted" : ""} ${isHighlighted ? "map-active" : ""}" data-place-id="${escapeHtml(p.id)}" tabindex="0" role="button" aria-label="View details for ${escapeHtml(p.name)}">
-        ${topVisual}
-        <div class="place-card-body">
-          <div class="place-card-top">
-            <div class="place-title-group">
-              <h3 class="place-name">${escapeHtml(p.name)}</h3>
-              <div class="place-sub">${escapeHtml(p.cuisine_or_type)}</div>
-            </div>
-            <button
-              class="heart-btn ${shortlisted ? "active" : ""}"
-              data-shortlist-id="${escapeHtml(p.id)}"
-              type="button"
-              aria-label="${shortlisted ? "Remove from shortlist" : "Save to shortlist"}"
-              aria-pressed="${shortlisted}">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="${shortlisted ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-              </svg>
-            </button>
-          </div>
+    const shelves = [
+      { key: "hotel",      title: "Where to Stay",    items: stays },
+      { key: "restaurant", title: "Where to Eat",     items: dining },
+      { key: "attraction", title: "What to See & Do", items: sights }
+    ].filter((s) => s.items.length > 0);
 
-          <div class="place-card-bottom">
-            <span class="tier-badge ${tierMeta.badgeClass || ""}">${escapeHtml(p.guide_label)}</span>
-            <span class="price-pill p${Number(p.price_tier) || 2}">${escapeHtml(p.price_label)}</span>
-          </div>
-        </div>
-      </article>
+    document.getElementById("resultsCount").innerHTML = `
+      Curated overview &middot; <strong>${filtered.length.toLocaleString()}</strong> picks in ${escapeHtml(cityMeta?.name || "City")}
     `;
-  }).join("");
 
-  const placeById = new Map(slice.map((p) => [p.id, p]));
+    const shownMap = new Map();
+    container.innerHTML = `
+      <div class="shelves-stack">
+        ${shelves.map((shelf) => {
+          const topFour = shelf.items.slice(0, 4);
+          topFour.forEach((p) => shownMap.set(p.id, p));
+          return `
+            <section class="shelf-section" data-shelf-cat="${shelf.key}">
+              <div class="shelf-head">
+                <h2 class="shelf-title">${shelf.title}</h2>
+                <button class="shelf-see-all" data-see-all-cat="${shelf.key}" type="button">
+                  <span>See all (<span class="telemetry-num">${shelf.items.length.toLocaleString()}</span>) &rarr;</span>
+                </button>
+              </div>
+              <div class="places-grid">
+                ${topFour.map(renderPlaceCardHtml).join("")}
+              </div>
+            </section>
+          `;
+        }).join("")}
+      </div>
+    `;
 
-  grid.querySelectorAll("[data-shortlist-id]").forEach((btn) => {
-    btn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      const place = placeById.get(btn.dataset.shortlistId);
-      if (!place) return;
-      const added = toggleShortlist(place);
-      updateShortlistBadges();
-      renderPlacesAndFilters();
-      showToast(added ? `Saved "${place.name}" to Shortlist` : `Removed "${place.name}" from Shortlist`);
+    container.querySelectorAll("[data-see-all-cat]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        appState.filters.category = btn.dataset.seeAllCat;
+        appState.filters.subType = null;
+        appState.visibleLimit = 24;
+        renderPlacesAndFilters();
+        const pane = document.getElementById("explorerPane");
+        if (pane) pane.scrollTop = 0;
+      });
     });
-  });
 
-  grid.querySelectorAll(".place-card").forEach((card) => {
-    const pid = card.dataset.placeId;
-    const open = () => {
-      const place = placeById.get(pid);
-      if (place) openDetailDrawer(place);
-    };
-    card.addEventListener("click", open);
-    card.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        open();
-      }
-    });
-    // Bidirectional Card Hover -> 2D Map Pin Highlight & Tooltip
-    card.addEventListener("mouseenter", () => {
-      if (appState.mapMode === "city" && cityMap) {
-        cityMap.setHoveredPlace(pid);
-      }
-    });
-    card.addEventListener("mouseleave", () => {
-      if (appState.mapMode === "city" && cityMap && (!activeDrawerPlace || activeDrawerPlace.id !== pid)) {
-        cityMap.setHoveredPlace(null);
-      }
-    });
-  });
+    bindCardEvents(container, shownMap);
+    loadMoreWrap.style.display = "none";
+    return;
+  }
+
+  // 6B. Category Drill-Down / Filtered 2-Column Editorial Grid
+  document.getElementById("resultsCount").innerHTML = `
+    Showing <strong>${Math.min(appState.visibleLimit, filtered.length).toLocaleString()}</strong> of
+    <strong>${filtered.length.toLocaleString()}</strong> picks in ${escapeHtml(cityMeta?.name || "City")}
+    <span style="color:var(--ink-muted);">(${totalInCity.toLocaleString()} total)</span>
+  `;
+
+  const slice = filtered.slice(0, appState.visibleLimit);
+  const sliceMap = new Map(slice.map((p) => [p.id, p]));
+  container.innerHTML = `<div class="places-grid">${slice.map(renderPlaceCardHtml).join("")}</div>`;
+  bindCardEvents(container, sliceMap);
 
   if (filtered.length > appState.visibleLimit) {
     loadMoreWrap.style.display = "flex";
@@ -598,14 +714,19 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
 }
 
 function handleMapPinClick(placeId) {
-  const idx = lastFilteredPlaces.findIndex((p) => p.id === placeId);
-  const place = idx >= 0
-    ? lastFilteredPlaces[idx]
-    : getActiveCityPlaces().find((p) => p.id === placeId);
+  const place = lastFilteredPlaces.find((p) => p.id === placeId)
+    || getActiveCityPlaces().find((p) => p.id === placeId);
   if (!place) return;
 
-  if (idx >= appState.visibleLimit) {
-    appState.visibleLimit = idx + 12;
+  // If clicked pin isn't currently visible on the Overview top-4 shelves, switch to its category
+  const existingCard = document.querySelector(`.place-card[data-place-id="${CSS.escape(place.id)}"]`);
+  if (!existingCard) {
+    if (appState.filters.category === "all") {
+      appState.filters.category = place.category;
+      appState.filters.subType = null;
+    }
+    const idx = lastFilteredPlaces.filter((p) => p.category === place.category).findIndex((p) => p.id === place.id);
+    if (idx >= appState.visibleLimit) appState.visibleLimit = idx + 12;
     renderPlacesAndFilters();
   }
 
@@ -615,64 +736,28 @@ function handleMapPinClick(placeId) {
 
 function resetAllFilters() {
   appState.filters.category = "all";
+  appState.filters.subType = null;
   appState.filters.priceTiers = [];
   appState.filters.guideTier = null;
   appState.filters.source = null;
   appState.filters.query = "";
-  appState.filters.mapBounds = null;
   appState.visibleLimit = 24;
   const inp = document.getElementById("placeSearchInput");
   if (inp) inp.value = "";
-  renderPlacesAndFilters({ fitMap: appState.mapMode === "city" });
-}
-
-async function selectCity(slug, { transitionToCityMap = false } = {}) {
-  const city = appState.cities.find((c) => c.slug === slug) || appState.cities[0];
-  if (!city) return;
-
-  closeDetailDrawer();
-  persistActiveCity(city.slug);
-  appState.visibleLimit = 24;
-  appState.filters.category = "all";
-  appState.filters.priceTiers = [];
-  appState.filters.guideTier = null;
-  appState.filters.source = null;
-  appState.filters.query = "";
-  appState.filters.mapBounds = null;
-
-  const placeSearch = document.getElementById("placeSearchInput");
-  if (placeSearch) placeSearch.value = "";
-
-  renderHubsStrip();
-  renderVerdictCard(city);
-  document.getElementById("resultsCount").textContent = `Loading curated picks for ${city.name}...`;
-
-  const loadPromise = loadCityPlaces(city.slug);
-
-  if (transitionToCityMap) {
-    // Animate 3D globe toward the city (~440ms) while fetching data, then cross-fade into 2D MapLibre city map
-    const animPromise = appState.mapMode === "globe" && globe
-      ? globe.flyToCityForHandoff(city, 440)
-      : Promise.resolve();
-
-    await Promise.all([loadPromise, animPromise]);
-    setMapMode("city");
-    renderPlacesAndFilters({ fitMap: true });
-    requestAnimationFrame(() => cityMap && cityMap.resize());
-  } else {
-    await loadPromise;
-    if (globe) globe.rotateToCity(city, false);
-    renderPlacesAndFilters({ fitMap: appState.mapMode === "city" });
-  }
+  renderPlacesAndFilters();
 }
 
 /* ==========================================================================
-   GLOBAL CITY AUTOCOMPLETE SEARCH (TOP BAR)
+   GLOBAL CITY AUTOCOMPLETE (SHARED BY STATE 1 HERO & STATE 2 TOPBAR)
    ========================================================================== */
-function bindCityAutocomplete() {
-  const input = document.getElementById("citySearchInput");
-  const clearBtn = document.getElementById("citySearchClear");
-  const dropdown = document.getElementById("cityDropdown");
+function bindCityAutocompletePair(inputId, clearId, dropdownId, wrapSelector) {
+  const input = document.getElementById(inputId);
+  const clearBtn = document.getElementById(clearId);
+  const dropdown = document.getElementById(dropdownId);
+  if (!input || !clearBtn || !dropdown) return;
+
+  let flatList = [];
+  let highlightIdx = -1;
 
   const renderDropdown = () => {
     const q = input.value.trim().toLowerCase();
@@ -682,29 +767,30 @@ function bindCityAutocomplete() {
       ? appState.cities.filter((c) => c.name.toLowerCase().includes(q) || c.country.toLowerCase().includes(q))
       : appState.cities;
 
-    const popular = matches.filter((c) => c.is_popular).slice(0, 12);
-    const others = matches.filter((c) => !c.is_popular).slice(0, q ? 20 : 12);
+    const popular = matches.filter((c) => c.is_popular).slice(0, 10);
+    const others = matches.filter((c) => !c.is_popular).slice(0, q ? 18 : 10);
 
-    dropdownFlatList = [...popular, ...others];
-    dropdownHighlightIdx = dropdownFlatList.length ? 0 : -1;
+    flatList = [...popular, ...others];
+    highlightIdx = flatList.length ? 0 : -1;
 
-    if (!dropdownFlatList.length) {
+    if (!flatList.length) {
       dropdown.innerHTML = `<div class="city-dd-group">No destinations matching "${escapeHtml(q)}"</div>`;
       dropdown.classList.add("open");
       return;
     }
 
-    let globalIdx = 0;
+    let gIdx = 0;
     const renderItem = (c) => {
-      const idx = globalIdx++;
+      const idx = gIdx++;
       const cnt = c.counts || {};
+      const total = (cnt.hotels || 0) + (cnt.restaurants || 0) + (cnt.attractions || 0);
       return `
-        <button class="city-dd-item ${idx === dropdownHighlightIdx ? "highlighted" : ""}" data-dd-idx="${idx}" data-dd-slug="${escapeHtml(c.slug)}" type="button" role="option">
+        <button class="city-dd-item ${idx === highlightIdx ? "highlighted" : ""}" data-dd-idx="${idx}" data-dd-slug="${escapeHtml(c.slug)}" type="button" role="option">
           <span>
             <span class="city-dd-name">${escapeHtml(c.name)}</span>
             <span class="city-dd-country">${escapeHtml(c.country)}</span>
           </span>
-          <span class="city-dd-counts">${cnt.restaurants || 0} dining &middot; ${(cnt.hotels || 0) + (cnt.attractions || 0)} more</span>
+          <span class="city-dd-counts">${total.toLocaleString()} picks</span>
         </button>
       `;
     };
@@ -722,14 +808,15 @@ function bindCityAutocomplete() {
         dropdown.classList.remove("open");
         input.value = "";
         clearBtn.classList.remove("visible");
-        selectCity(slug, { transitionToCityMap: true });
+        setActiveView("explore");
+        openCity(slug);
       });
     });
   };
 
   const updateHighlight = () => {
     dropdown.querySelectorAll("[data-dd-idx]").forEach((el) => {
-      const active = Number(el.dataset.ddIdx) === dropdownHighlightIdx;
+      const active = Number(el.dataset.ddIdx) === highlightIdx;
       el.classList.toggle("highlighted", active);
       if (active) el.scrollIntoView({ block: "nearest" });
     });
@@ -741,24 +828,19 @@ function bindCityAutocomplete() {
     if (!dropdown.classList.contains("open")) return;
     if (e.key === "ArrowDown") {
       e.preventDefault();
-      if (dropdownFlatList.length) {
-        dropdownHighlightIdx = (dropdownHighlightIdx + 1) % dropdownFlatList.length;
-        updateHighlight();
-      }
+      if (flatList.length) { highlightIdx = (highlightIdx + 1) % flatList.length; updateHighlight(); }
     } else if (e.key === "ArrowUp") {
       e.preventDefault();
-      if (dropdownFlatList.length) {
-        dropdownHighlightIdx = (dropdownHighlightIdx - 1 + dropdownFlatList.length) % dropdownFlatList.length;
-        updateHighlight();
-      }
+      if (flatList.length) { highlightIdx = (highlightIdx - 1 + flatList.length) % flatList.length; updateHighlight(); }
     } else if (e.key === "Enter") {
       e.preventDefault();
-      const target = dropdownFlatList[dropdownHighlightIdx] || dropdownFlatList[0];
+      const target = flatList[highlightIdx] || flatList[0];
       if (target) {
         dropdown.classList.remove("open");
         input.value = "";
         clearBtn.classList.remove("visible");
-        selectCity(target.slug, { transitionToCityMap: true });
+        setActiveView("explore");
+        openCity(target.slug);
       }
     } else if (e.key === "Escape") {
       dropdown.classList.remove("open");
@@ -773,7 +855,7 @@ function bindCityAutocomplete() {
   });
 
   document.addEventListener("click", (e) => {
-    if (!e.target.closest(".city-search-wrap")) dropdown.classList.remove("open");
+    if (!e.target.closest(wrapSelector)) dropdown.classList.remove("open");
   });
 }
 
@@ -835,9 +917,11 @@ function bindSourcesModal() {
       const text = await file.text();
       const { importedCount, cityCount } = mergeCustomMichelinCsv(text);
       statusEl.textContent = `Merged ${importedCount.toLocaleString()} places across ${cityCount.toLocaleString()} cities into Roamly.`;
-      renderHubsStrip();
-      renderVerdictCard(getActiveCityMeta());
-      renderPlacesAndFilters();
+      renderGlobeDiscoveryStrip();
+      if (appState.selectedCitySlug) {
+        renderCityHeader(getActiveCityMeta());
+        renderPlacesAndFilters();
+      }
       showToast(`Merged ${importedCount.toLocaleString()} custom CSV rows.`);
     } catch (err) {
       statusEl.textContent = `Error: ${err.message}`;
@@ -859,76 +943,26 @@ function bindSourcesModal() {
 }
 
 function bindGlobalEvents() {
+  // Brand logo resets cleanly to State 1 (Empty 100% 3D Globe)
   document.getElementById("brandHomeBtn")?.addEventListener("click", () => {
     setActiveView("explore");
-    if (appState.mapMode === "city") {
-      appState.filters.mapBounds = null;
-      closeDetailDrawer();
-      setMapMode("globe");
-      renderPlacesAndFilters();
-    }
+    returnToGlobe();
   });
 
   document.querySelectorAll("[data-view]").forEach((btn) => {
     btn.addEventListener("click", () => setActiveView(btn.dataset.view));
   });
 
-  // Floating Shortlist Dock -> Itinerary Studio
-  document.getElementById("shortlistDockBtn")?.addEventListener("click", () => {
-    setActiveView("itinerary");
-  });
+  document.getElementById("shortlistDockBtn")?.addEventListener("click", () => setActiveView("itinerary"));
 
-  // Mobile Map / List Toggle Pill
   document.getElementById("mobileMapListToggle")?.addEventListener("click", () => {
     setMobileExploreMode(appState.mobileExploreMode === "list" ? "map" : "list");
   });
 
-  // Open 2D Street Map directly from City Summary Bar
-  document.getElementById("openStreetMapBtn")?.addEventListener("click", async () => {
-    const city = getActiveCityMeta();
-    if (!city) return;
-    if (window.innerWidth < 1024) setMobileExploreMode("map");
-    if (globe) await globe.flyToCityForHandoff(city, 380);
-    setMapMode("city");
-    renderPlacesAndFilters({ fitMap: true });
-    requestAnimationFrame(() => cityMap && cityMap.resize());
-  });
+  document.getElementById("backToGlobeBtn")?.addEventListener("click", returnToGlobe);
 
-  // Back to 3D Globe button on 2D City Map
-  document.getElementById("backToGlobeBtn")?.addEventListener("click", () => {
-    appState.filters.mapBounds = null;
-    closeDetailDrawer();
-    setMapMode("globe");
-    const city = getActiveCityMeta();
-    if (globe && city) {
-      globe.animateView({
-        targetRotation: [-city.lon, -city.lat, 0],
-        targetZoom: 1.9,
-        duration: 480
-      });
-    }
-    renderPlacesAndFilters();
-  });
-
-  // 2D Map Quick Controls: Search This Area + Fit Pins
-  document.getElementById("searchAreaBtn")?.addEventListener("click", () => {
-    if (!cityMap) return;
-    const bounds = cityMap.getVisibleBounds();
-    if (!bounds) return;
-    appState.filters.mapBounds = bounds;
-    appState.visibleLimit = 24;
-    renderPlacesAndFilters();
-    showToast("Filtered places to current map view.");
-  });
-
-  document.getElementById("clearMapBoundsBtn")?.addEventListener("click", () => {
-    appState.filters.mapBounds = null;
-    appState.visibleLimit = 24;
-    renderPlacesAndFilters();
-  });
-
-  document.getElementById("fitPinsBtn")?.addEventListener("click", () => {
-    if (cityMap) cityMap.fitPlaces(getActiveCityMeta(), true);
+  document.getElementById("expandMapBtn")?.addEventListener("click", () => {
+    setMapExpanded(!appState.mapExpanded);
   });
 
   document.getElementById("mobileExportQuickBtn")?.addEventListener("click", () => {
@@ -939,27 +973,7 @@ function bindGlobalEvents() {
     openPdfPreviewModal();
   });
 
-  // Globe Mode Toggle
-  document.querySelectorAll("[data-hub-mode]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      appState.hubMode = btn.dataset.hubMode;
-      document.querySelectorAll("[data-hub-mode]").forEach((b) => {
-        b.classList.toggle("active", b.dataset.hubMode === appState.hubMode);
-      });
-      renderHubsStrip();
-    });
-  });
-
-  // Globe Auto-Spin
-  const spinBtn = document.getElementById("globeSpinBtn");
-  spinBtn?.addEventListener("click", () => {
-    const next = !spinBtn.classList.contains("active");
-    spinBtn.classList.toggle("active", next);
-    spinBtn.setAttribute("aria-pressed", String(next));
-    if (globe) globe.setAutoSpin(next);
-  });
-
-  // Globe Zoom Controls
+  // Globe Zoom Controls & Region Jump Pills
   document.getElementById("globeZoomInBtn")?.addEventListener("click", () => { if (globe) globe.zoomBy(1.45); });
   document.getElementById("globeZoomOutBtn")?.addEventListener("click", () => { if (globe) globe.zoomBy(1 / 1.45); });
   document.getElementById("globeZoomResetBtn")?.addEventListener("click", () => {
@@ -967,7 +981,6 @@ function bindGlobalEvents() {
     document.querySelectorAll("[data-region]").forEach((b) => b.classList.toggle("active", b.dataset.region === "global"));
   });
 
-  // Region Presets
   document.querySelectorAll("[data-region]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const key = btn.dataset.region;
@@ -976,7 +989,7 @@ function bindGlobalEvents() {
     });
   });
 
-  // More Filters Popover
+  // Guide Filters Popover
   const moreBtn = document.getElementById("moreFiltersBtn");
   const popover = document.getElementById("moreFiltersPopover");
   const togglePopover = (open) => {
@@ -994,7 +1007,6 @@ function bindGlobalEvents() {
     resetAllFilters();
     togglePopover(false);
   });
-
   document.addEventListener("click", (e) => {
     if (popover.classList.contains("open") && !e.target.closest(".more-filters-wrap")) {
       togglePopover(false);
@@ -1055,54 +1067,47 @@ function bindGlobalEvents() {
 
 async function boot() {
   bindGlobalEvents();
-  bindCityAutocomplete();
+  bindCityAutocompletePair("heroCityInput", "heroCityClear", "heroCityDropdown", '[data-search-scope="hero"]');
+  bindCityAutocompletePair("topbarCityInput", "topbarCityClear", "topbarCityDropdown", '[data-search-scope="topbar"]');
   bindSourcesModal();
   bindPdfModalControls();
   bindItineraryToolbar({
     onOpenPdf: openPdfPreviewModal,
     onShortlistChange: () => {
       updateShortlistBadges();
-      renderPlacesAndFilters();
+      if (appState.selectedCitySlug) renderPlacesAndFilters();
       if (activeDrawerPlace) openDetailDrawer(activeDrawerPlace);
     }
   });
   updateShortlistBadges();
-  setMapMode("globe");
+
+  // Strictly start in State 1: Empty 100% 3D Globe (selectedCitySlug = null)
+  setSelectedCitySlug(null);
+  setExploreState("globe");
   setMobileExploreMode("list");
 
   try {
     await Promise.all([loadManifest(), loadCitiesIndex()]);
+    renderGlobeDiscoveryStrip();
 
     const zoomReadout = document.getElementById("globeZoomReadout");
     globe = new RoamlyGlobe(
       document.getElementById("globeCanvas"),
       document.getElementById("globeTooltip"),
-      (slug) => selectCity(slug, { transitionToCityMap: true }),
+      (slug) => openCity(slug),
       (z) => {
         if (zoomReadout) zoomReadout.textContent = `${z.toFixed(1)}x`;
       }
     );
 
     cityMap = new RoamlyCityMap(document.getElementById("cityMapCanvas"), {
+      fallbackEl: document.getElementById("cityMapFallback"),
       onSelectPlace: (placeId) => handleMapPinClick(placeId),
       onHoverPlace: (placeId) => highlightListCard(placeId, false)
     });
-
-    const initialSlug = appState.cities.some((c) => c.slug === appState.activeCitySlug)
-      ? appState.activeCitySlug
-      : (appState.cities.find((c) => c.is_popular)?.slug || appState.cities[0]?.slug);
-
-    if (initialSlug) {
-      await selectCity(initialSlug, { transitionToCityMap: false });
-    }
   } catch (err) {
     console.error("[Roamly] Boot failed:", err);
-    document.getElementById("placesGrid").innerHTML = `
-      <div class="empty-state">
-        <h3>Roamly Index Not Loaded</h3>
-        <p style="margin:0;font-size:13px;">Run <code>scripts/01_fetch_datasets.py</code> and <code>scripts/02_build_index.py</code>, then serve <code>public/</code> over HTTP.</p>
-      </div>
-    `;
+    showToast("Failed to load Roamly destination index.");
   }
 }
 
