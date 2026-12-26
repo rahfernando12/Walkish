@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#02678A">
+  <meta name="theme-color" content="#1E4D40">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="AtlasLab">
-  <title>AtlasLab — Global Michelin, Luxury Hotel &amp; Attractions Explorer</title>
+  <meta name="apple-mobile-web-app-title" content="Roamly">
+  <title>Roamly — Smart Map-First Trip Planner</title>
 
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2302678A'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23FFFFFF' stroke-width='3.2'/%3E%3Cellipse cx='32' cy='32' rx='9' ry='18' fill='none' stroke='%23FFFFFF' stroke-width='2.4'/%3E%3Cline x1='14' y1='32' x2='50' y2='32' stroke='%23FFFFFF' stroke-width='2.4'/%3E%3Ccircle cx='41' cy='23' r='4.2' fill='%23EF4444'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E4D40'/%3E%3Cpath d='M32 13 C24.5 13 19 18.5 19 26 C19 35.5 32 49 32 49 C32 49 45 35.5 45 26 C45 18.5 39.5 13 32 13 Z' fill='none' stroke='%23F9F8F6' stroke-width='3.5' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='26' r='5' fill='%23E86A33'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/app.css">
@@ -29,18 +29,17 @@
   <!-- Sticky Top Navigation Bar -->
   <header class="topbar">
     <div class="container topbar-inner">
-      <button id="brandHomeBtn" class="brand" type="button" aria-label="AtlasLab Home">
+      <button id="brandHomeBtn" class="brand" type="button" aria-label="Roamly Home">
         <span class="brand-mark" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="9"/>
-            <ellipse cx="12" cy="12" rx="4.2" ry="9"/>
-            <line x1="3" y1="12" x2="21" y2="12"/>
-            <circle cx="16.5" cy="7.5" r="2" fill="#EF4444" stroke="none"/>
+            <path d="M12 2.5C8.1 2.5 5 5.6 5 9.5C5 14.7 12 21.5 12 21.5C12 21.5 19 14.7 19 9.5C19 5.6 15.9 2.5 12 2.5Z"/>
+            <path d="M4.5 18.5C7 16.5 17 16.5 19.5 18.5" stroke-opacity="0.55" stroke-width="1.6"/>
+            <circle cx="12" cy="9.5" r="2.8" fill="#E86A33" stroke="none"/>
           </svg>
         </span>
         <span class="brand-text">
-          <span class="brand-name">AtlasLab</span>
-          <span class="brand-sub">Global Curated Index</span>
+          <span class="brand-name">Roamly</span>
+          <span class="brand-sub">Smart Map-First Trip Planner</span>
         </span>
       </button>
 
@@ -100,11 +99,39 @@
           <div class="globe-stage">
             <canvas id="globeCanvas" aria-label="Interactive 3D world globe"></canvas>
             <div id="globeTooltip" class="globe-tooltip" role="tooltip"></div>
+            <div class="globe-zoom-controls" aria-label="Globe zoom controls">
+              <span id="globeZoomReadout" class="globe-zoom-readout">1.0x</span>
+              <button id="globeZoomInBtn" class="globe-zoom-btn" type="button" aria-label="Zoom in" title="Zoom in">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                  <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+              </button>
+              <button id="globeZoomOutBtn" class="globe-zoom-btn" type="button" aria-label="Zoom out" title="Zoom out">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+              </button>
+              <button id="globeZoomResetBtn" class="globe-zoom-btn" type="button" aria-label="Reset globe view" title="Reset to global view">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><polyline points="3 3 3 8 8 8"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="globe-region-strip" id="globeRegionStrip" role="tablist" aria-label="Quick region zoom presets">
+            <button class="globe-region-pill active" data-region="global" type="button">Global</button>
+            <button class="globe-region-pill" data-region="europe" type="button">Europe</button>
+            <button class="globe-region-pill" data-region="east_asia" type="button">East Asia</button>
+            <button class="globe-region-pill" data-region="se_asia" type="button">SE Asia</button>
+            <button class="globe-region-pill" data-region="middle_east" type="button">Middle East</button>
+            <button class="globe-region-pill" data-region="north_america" type="button">North America</button>
+            <button class="globe-region-pill" data-region="latam" type="button">LatAm</button>
           </div>
 
           <div class="globe-footer">
             <span id="globeStatsLabel">Loading global index...</span>
-            <span>Drag to rotate &middot; Click pin</span>
+            <span>Drag &middot; Scroll/Pinch &middot; Double-click</span>
           </div>
         </div>
 
@@ -112,7 +139,7 @@
           <!-- Global City Autocomplete Search -->
           <div class="city-search-wrap">
             <div class="city-search-capsule">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7C8B85" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
               </svg>
               <input
@@ -133,7 +160,7 @@
             <div id="cityDropdown" class="city-dropdown" role="listbox"></div>
           </div>
 
-          <!-- Quick-Jump Hubs Pill Strip -->
+          <!-- Quick-Jump Popular Hubs Strip -->
           <div class="hubs-strip-wrap">
             <div id="hubsStrip" class="hubs-strip" aria-label="Quick-jump destinations"></div>
           </div>
@@ -161,27 +188,27 @@
 
             <div class="breakdown-wrap">
               <div class="breakdown-bar" role="img" aria-label="Category breakdown bar">
-                <div id="barHotels" class="breakdown-seg hotels" style="width:0%"></div>
-                <div id="barRestaurants" class="breakdown-seg restaurants" style="width:0%"></div>
-                <div id="barAttractions" class="breakdown-seg attractions" style="width:0%"></div>
+                <div id="barHotels" class="breakdown-seg stays" style="width:0%"></div>
+                <div id="barRestaurants" class="breakdown-seg dining" style="width:0%"></div>
+                <div id="barAttractions" class="breakdown-seg sights" style="width:0%"></div>
               </div>
               <div class="breakdown-legend">
                 <div class="legend-stat">
-                  <span class="legend-dot hotels"></span>
+                  <span class="legend-dot stays"></span>
                   <span class="legend-text">
                     <span id="cntHotels" class="legend-val">0</span>
-                    <span class="legend-lbl">Hotels</span>
+                    <span class="legend-lbl">Stays</span>
                   </span>
                 </div>
                 <div class="legend-stat">
-                  <span class="legend-dot restaurants"></span>
+                  <span class="legend-dot dining"></span>
                   <span class="legend-text">
                     <span id="cntRestaurants" class="legend-val">0</span>
                     <span class="legend-lbl">Dining</span>
                   </span>
                 </div>
                 <div class="legend-stat">
-                  <span class="legend-dot attractions"></span>
+                  <span class="legend-dot sights"></span>
                   <span class="legend-text">
                     <span id="cntAttractions" class="legend-val">0</span>
                     <span class="legend-lbl">Sights</span>
@@ -193,57 +220,67 @@
         </div>
       </section>
 
-      <!-- 3-Row Bidirectional Cross-Filter Bar -->
-      <section class="filter-bar" aria-label="Cross-Filter Places">
-        <!-- Row 1: Category Pills + Inline Search + Sort -->
-        <div class="filter-row-1">
-          <div id="categoryPills" class="cat-pills" role="tablist" aria-label="Filter by category"></div>
-          <div class="filter-controls-right">
-            <div class="inline-search-box">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-              </svg>
-              <input id="placeSearchInput" class="inline-search-input" type="text" placeholder="Filter name, cuisine, area..." aria-label="Filter places by text">
+      <!-- Single-Row Sleek Filter Toolbar + More Filters Popover -->
+      <section class="filter-toolbar" aria-label="Filter Places">
+        <div id="categoryPills" class="cat-pills" role="tablist" aria-label="Filter by category"></div>
+
+        <div id="budgetPills" class="budget-pills" role="group" aria-label="Filter by budget tier"></div>
+
+        <div class="more-filters-wrap">
+          <button id="moreFiltersBtn" class="more-filters-btn" type="button" aria-expanded="false" aria-controls="moreFiltersPopover">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="4" y1="6" x2="20" y2="6"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/>
+            </svg>
+            <span id="moreFiltersLabel">More Filters</span>
+          </button>
+
+          <div id="moreFiltersPopover" class="more-filters-popover" role="dialog" aria-label="Guide Tiers and Sources">
+            <div>
+              <div class="popover-section-head">
+                <span class="popover-section-title">Guide Tiers &amp; Distinctions</span>
+                <button id="clearGuideBtn" class="reset-link" type="button" style="display:none;">Clear</button>
+              </div>
+              <div id="guidePills" class="popover-pills" role="group" aria-label="Filter by guide tier"></div>
             </div>
-            <select id="sortSelect" class="sort-select" aria-label="Sort places">
-              <option value="distinction">Highest Distinction</option>
-              <option value="price_asc">Price: Low to High</option>
-              <option value="price_desc">Price: High to Low</option>
-              <option value="name_asc">Name A&ndash;Z</option>
-            </select>
+
+            <div>
+              <div class="popover-section-head">
+                <span class="popover-section-title">Data Sources</span>
+                <button id="clearSourceBtn" class="reset-link" type="button" style="display:none;">Clear</button>
+              </div>
+              <div id="sourcePills" class="popover-pills" role="group" aria-label="Filter by data source"></div>
+            </div>
+
+            <div class="popover-footer">
+              <button id="popoverResetBtn" class="reset-link" type="button">Reset all filters</button>
+              <button id="popoverDoneBtn" class="btn btn-sm btn-primary" type="button">Done</button>
+            </div>
           </div>
         </div>
 
-        <!-- Row 2: Price Tier -->
-        <div class="filter-dim-row">
-          <div class="filter-dim-head">
-            <span class="filter-dim-label">Price Tier</span>
-            <button id="clearPriceBtn" class="filter-clear-link" type="button" style="display:none;">Clear Price</button>
+        <div class="toolbar-right">
+          <div class="inline-search-box">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input id="placeSearchInput" class="inline-search-input" type="text" placeholder="Search name, cuisine, area..." aria-label="Filter places by text">
           </div>
-          <div class="filter-scroll-wrap">
-            <div id="pricePills" class="filter-pills-row" role="group" aria-label="Filter by price tier"></div>
-          </div>
-        </div>
-
-        <!-- Row 3: Guide Tier -->
-        <div class="filter-dim-row">
-          <div class="filter-dim-head">
-            <span class="filter-dim-label">Guide Tier</span>
-            <button id="clearGuideBtn" class="filter-clear-link" type="button" style="display:none;">Clear Guide</button>
-          </div>
-          <div class="filter-scroll-wrap">
-            <div id="guidePills" class="filter-pills-row" role="group" aria-label="Filter by guide tier"></div>
-          </div>
+          <select id="sortSelect" class="sort-select" aria-label="Sort places">
+            <option value="distinction">Recommended</option>
+            <option value="price_asc">Price: Low &rarr; High</option>
+            <option value="price_desc">Price: High &rarr; Low</option>
+            <option value="name_asc">Name A&ndash;Z</option>
+          </select>
         </div>
       </section>
 
-      <!-- Results Count & Clear All -->
+      <!-- Results Count & Reset Link -->
       <div class="results-meta">
         <div id="resultsCount" class="results-count">Loading places...</div>
-        <button id="resetFiltersBtn" class="btn btn-sm" type="button" style="display:none;">Reset All Filters</button>
+        <button id="resetFiltersBtn" class="reset-link" type="button" style="display:none;">Reset Filters</button>
       </div>
 
-      <!-- 2-Column Place Cards Grid -->
+      <!-- 2-Column Decluttered Place Cards Grid -->
       <section id="placesGrid" class="places-grid" aria-live="polite"></section>
       <div id="loadMoreWrap" class="load-more-wrap" style="display:none;">
         <button id="loadMoreBtn" class="btn" type="button">Load More Places</button>
@@ -258,12 +295,12 @@
         <div class="studio-header-top">
           <div class="trip-meta-inputs">
             <span class="verdict-kicker">Itinerary Studio</span>
-            <input id="tripTitleInput" class="trip-title-input" type="text" value="My Curated Journey" aria-label="Trip title">
+            <input id="tripTitleInput" class="trip-title-input" type="text" value="My Roamly Journey" aria-label="Trip title">
             <div class="trip-dates-row">
-              <label class="mono" style="font-size:11px;color:var(--ink-subtle);">
+              <label style="font-size:12px;color:var(--ink-muted);">
                 Start <input id="tripStartInput" class="trip-date-input" type="date">
               </label>
-              <label class="mono" style="font-size:11px;color:var(--ink-subtle);">
+              <label style="font-size:12px;color:var(--ink-muted);">
                 End <input id="tripEndInput" class="trip-date-input" type="date">
               </label>
             </div>
@@ -314,6 +351,11 @@
     </button>
   </nav>
 
+  <!-- SLIDE-OVER PLACE DETAIL DRAWER -->
+  <div id="detailDrawerBackdrop" class="drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="drawerPlaceTitle">
+    <aside id="detailDrawer" class="detail-drawer"></aside>
+  </div>
+
   <!-- DATA SOURCES & CSV UPLOAD MODAL -->
   <div id="sourcesModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="sourcesModalTitle">
     <div class="modal-dialog">
@@ -329,16 +371,16 @@
         <div id="manifestSummary">Loading manifest...</div>
 
         <div>
-          <div class="filter-dim-label" style="margin-bottom:8px;">Merge Custom Local CSV (Live In-Browser)</div>
+          <div class="popover-section-title" style="margin-bottom:8px;">Merge Custom Local CSV (Live In-Browser)</div>
           <div id="csvDropzone" class="csv-dropzone" tabindex="0" role="button" aria-label="Upload custom Michelin CSV">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#02678A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4D40" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/>
             </svg>
-            <p style="margin:8px 0 4px;font-weight:700;">Drag &amp; drop a custom <code>michelin_my_maps.csv</code> here</p>
-            <p style="margin:0;font-size:12px;color:var(--ink-subtle);">Or click to browse &middot; Parses instantly client-side and merges into the active index</p>
+            <p style="margin:8px 0 4px;font-weight:600;">Drag &amp; drop a custom <code>michelin_my_maps.csv</code> here</p>
+            <p style="margin:0;font-size:12px;color:var(--ink-muted);">Or click to browse &middot; Parses instantly client-side and merges into Roamly</p>
             <input id="csvFileInput" type="file" accept=".csv,text/csv" class="sr-only">
           </div>
-          <div id="csvUploadStatus" style="margin-top:8px;font-size:12px;color:var(--ocean-dark);font-weight:600;"></div>
+          <div id="csvUploadStatus" style="margin-top:8px;font-size:12px;color:var(--brand-primary);font-weight:600;"></div>
         </div>
       </div>
     </div>
@@ -348,7 +390,7 @@
   <div id="pdfModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle">
     <div class="modal-dialog pdf-modal-dialog">
       <div class="modal-header">
-        <h2 id="pdfModalTitle">Editorial A4 Travel Dossier</h2>
+        <h2 id="pdfModalTitle">Roamly Editorial A4 Dossier</h2>
         <button class="modal-close" data-close-modal="pdfModal" type="button" aria-label="Close">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
             <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
@@ -357,7 +399,7 @@
       </div>
       <div class="pdf-toolbar">
         <div class="pdf-theme-toggle" role="tablist" aria-label="PDF visual theme">
-          <button class="pdf-theme-btn active" data-pdf-theme="ocean" type="button">Ocean Editorial</button>
+          <button class="pdf-theme-btn active" data-pdf-theme="pine" type="button">Pine Editorial</button>
           <button class="pdf-theme-btn" data-pdf-theme="monochrome" type="button">Monochrome Print</button>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">

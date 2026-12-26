@@ -1,5 +1,5 @@
 /**
- * AtlasLab Full-Page Itinerary Studio (Kanban Board)
+ * Roamly Full-Page Itinerary Studio (Kanban Board)
  * - Desktop: Native HTML5 Drag-and-Drop across Unassigned & Day columns + vertical reordering.
  * - Mobile (< 768px): Day Tab Strip + Move-to-Day selector + Up/Down reorder buttons.
  * - Rich controls: Trip title & dates, Day theme, clickable Time Slot pill, Concierge Note, Auto-Arrange, Live Budget.
@@ -148,7 +148,7 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange }) {
 
   if (!boardEl) return;
 
-  titleInput.value = itin.title || "Curated Grand Tour";
+  titleInput.value = itin.title || "My Roamly Journey";
   startInput.value = itin.startDate || "";
   endInput.value = itin.endDate || "";
 

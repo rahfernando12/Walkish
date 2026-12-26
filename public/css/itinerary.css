@@ -1,10 +1,11 @@
 /* ==========================================================================
-   AtlasLab — Kanban Itinerary Studio + Editorial A4 PDF & @media print
+   Roamly — Kanban Itinerary Studio + Editorial A4 PDF & @media print
+   (Sunlit Modern Cartography Tokens — Deep Pine & Sunset Terracotta)
    ========================================================================== */
 
 .studio-header {
-  background: var(--surface);
-  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-soft);
   border-radius: var(--radius-card);
   padding: 20px;
   box-shadow: var(--shadow-card);
@@ -31,15 +32,16 @@
 }
 
 .trip-title-input {
+  font-family: var(--font-display);
   font-size: 24px;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.025em;
   border: 1px solid transparent;
   border-radius: var(--radius-sm);
   padding: 4px 8px;
   margin-left: -8px;
   background: transparent;
-  color: var(--ink);
+  color: var(--ink-primary);
   width: 100%;
   max-width: 480px;
 }
@@ -47,7 +49,7 @@
 .trip-title-input:hover,
 .trip-title-input:focus {
   border-color: var(--border-strong);
-  background: var(--bg);
+  background: var(--bg-canvas);
   outline: none;
 }
 
@@ -62,9 +64,10 @@
   height: 36px;
   padding: 0 10px;
   border-radius: var(--radius-sm);
-  border: 1px solid var(--border);
-  background: var(--bg);
+  border: 1px solid var(--border-soft);
+  background: var(--bg-canvas);
   font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 12px;
 }
 
@@ -80,42 +83,38 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 10px;
   padding-top: 14px;
-  border-top: 1px solid var(--border);
+  border-top: 1px solid var(--border-soft);
 }
 
 @media (max-width: 767px) {
-  .studio-metrics {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+  .studio-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 .studio-metric-box {
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-md);
   padding: 10px 12px;
 }
 
 .studio-metric-lbl {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--ink-subtle);
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--ink-muted);
 }
 
 .studio-metric-val {
   font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 18px;
   font-weight: 700;
-  color: var(--ocean-deep);
+  color: var(--brand-primary);
   margin-top: 2px;
 }
 
 /* Mobile Day Tab Strip (< 768px) */
-.mobile-day-tabs {
-  display: none;
-}
+.mobile-day-tabs { display: none; }
 
 @media (max-width: 767px) {
   .mobile-day-tabs {
@@ -128,29 +127,28 @@
     padding-bottom: 4px;
     -webkit-overflow-scrolling: touch;
   }
-  .mobile-day-tabs::-webkit-scrollbar {
-    display: none;
-  }
+  .mobile-day-tabs::-webkit-scrollbar { display: none; }
   .mobile-day-tab {
     flex-shrink: 0;
     min-height: 38px;
     padding: 0 14px;
     border-radius: var(--radius-pill);
-    border: 1px solid var(--border);
-    background: var(--surface);
+    border: 1px solid var(--border-soft);
+    background: var(--bg-surface);
+    font-family: var(--font-display);
     font-size: 12px;
-    font-weight: 700;
-    color: var(--ink-muted);
+    font-weight: 600;
+    color: var(--ink-secondary);
     cursor: pointer;
   }
   .mobile-day-tab.active {
-    background: var(--ocean);
-    border-color: var(--ocean);
+    background: var(--brand-primary);
+    border-color: var(--brand-primary);
     color: #FFFFFF;
   }
 }
 
-/* Kanban Board Grid */
+/* Kanban Board */
 .kanban-board {
   display: grid;
   grid-auto-flow: column;
@@ -162,15 +160,12 @@
 }
 
 @media (max-width: 767px) {
-  .kanban-board {
-    display: block;
-    overflow-x: visible;
-  }
+  .kanban-board { display: block; overflow-x: visible; }
 }
 
 .kanban-col {
-  background: var(--surface);
-  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-soft);
   border-radius: var(--radius-card);
   display: flex;
   flex-direction: column;
@@ -180,24 +175,19 @@
 }
 
 .kanban-col.drag-over {
-  border-color: var(--ocean);
-  background: var(--ocean-soft);
+  border-color: var(--brand-primary);
+  background: var(--brand-primary-soft);
 }
 
 @media (max-width: 767px) {
-  .kanban-col {
-    display: none;
-    min-height: 240px;
-  }
-  .kanban-col.mobile-active {
-    display: flex;
-  }
+  .kanban-col { display: none; min-height: 240px; }
+  .kanban-col.mobile-active { display: flex; }
 }
 
 .kanban-col-head {
   padding: 14px 16px;
-  border-bottom: 1px solid var(--border);
-  background: var(--bg);
+  border-bottom: 1px solid var(--border-soft);
+  background: var(--bg-canvas);
   border-top-left-radius: var(--radius-card);
   border-top-right-radius: var(--radius-card);
   display: flex;
@@ -214,27 +204,29 @@
 
 .kanban-col-title {
   margin: 0;
+  font-family: var(--font-display);
   font-size: 15px;
-  font-weight: 800;
-  color: var(--ocean-deep);
+  font-weight: 700;
+  color: var(--brand-primary);
 }
 
 .kanban-col-cost {
   font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 11px;
   font-weight: 600;
-  color: var(--ocean);
+  color: var(--brand-primary);
 }
 
 .day-theme-input {
   width: 100%;
   height: 32px;
-  padding: 0 8px;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  background: var(--surface);
+  padding: 0 9px;
+  border: 1px solid var(--border-soft);
+  border-radius: 8px;
+  background: var(--bg-surface);
   font-size: 12px;
-  color: var(--ink-muted);
+  color: var(--ink-secondary);
 }
 
 .kanban-list {
@@ -248,16 +240,16 @@
 .kanban-empty {
   text-align: center;
   padding: 28px 12px;
-  color: var(--ink-subtle);
+  color: var(--ink-muted);
   font-size: 12px;
   border: 1px dashed var(--border-strong);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-md);
 }
 
 /* Itinerary Item Card */
 .itin-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-soft);
   border-radius: var(--radius-md);
   padding: 12px;
   display: flex;
@@ -268,14 +260,11 @@
 }
 
 .itin-card:hover {
-  border-color: var(--ocean);
-  box-shadow: 0 4px 12px rgba(2, 103, 138, 0.08);
+  border-color: var(--brand-primary);
+  box-shadow: var(--shadow-card);
 }
 
-.itin-card.dragging {
-  opacity: 0.45;
-  cursor: grabbing;
-}
+.itin-card.dragging { opacity: 0.45; cursor: grabbing; }
 
 .itin-card-top {
   display: flex;
@@ -287,47 +276,43 @@
 .slot-pill {
   display: inline-flex;
   align-items: center;
-  padding: 3px 9px;
+  padding: 3px 10px;
   border-radius: var(--radius-pill);
-  border: 1px solid var(--ocean);
-  background: var(--ocean-soft);
-  color: var(--ocean-dark);
-  font-family: var(--font-mono);
-  font-size: 10px;
-  font-weight: 700;
-  text-transform: uppercase;
+  border: 1px solid var(--brand-primary);
+  background: var(--brand-primary-soft);
+  color: var(--brand-primary);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 600;
   cursor: pointer;
 }
 
-.slot-pill.stay { background: var(--ocean-deep); border-color: var(--ocean-deep); color: #FFFFFF; }
-.slot-pill.lunch, .slot-pill.dinner { background: var(--coral-soft); border-color: var(--coral); color: #B91C1C; }
-.slot-pill.morning, .slot-pill.afternoon { background: var(--teal-soft); border-color: var(--teal); color: #0F766E; }
+.slot-pill.stay { background: var(--brand-primary); border-color: var(--brand-primary); color: #FFFFFF; }
+.slot-pill.lunch, .slot-pill.dinner { background: var(--brand-warm-soft); border-color: var(--brand-warm); color: var(--brand-warm-hover); }
+.slot-pill.morning, .slot-pill.afternoon { background: var(--budget-2-bg); border-color: var(--budget-2); color: var(--budget-2); }
 
 .itin-remove-btn {
   border: none;
   background: transparent;
-  color: var(--ink-subtle);
+  color: var(--ink-muted);
   cursor: pointer;
-  padding: 2px;
-  border-radius: 4px;
+  padding: 3px;
+  border-radius: 6px;
 }
 
-.itin-remove-btn:hover {
-  color: var(--coral);
-  background: var(--coral-soft);
-}
+.itin-remove-btn:hover { color: var(--brand-warm); background: var(--brand-warm-soft); }
 
 .itin-card-name {
+  font-family: var(--font-display);
   font-size: 14px;
-  font-weight: 700;
-  color: var(--ink);
+  font-weight: 600;
+  color: var(--ink-primary);
   line-height: 1.25;
 }
 
 .itin-card-meta {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  color: var(--ink-subtle);
+  font-size: 12px;
+  color: var(--ink-muted);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -337,10 +322,10 @@
 .itin-note-input {
   width: 100%;
   min-height: 32px;
-  padding: 5px 8px;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  background: var(--bg);
+  padding: 5px 9px;
+  border: 1px solid var(--border-soft);
+  border-radius: 8px;
+  background: var(--bg-canvas);
   font-size: 12px;
 }
 
@@ -350,31 +335,29 @@
   justify-content: space-between;
   gap: 6px;
   padding-top: 6px;
-  border-top: 1px solid var(--border);
+  border-top: 1px solid var(--border-soft);
 }
 
 .move-day-select {
   flex: 1;
   min-height: 32px;
   padding: 0 8px;
-  border-radius: 6px;
-  border: 1px solid var(--border);
-  background: var(--surface);
+  border-radius: 8px;
+  border: 1px solid var(--border-soft);
+  background: var(--bg-surface);
+  font-family: var(--font-display);
   font-size: 12px;
   font-weight: 600;
 }
 
-.reorder-btns {
-  display: inline-flex;
-  gap: 4px;
-}
+.reorder-btns { display: inline-flex; gap: 4px; }
 
 .reorder-btn {
   width: 30px;
   height: 30px;
-  border-radius: 6px;
-  border: 1px solid var(--border);
-  background: var(--bg);
+  border-radius: 8px;
+  border: 1px solid var(--border-soft);
+  background: var(--bg-canvas);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -382,7 +365,7 @@
 }
 
 /* ==========================================================================
-   EDITORIAL A4 PDF DOSSIER PREVIEW MODAL
+   EDITORIAL A4 PDF DOSSIER PREVIEW MODAL (ROAMLY DEEP PINE THEME)
    ========================================================================== */
 .pdf-modal-dialog {
   max-width: 960px;
@@ -396,15 +379,15 @@
   gap: 10px;
   flex-wrap: wrap;
   padding: 12px 20px;
-  background: var(--bg);
-  border-bottom: 1px solid var(--border);
+  background: var(--bg-canvas);
+  border-bottom: 1px solid var(--border-soft);
 }
 
 .pdf-theme-toggle {
   display: inline-flex;
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-soft);
   border-radius: var(--radius-pill);
-  background: var(--surface);
+  background: var(--bg-surface);
   padding: 3px;
   gap: 2px;
 }
@@ -414,66 +397,66 @@
   background: transparent;
   padding: 5px 12px;
   border-radius: var(--radius-pill);
+  font-family: var(--font-display);
   font-size: 12px;
   font-weight: 600;
-  color: var(--ink-muted);
+  color: var(--ink-secondary);
   cursor: pointer;
 }
 
 .pdf-theme-btn.active {
-  background: var(--ocean-deep);
+  background: var(--brand-primary);
   color: #FFFFFF;
 }
 
 .pdf-preview-scroll {
   flex: 1;
   overflow-y: auto;
-  background: #E2E8F0;
+  background: var(--bg-subtle);
   padding: 24px;
   display: flex;
   justify-content: center;
 }
 
-@media (max-width: 767px) {
-  .pdf-preview-scroll {
-    padding: 10px;
-  }
-}
+@media (max-width: 767px) { .pdf-preview-scroll { padding: 10px; } }
 
 .dossier-sheet {
   width: 100%;
-  max-width: 794px; /* A4 width at 96dpi */
+  max-width: 794px;
   background: #FFFFFF;
-  color: #0F172A;
-  border-radius: 4px;
-  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.18);
+  color: var(--ink-primary);
+  border-radius: 6px;
+  box-shadow: var(--shadow-panel);
   overflow: hidden;
   align-self: flex-start;
 }
 
 .dossier-masthead {
   background:
-    radial-gradient(circle at 88% 22%, rgba(239, 68, 68, 0.22), transparent 42%),
+    radial-gradient(circle at 88% 22%, rgba(232, 106, 51, 0.28), transparent 45%),
     repeating-radial-gradient(circle at 18% 82%, rgba(255, 255, 255, 0.05) 0, rgba(255, 255, 255, 0.05) 1px, transparent 1px, transparent 18px),
-    linear-gradient(135deg, #06283D 0%, #02678A 100%);
+    linear-gradient(135deg, #163A30 0%, #1E4D40 100%);
   color: #FFFFFF;
   padding: 34px 36px 28px;
 }
 
 .dossier-kicker {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.14em;
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  opacity: 0.8;
+  opacity: 0.85;
 }
 
 .dossier-title {
   margin: 8px 0 6px;
+  font-family: var(--font-display);
   font-size: 30px;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.025em;
   line-height: 1.1;
+  color: #FFFFFF;
 }
 
 .dossier-meta-row {
@@ -482,6 +465,7 @@
   gap: 18px;
   margin-top: 14px;
   font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 11px;
   opacity: 0.92;
 }
@@ -500,20 +484,18 @@
 }
 
 .dossier-stays {
-  background: #F8FAFC;
-  border: 1px solid #E2E8F0;
-  border-left: 4px solid #02678A;
-  border-radius: 10px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-soft);
+  border-left: 4px solid var(--brand-primary);
+  border-radius: 12px;
   padding: 14px 16px;
 }
 
 .dossier-section-label {
-  font-family: var(--font-mono);
-  font-size: 10px;
+  font-family: var(--font-display);
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #02678A;
+  color: var(--brand-primary);
   margin-bottom: 8px;
 }
 
@@ -525,13 +507,13 @@
 
 .dossier-stay-item {
   background: #FFFFFF;
-  border: 1px solid #E2E8F0;
-  border-radius: 8px;
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
   padding: 10px 12px;
 }
 
 .dossier-day {
-  border-top: 2px solid #0F172A;
+  border-top: 2px solid var(--brand-primary);
   padding-top: 14px;
   page-break-inside: avoid;
 }
@@ -544,122 +526,61 @@
   margin-bottom: 12px;
 }
 
-.dossier-day-title {
-  margin: 0;
-  font-size: 18px;
-  font-weight: 800;
-}
+.dossier-day-title { margin: 0; font-size: 18px; font-weight: 700; }
+.dossier-day-theme { font-family: var(--font-body); font-size: 13px; color: var(--ink-secondary); font-weight: 500; margin-left: 8px; }
 
-.dossier-day-theme {
-  font-size: 13px;
-  color: #475569;
-  font-weight: 500;
-  margin-left: 8px;
-}
-
-.dossier-timeline {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
+.dossier-timeline { display: flex; flex-direction: column; gap: 10px; }
 
 .dossier-entry {
   display: grid;
   grid-template-columns: 88px minmax(0, 1fr);
   gap: 12px;
   padding: 10px 12px;
-  border: 1px solid #E2E8F0;
-  border-radius: 8px;
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
   background: #FFFFFF;
 }
 
 .dossier-slot {
-  font-family: var(--font-mono);
-  font-size: 10px;
+  font-family: var(--font-display);
+  font-size: 11px;
   font-weight: 700;
-  text-transform: uppercase;
-  color: #02678A;
+  color: var(--brand-primary);
   padding-top: 2px;
 }
 
-.dossier-entry-title {
-  font-size: 14px;
-  font-weight: 700;
-  margin-bottom: 2px;
-}
-
-.dossier-entry-meta {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  color: #64748B;
-}
+.dossier-entry-title { font-family: var(--font-display); font-size: 14px; font-weight: 600; margin-bottom: 2px; }
+.dossier-entry-meta { font-size: 12px; color: var(--ink-muted); }
 
 .dossier-entry-note {
   margin-top: 6px;
-  padding: 6px 9px;
-  background: #F8FAFC;
-  border-left: 2px solid #EF4444;
+  padding: 6px 10px;
+  background: var(--brand-warm-soft);
+  border-left: 3px solid var(--brand-warm);
+  border-radius: 0 6px 6px 0;
   font-size: 12px;
-  color: #334155;
+  color: var(--ink-primary);
 }
 
 /* Monochrome Print Theme Variant */
 .dossier-sheet.monochrome .dossier-masthead {
   background: #FFFFFF;
-  color: #0F172A;
-  border-bottom: 3px solid #0F172A;
+  color: var(--ink-primary);
+  border-bottom: 3px solid var(--ink-primary);
 }
-
-.dossier-sheet.monochrome .dossier-stays {
-  background: #FFFFFF;
-  border-left-color: #0F172A;
-}
-
+.dossier-sheet.monochrome .dossier-title { color: var(--ink-primary); }
+.dossier-sheet.monochrome .dossier-stays { background: #FFFFFF; border-left-color: var(--ink-primary); }
 .dossier-sheet.monochrome .dossier-section-label,
-.dossier-sheet.monochrome .dossier-slot {
-  color: #0F172A;
-}
+.dossier-sheet.monochrome .dossier-slot { color: var(--ink-primary); }
+.dossier-sheet.monochrome .dossier-entry-note { background: #FFFFFF; border-left-color: var(--ink-primary); }
 
-.dossier-sheet.monochrome .dossier-entry-note {
-  border-left-color: #0F172A;
-}
-
-/* Native @media print Fallback */
 @media print {
-  body {
-    padding: 0 !important;
-    background: #FFFFFF !important;
-  }
-  .topbar,
-  .mobile-bottom-nav,
-  #exploreView,
-  #itineraryView,
-  #sourcesModal,
-  .pdf-toolbar,
-  .modal-header,
-  .toast {
+  body { padding: 0 !important; background: #FFFFFF !important; }
+  .topbar, .mobile-bottom-nav, #exploreView, #itineraryView, #sourcesModal, #detailDrawerBackdrop, .pdf-toolbar, .modal-header, .toast {
     display: none !important;
   }
-  #pdfModal {
-    position: static !important;
-    display: block !important;
-    background: #FFFFFF !important;
-    padding: 0 !important;
-  }
-  .pdf-modal-dialog {
-    max-width: none !important;
-    height: auto !important;
-    max-height: none !important;
-    border: none !important;
-    box-shadow: none !important;
-  }
-  .pdf-preview-scroll {
-    padding: 0 !important;
-    background: #FFFFFF !important;
-    overflow: visible !important;
-  }
-  .dossier-sheet {
-    max-width: none !important;
-    box-shadow: none !important;
-  }
+  #pdfModal { position: static !important; display: block !important; background: #FFFFFF !important; padding: 0 !important; }
+  .pdf-modal-dialog { max-width: none !important; height: auto !important; max-height: none !important; border: none !important; box-shadow: none !important; }
+  .pdf-preview-scroll { padding: 0 !important; background: #FFFFFF !important; overflow: visible !important; }
+  .dossier-sheet { max-width: none !important; box-shadow: none !important; }
 }

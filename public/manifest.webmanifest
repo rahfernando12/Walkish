@@ -1,15 +1,15 @@
 {
-  "name": "AtlasLab — Global Curated Explorer",
-  "short_name": "AtlasLab",
-  "description": "Global Michelin dining, luxury hotels, UNESCO World Heritage & curated attractions explorer with Itinerary Studio.",
+  "name": "Roamly — Smart Map-First Trip Planner",
+  "short_name": "Roamly",
+  "description": "Smart map-first trip planner curating global Michelin dining, boutique & budget stays, iconic landmarks, and editorial itineraries.",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#FFFFFF",
-  "theme_color": "#02678A",
+  "background_color": "#F9F8F6",
+  "theme_color": "#1E4D40",
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%2302678A'/%3E%3Ccircle cx='64' cy='64' r='36' fill='none' stroke='%23FFFFFF' stroke-width='6'/%3E%3Cellipse cx='64' cy='64' rx='18' ry='36' fill='none' stroke='%23FFFFFF' stroke-width='4.5'/%3E%3Cline x1='28' y1='64' x2='100' y2='64' stroke='%23FFFFFF' stroke-width='4.5'/%3E%3Ccircle cx='82' cy='46' r='8' fill='%23EF4444' stroke='%23FFFFFF' stroke-width='3'/%3E%3C/svg%3E",
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%231E4D40'/%3E%3Cpath d='M34 86 C44 52, 76 46, 92 42' fill='none' stroke='%23F9F8F6' stroke-width='7' stroke-linecap='round' stroke-dasharray='2 12'/%3E%3Cpath d='M64 26 C49 26 38 37 38 52 C38 71 64 98 64 98 C64 98 90 71 90 52 C90 37 79 26 64 26 Z' fill='none' stroke='%23F9F8F6' stroke-width='6.5' stroke-linejoin='round'/%3E%3Ccircle cx='64' cy='52' r='10' fill='%23E86A33'/%3E%3C/svg%3E",
       "sizes": "128x128",
       "type": "image/svg+xml",
       "purpose": "any maskable"

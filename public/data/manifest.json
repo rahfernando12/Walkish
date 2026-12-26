@@ -1,11 +1,19 @@
 {
-  "schema_version": "1.0.0",
-  "built_at": "2026-12-25T15:53:45.235685+00:00",
+  "schema_version": "1.2.0",
+  "built_at": "2026-12-26T10:38:40.341537+00:00",
   "fetched_at": "2026-12-25T15:49:15.718483+00:00",
   "spatial_match_km": 35.0,
+  "dedup_radius_m": 100.0,
+  "duplicates_merged": 34,
+  "stay_duplicates_merged": 352,
   "popular_hubs_count": 25,
   "total_cities": 6200,
-  "total_places": 22520,
+  "total_places": 25857,
+  "published_hotels_by_segment": {
+    "flagship_luxury": 1186,
+    "boutique_design": 584,
+    "budget_gem": 974
+  },
   "sources": {
     "michelin-my-maps": {
       "label": "Michelin Restaurants",
@@ -42,6 +50,30 @@
       "raw_rows": 0,
       "indexed_rows": 0,
       "file": "wikivoyage_en.csv (skipped - mirror unreachable)"
+    },
+    "wikidata": {
+      "label": "Wikidata Landmarks + Pageviews",
+      "raw_rows": 679,
+      "indexed_rows": 679,
+      "file": "landmarks/wikidata_landmarks.json"
+    },
+    "overture": {
+      "label": "Overture Maps Activities",
+      "raw_rows": 1329,
+      "indexed_rows": 1329,
+      "file": "landmarks/overture_places.parquet"
+    },
+    "overture_stays": {
+      "label": "Overture Maps Lodging",
+      "raw_rows": 2074,
+      "indexed_rows": 2074,
+      "file": "stays/overture_stays.json"
+    },
+    "wikivoyage_sleep": {
+      "label": "Wikivoyage Sleep Tiers",
+      "raw_rows": 76,
+      "indexed_rows": 76,
+      "file": "stays/wikivoyage_stays.json"
     }
   }
 }

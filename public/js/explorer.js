@@ -1,13 +1,17 @@
 /**
- * AtlasLab Main Explorer Orchestrator
- * - Wires 3D Globe, Global City Autocomplete Search, Popular Hubs Quick Strip,
- *   City Verdict Card, 3-Row Bidirectional Cross-Filter Bar, Place Cards Grid,
- *   Itinerary Studio, PDF Dossier Modal, and Data Sources / Live CSV Override Modal.
+ * Roamly Main Explorer Orchestrator
+ * - Interactive 3D Cartographic Globe with smooth zoom & regional presets
+ * - Single-row collapsed Filter Toolbar (Category + Multi-Select Budget + More Filters Popover)
+ * - Decluttered Place Cards with tactile Heart Toggle + Slide-Over Detail Drawer
+ * - Itinerary Studio Kanban Board & Editorial A4 PDF Dossier
  */
 
 import {
   appState,
   GUIDE_TIER_MAP,
+  SOURCE_LABELS,
+  getPlaceSources,
+  formatAnnualViews,
   persistActiveCity,
   getActiveCityMeta,
   getActiveCityPlaces,
@@ -23,13 +27,14 @@ import {
   loadCityPlaces,
   mergeCustomMichelinCsv
 } from "./dataLoader.js";
-import { AtlasGlobe } from "./globe.js";
+import { RoamlyGlobe } from "./globe.js";
 import { renderItineraryStudio, bindItineraryToolbar } from "./itinerary.js";
 import { openPdfPreviewModal, bindPdfModalControls } from "./pdfExport.js";
 
 let globe = null;
 let dropdownHighlightIdx = -1;
 let dropdownFlatList = [];
+let activeDrawerPlace = null;
 
 function updateShortlistBadges() {
   const count = appState.shortlist.length;
@@ -80,7 +85,7 @@ function renderHubsStrip() {
   if (statsEl) {
     const popCount = appState.cities.filter((c) => c.is_popular).length;
     statsEl.textContent = appState.hubMode === "popular"
-      ? `${popCount} Popular Hubs · ${appState.cities.length.toLocaleString()} cities indexed`
+      ? `${popCount} Popular Hubs · ${appState.cities.length.toLocaleString()} cities`
       : `${appState.cities.length.toLocaleString()} Global Cities`;
   }
 
@@ -92,7 +97,7 @@ function renderHubsStrip() {
   `).join("");
 
   strip.querySelectorAll("[data-hub-slug]").forEach((btn) => {
-    btn.addEventListener("click", () => selectCity(btn.dataset.hubSlug));
+    btn.addEventListener("click", () => selectCity(btn.dataset.hubSlug, false));
   });
 }
 
@@ -109,7 +114,7 @@ function renderVerdictCard(city) {
     : `Curated Destination · ${city.country}`;
   document.getElementById("verdictCity").textContent = city.name;
   document.getElementById("verdictCoords").textContent =
-    `${Math.abs(city.lat).toFixed(2)}°${city.lat >= 0 ? "N" : "S"}, ${Math.abs(city.lon).toFixed(2)}°${city.lon >= 0 ? "E" : "W"} · Volume Score ${city.volume_score}`;
+    `${Math.abs(city.lat).toFixed(2)}°${city.lat >= 0 ? "N" : "S"}, ${Math.abs(city.lon).toFixed(2)}°${city.lon >= 0 ? "E" : "W"}`;
   document.getElementById("verdictTotalNum").textContent = total.toLocaleString();
 
   const hlSpan = document.querySelector("#verdictHighlight span");
@@ -138,19 +143,137 @@ function renderVerdictCard(city) {
   document.getElementById("cntAttractions").textContent = attractions.toLocaleString();
 }
 
+/* ==========================================================================
+   SLIDE-OVER PLACE DETAIL DRAWER
+   ========================================================================== */
+function openDetailDrawer(place) {
+  if (!place) return;
+  activeDrawerPlace = place;
+  const backdrop = document.getElementById("detailDrawerBackdrop");
+  const drawer = document.getElementById("detailDrawer");
+  if (!backdrop || !drawer) return;
+
+  const saved = isShortlisted(place.id);
+  const tierMeta = GUIDE_TIER_MAP[place.guide_tier] || {};
+  const allBadges = Array.isArray(place.badges) && place.badges.length
+    ? place.badges
+    : [place.guide_label];
+  const sources = getPlaceSources(place).map((s) => SOURCE_LABELS[s] || s);
+  const viewsLabel = formatAnnualViews(place.annual_views);
+  const hasRating = place.guest_rating !== null && place.guest_rating !== undefined && Number(place.guest_rating) > 0;
+  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.lat},${place.lon}`)}`;
+  const catNice = place.category === "hotel" ? "Stay" : (place.category === "restaurant" ? "Dining" : "Sight");
+
+  const heroInner = place.image_url
+    ? `<img class="drawer-hero-photo" src="${escapeHtml(place.image_url)}" alt="${escapeHtml(place.name)}" onerror="this.remove()">`
+    : `<div class="drawer-hero-banner">
+         <span style="font-size:12px;font-weight:600;opacity:0.85;">${escapeHtml(catNice)} &middot; ${escapeHtml(place.city)}, ${escapeHtml(place.country)}</span>
+         <span style="font-family:var(--font-display);font-size:20px;font-weight:700;">${escapeHtml(place.guide_label)}</span>
+       </div>`;
+
+  drawer.innerHTML = `
+    <div class="drawer-hero ${escapeHtml(place.category)}">
+      ${heroInner}
+      <button id="closeDrawerBtn" class="drawer-close-btn" type="button" aria-label="Close details">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-scroll">
+      <div>
+        <h2 id="drawerPlaceTitle" class="drawer-title">${escapeHtml(place.name)}</h2>
+        <div class="drawer-subtitle">${escapeHtml(place.cuisine_or_type)}</div>
+      </div>
+
+      <div class="drawer-badges">
+        <span class="tier-badge ${tierMeta.badgeClass || ""}">${escapeHtml(place.guide_label)}</span>
+        ${allBadges.filter((b) => b && b !== place.guide_label).map((b) => `<span class="tier-badge secondary">${escapeHtml(b)}</span>`).join("")}
+        <span class="price-pill p${Number(place.price_tier) || 2}">${escapeHtml(place.price_label)}</span>
+      </div>
+
+      <p class="drawer-summary">${escapeHtml(place.summary)}</p>
+
+      <div class="drawer-meta-card">
+        <div class="drawer-meta-row">
+          <span class="drawer-meta-lbl">Address</span>
+          <span class="drawer-meta-val">${escapeHtml(place.address)}</span>
+        </div>
+        <div class="drawer-meta-row">
+          <span class="drawer-meta-lbl">Coordinates</span>
+          <span class="drawer-meta-val telemetry-num">${Math.abs(place.lat).toFixed(4)}°${place.lat >= 0 ? "N" : "S"}, ${Math.abs(place.lon).toFixed(4)}°${place.lon >= 0 ? "E" : "W"}</span>
+        </div>
+        <div class="drawer-meta-row">
+          <span class="drawer-meta-lbl">Estimated Spend</span>
+          <span class="drawer-meta-val telemetry-num">~$${Number(place.est_cost_usd || 0).toLocaleString()} USD</span>
+        </div>
+        ${hasRating ? `
+          <div class="drawer-meta-row">
+            <span class="drawer-meta-lbl">Guest Rating</span>
+            <span class="drawer-meta-val telemetry-num">${Number(place.guest_rating).toFixed(1)} / 10${place.review_count ? ` (${Number(place.review_count).toLocaleString()} reviews)` : ""}</span>
+          </div>
+        ` : ""}
+        ${viewsLabel ? `
+          <div class="drawer-meta-row">
+            <span class="drawer-meta-lbl">Annual Interest</span>
+            <span class="drawer-meta-val telemetry-num">${escapeHtml(viewsLabel)}</span>
+          </div>
+        ` : ""}
+        <div class="drawer-meta-row">
+          <span class="drawer-meta-lbl">Verified Sources</span>
+          <span class="drawer-meta-val">${escapeHtml(sources.join(" · "))}</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="drawer-actions">
+      <button id="drawerShortlistBtn" class="btn ${saved ? "btn-primary" : "btn-warm"}" type="button" style="width:100%;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="${saved ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+        </svg>
+        <span>${saved ? "Saved in Shortlist" : "Save to Shortlist"}</span>
+      </button>
+      <div class="drawer-secondary-actions" style="${place.url ? "" : "grid-template-columns:1fr;"}">
+        <a class="btn btn-sm" href="${mapsUrl}" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+        ${place.url ? `<a class="btn btn-sm" href="${escapeHtml(place.url)}" target="_blank" rel="noopener noreferrer">Official Website</a>` : ""}
+      </div>
+    </div>
+  `;
+
+  backdrop.classList.add("open");
+
+  drawer.querySelector("#closeDrawerBtn")?.addEventListener("click", closeDetailDrawer);
+  drawer.querySelector("#drawerShortlistBtn")?.addEventListener("click", () => {
+    const added = toggleShortlist(place);
+    updateShortlistBadges();
+    renderPlacesAndFilters();
+    openDetailDrawer(place);
+    showToast(added ? `Saved "${place.name}" to Shortlist` : `Removed "${place.name}" from Shortlist`);
+  });
+}
+
+function closeDetailDrawer() {
+  activeDrawerPlace = null;
+  document.getElementById("detailDrawerBackdrop")?.classList.remove("open");
+}
+
+/* ==========================================================================
+   SINGLE-ROW FILTER TOOLBAR + MORE FILTERS POPOVER + DECLUTTERED CARDS
+   ========================================================================== */
 function renderPlacesAndFilters() {
   const places = getActiveCityPlaces();
-  const { filtered, categoryCounts, priceOptions, guideOptions, totalInCity } =
+  const { filtered, categoryCounts, priceOptions, guideOptions, sourceOptions, totalInCity } =
     computeCrossFilteredState(places);
   const f = appState.filters;
 
-  // Row 1: Category Pills
+  // 1. Category Segmented Pills (All, Stays, Dining, Sights)
   const catPillsEl = document.getElementById("categoryPills");
   const categories = [
-    { id: "all",        label: "All",         count: categoryCounts.all },
-    { id: "hotel",      label: "Hotels",      count: categoryCounts.hotel },
-    { id: "restaurant", label: "Restaurants", count: categoryCounts.restaurant },
-    { id: "attraction", label: "Attractions", count: categoryCounts.attraction }
+    { id: "all",        label: "All",    count: categoryCounts.all },
+    { id: "hotel",      label: "Stays",  count: categoryCounts.hotel },
+    { id: "restaurant", label: "Dining", count: categoryCounts.restaurant },
+    { id: "attraction", label: "Sights", count: categoryCounts.attraction }
   ];
   catPillsEl.innerHTML = categories.map((c) => `
     <button class="cat-pill ${f.category === c.id ? "active" : ""}" data-cat="${c.id}" type="button" role="tab" aria-selected="${f.category === c.id}">
@@ -167,35 +290,41 @@ function renderPlacesAndFilters() {
     });
   });
 
-  // Row 2: Price Tier Pills (strictly hiding 0-count tiers)
-  const pricePillsEl = document.getElementById("pricePills");
-  const clearPriceBtn = document.getElementById("clearPriceBtn");
-  clearPriceBtn.style.display = f.priceTier !== null ? "inline-block" : "none";
+  // 2. Multi-Select Budget Pills ($, $$, $$$, $$$$)
+  const budgetEl = document.getElementById("budgetPills");
+  budgetEl.innerHTML = priceOptions.map((pt) => {
+    const active = f.priceTiers.includes(pt.tier);
+    return `
+      <button class="budget-pill ${pt.cls} ${active ? "active" : ""}" data-price="${pt.tier}" type="button" aria-pressed="${active}" title="${pt.label} (${pt.count})">
+        ${pt.symbol}
+      </button>
+    `;
+  }).join("");
 
-  pricePillsEl.innerHTML = priceOptions.length
-    ? priceOptions.map((pt) => `
-        <button class="dim-pill ${Number(f.priceTier) === pt.tier ? "active" : ""}" data-price="${pt.tier}" type="button" aria-pressed="${Number(f.priceTier) === pt.tier}">
-          <span class="price-dot ${pt.dotClass}"></span>
-          <span>${pt.symbol} ${pt.label}</span>
-          <span class="pill-count">${pt.count}</span>
-        </button>
-      `).join("")
-    : `<span style="font-size:12px;color:var(--ink-subtle);">No matching price tiers</span>`;
-
-  pricePillsEl.querySelectorAll("[data-price]").forEach((btn) => {
+  budgetEl.querySelectorAll("[data-price]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const tier = Number(btn.dataset.price);
-      appState.filters.priceTier = Number(appState.filters.priceTier) === tier ? null : tier;
+      if (appState.filters.priceTiers.includes(tier)) {
+        appState.filters.priceTiers = appState.filters.priceTiers.filter((t) => t !== tier);
+      } else {
+        appState.filters.priceTiers = [...appState.filters.priceTiers, tier];
+      }
       appState.visibleLimit = 24;
       renderPlacesAndFilters();
     });
   });
 
-  // Row 3: Guide Tier Pills (strictly hiding 0-count / incompatible tiers)
-  const guidePillsEl = document.getElementById("guidePills");
+  // 3. More Filters Popover (Guide Tiers + Sources + Live Badge Count)
+  const subFilterCount = (f.guideTier ? 1 : 0) + (f.source ? 1 : 0);
+  const moreBtn = document.getElementById("moreFiltersBtn");
+  const moreLabel = document.getElementById("moreFiltersLabel");
+  moreBtn.classList.toggle("has-active", subFilterCount > 0);
+  moreLabel.textContent = subFilterCount > 0 ? `Filters · ${subFilterCount}` : "More Filters";
+
   const clearGuideBtn = document.getElementById("clearGuideBtn");
   clearGuideBtn.style.display = f.guideTier !== null ? "inline-block" : "none";
 
+  const guidePillsEl = document.getElementById("guidePills");
   guidePillsEl.innerHTML = guideOptions.length
     ? guideOptions.map((gt) => `
         <button class="dim-pill ${f.guideTier === gt.id ? "active" : ""}" data-guide="${escapeHtml(gt.id)}" type="button" aria-pressed="${f.guideTier === gt.id}">
@@ -203,7 +332,7 @@ function renderPlacesAndFilters() {
           <span class="pill-count">${gt.count}</span>
         </button>
       `).join("")
-    : `<span style="font-size:12px;color:var(--ink-subtle);">No matching guide distinctions</span>`;
+    : `<span style="font-size:12px;color:var(--ink-muted);">No matching guide distinctions</span>`;
 
   guidePillsEl.querySelectorAll("[data-guide]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -214,26 +343,52 @@ function renderPlacesAndFilters() {
     });
   });
 
-  // Results Meta + Reset button
+  const clearSourceBtn = document.getElementById("clearSourceBtn");
+  clearSourceBtn.style.display = f.source !== null ? "inline-block" : "none";
+
+  const sourcePillsEl = document.getElementById("sourcePills");
+  sourcePillsEl.innerHTML = sourceOptions.length
+    ? sourceOptions.map((src) => `
+        <button class="dim-pill ${f.source === src.id ? "active" : ""}" data-source="${escapeHtml(src.id)}" type="button" aria-pressed="${f.source === src.id}">
+          <span>${escapeHtml(src.label)}</span>
+          <span class="pill-count">${src.count}</span>
+        </button>
+      `).join("")
+    : `<span style="font-size:12px;color:var(--ink-muted);">No sources</span>`;
+
+  sourcePillsEl.querySelectorAll("[data-source]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const sid = btn.dataset.source;
+      appState.filters.source = appState.filters.source === sid ? null : sid;
+      appState.visibleLimit = 24;
+      renderPlacesAndFilters();
+    });
+  });
+
+  // 4. Results Meta & Reset Link
   const hasAnyFilter =
-    f.category !== "all" || f.priceTier !== null || f.guideTier !== null || (f.query || "").trim() !== "";
-  document.getElementById("resetFiltersBtn").style.display = hasAnyFilter ? "inline-flex" : "none";
+    f.category !== "all" ||
+    f.priceTiers.length > 0 ||
+    f.guideTier !== null ||
+    f.source !== null ||
+    (f.query || "").trim() !== "";
+  document.getElementById("resetFiltersBtn").style.display = hasAnyFilter ? "inline-block" : "none";
 
   const cityMeta = getActiveCityMeta();
   document.getElementById("resultsCount").innerHTML = `
     Showing <strong>${Math.min(appState.visibleLimit, filtered.length).toLocaleString()}</strong> of
-    <strong>${filtered.length.toLocaleString()}</strong> matching picks in ${escapeHtml(cityMeta?.name || "City")}
-    <span style="color:var(--ink-subtle);">(${totalInCity.toLocaleString()} total)</span>
+    <strong>${filtered.length.toLocaleString()}</strong> curated picks in ${escapeHtml(cityMeta?.name || "City")}
+    <span style="color:var(--ink-muted);">(${totalInCity.toLocaleString()} total)</span>
   `;
 
-  // Cards Grid
+  // 5. Decluttered Place Cards Grid
   const grid = document.getElementById("placesGrid");
   const loadMoreWrap = document.getElementById("loadMoreWrap");
 
   if (!filtered.length) {
     grid.innerHTML = `
       <div class="empty-state" style="grid-column: 1 / -1;">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#64748B" stroke-width="1.8">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#7C8B85" stroke-width="1.8">
           <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
         </svg>
         <h3>No matching curated picks</h3>
@@ -250,75 +405,65 @@ function renderPlacesAndFilters() {
   grid.innerHTML = slice.map((p) => {
     const shortlisted = isShortlisted(p.id);
     const tierMeta = GUIDE_TIER_MAP[p.guide_tier] || {};
-    const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${p.lat},${p.lon}`)}`;
+    const topVisual = p.image_url
+      ? `<div class="place-thumb-wrap"><img class="place-thumb" src="${escapeHtml(p.image_url)}" alt="${escapeHtml(p.name)}" loading="lazy" onerror="this.closest('.place-thumb-wrap').outerHTML='<div class=&quot;place-accent-strip ${escapeHtml(p.category)}&quot;></div>'"></div>`
+      : `<div class="place-accent-strip ${escapeHtml(p.category)}"></div>`;
 
     return `
-      <article class="place-card ${shortlisted ? "shortlisted" : ""}" data-place-id="${escapeHtml(p.id)}">
-        <div style="display:flex;flex-direction:column;gap:10px;">
-          <div class="place-badges">
-            <div class="badge-group">
-              <span class="tier-badge ${tierMeta.badgeClass || ""}">${escapeHtml(p.guide_label)}</span>
-              <span class="cat-tag">${escapeHtml(p.category)} &middot; ${escapeHtml(p.source)}</span>
+      <article class="place-card ${shortlisted ? "shortlisted" : ""}" data-place-id="${escapeHtml(p.id)}" tabindex="0" role="button" aria-label="View details for ${escapeHtml(p.name)}">
+        ${topVisual}
+        <div class="place-card-body">
+          <div class="place-card-top">
+            <div class="place-title-group">
+              <h3 class="place-name">${escapeHtml(p.name)}</h3>
+              <div class="place-sub">${escapeHtml(p.cuisine_or_type)}</div>
             </div>
+            <button
+              class="heart-btn ${shortlisted ? "active" : ""}"
+              data-shortlist-id="${escapeHtml(p.id)}"
+              type="button"
+              aria-label="${shortlisted ? "Remove from shortlist" : "Save to shortlist"}"
+              aria-pressed="${shortlisted}">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="${shortlisted ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="place-card-bottom">
+            <span class="tier-badge ${tierMeta.badgeClass || ""}">${escapeHtml(p.guide_label)}</span>
             <span class="price-pill p${Number(p.price_tier) || 2}">${escapeHtml(p.price_label)}</span>
           </div>
-
-          <div>
-            <h3 class="place-name">${escapeHtml(p.name)}</h3>
-            <div class="place-sub">${escapeHtml(p.cuisine_or_type)}</div>
-          </div>
-
-          <p class="place-summary">${escapeHtml(p.summary)}</p>
-
-          <div class="place-address">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
-            </svg>
-            <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${escapeHtml(p.address)}</span>
-          </div>
-        </div>
-
-        <div class="place-footer">
-          <div class="place-links">
-            ${p.url ? `
-              <a class="place-link" href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
-                </svg>
-                <span>Official</span>
-              </a>
-            ` : ""}
-            <a class="place-link" href="${mapsUrl}" target="_blank" rel="noopener noreferrer">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/>
-              </svg>
-              <span>Map</span>
-            </a>
-          </div>
-
-          <button class="shortlist-btn ${shortlisted ? "active" : ""}" data-shortlist-id="${escapeHtml(p.id)}" type="button" aria-pressed="${shortlisted}">
-            ${shortlisted ? `
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Shortlisted</span>
-            ` : `
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-              <span>Shortlist</span>
-            `}
-          </button>
         </div>
       </article>
     `;
   }).join("");
 
   const placeById = new Map(slice.map((p) => [p.id, p]));
+
   grid.querySelectorAll("[data-shortlist-id]").forEach((btn) => {
-    btn.addEventListener("click", () => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
       const place = placeById.get(btn.dataset.shortlistId);
       if (!place) return;
       const added = toggleShortlist(place);
       updateShortlistBadges();
       renderPlacesAndFilters();
-      showToast(added ? `Added "${place.name}" to Itinerary Studio` : `Removed "${place.name}" from Shortlist`);
+      showToast(added ? `Saved "${place.name}" to Shortlist` : `Removed "${place.name}" from Shortlist`);
+    });
+  });
+
+  grid.querySelectorAll(".place-card").forEach((card) => {
+    const open = () => {
+      const place = placeById.get(card.dataset.placeId);
+      if (place) openDetailDrawer(place);
+    };
+    card.addEventListener("click", open);
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        open();
+      }
     });
   });
 
@@ -333,8 +478,9 @@ function renderPlacesAndFilters() {
 
 function resetAllFilters() {
   appState.filters.category = "all";
-  appState.filters.priceTier = null;
+  appState.filters.priceTiers = [];
   appState.filters.guideTier = null;
+  appState.filters.source = null;
   appState.filters.query = "";
   appState.visibleLimit = 24;
   const inp = document.getElementById("placeSearchInput");
@@ -342,22 +488,23 @@ function resetAllFilters() {
   renderPlacesAndFilters();
 }
 
-async function selectCity(slug) {
+async function selectCity(slug, autoFocusZoom = false) {
   const city = appState.cities.find((c) => c.slug === slug) || appState.cities[0];
   if (!city) return;
 
   persistActiveCity(city.slug);
   appState.visibleLimit = 24;
   appState.filters.category = "all";
-  appState.filters.priceTier = null;
+  appState.filters.priceTiers = [];
   appState.filters.guideTier = null;
+  appState.filters.source = null;
   appState.filters.query = "";
   const placeSearch = document.getElementById("placeSearchInput");
   if (placeSearch) placeSearch.value = "";
 
   renderHubsStrip();
   renderVerdictCard(city);
-  if (globe) globe.rotateToCity(city);
+  if (globe) globe.rotateToCity(city, autoFocusZoom);
 
   document.getElementById("resultsCount").textContent = `Loading curated picks for ${city.name}...`;
   await loadCityPlaces(city.slug);
@@ -365,7 +512,7 @@ async function selectCity(slug) {
 }
 
 /* ==========================================================================
-   GLOBAL CITY AUTOCOMPLETE SEARCH (GROUPED + KEYBOARD NAVIGATION)
+   GLOBAL CITY AUTOCOMPLETE SEARCH
    ========================================================================== */
 function bindCityAutocomplete() {
   const input = document.getElementById("citySearchInput");
@@ -377,9 +524,7 @@ function bindCityAutocomplete() {
     clearBtn.classList.toggle("visible", q.length > 0);
 
     const matches = q
-      ? appState.cities.filter((c) =>
-          c.name.toLowerCase().includes(q) || c.country.toLowerCase().includes(q)
-        )
+      ? appState.cities.filter((c) => c.name.toLowerCase().includes(q) || c.country.toLowerCase().includes(q))
       : appState.cities;
 
     const popular = matches.filter((c) => c.is_popular).slice(0, 12);
@@ -410,12 +555,8 @@ function bindCityAutocomplete() {
     };
 
     let html = "";
-    if (popular.length) {
-      html += `<div class="city-dd-group">Popular Hubs</div>` + popular.map(renderItem).join("");
-    }
-    if (others.length) {
-      html += `<div class="city-dd-group">All Destinations</div>` + others.map(renderItem).join("");
-    }
+    if (popular.length) html += `<div class="city-dd-group">Popular Hubs</div>` + popular.map(renderItem).join("");
+    if (others.length) html += `<div class="city-dd-group">All Destinations</div>` + others.map(renderItem).join("");
     dropdown.innerHTML = html;
     dropdown.classList.add("open");
 
@@ -426,7 +567,7 @@ function bindCityAutocomplete() {
         dropdown.classList.remove("open");
         input.value = "";
         clearBtn.classList.remove("visible");
-        selectCity(slug);
+        selectCity(slug, true);
       });
     });
   };
@@ -462,7 +603,7 @@ function bindCityAutocomplete() {
         dropdown.classList.remove("open");
         input.value = "";
         clearBtn.classList.remove("visible");
-        selectCity(target.slug);
+        selectCity(target.slug, true);
       }
     } else if (e.key === "Escape") {
       dropdown.classList.remove("open");
@@ -477,9 +618,7 @@ function bindCityAutocomplete() {
   });
 
   document.addEventListener("click", (e) => {
-    if (!e.target.closest(".city-search-wrap")) {
-      dropdown.classList.remove("open");
-    }
+    if (!e.target.closest(".city-search-wrap")) dropdown.classList.remove("open");
   });
 }
 
@@ -491,22 +630,22 @@ function renderManifestModal() {
   if (!box) return;
   const m = appState.manifest;
   if (!m) {
-    box.innerHTML = `<p style="margin:0;color:var(--ink-subtle);">No manifest metadata loaded.</p>`;
+    box.innerHTML = `<p style="margin:0;color:var(--ink-muted);">No manifest metadata loaded.</p>`;
     return;
   }
 
   const rows = Object.values(m.sources || {}).map((s) => `
     <tr>
       <td><strong>${escapeHtml(s.label)}</strong></td>
-      <td class="mono">${Number(s.raw_rows || 0).toLocaleString()}</td>
-      <td class="mono">${Number(s.indexed_rows || 0).toLocaleString()}</td>
+      <td class="telemetry-num">${Number(s.raw_rows || 0).toLocaleString()}</td>
+      <td class="telemetry-num">${Number(s.indexed_rows || 0).toLocaleString()}</td>
     </tr>
   `).join("");
 
   box.innerHTML = `
-    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px;font-size:12px;color:var(--ink-muted);">
-      <span>Index Built: <strong class="mono">${escapeHtml((m.built_at || "").slice(0, 19).replace("T", " "))} UTC</strong></span>
-      <span>Coverage: <strong class="mono">${Number(m.total_places || 0).toLocaleString()} picks / ${Number(m.total_cities || 0).toLocaleString()} cities</strong></span>
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px;font-size:12px;color:var(--ink-secondary);">
+      <span>Index Built: <strong class="telemetry-num">${escapeHtml((m.built_at || "").slice(0, 19).replace("T", " "))} UTC</strong></span>
+      <span>Coverage: <strong class="telemetry-num">${Number(m.total_places || 0).toLocaleString()} picks / ${Number(m.total_cities || 0).toLocaleString()} cities</strong></span>
     </div>
     <table class="sources-table">
       <thead>
@@ -540,7 +679,7 @@ function bindSourcesModal() {
     try {
       const text = await file.text();
       const { importedCount, cityCount } = mergeCustomMichelinCsv(text);
-      statusEl.textContent = `Merged ${importedCount.toLocaleString()} places across ${cityCount.toLocaleString()} cities into live memory.`;
+      statusEl.textContent = `Merged ${importedCount.toLocaleString()} places across ${cityCount.toLocaleString()} cities into Roamly.`;
       renderHubsStrip();
       renderVerdictCard(getActiveCityMeta());
       renderPlacesAndFilters();
@@ -552,16 +691,10 @@ function bindSourcesModal() {
 
   dropzone?.addEventListener("click", () => fileInput?.click());
   dropzone?.addEventListener("keydown", (e) => {
-    if (e.key === "Enter" || e.key === " ") {
-      e.preventDefault();
-      fileInput?.click();
-    }
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fileInput?.click(); }
   });
   fileInput?.addEventListener("change", () => handleFile(fileInput.files?.[0]));
-  dropzone?.addEventListener("dragover", (e) => {
-    e.preventDefault();
-    dropzone.classList.add("dragover");
-  });
+  dropzone?.addEventListener("dragover", (e) => { e.preventDefault(); dropzone.classList.add("dragover"); });
   dropzone?.addEventListener("dragleave", () => dropzone.classList.remove("dragover"));
   dropzone?.addEventListener("drop", (e) => {
     e.preventDefault();
@@ -571,20 +704,19 @@ function bindSourcesModal() {
 }
 
 function bindGlobalEvents() {
-  // Brand & View Switchers
   document.getElementById("brandHomeBtn")?.addEventListener("click", () => setActiveView("explore"));
   document.querySelectorAll("[data-view]").forEach((btn) => {
     btn.addEventListener("click", () => setActiveView(btn.dataset.view));
   });
   document.getElementById("mobileExportQuickBtn")?.addEventListener("click", () => {
     if (!appState.shortlist.length) {
-      showToast("Shortlist a place first to preview your travel dossier.");
+      showToast("Save a place first to preview your Roamly dossier.");
       return;
     }
     openPdfPreviewModal();
   });
 
-  // Globe Mode Toggle (Popular Hubs | All Cities)
+  // Globe Mode Toggle
   document.querySelectorAll("[data-hub-mode]").forEach((btn) => {
     btn.addEventListener("click", () => {
       appState.hubMode = btn.dataset.hubMode;
@@ -595,7 +727,7 @@ function bindGlobalEvents() {
     });
   });
 
-  // Globe Auto-Spin Toggle
+  // Globe Auto-Spin
   const spinBtn = document.getElementById("globeSpinBtn");
   spinBtn?.addEventListener("click", () => {
     const next = !spinBtn.classList.contains("active");
@@ -604,20 +736,56 @@ function bindGlobalEvents() {
     if (globe) globe.setAutoSpin(next);
   });
 
+  // Globe Zoom Controls
+  document.getElementById("globeZoomInBtn")?.addEventListener("click", () => { if (globe) globe.zoomBy(1.45); });
+  document.getElementById("globeZoomOutBtn")?.addEventListener("click", () => { if (globe) globe.zoomBy(1 / 1.45); });
+  document.getElementById("globeZoomResetBtn")?.addEventListener("click", () => {
+    if (globe) globe.resetView();
+    document.querySelectorAll("[data-region]").forEach((b) => b.classList.toggle("active", b.dataset.region === "global"));
+  });
+
+  // Region Presets
+  document.querySelectorAll("[data-region]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const key = btn.dataset.region;
+      document.querySelectorAll("[data-region]").forEach((b) => b.classList.toggle("active", b.dataset.region === key));
+      if (globe) globe.focusRegion(key);
+    });
+  });
+
+  // More Filters Popover toggle
+  const moreBtn = document.getElementById("moreFiltersBtn");
+  const popover = document.getElementById("moreFiltersPopover");
+  const togglePopover = (open) => {
+    const isOpen = typeof open === "boolean" ? open : !popover.classList.contains("open");
+    popover.classList.toggle("open", isOpen);
+    moreBtn.setAttribute("aria-expanded", String(isOpen));
+  };
+
+  moreBtn?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    togglePopover();
+  });
+  document.getElementById("popoverDoneBtn")?.addEventListener("click", () => togglePopover(false));
+  document.getElementById("popoverResetBtn")?.addEventListener("click", () => {
+    resetAllFilters();
+    togglePopover(false);
+  });
+
+  document.addEventListener("click", (e) => {
+    if (popover.classList.contains("open") && !e.target.closest(".more-filters-wrap")) {
+      togglePopover(false);
+    }
+  });
+
   // Inline Search & Sort
   document.getElementById("placeSearchInput")?.addEventListener("input", (e) => {
     appState.filters.query = e.target.value;
     appState.visibleLimit = 24;
     renderPlacesAndFilters();
   });
-
   document.getElementById("sortSelect")?.addEventListener("change", (e) => {
     appState.filters.sort = e.target.value;
-    renderPlacesAndFilters();
-  });
-
-  document.getElementById("clearPriceBtn")?.addEventListener("click", () => {
-    appState.filters.priceTier = null;
     renderPlacesAndFilters();
   });
 
@@ -625,12 +793,20 @@ function bindGlobalEvents() {
     appState.filters.guideTier = null;
     renderPlacesAndFilters();
   });
-
+  document.getElementById("clearSourceBtn")?.addEventListener("click", () => {
+    appState.filters.source = null;
+    renderPlacesAndFilters();
+  });
   document.getElementById("resetFiltersBtn")?.addEventListener("click", resetAllFilters);
 
   document.getElementById("loadMoreBtn")?.addEventListener("click", () => {
     appState.visibleLimit += 24;
     renderPlacesAndFilters();
+  });
+
+  // Detail Drawer Backdrop Close
+  document.getElementById("detailDrawerBackdrop")?.addEventListener("click", (e) => {
+    if (e.target.id === "detailDrawerBackdrop") closeDetailDrawer();
   });
 
   // Modal Close Controls
@@ -644,8 +820,11 @@ function bindGlobalEvents() {
       if (e.target === backdrop) backdrop.classList.remove("open");
     });
   });
+
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
+      closeDetailDrawer();
+      togglePopover(false);
       document.querySelectorAll(".modal-backdrop.open").forEach((m) => m.classList.remove("open"));
     }
   });
@@ -661,6 +840,7 @@ async function boot() {
     onShortlistChange: () => {
       updateShortlistBadges();
       renderPlacesAndFilters();
+      if (activeDrawerPlace) openDetailDrawer(activeDrawerPlace);
     }
   });
   updateShortlistBadges();
@@ -668,10 +848,14 @@ async function boot() {
   try {
     await Promise.all([loadManifest(), loadCitiesIndex()]);
 
-    globe = new AtlasGlobe(
+    const zoomReadout = document.getElementById("globeZoomReadout");
+    globe = new RoamlyGlobe(
       document.getElementById("globeCanvas"),
       document.getElementById("globeTooltip"),
-      (slug) => selectCity(slug)
+      (slug, autoZoom) => selectCity(slug, autoZoom),
+      (z) => {
+        if (zoomReadout) zoomReadout.textContent = `${z.toFixed(1)}x`;
+      }
     );
 
     const initialSlug = appState.cities.some((c) => c.slug === appState.activeCitySlug)
@@ -679,13 +863,13 @@ async function boot() {
       : (appState.cities.find((c) => c.is_popular)?.slug || appState.cities[0]?.slug);
 
     if (initialSlug) {
-      await selectCity(initialSlug);
+      await selectCity(initialSlug, false);
     }
   } catch (err) {
-    console.error("[AtlasLab] Boot failed:", err);
+    console.error("[Roamly] Boot failed:", err);
     document.getElementById("placesGrid").innerHTML = `
       <div class="empty-state" style="grid-column:1 / -1;">
-        <h3>Dataset Index Not Loaded</h3>
+        <h3>Roamly Index Not Loaded</h3>
         <p style="margin:0;font-size:13px;">Run <code>scripts/01_fetch_datasets.py</code> and <code>scripts/02_build_index.py</code>, then serve <code>public/</code> over HTTP.</p>
       </div>
     `;

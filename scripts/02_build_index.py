@@ -12,6 +12,7 @@ and mirrors data/processed/ into public/data/ for 100% self-contained static hos
 
 from __future__ import annotations
 
+import argparse
 import json
 import logging
 import math
@@ -30,7 +31,10 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT_DIR / "data" / "raw"
 PROCESSED_DIR = ROOT_DIR / "data" / "processed"
 CITIES_DIR = PROCESSED_DIR / "cities"
+STAGED_DIR = PROCESSED_DIR / "staged"
+STAGED_HOSTELS_DIR = STAGED_DIR / "hostels"
 PUBLIC_DATA_DIR = ROOT_DIR / "public" / "data"
+STAY_CURATIONS_PATH = ROOT_DIR / "config" / "stay_curations.json"
 
 SPATIAL_MATCH_KM = 35.0
 TOP_POPULAR_COUNT = 25
@@ -177,6 +181,127 @@ def trim_summary(text: str, max_len: int = 240) -> str:
     return s[: max_len - 1].rsplit(" ", 1)[0].rstrip(".,;:") + "…"
 
 
+ATTRACTION_TIER_PRIORITY = {
+    "unesco": 100,
+    "iconic_landmark": 92,
+    "top_attraction": 80,
+    "notable_sight": 68,
+    "wikivoyage": 58,
+    "curated_activity": 52,
+}
+
+ATTRACTION_STOPWORDS = {
+    "the", "of", "and", "de", "du", "la", "le", "les", "des", "el", "di", "da", "in", "at", "to",
+    "museum", "musee", "musée", "palace", "palais", "park", "garden", "gardens", "temple",
+    "shrine", "cathedral", "church", "tower", "castle", "square", "plaza", "national", "royal",
+}
+
+
+def attraction_names_similar(name_a: str, name_b: str) -> bool:
+    """
+    Returns True if two attraction names have token overlap >= 0.75 or normalized containment
+    (e.g., 'Louvre Museum' and 'Musée du Louvre', 'Eiffel Tower' and 'Tour Eiffel' handled via core tokens).
+    """
+    na = norm_text(name_a)
+    nb = norm_text(name_b)
+    if not na or not nb:
+        return False
+    if na == nb:
+        return True
+    if (len(na) >= 5 and na in nb) or (len(nb) >= 5 and nb in na):
+        return True
+
+    toks_a = set(na.split())
+    toks_b = set(nb.split())
+    if not toks_a or not toks_b:
+        return False
+
+    # Check raw token overlap ratio (intersection / min(|A|, |B|))
+    min_len = min(len(toks_a), len(toks_b))
+    overlap = len(toks_a & toks_b) / min_len
+    if overlap >= 0.75:
+        return True
+
+    # Check distinctive core tokens (ignoring generic multilingual venue words like museum/musee/du)
+    core_a = toks_a - ATTRACTION_STOPWORDS
+    core_b = toks_b - ATTRACTION_STOPWORDS
+    if core_a and core_b:
+        core_overlap = len(core_a & core_b) / min(len(core_a), len(core_b))
+        if core_overlap >= 0.75:
+            return True
+    return False
+
+
+def deduplicate_city_attractions(places: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], int]:
+    """
+    Merges attraction records within 100 meters (Haversine) AND high normalized name similarity.
+    Keeps one physical landmark with merged `sources`, `badges`, richest description, URL, and `annual_views`.
+    Returns (merged_places, duplicates_merged_count).
+    """
+    non_attractions = [p for p in places if p.get("category") != "attraction"]
+    attractions = [p for p in places if p.get("category") == "attraction"]
+    if len(attractions) <= 1:
+        for a in attractions:
+            a.setdefault("sources", [a["source"]])
+            a.setdefault("badges", [a["guide_label"]])
+        return non_attractions + attractions, 0
+
+    # Process highest-prestige sources first (UNESCO -> Iconic Landmark -> Top -> Notable -> Wikivoyage -> Overture)
+    attractions.sort(
+        key=lambda a: (
+            -ATTRACTION_TIER_PRIORITY.get(a.get("guide_tier", ""), 40),
+            -(a.get("annual_views") or 0),
+            -len(a.get("summary") or ""),
+        )
+    )
+
+    merged: list[dict[str, Any]] = []
+    dups_merged = 0
+
+    for item in attractions:
+        item.setdefault("sources", [item["source"]])
+        item.setdefault("badges", [item["guide_label"]])
+
+        matched_target = None
+        for existing in merged:
+            dist_m = haversine_km(existing["lat"], existing["lon"], item["lat"], item["lon"]) * 1000.0
+            if dist_m <= 100.0 and attraction_names_similar(existing["name"], item["name"]):
+                matched_target = existing
+                break
+
+        if matched_target is None:
+            merged.append(item)
+            continue
+
+        dups_merged += 1
+        # Merge sources & badges preserving prestige order
+        for s in item.get("sources", [item["source"]]):
+            if s and s not in matched_target["sources"]:
+                matched_target["sources"].append(s)
+        for b in item.get("badges", [item["guide_label"]]):
+            if b and b not in matched_target["badges"]:
+                matched_target["badges"].append(b)
+
+        # Keep highest prestige guide_tier as primary
+        if ATTRACTION_TIER_PRIORITY.get(item.get("guide_tier", ""), 0) > ATTRACTION_TIER_PRIORITY.get(
+            matched_target.get("guide_tier", ""), 0
+        ):
+            matched_target["guide_tier"] = item["guide_tier"]
+            matched_target["guide_label"] = item["guide_label"]
+
+        # Keep richest summary, URL, and annual_views
+        if len(item.get("summary") or "") > len(matched_target.get("summary") or ""):
+            matched_target["summary"] = item["summary"]
+        if not matched_target.get("url") and item.get("url"):
+            matched_target["url"] = item["url"]
+        if (item.get("annual_views") or 0) > (matched_target.get("annual_views") or 0):
+            matched_target["annual_views"] = item["annual_views"]
+        if matched_target.get("cuisine_or_type", "").startswith("Curated") and item.get("cuisine_or_type"):
+            matched_target["cuisine_or_type"] = item["cuisine_or_type"]
+
+    return non_attractions + merged, dups_merged
+
+
 class SpatialCityIndex:
     """Fast 1-degree grid-bucketed Haversine matcher + exact (city, country) matcher."""
 
@@ -271,7 +396,170 @@ class SpatialCityIndex:
         return res
 
 
+STAY_SEGMENT_PRIORITY = {
+    "flagship_luxury": 100,
+    "boutique_design": 80,
+    "budget_gem": 60,
+    "hostel": 40,
+}
+
+STAY_TIER_PRIORITY = {
+    "3_keys": 100,
+    "2_keys": 95,
+    "1_key": 90,
+    "luxury_guide": 82,
+    "boutique_collection": 74,
+    "budget_gem": 64,
+    "hoscar_award": 50,
+    "hostel_pick": 42,
+}
+
+STAY_STOPWORDS = {
+    "the", "hotel", "hotels", "resort", "resorts", "inn", "suites", "suite", "and",
+    "of", "de", "du", "la", "le", "by", "at", "in", "hostel", "guesthouse", "ryokan",
+    "boutique", "palace", "grand", "spa", "collection", "luxury",
+}
+
+
+def stay_names_similar(name_a: str, name_b: str) -> bool:
+    na = norm_text(name_a)
+    nb = norm_text(name_b)
+    if not na or not nb:
+        return False
+    if na == nb:
+        return True
+    if (len(na) >= 5 and na in nb) or (len(nb) >= 5 and nb in na):
+        return True
+
+    toks_a = set(na.split())
+    toks_b = set(nb.split())
+    if not toks_a or not toks_b:
+        return False
+    if len(toks_a & toks_b) / min(len(toks_a), len(toks_b)) >= 0.75:
+        return True
+
+    core_a = toks_a - STAY_STOPWORDS
+    core_b = toks_b - STAY_STOPWORDS
+    if core_a and core_b:
+        if len(core_a & core_b) / min(len(core_a), len(core_b)) >= 0.75:
+            return True
+    return False
+
+
+def deduplicate_city_stays(places: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], int]:
+    """
+    Merges stay records within 100 m (Haversine) AND high normalized name similarity.
+    Segment precedence: flagship_luxury > boutique_design > budget_gem > hostel.
+    Preserves richest verified metadata (URL, image_url, guest_rating, review_count, sources, badges).
+    """
+    non_hotels = [p for p in places if p.get("category") != "hotel"]
+    hotels = [p for p in places if p.get("category") == "hotel"]
+    if len(hotels) <= 1:
+        for h in hotels:
+            h.setdefault("stay_segment", "flagship_luxury")
+            h.setdefault("visibility", "staged" if h["stay_segment"] == "hostel" else "published")
+            h.setdefault("sources", [h["source"]])
+            h.setdefault("badges", [h["guide_label"]])
+            h.setdefault("guest_rating", None)
+            h.setdefault("review_count", None)
+            h.setdefault("image_url", None)
+        return non_hotels + hotels, 0
+
+    hotels.sort(
+        key=lambda h: (
+            -STAY_SEGMENT_PRIORITY.get(h.get("stay_segment", "flagship_luxury"), 50),
+            -STAY_TIER_PRIORITY.get(h.get("guide_tier", ""), 40),
+            -(1 if h.get("image_url") else 0),
+            -(h.get("guest_rating") or 0),
+            -len(h.get("summary") or ""),
+        )
+    )
+
+    merged: list[dict[str, Any]] = []
+    dups_merged = 0
+
+    for item in hotels:
+        item.setdefault("stay_segment", "flagship_luxury")
+        item.setdefault("visibility", "staged" if item["stay_segment"] == "hostel" else "published")
+        item.setdefault("sources", [item["source"]])
+        item.setdefault("badges", [item["guide_label"]])
+        item.setdefault("guest_rating", None)
+        item.setdefault("review_count", None)
+        item.setdefault("image_url", None)
+
+        matched = None
+        for existing in merged:
+            dist_m = haversine_km(existing["lat"], existing["lon"], item["lat"], item["lon"]) * 1000.0
+            # Match if within 100m AND similar name, OR exact normalized name when one uses city centroid coords
+            if (dist_m <= 100.0 and stay_names_similar(existing["name"], item["name"])) or (
+                norm_text(existing["name"]) == norm_text(item["name"])
+            ):
+                matched = existing
+                break
+
+        if matched is None:
+            merged.append(item)
+            continue
+
+        dups_merged += 1
+        # Merge sources & badges cleanly
+        for s in item.get("sources", [item["source"]]):
+            if s and s not in matched["sources"]:
+                matched["sources"].append(s)
+        for b in item.get("badges", [item["guide_label"]]):
+            if b and b not in matched["badges"]:
+                matched["badges"].append(b)
+
+        # Segment precedence: flagship_luxury > boutique_design > budget_gem > hostel
+        if STAY_SEGMENT_PRIORITY.get(item["stay_segment"], 0) > STAY_SEGMENT_PRIORITY.get(matched["stay_segment"], 0):
+            matched["stay_segment"] = item["stay_segment"]
+            matched["visibility"] = "staged" if matched["stay_segment"] == "hostel" else "published"
+        if STAY_TIER_PRIORITY.get(item.get("guide_tier", ""), 0) > STAY_TIER_PRIORITY.get(matched.get("guide_tier", ""), 0):
+            matched["guide_tier"] = item["guide_tier"]
+            matched["guide_label"] = item["guide_label"]
+
+        # Preserve richest verified metadata
+        if not matched.get("url") and item.get("url"):
+            matched["url"] = item["url"]
+        if not matched.get("image_url") and item.get("image_url"):
+            matched["image_url"] = item["image_url"]
+        if item.get("guest_rating") and (not matched.get("guest_rating") or (item.get("review_count") or 0) > (matched.get("review_count") or 0)):
+            matched["guest_rating"] = item["guest_rating"]
+            matched["review_count"] = item.get("review_count")
+        if len(item.get("summary") or "") > len(matched.get("summary") or ""):
+            matched["summary"] = item["summary"]
+        # Upgrade coordinates if existing had generic city centroid and incoming has real address/coords
+        if matched.get("address") == f"{matched['city']}, {matched['country']}" and item.get("address") and item["address"] != matched["address"]:
+            matched["address"] = item["address"]
+            matched["lat"] = item["lat"]
+            matched["lon"] = item["lon"]
+
+    # Enforce strict hostel visibility rule after merging
+    for h in merged:
+        h["visibility"] = "staged" if h.get("stay_segment") == "hostel" else "published"
+
+    return non_hotels + merged, dups_merged
+
+
 def main() -> int:
+    parser = argparse.ArgumentParser(description="Build AtlasLab city index and chunked JSONs.")
+    parser.add_argument(
+        "--include-hostels",
+        action="store_true",
+        default=False,
+        help="Include staged hostels in public/data/ (default: False; hostels stay strictly isolated in data/processed/staged/).",
+    )
+    args = parser.parse_args()
+    include_hostels = bool(args.include_hostels)
+
+    curations = {}
+    if STAY_CURATIONS_PATH.exists():
+        try:
+            curations = json.loads(STAY_CURATIONS_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            curations = {}
+    boutique_signals = [s.lower() for s in curations.get("boutique_collection_signals", [])]
+    affordable_brands = [s.lower() for s in curations.get("affordable_design_brands", [])]
     if not RAW_DIR.exists():
         log.error("data/raw/ does not exist. Run scripts/01_fetch_datasets.py first.")
         return 1
@@ -472,12 +760,19 @@ def main() -> int:
                     "city": cobj["name"],
                     "country": cobj["country"],
                     "category": "hotel",
+                    "stay_segment": "flagship_luxury",
+                    "visibility": "published",
                     "guide_tier": tier,
                     "guide_label": label,
                     "source": "pearl",
+                    "sources": ["pearl"],
+                    "badges": [label] + ([f"Forbes {forbes}-Star"] if forbes else []),
                     "price_tier": price_tier,
                     "price_label": price_label,
                     "est_cost_usd": est_cost,
+                    "guest_rating": None,
+                    "review_count": None,
+                    "image_url": None,
                     "cuisine_or_type": f"Luxury Hotel{forbes_note}",
                     "lat": cobj["lat"],
                     "lon": cobj["lon"],
@@ -590,10 +885,27 @@ def main() -> int:
             )
             hl = f"{hname} {group_name}".lower()
             is_ultra = any(b in hl for b in ultra_brands)
-            price_tier = 4 if is_ultra else 3
-            price_label = "$$$$" if is_ultra else "$$$"
-            est_cost = 640 if is_ultra else 380
-            subtype = f"Luxury Hotel · {group_name}" if group_name else "Luxury Hotel"
+            is_boutique_sig = any(b in hl for b in boutique_signals)
+            is_design_budget = any(b in hl for b in affordable_brands)
+
+            if is_ultra:
+                seg, g_tier, g_label = "flagship_luxury", "luxury_guide", "Luxury Guide"
+                price_tier, price_label, est_cost = 4, "$$$$", 640
+                badges = ["Luxury Guide", "SVAMI Luxury"]
+            elif is_design_budget:
+                seg, g_tier, g_label = "budget_gem", "budget_gem", "Budget Gem"
+                price_tier, price_label, est_cost = 2, "$$", 185
+                badges = ["Budget Gem", "Design Stay"]
+            elif is_boutique_sig:
+                seg, g_tier, g_label = "boutique_design", "boutique_collection", "Boutique Collection"
+                price_tier, price_label, est_cost = 3, "$$$", 360
+                badges = ["Boutique Collection", "SVAMI Luxury"]
+            else:
+                seg, g_tier, g_label = "flagship_luxury", "luxury_guide", "Luxury Guide"
+                price_tier, price_label, est_cost = 3, "$$$", 380
+                badges = ["Luxury Guide", "SVAMI Luxury"]
+
+            subtype = f"Luxury Hotel · {group_name}" if group_name else ("Independent Boutique Hotel" if seg == "boutique_design" else "Luxury Hotel")
             summary = (
                 f"Verified luxury hotel in the SVAMI Agentic ID global hospitality directory"
                 f"{f' ({aid})' if aid else ''}, located in {cobj['name']}, {cobj['country']}."
@@ -607,12 +919,19 @@ def main() -> int:
                     "city": cobj["name"],
                     "country": cobj["country"],
                     "category": "hotel",
-                    "guide_tier": "luxury_guide",
-                    "guide_label": "Luxury Guide",
+                    "stay_segment": seg,
+                    "visibility": "published",
+                    "guide_tier": g_tier,
+                    "guide_label": g_label,
                     "source": "svami",
+                    "sources": ["svami"],
+                    "badges": badges,
                     "price_tier": price_tier,
                     "price_label": price_label,
                     "est_cost_usd": est_cost,
+                    "guest_rating": None,
+                    "review_count": None,
+                    "image_url": None,
                     "cuisine_or_type": subtype,
                     "lat": round(lat if lat is not None else cobj["lat"], 6),
                     "lon": round(lon if lon is not None else cobj["lon"], 6),
@@ -798,26 +1117,301 @@ def main() -> int:
         }
 
     # =========================================================================
-    # 7. VOLUME-BASED "POPULAR HUBS" RANKING & OUTPUT GENERATION
+    # 7. WIKIDATA + WIKIMEDIA PAGEVIEWS ENRICHED LANDMARKS
+    # =========================================================================
+    landmarks_dir = RAW_DIR / "landmarks"
+    wikidata_path = landmarks_dir / "wikidata_landmarks.json"
+    overture_json_path = landmarks_dir / "overture_places.json"
+    wikidata_used = 0
+    overture_used = 0
+
+    if wikidata_path.exists():
+        try:
+            wd_items = json.loads(wikidata_path.read_text(encoding="utf-8"))
+        except Exception:
+            wd_items = []
+        for rec in wd_items:
+            slug = clean_str(rec.get("city_slug"))
+            if slug not in city_index.cities:
+                slug = city_index.match_by_coords(safe_float(rec.get("lat")), safe_float(rec.get("lon"))) or ""
+            if not slug or slug not in city_index.cities:
+                continue
+            cobj = city_index.cities[slug]
+            name = clean_str(rec.get("name"))
+            if not name:
+                continue
+            tier = clean_str(rec.get("guide_tier")) or "notable_sight"
+            label = clean_str(rec.get("guide_label")) or "Notable Sight"
+            views = int(safe_float(rec.get("annual_views")) or 0)
+            la = safe_float(rec.get("lat")) or cobj["lat"]
+            lo = safe_float(rec.get("lon")) or cobj["lon"]
+
+            places_by_city[slug].append(
+                {
+                    "id": unique_id(f"wd-{slug}-{slugify(name)}"),
+                    "name": name,
+                    "city_slug": slug,
+                    "city": cobj["name"],
+                    "country": cobj["country"],
+                    "category": "attraction",
+                    "guide_tier": tier,
+                    "guide_label": label,
+                    "source": "wikidata",
+                    "sources": ["wikidata"],
+                    "badges": [label],
+                    "annual_views": views,
+                    "price_tier": 1,
+                    "price_label": "$",
+                    "est_cost_usd": 20,
+                    "cuisine_or_type": clean_str(rec.get("type_label")) or "Landmark",
+                    "lat": round(la, 6),
+                    "lon": round(lo, 6),
+                    "address": f"{cobj['name']}, {cobj['country']}",
+                    "summary": trim_summary(rec.get("summary") or rec.get("description") or ""),
+                    "url": clean_str(rec.get("url")) or clean_str(rec.get("wiki_url")),
+                }
+            )
+            wikidata_used += 1
+
+        source_stats["wikidata"] = {
+            "label": "Wikidata Landmarks + Pageviews",
+            "raw_rows": len(wd_items),
+            "indexed_rows": wikidata_used,
+            "file": "landmarks/wikidata_landmarks.json",
+        }
+
+    # =========================================================================
+    # 8. OVERTURE MAPS CURATED ACTIVITIES (DUCKDB S3 EXTRACT)
+    # =========================================================================
+    if overture_json_path.exists():
+        try:
+            ov_items = json.loads(overture_json_path.read_text(encoding="utf-8"))
+        except Exception:
+            ov_items = []
+        for rec in ov_items:
+            slug = clean_str(rec.get("city_slug"))
+            if slug not in city_index.cities:
+                slug = city_index.match_by_coords(safe_float(rec.get("lat")), safe_float(rec.get("lon"))) or ""
+            if not slug or slug not in city_index.cities:
+                continue
+            cobj = city_index.cities[slug]
+            name = clean_str(rec.get("name"))
+            if not name:
+                continue
+            la = safe_float(rec.get("lat")) or cobj["lat"]
+            lo = safe_float(rec.get("lon")) or cobj["lon"]
+            type_label = clean_str(rec.get("type_label")) or "Curated Activity"
+
+            # Infer sensible price tier for experiential activities (spas/theme parks/opera -> $$)
+            tl = type_label.lower()
+            is_mod = any(k in tl for k in ("spa", "onsen", "theme park", "amusement", "opera", "theater", "theatre", "concert", "aquarium", "zoo", "winery"))
+            p_tier = 2 if is_mod else 1
+            p_label = "$$" if p_tier == 2 else "$"
+            est_cost = 65 if p_tier == 2 else 20
+
+            places_by_city[slug].append(
+                {
+                    "id": unique_id(f"ov-{slug}-{slugify(name)}"),
+                    "name": name,
+                    "city_slug": slug,
+                    "city": cobj["name"],
+                    "country": cobj["country"],
+                    "category": "attraction",
+                    "guide_tier": "curated_activity",
+                    "guide_label": "Curated Activity",
+                    "source": "overture",
+                    "sources": ["overture"],
+                    "badges": ["Curated Activity"],
+                    "price_tier": p_tier,
+                    "price_label": p_label,
+                    "est_cost_usd": est_cost,
+                    "cuisine_or_type": type_label,
+                    "lat": round(la, 6),
+                    "lon": round(lo, 6),
+                    "address": clean_str(rec.get("address")) or f"{cobj['name']}, {cobj['country']}",
+                    "summary": trim_summary(rec.get("summary") or f"{type_label} in {cobj['name']}."),
+                    "url": clean_str(rec.get("url")),
+                }
+            )
+            overture_used += 1
+
+        source_stats["overture"] = {
+            "label": "Overture Maps Activities",
+            "raw_rows": len(ov_items),
+            "indexed_rows": overture_used,
+            "file": "landmarks/overture_places.parquet",
+        }
+
+    # =========================================================================
+    # 8B. EXPANDED STAYS SOURCES (Overture Lodging, Wikivoyage Sleep, OSM Hostels, Nuitée)
+    # =========================================================================
+    stays_dir = RAW_DIR / "stays"
+    stays_sources_cfg = [
+        ("overture_stays", "Overture Maps Lodging", stays_dir / "overture_stays.json"),
+        ("wikivoyage_sleep", "Wikivoyage Sleep Tiers", stays_dir / "wikivoyage_stays.json"),
+        ("osm_hostels", "OpenStreetMap Hostels (Staged)", stays_dir / "osm_hostels.json"),
+        ("nuitee", "Nuitée Connect (LiteAPI)", stays_dir / "nuitee_stays.json"),
+    ]
+    for src_key, src_label, fpath in stays_sources_cfg:
+        if not fpath.exists():
+            continue
+        try:
+            items = json.loads(fpath.read_text(encoding="utf-8"))
+        except Exception:
+            items = []
+        used = 0
+        for rec in items:
+            slug = clean_str(rec.get("city_slug"))
+            if slug not in city_index.cities:
+                slug = city_index.match_by_coords(safe_float(rec.get("lat")), safe_float(rec.get("lon"))) or ""
+            if not slug or slug not in city_index.cities:
+                continue
+            cobj = city_index.cities[slug]
+            name = clean_str(rec.get("name"))
+            if not name:
+                continue
+
+            seg = clean_str(rec.get("stay_segment")) or "budget_gem"
+            vis = "staged" if seg == "hostel" else "published"
+            g_tier = clean_str(rec.get("guide_tier")) or ("hostel_pick" if seg == "hostel" else "budget_gem")
+            g_label = clean_str(rec.get("guide_label")) or ("Curated Hostel" if seg == "hostel" else "Budget Gem")
+            p_tier = int(safe_float(rec.get("price_tier")) or (1 if seg == "hostel" else 2))
+            p_label = clean_str(rec.get("price_label")) or ("$" * max(1, min(4, p_tier)))
+            est_cost = int(safe_float(rec.get("est_cost_usd")) or 150)
+            src_name = clean_str(rec.get("source")) or src_key
+            badges = rec.get("badges") if isinstance(rec.get("badges"), list) and rec.get("badges") else [g_label]
+            la = safe_float(rec.get("lat")) or cobj["lat"]
+            lo = safe_float(rec.get("lon")) or cobj["lon"]
+
+            places_by_city[slug].append(
+                {
+                    "id": unique_id(f"stay-{src_name}-{slug}-{slugify(name)}"),
+                    "name": name,
+                    "city_slug": slug,
+                    "city": cobj["name"],
+                    "country": cobj["country"],
+                    "category": "hotel",
+                    "stay_segment": seg,
+                    "visibility": vis,
+                    "guide_tier": g_tier,
+                    "guide_label": g_label,
+                    "source": src_name,
+                    "sources": [src_name],
+                    "badges": badges,
+                    "price_tier": p_tier,
+                    "price_label": p_label,
+                    "est_cost_usd": est_cost,
+                    "guest_rating": safe_float(rec.get("guest_rating")),
+                    "review_count": int(safe_float(rec.get("review_count")) or 0) or None,
+                    "image_url": clean_str(rec.get("image_url")) or None,
+                    "cuisine_or_type": clean_str(rec.get("cuisine_or_type")) or g_label,
+                    "lat": round(la, 6),
+                    "lon": round(lo, 6),
+                    "address": clean_str(rec.get("address")) or f"{cobj['name']}, {cobj['country']}",
+                    "summary": trim_summary(rec.get("summary") or f"{g_label} in {cobj['name']}."),
+                    "url": clean_str(rec.get("url")),
+                }
+            )
+            used += 1
+
+        if src_key != "osm_hostels" or include_hostels:
+            source_stats[src_key] = {
+                "label": src_label,
+                "raw_rows": len(items),
+                "indexed_rows": used,
+                "file": f"stays/{fpath.name}",
+            }
+
+    # =========================================================================
+    # 9. SPATIAL + NAME DEDUPLICATION, STRICT HOSTEL STAGING & VOLUME RANKING
     # =========================================================================
     all_cities: list[dict[str, Any]] = []
+    staged_hostels_by_city: dict[str, list[dict[str, Any]]] = {}
+    staged_hostels_index: list[dict[str, Any]] = []
+    total_dups_merged = 0
+    total_stay_dups_merged = 0
+    per_city_dedup_stats: dict[str, dict[str, int]] = {}
+    published_stay_totals = {"flagship_luxury": 0, "boutique_design": 0, "budget_gem": 0}
+
     for slug, cobj in city_index.cities.items():
-        places = places_by_city.get(slug, [])
-        if not places:
+        raw_places = places_by_city.get(slug, [])
+        if not raw_places:
             continue
+
+        places, attr_dups = deduplicate_city_attractions(raw_places)
+        places, stay_dups = deduplicate_city_stays(places)
+        total_dups_merged += attr_dups
+        total_stay_dups_merged += stay_dups
+
+        # Separate strictly staged hostels from published items
+        staged_hostels = [p for p in places if p.get("stay_segment") == "hostel" or p.get("visibility") == "staged"]
+        if staged_hostels:
+            staged_hostels_by_city[slug] = staged_hostels
+            staged_hostels_index.append(
+                {
+                    "slug": slug,
+                    "name": cobj["name"],
+                    "country": cobj["country"],
+                    "lat": cobj["lat"],
+                    "lon": cobj["lon"],
+                    "hostel_count": len(staged_hostels),
+                    "hoscar_count": sum(1 for h in staged_hostels if h.get("guide_tier") == "hoscar_award"),
+                }
+            )
+
+        if include_hostels:
+            public_places = places
+        else:
+            public_places = [p for p in places if p.get("visibility") != "staged" and p.get("stay_segment") != "hostel"]
+
+        if not public_places:
+            continue
+
+        places_by_city[slug] = public_places
+
+        # Recompute exact published counts (hostels strictly excluded when include_hostels=False)
         cnt = cobj["counts"]
+        pub_hotels = [p for p in public_places if p["category"] == "hotel"]
+        cnt["hotels"] = len(pub_hotels)
+        cnt["hotels_luxury"] = sum(1 for p in pub_hotels if p.get("stay_segment") == "flagship_luxury")
+        cnt["hotels_boutique"] = sum(1 for p in pub_hotels if p.get("stay_segment") == "boutique_design")
+        cnt["hotels_budget_gem"] = sum(1 for p in pub_hotels if p.get("stay_segment") == "budget_gem")
+        published_stay_totals["flagship_luxury"] += cnt["hotels_luxury"]
+        published_stay_totals["boutique_design"] += cnt["hotels_boutique"]
+        published_stay_totals["budget_gem"] += cnt["hotels_budget_gem"]
+
+        cnt["restaurants"] = sum(1 for p in public_places if p["category"] == "restaurant")
+        cnt["attractions"] = sum(1 for p in public_places if p["category"] == "attraction")
+        cnt["unesco_total"] = sum(
+            1 for p in public_places if p["category"] == "attraction" and "unesco" in (p.get("sources") or [p.get("source")])
+        )
+        cnt["iconic_total"] = sum(
+            1 for p in public_places if p.get("guide_tier") == "iconic_landmark" or "Iconic Landmark" in (p.get("badges") or [])
+        )
+
+        per_city_dedup_stats[slug] = {
+            "dups_merged": attr_dups,
+            "stay_dups_merged": stay_dups,
+            "staged_hostels": len(staged_hostels),
+            "unesco": sum(1 for p in public_places if p["category"] == "attraction" and "unesco" in (p.get("sources") or [p.get("source")])),
+            "wikidata": sum(1 for p in public_places if p["category"] == "attraction" and "wikidata" in (p.get("sources") or [p.get("source")])),
+            "overture": sum(1 for p in public_places if p["category"] == "attraction" and "overture" in (p.get("sources") or [p.get("source")])),
+        }
+
         cobj["volume_score"] = cnt["restaurants"] + cnt["attractions"]
-        cobj["total_places"] = len(places)
+        cobj["total_places"] = len(public_places)
 
         # Build fallback highlight pill if Pearl had no match for this city
         if not cobj["pearl_highlight"]:
             hl = []
             if cnt["stars_total"] > 0:
                 hl.append(f"{cnt['stars_total']} Michelin Stars")
-            if cnt["unesco_total"] > 0:
+            if cnt["iconic_total"] > 0:
+                hl.append(f"{cnt['iconic_total']} Iconic Landmarks")
+            elif cnt["unesco_total"] > 0:
                 hl.append(f"{cnt['unesco_total']} UNESCO Sites")
             if cnt["hotels"] > 0:
-                hl.append(f"{cnt['hotels']} Luxury Stays")
+                hl.append(f"{cnt['hotels']} Curated Stays")
             cobj["pearl_highlight"] = " · ".join(hl) if hl else f"{cnt['restaurants']} Curated Picks"
 
         all_cities.append(cobj)
@@ -867,43 +1461,89 @@ def main() -> int:
             fetch_meta = {}
 
     manifest = {
-        "schema_version": "1.0.0",
+        "schema_version": "1.2.0",
         "built_at": datetime.now(timezone.utc).isoformat(),
         "fetched_at": fetch_meta.get("fetched_at"),
         "spatial_match_km": SPATIAL_MATCH_KM,
+        "dedup_radius_m": 100.0,
+        "duplicates_merged": total_dups_merged,
+        "stay_duplicates_merged": total_stay_dups_merged,
         "popular_hubs_count": popular_assigned,
         "total_cities": len(all_cities),
         "total_places": total_indexed_places,
+        "published_hotels_by_segment": published_stay_totals,
         "sources": source_stats,
     }
     (PROCESSED_DIR / "manifest.json").write_text(
         json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8"
     )
 
-    # Mirror data/processed/ -> public/data/ for 100% self-contained GitHub Pages hosting
+    # Write strictly isolated staged hostels OUTSIDE public/data/
+    if STAGED_DIR.exists():
+        shutil.rmtree(STAGED_DIR)
+    STAGED_HOSTELS_DIR.mkdir(parents=True, exist_ok=True)
+    staged_hostels_index.sort(key=lambda x: (-x["hostel_count"], x["name"]))
+    for slug, hlist in staged_hostels_by_city.items():
+        (STAGED_HOSTELS_DIR / f"{slug}.json").write_text(
+            json.dumps(hlist, ensure_ascii=False, separators=(",", ":")),
+            encoding="utf-8",
+        )
+    (STAGED_DIR / "hostels_index.json").write_text(
+        json.dumps(staged_hostels_index, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
+    total_staged_hostels = sum(len(v) for v in staged_hostels_by_city.values())
+    total_hoscar_hostels = sum(x["hoscar_count"] for x in staged_hostels_index)
+    (STAGED_DIR / "manifest.json").write_text(
+        json.dumps(
+            {
+                "built_at": datetime.now(timezone.utc).isoformat(),
+                "visibility": "staged",
+                "included_in_public": include_hostels,
+                "total_staged_hostels": total_staged_hostels,
+                "total_hoscar_winners": total_hoscar_hostels,
+                "cities_with_hostels": len(staged_hostels_index),
+            },
+            indent=2,
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+
+    # Mirror ONLY published data (cities_index.json, manifest.json, cities/) -> public/data/
+    # Explicitly NEVER copy data/processed/staged/ into public/data/
     if PUBLIC_DATA_DIR.exists():
         shutil.rmtree(PUBLIC_DATA_DIR)
-    shutil.copytree(PROCESSED_DIR, PUBLIC_DATA_DIR)
+    PUBLIC_DATA_DIR.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(PROCESSED_DIR / "manifest.json", PUBLIC_DATA_DIR / "manifest.json")
+    shutil.copy2(PROCESSED_DIR / "cities_index.json", PUBLIC_DATA_DIR / "cities_index.json")
+    shutil.copytree(CITIES_DIR, PUBLIC_DATA_DIR / "cities")
 
     log.info(
-        "ETL complete: %d places across %d cities (%d Popular Hubs). Mirrored to public/data/.",
+        "ETL complete: %d published places across %d cities (%d Popular Hubs; %d stay dups merged; %d hostels staged privately).",
         total_indexed_places,
         len(all_cities),
         popular_assigned,
+        total_stay_dups_merged,
+        total_staged_hostels,
     )
 
-    print("\nTop 10 Popular Hubs (by combined restaurants + attractions volume_score):")
-    print("-" * 88)
-    print(f"{'#':<3} {'CITY':<22} {'COUNTRY':<18} {'VOL':>5} {'DINING':>7} {'HOTELS':>7} {'SIGHTS':>7} {'STARS':>6}")
-    print("-" * 88)
+    print("\nTop 10 Popular Hubs — Published Stays Breakdown & Privately Staged Hostels:")
+    print("-" * 108)
+    print(
+        f"{'#':<3} {'CITY':<16} {'COUNTRY':<15} {'HOTELS':>7} {'LUXURY':>7} {'BOUTIQ':>7} "
+        f"{'BUDGET':>7} {'STAGED_H':>9} {'DINING':>7} {'SIGHTS':>7}"
+    )
+    print("-" * 108)
     for idx, c in enumerate(all_cities[:10], 1):
         cnt = c["counts"]
+        ds = per_city_dedup_stats.get(c["slug"], {})
         print(
-            f"{idx:<3} {c['name'][:21]:<22} {c['country'][:17]:<18} "
-            f"{c['volume_score']:>5} {cnt['restaurants']:>7} {cnt['hotels']:>7} "
-            f"{cnt['attractions']:>7} {cnt['stars_total']:>6}"
+            f"{idx:<3} {c['name'][:15]:<16} {c['country'][:14]:<15} "
+            f"{cnt['hotels']:>7} {cnt['hotels_luxury']:>7} {cnt['hotels_boutique']:>7} "
+            f"{cnt['hotels_budget_gem']:>7} {ds.get('staged_hostels', 0):>9} "
+            f"{cnt['restaurants']:>7} {cnt['attractions']:>7}"
         )
-    print("-" * 88 + "\n")
+    print("-" * 108 + "\n")
     return 0
 
 

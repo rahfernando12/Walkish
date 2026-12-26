@@ -15,6 +15,7 @@ import io
 import json
 import logging
 import re
+import subprocess
 import sys
 import zipfile
 from datetime import datetime, timezone
@@ -557,6 +558,17 @@ def main() -> int:
         action="store_true",
         help="Cap rows per dataset for fast local testing.",
     )
+    parser.add_argument(
+        "--with-landmarks",
+        action="store_true",
+        help="Also run scripts/01b_fetch_landmarks.py after core datasets.",
+    )
+    parser.add_argument(
+        "--landmarks-top-n",
+        type=int,
+        default=30,
+        help="Number of top cities to enrich when --with-landmarks is passed.",
+    )
     args = parser.parse_args()
 
     RAW_DIR.mkdir(parents=True, exist_ok=True)
@@ -585,6 +597,15 @@ def main() -> int:
     if total_rows == 0:
         log.error("No rows downloaded from any source.")
         return 1
+
+    if args.with_landmarks:
+        lm_script = ROOT_DIR / "scripts" / "01b_fetch_landmarks.py"
+        if lm_script.exists():
+            log.info("Running optional landmark enrichment (%s --top-n %d)...", lm_script.name, args.landmarks_top_n)
+            subprocess.run(
+                [sys.executable, str(lm_script), "--top-n", str(args.landmarks_top_n)],
+                check=False,
+            )
     return 0
 
 

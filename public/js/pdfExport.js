@@ -1,5 +1,5 @@
 /**
- * AtlasLab Editorial A4 PDF Dossier Preview & Export (html2pdf.js + @media print fallback)
+ * Roamly Editorial A4 PDF Dossier Preview & Export (html2pdf.js + @media print fallback)
  */
 
 import {
@@ -21,9 +21,8 @@ export function renderDossierPreview() {
   const itin = appState.itinerary;
   sheet.classList.toggle("monochrome", appState.pdfTheme === "monochrome");
 
-  // Collect all unique cities across shortlist
   const cities = Array.from(new Set(appState.shortlist.map((p) => `${p.city}, ${p.country}`)));
-  const citiesLabel = cities.length ? cities.join(" · ") : "Global Curated Itinerary";
+  const citiesLabel = cities.length ? cities.join(" · ") : "Curated Global Itinerary";
   const dateRange = itin.startDate && itin.endDate
     ? `${itin.startDate} to ${itin.endDate}`
     : (itin.startDate || `${itin.days.length}-Day Itinerary`);
@@ -39,8 +38,8 @@ export function renderDossierPreview() {
         ${stays.map((h) => `
           <div class="dossier-stay-item">
             <div style="font-weight:700;font-size:13px;">${escapeHtml(h.name)}</div>
-            <div class="mono" style="font-size:10px;color:#02678A;margin-top:2px;">${escapeHtml(h.guide_label)} &middot; ${escapeHtml(h.price_label)} (~$${Number(h.est_cost_usd || 0)}/nt)</div>
-            <div style="font-size:11px;color:#64748B;margin-top:3px;">${escapeHtml(h.address)}</div>
+            <div style="font-size:11px;color:#1E4D40;font-weight:600;margin-top:2px;">${escapeHtml(h.guide_label)} &middot; ${escapeHtml(h.price_label)} <span class="telemetry-num">(~$${Number(h.est_cost_usd || 0)}/nt)</span></div>
+            <div style="font-size:11px;color:#7C8B85;margin-top:3px;">${escapeHtml(h.address)}</div>
           </div>
         `).join("")}
       </div>
@@ -71,7 +70,7 @@ export function renderDossierPreview() {
               ${day.theme ? `<span class="dossier-day-theme">&mdash; ${escapeHtml(day.theme)}</span>` : ""}
             </h3>
           </div>
-          <span class="mono" style="font-size:11px;color:#475569;font-weight:600;">Est. $${dayCost.toLocaleString()}</span>
+          <span class="telemetry-num" style="font-size:11px;color:#4E5D57;font-weight:600;">Est. $${dayCost.toLocaleString()}</span>
         </div>
 
         ${items.length ? `
@@ -84,24 +83,24 @@ export function renderDossierPreview() {
                   <div>
                     <div class="dossier-entry-title">${escapeHtml(place.name)}</div>
                     <div class="dossier-entry-meta">
-                      ${escapeHtml(place.guide_label)} &middot; ${escapeHtml(place.cuisine_or_type)} &middot; ${escapeHtml(place.price_label)} (~$${Number(place.est_cost_usd || 0)})
+                      ${escapeHtml(place.guide_label)} &middot; ${escapeHtml(place.cuisine_or_type)} &middot; ${escapeHtml(place.price_label)} <span class="telemetry-num">(~$${Number(place.est_cost_usd || 0)})</span>
                     </div>
-                    <div style="font-size:11px;color:#64748B;margin-top:2px;">${escapeHtml(place.address)}</div>
+                    <div style="font-size:11px;color:#7C8B85;margin-top:2px;">${escapeHtml(place.address)}</div>
                     ${meta.note ? `<div class="dossier-entry-note"><strong>Concierge Note:</strong> ${escapeHtml(meta.note)}</div>` : ""}
                   </div>
                 </div>
               `;
             }).join("")}
           </div>
-        ` : `<p style="margin:0;font-size:12px;color:#64748B;font-style:italic;">Open day — no scheduled stops yet.</p>`}
+        ` : `<p style="margin:0;font-size:12px;color:#7C8B85;font-style:italic;">Open day — no scheduled stops yet.</p>`}
       </section>
     `;
   }).join("");
 
   sheet.innerHTML = `
     <header class="dossier-masthead">
-      <div class="dossier-kicker">AtlasLab Travel Dossier</div>
-      <h1 class="dossier-title">${escapeHtml(itin.title || "Curated Grand Tour")}</h1>
+      <div class="dossier-kicker">Roamly Travel Dossier</div>
+      <h1 class="dossier-title">${escapeHtml(itin.title || "My Roamly Journey")}</h1>
       <div style="font-size:13px;opacity:0.9;">${escapeHtml(citiesLabel)}</div>
       <div class="dossier-meta-row">
         <span>DATES: ${escapeHtml(dateRange)}</span>
@@ -147,10 +146,10 @@ export function bindPdfModalControls() {
       return;
     }
 
-    const safeTitle = (appState.itinerary.title || "atlaslab-dossier")
+    const safeTitle = (appState.itinerary.title || "roamly-dossier")
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-+|-+$/g, "") || "atlaslab-dossier";
+      .replace(/^-+|-+$/g, "") || "roamly-dossier";
 
     btn.disabled = true;
     btn.textContent = "Generating PDF...";
@@ -166,9 +165,9 @@ export function bindPdfModalControls() {
         })
         .from(sheet)
         .save();
-      showToast("Downloaded editorial A4 PDF dossier.");
+      showToast("Downloaded Roamly A4 PDF dossier.");
     } catch (err) {
-      console.error("[AtlasLab] PDF export error:", err);
+      console.error("[Roamly] PDF export error:", err);
       showToast("PDF export failed — falling back to Print dialog.");
       window.print();
     } finally {
