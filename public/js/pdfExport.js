@@ -1,18 +1,37 @@
 /**
- * Walkish Editorial A4 PDF Dossier Preview & Export (html2pdf.js + @media print fallback)
+ * Walkish Landscape A4 (297mm x 210mm) Editorial PDF Travel Board
+ * - Page 1 Deep Pine masthead with Walkish logo + dynamic title + Cost Breakdown pill bar
+ * - "Where You're Staying" Warm Parchment spotlight card (multi-night math)
+ * - Scalable DAY | MORNING | AFTERNOON | EVENING print grid with colored SVG medallions & walk connectors
+ * - Theme toggle: Sunlit Editorial vs Ink-Saver Print
+ * - Landscape A4 export via html2pdf.js + native @media print (@page { size: A4 landscape })
  */
 
 import {
   appState,
-  TIME_SLOTS,
-  getShortlistPlaceById,
-  defaultSlotForPlace,
+  MATRIX_SLOTS,
+  getShortlistedStays,
+  getStayNights,
   escapeHtml,
   showToast
 } from "./state.js";
-import { computeDayCost, computeTotalTripCost } from "./itinerary.js";
-
-const SLOT_ORDER = Object.fromEntries(TIME_SLOTS.map((s, i) => [s, i]));
+import {
+  computeWalklistBudget,
+  computeDayCost,
+  computeDayWalkKm,
+  getDaySlotBuckets,
+  computeLegConnector
+} from "./itinerary.js";
+import {
+  ICON_MORNING,
+  ICON_AFTERNOON,
+  ICON_EVENING,
+  ICON_WALK,
+  ICON_TRANSIT,
+  renderMedallionHtml,
+  getPlaceSubType,
+  getSubTypeMeta
+} from "./icons.js";
 
 export function renderDossierPreview() {
   const sheet = document.getElementById("dossierSheet");
@@ -21,102 +40,151 @@ export function renderDossierPreview() {
   const itin = appState.itinerary;
   sheet.classList.toggle("monochrome", appState.pdfTheme === "monochrome");
 
-  const cities = Array.from(new Set(appState.shortlist.map((p) => `${p.city}, ${p.country}`)));
-  const citiesLabel = cities.length ? cities.join(" · ") : "Curated Global Itinerary";
+  const cities = Array.from(
+    new Set(
+      appState.shortlist
+        .map((p) => (p.city && p.city !== "Custom" ? (p.country ? `${p.city}, ${p.country}` : p.city) : ""))
+        .filter(Boolean)
+    )
+  );
+  const citiesLabel = cities.length ? cities.join(" · ") : "Curated Walking Itinerary";
   const dateRange = itin.startDate && itin.endDate
     ? `${itin.startDate} to ${itin.endDate}`
-    : (itin.startDate || `${itin.days.length}-Day Itinerary`);
+    : (itin.startDate || `${itin.days.length}-Day Trip`);
 
-  const stays = appState.shortlist.filter((p) => p.category === "hotel");
-  const totalCost = computeTotalTripCost();
-  const totalScheduled = itin.days.reduce((s, d) => s + d.itemIds.length, 0);
+  const budget = computeWalklistBudget();
+  const stays = getShortlistedStays();
 
-  const staysHtml = stays.length ? `
-    <section class="dossier-stays">
-      <div class="dossier-section-label">Selected Stays (${stays.length})</div>
-      <div class="dossier-stay-grid">
-        ${stays.map((h) => `
-          <div class="dossier-stay-item">
-            <div style="font-weight:700;font-size:13px;">${escapeHtml(h.name)}</div>
-            <div style="font-size:11px;color:#1E4D40;font-weight:600;margin-top:2px;">${escapeHtml(h.guide_label)} &middot; ${escapeHtml(h.price_label)} <span class="telemetry-num">(~$${Number(h.est_cost_usd || 0)}/nt)</span></div>
-            <div style="font-size:11px;color:#7C8B85;margin-top:3px;">${escapeHtml(h.address)}</div>
-          </div>
-        `).join("")}
+  // "Where You're Staying" Warm Parchment Spotlight Card
+  const staysSpotlightHtml = stays.length ? `
+    <section class="pdf-stays-spotlight">
+      <div class="pdf-spotlight-head">
+        <span class="pdf-section-kicker">Where You're Staying</span>
+        <span class="telemetry-num pdf-spotlight-total">${budget.stayNightsSum} ${budget.stayNightsSum === 1 ? "night" : "nights"} &middot; $${budget.staysTotal.toLocaleString()}</span>
+      </div>
+      <div class="pdf-stay-cards">
+        ${stays.map((h) => {
+          const nts = getStayNights(h.id);
+          const rate = Number(h.est_cost_usd || 0);
+          const sub = rate * nts;
+          return `
+            <div class="pdf-stay-row">
+              ${renderMedallionHtml(h, "xs")}
+              <div class="pdf-stay-info">
+                <div class="pdf-stay-name">${escapeHtml(h.name)}</div>
+                <div class="pdf-stay-sub">${escapeHtml(h.guide_label)} &middot; ${escapeHtml(h.address || h.city)}</div>
+              </div>
+              <div class="pdf-stay-cost telemetry-num">
+                <strong>$${sub.toLocaleString()}</strong>
+                <span>${nts} nts &times; $${rate.toLocaleString()}/nt</span>
+              </div>
+            </div>
+          `;
+        }).join("")}
       </div>
     </section>
   ` : "";
 
-  const daysHtml = itin.days.map((day) => {
-    const items = day.itemIds
-      .map((id) => ({
-        place: getShortlistPlaceById(id),
-        meta: itin.itemMeta[id] || {}
-      }))
-      .filter((x) => x.place)
-      .sort((a, b) => {
-        const sA = SLOT_ORDER[a.meta.slot || defaultSlotForPlace(a.place)] ?? 9;
-        const sB = SLOT_ORDER[b.meta.slot || defaultSlotForPlace(b.place)] ?? 9;
-        return sA - sB;
-      });
-
+  // Scalable Time (X) x Days (Y) Print Grid Rows
+  const dayRowsHtml = itin.days.map((day) => {
+    const buckets = getDaySlotBuckets(day);
     const dayCost = computeDayCost(day.itemIds);
+    const walkKm = computeDayWalkKm(day);
+    let prevStop = null;
+
+    const cellsHtml = MATRIX_SLOTS.map((slot) => {
+      const list = buckets[slot];
+      if (!list.length) {
+        return `<div class="pdf-grid-cell empty">&mdash;</div>`;
+      }
+      const itemsHtml = list.map(({ place, meta }) => {
+        const leg = prevStop ? computeLegConnector(prevStop, place) : null;
+        prevStop = place;
+        const connHtml = leg ? `
+          <div class="pdf-walk-conn ${leg.isWalk ? "" : "transit"}">
+            ${leg.isWalk ? ICON_WALK : ICON_TRANSIT}
+            <span>${escapeHtml(leg.shortLabel)}</span>
+          </div>
+        ` : "";
+
+        const subLbl = place.isCustom
+          ? (place.cuisine_or_type || "Personal")
+          : getSubTypeMeta(getPlaceSubType(place)).label;
+        const cost = Number(place.est_cost_usd || 0);
+        const priceStr = cost > 0 ? `$${Math.round(cost)}` : "Free";
+        const note = String(meta?.note || "").trim();
+
+        return `
+          ${connHtml}
+          <div class="pdf-stop-card">
+            <div class="pdf-stop-top">
+              ${renderMedallionHtml(place, "xs")}
+              <div class="pdf-stop-text">
+                <div class="pdf-stop-name">${escapeHtml(place.name)}</div>
+                <div class="pdf-stop-meta">${escapeHtml(subLbl)} &middot; <span class="telemetry-num">${escapeHtml(priceStr)}</span></div>
+              </div>
+            </div>
+            ${note ? `<div class="pdf-stop-note">${escapeHtml(note)}</div>` : ""}
+          </div>
+        `;
+      }).join("");
+
+      return `<div class="pdf-grid-cell">${itemsHtml}</div>`;
+    }).join("");
 
     return `
-      <section class="dossier-day">
-        <div class="dossier-day-head">
-          <div>
-            <h3 class="dossier-day-title">
-              ${escapeHtml(day.label)}
-              ${day.theme ? `<span class="dossier-day-theme">&mdash; ${escapeHtml(day.theme)}</span>` : ""}
-            </h3>
+      <div class="pdf-day-row">
+        <div class="pdf-day-col">
+          <div class="pdf-day-num">${escapeHtml(day.label)}</div>
+          ${day.theme ? `<div class="pdf-day-theme">${escapeHtml(day.theme)}</div>` : ""}
+          <div class="pdf-day-stats telemetry-num">
+            <span>$${dayCost.toLocaleString()}</span>
+            ${walkKm > 0.05 ? `<span>${walkKm.toFixed(1)} km walk</span>` : ""}
           </div>
-          <span class="telemetry-num" style="font-size:11px;color:#4E5D57;font-weight:600;">Est. $${dayCost.toLocaleString()}</span>
         </div>
-
-        ${items.length ? `
-          <div class="dossier-timeline">
-            ${items.map(({ place, meta }) => {
-              const slot = meta.slot || defaultSlotForPlace(place);
-              return `
-                <div class="dossier-entry">
-                  <div class="dossier-slot">${escapeHtml(slot)}</div>
-                  <div>
-                    <div class="dossier-entry-title">${escapeHtml(place.name)}</div>
-                    <div class="dossier-entry-meta">
-                      ${escapeHtml(place.guide_label)} &middot; ${escapeHtml(place.cuisine_or_type)} &middot; ${escapeHtml(place.price_label)} <span class="telemetry-num">(~$${Number(place.est_cost_usd || 0)})</span>
-                    </div>
-                    <div style="font-size:11px;color:#7C8B85;margin-top:2px;">${escapeHtml(place.address)}</div>
-                    ${meta.note ? `<div class="dossier-entry-note"><strong>Concierge Note:</strong> ${escapeHtml(meta.note)}</div>` : ""}
-                  </div>
-                </div>
-              `;
-            }).join("")}
-          </div>
-        ` : `<p style="margin:0;font-size:12px;color:#7C8B85;font-style:italic;">Open day — no scheduled stops yet.</p>`}
-      </section>
+        ${cellsHtml}
+      </div>
     `;
   }).join("");
 
   sheet.innerHTML = `
-    <header class="dossier-masthead">
+    <header class="dossier-masthead landscape-masthead">
       <div class="dossier-brand-row">
         <span class="dossier-brand-plate">
           <img src="assets/walkish-logo.png" alt="Walkish" class="dossier-logo">
         </span>
-        <span class="dossier-tagline">Map every city worth walking.</span>
+        <div class="pdf-cost-pills telemetry-num">
+          <span>Stays: <strong>$${budget.staysTotal.toLocaleString()}</strong></span>
+          <span>Dining &amp; Sights: <strong>$${budget.activitiesTotal.toLocaleString()}</strong></span>
+          <span class="total-pill">Est. Total: <strong>$${budget.tripTotal.toLocaleString()}</strong> (~$${budget.perDay.toLocaleString()}/day)</span>
+        </div>
       </div>
-      <h1 class="dossier-title">${escapeHtml(itin.title || "My Walkish Journey")}</h1>
-      <div style="font-size:13px;opacity:0.9;">${escapeHtml(citiesLabel)}</div>
-      <div class="dossier-meta-row">
-        <span>DATES: ${escapeHtml(dateRange)}</span>
-        <span>STOPS: ${totalScheduled} SCHEDULED</span>
-        <span>EST. BUDGET: $${totalCost.toLocaleString()} USD</span>
+
+      <div class="pdf-masthead-bottom">
+        <div>
+          <h1 class="dossier-title">${escapeHtml(itin.title || "Your Trip, On Foot")}</h1>
+          <div class="pdf-subtitle">${escapeHtml(citiesLabel)} &middot; ${escapeHtml(dateRange)}</div>
+        </div>
+        <div class="pdf-length-badge telemetry-num">${budget.tripDays} Days &middot; ${budget.stayNightsSum} Nights</div>
       </div>
     </header>
-    <div class="dossier-body">
-      ${staysHtml}
-      ${daysHtml}
+
+    <div class="dossier-body landscape-body">
+      ${staysSpotlightHtml}
+
+      <section class="pdf-matrix">
+        <div class="pdf-matrix-head">
+          <div class="pdf-mh-cell">DAY</div>
+          <div class="pdf-mh-cell">${ICON_MORNING}<span>MORNING</span></div>
+          <div class="pdf-mh-cell">${ICON_AFTERNOON}<span>AFTERNOON</span></div>
+          <div class="pdf-mh-cell">${ICON_EVENING}<span>EVENING</span></div>
+        </div>
+        <div class="pdf-matrix-rows">
+          ${dayRowsHtml}
+        </div>
+      </section>
     </div>
+
     <footer class="dossier-footer">
       <span>Prepared with Walkish &middot; Map every city worth walking.</span>
       <span class="telemetry-num">${escapeHtml(dateRange)}</span>
@@ -155,13 +223,13 @@ export function bindPdfModalControls() {
       return;
     }
 
-    const safeTitle = (appState.itinerary.title || "walkish-dossier")
+    const safeTitle = (appState.itinerary.title || "walkish-walklist")
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-+|-+$/g, "") || "walkish-dossier";
+      .replace(/^-+|-+$/g, "") || "walkish-walklist";
 
     btn.disabled = true;
-    btn.textContent = "Generating PDF...";
+    btn.textContent = "Generating Landscape PDF...";
     try {
       await window.html2pdf()
         .set({
@@ -169,19 +237,19 @@ export function bindPdfModalControls() {
           filename: `${safeTitle}.pdf`,
           image: { type: "jpeg", quality: 0.96 },
           html2canvas: { scale: 2, useCORS: true, logging: false },
-          jsPDF: { unit: "mm", format: "a4", orientation: "portrait" },
+          jsPDF: { unit: "mm", format: "a4", orientation: "landscape" },
           pagebreak: { mode: ["avoid-all", "css", "legacy"] }
         })
         .from(sheet)
         .save();
-      showToast("Downloaded Walkish A4 PDF dossier.");
+      showToast("Downloaded Walkish Landscape A4 PDF.");
     } catch (err) {
       console.error("[Walkish] PDF export error:", err);
       showToast("PDF export failed — falling back to Print dialog.");
       window.print();
     } finally {
       btn.disabled = false;
-      btn.textContent = "Download A4 PDF";
+      btn.textContent = "Download Landscape A4 PDF";
     }
   });
 }

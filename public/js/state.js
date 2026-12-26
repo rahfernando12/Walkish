@@ -81,7 +81,20 @@ export const SOURCE_LABELS = {
 export const GUIDE_TIER_MAP = Object.fromEntries(GUIDE_TIERS.map((g) => [g.id, g]));
 const GUIDE_LABEL_TO_ID = Object.fromEntries(GUIDE_TIERS.map((g) => [g.label.toLowerCase(), g.id]));
 
-export const TIME_SLOTS = ["Stay", "Morning", "Lunch", "Afternoon", "Dinner", "Evening"];
+export const TIME_SLOTS = ["Morning", "Afternoon", "Evening"];
+export const MATRIX_SLOTS = ["Morning", "Afternoon", "Evening"];
+
+export function isStayPlace(place) {
+  return Boolean(place && (place.category === "hotel" || place.stay_segment || place.customCategory === "stay"));
+}
+
+export function normalizeMatrixSlot(slot, place = null) {
+  const s = String(slot || "").toLowerCase();
+  if (s === "morning") return "Morning";
+  if (s === "afternoon" || s === "lunch") return "Afternoon";
+  if (s === "evening" || s === "dinner") return "Evening";
+  return defaultSlotForPlace(place);
+}
 
 export function getPlaceGuideTierIds(place) {
   const ids = new Set();
@@ -124,16 +137,19 @@ function defaultItinerary() {
   const iso = (d) => d.toISOString().slice(0, 10);
 
   return {
-    title: "My Walkish Journey",
+    title: "Your Trip, On Foot",
+    titleCustomized: false,
     startDate: iso(start),
     endDate: iso(end),
     days: [
-      { id: "day_1", label: "Day 1", theme: "Arrival & Signature Dining", itemIds: [] },
-      { id: "day_2", label: "Day 2", theme: "Cultural Landmarks & Tasting Menu", itemIds: [] },
-      { id: "day_3", label: "Day 3", theme: "Neighborhood Gems & Farewell", itemIds: [] }
+      { id: "day_1", label: "Day 1", theme: "Old Town & First Impressions", itemIds: [] },
+      { id: "day_2", label: "Day 2", theme: "Icons & Neighborhood Walks", itemIds: [] },
+      { id: "day_3", label: "Day 3", theme: "Local Gems & Farewell Dinner", itemIds: [] }
     ],
     itemMeta: {},
-    mobileActiveCol: "unassigned"
+    stayNights: {},
+    railCollapsed: false,
+    mobileActiveCol: "all"
   };
 }
 
@@ -172,7 +188,83 @@ if (!appState.itinerary || !Array.isArray(appState.itinerary.days) || appState.i
   appState.itinerary = defaultItinerary();
 }
 if (!appState.itinerary.itemMeta) appState.itinerary.itemMeta = {};
-if (!appState.itinerary.mobileActiveCol) appState.itinerary.mobileActiveCol = "unassigned";
+if (!appState.itinerary.stayNights) appState.itinerary.stayNights = {};
+if (!appState.itinerary.mobileActiveCol) appState.itinerary.mobileActiveCol = "all";
+if (appState.itinerary.title === "My Walkish Journey" || appState.itinerary.title === "My Roamly Journey") {
+  appState.itinerary.title = "Your Trip, On Foot";
+  appState.itinerary.titleCustomized = false;
+}
+
+export function getDynamicDefaultTitle() {
+  const cities = Array.from(
+    new Set(
+      appState.shortlist
+        .map((p) => String(p.city || "").trim())
+        .filter((c) => c && c.toLowerCase() !== "custom")
+    )
+  );
+  if (cities.length === 1) return `${cities[0]}, On Foot`;
+  const activeMeta = getActiveCityMeta();
+  if (!cities.length && activeMeta && activeMeta.name) return `${activeMeta.name}, On Foot`;
+  return "Your Trip, On Foot";
+}
+
+export function refreshAutoTripTitle() {
+  if (!appState.itinerary.titleCustomized) {
+    appState.itinerary.title = getDynamicDefaultTitle();
+  }
+}
+
+export function getShortlistedStays() {
+  return appState.shortlist.filter((p) => isStayPlace(p));
+}
+
+export function getShortlistedActivities() {
+  return appState.shortlist.filter((p) => !isStayPlace(p));
+}
+
+export function syncStayNightsDefaults(forceRebalance = false) {
+  const stays = getShortlistedStays();
+  const totalTripNights = Math.max(1, (appState.itinerary.days?.length || 1) - 1);
+  if (!appState.itinerary.stayNights) appState.itinerary.stayNights = {};
+
+  // Clean out removed stay IDs
+  const validIds = new Set(stays.map((s) => s.id));
+  for (const k of Object.keys(appState.itinerary.stayNights)) {
+    if (!validIds.has(k)) delete appState.itinerary.stayNights[k];
+  }
+
+  // Remove any stay IDs that might have been placed into day.itemIds previously
+  for (const day of appState.itinerary.days || []) {
+    day.itemIds = day.itemIds.filter((id) => !validIds.has(id));
+  }
+
+  if (!stays.length) return;
+
+  const missingAny = stays.some((s) => !Number.isFinite(Number(appState.itinerary.stayNights[s.id])) || appState.itinerary.stayNights[s.id] < 1);
+  if (forceRebalance || missingAny) {
+    const base = Math.max(1, Math.floor(totalTripNights / stays.length));
+    let rem = Math.max(0, totalTripNights - base * stays.length);
+    stays.forEach((s) => {
+      if (forceRebalance || !appState.itinerary.stayNights[s.id]) {
+        const extra = rem > 0 ? 1 : 0;
+        if (rem > 0) rem--;
+        appState.itinerary.stayNights[s.id] = Math.max(1, base + extra);
+      }
+    });
+  }
+}
+
+export function getStayNights(stayId) {
+  syncStayNightsDefaults(false);
+  return Math.max(1, Number(appState.itinerary.stayNights?.[stayId] || 1));
+}
+
+export function setStayNights(stayId, nights) {
+  if (!appState.itinerary.stayNights) appState.itinerary.stayNights = {};
+  appState.itinerary.stayNights[stayId] = Math.max(1, Math.min(30, Number(nights || 1)));
+  persistItinerary();
+}
 
 export function persistShortlist() {
   try { localStorage.setItem(LS_SHORTLIST, JSON.stringify(appState.shortlist)); } catch { /* ignore */ }
@@ -240,6 +332,7 @@ export function syncItineraryDaysToProfile(targetDays) {
   }
 
   appState.itinerary.days = current;
+  syncStayNightsDefaults(true);
   persistItinerary();
 }
 
@@ -286,8 +379,17 @@ export function isShortlisted(placeId) {
 
 export function defaultSlotForPlace(place) {
   if (!place) return "Morning";
-  if (place.category === "hotel") return "Stay";
-  if (place.category === "restaurant") return (Number(place.price_tier) || 2) >= 3 ? "Dinner" : "Lunch";
+  if (isStayPlace(place)) return "Stay";
+  const text = `${place.cuisine_or_type || ""} ${place.name || ""}`.toLowerCase();
+  if (place.category === "restaurant") {
+    if (/cafe|café|coffee|bakery|brunch|patisserie/.test(text)) return "Morning";
+    if ((Number(place.price_tier) || 2) >= 3 || /bar|wine|izakaya|cocktail|fine dining|tasting|omakase/.test(text)) {
+      return "Evening";
+    }
+    return "Afternoon";
+  }
+  if (/market|museum|gallery|shopping|spa|onsen/.test(text)) return "Afternoon";
+  if (/night|rooftop|bar|theatre|theater|opera|concert/.test(text)) return "Evening";
   return "Morning";
 }
 
@@ -299,16 +401,96 @@ export function toggleShortlist(place) {
       day.itemIds = day.itemIds.filter((id) => id !== place.id);
     }
     delete appState.itinerary.itemMeta[place.id];
+    if (appState.itinerary.stayNights) delete appState.itinerary.stayNights[place.id];
+    syncStayNightsDefaults(false);
+    refreshAutoTripTitle();
     persistShortlist();
     persistItinerary();
     return false;
   } else {
     appState.shortlist.push(place);
     appState.itinerary.itemMeta[place.id] = { slot: defaultSlotForPlace(place), note: "" };
+    if (isStayPlace(place)) {
+      syncStayNightsDefaults(true);
+    }
+    refreshAutoTripTitle();
     persistShortlist();
     persistItinerary();
     return true;
   }
+}
+
+export function addCustomStopToWalklist({
+  name,
+  customCategory,
+  customMedallionId,
+  category,
+  costUsd = 0,
+  locationText = "",
+  lat = null,
+  lon = null,
+  note = "",
+  targetDayId = "unassigned",
+  targetSlot = "Morning",
+  nights = null
+}) {
+  const activeMeta = getActiveCityMeta();
+  const inferredCity = activeMeta?.name || appState.shortlist.find((p) => p.city)?.city || "Custom";
+  const inferredCountry = activeMeta?.country || appState.shortlist.find((p) => p.country)?.country || "";
+  const id = `custom-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`;
+  const cost = Math.max(0, Number(costUsd) || 0);
+  const priceTier = cost >= 280 ? 4 : (cost >= 140 ? 3 : (cost >= 45 ? 2 : 1));
+  const priceLabel = cost > 0 ? `$${Math.round(cost)}` : "Free";
+  const hasGeo = Number.isFinite(Number(lat)) && Number.isFinite(Number(lon));
+
+  const place = {
+    id,
+    name: String(name || "").trim(),
+    city_slug: activeMeta?.slug || "custom",
+    city: inferredCity,
+    country: inferredCountry,
+    category: category || "attraction",
+    isCustom: true,
+    customCategory,
+    customMedallionId,
+    guide_tier: "personal",
+    guide_label: "Personal",
+    source: "personal",
+    sources: ["personal"],
+    badges: ["Personal"],
+    price_tier: priceTier,
+    price_label: priceLabel,
+    est_cost_usd: cost,
+    cuisine_or_type: locationText || "Personal Stop",
+    lat: hasGeo ? Number(lat) : null,
+    lon: hasGeo ? Number(lon) : null,
+    approx_location: !hasGeo,
+    address: locationText || inferredCity,
+    summary: note || `Personal stop added to Walklist.`
+  };
+
+  appState.shortlist.push(place);
+
+  if (customCategory === "stay" || category === "hotel") {
+    appState.itinerary.itemMeta[id] = { slot: "Stay", note: note || "" };
+    if (nights && Number(nights) >= 1) {
+      appState.itinerary.stayNights[id] = Math.max(1, Math.min(30, Number(nights)));
+    } else {
+      syncStayNightsDefaults(true);
+    }
+  } else {
+    const slot = normalizeMatrixSlot(targetSlot, place);
+    appState.itinerary.itemMeta[id] = { slot, note: note || "" };
+    if (targetDayId && targetDayId !== "unassigned") {
+      const day = appState.itinerary.days.find((d) => d.id === targetDayId);
+      if (day) day.itemIds.push(id);
+    }
+  }
+
+  refreshAutoTripTitle();
+  persistShortlist();
+  persistItinerary();
+  return place;
 }
 
 export function getShortlistPlaceById(id) {
@@ -320,7 +502,10 @@ export function getUnassignedItemIds() {
   for (const day of appState.itinerary.days) {
     for (const id of day.itemIds) assigned.add(id);
   }
-  return appState.shortlist.map((p) => p.id).filter((id) => !assigned.has(id));
+  return appState.shortlist
+    .filter((p) => !isStayPlace(p))
+    .map((p) => p.id)
+    .filter((id) => !assigned.has(id));
 }
 
 function matchesSearch(place, q) {

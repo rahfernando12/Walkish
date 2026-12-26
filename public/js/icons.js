@@ -25,6 +25,40 @@ export const MAP_ICON_BED = `
   </svg>
 `;
 
+export const ICON_MORNING = `
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 2v4"/><path d="m4.93 10.93 1.41 1.41"/><path d="M2 18h2"/><path d="M20 18h2"/><path d="m19.07 10.93-1.41 1.41"/>
+    <path d="M22 22H2"/><path d="M16 18a4 4 0 0 0-8 0"/>
+  </svg>
+`;
+
+export const ICON_AFTERNOON = `
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/>
+    <path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+  </svg>
+`;
+
+export const ICON_EVENING = `
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+  </svg>
+`;
+
+export const ICON_WALK = `
+  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="13" cy="4.5" r="2"/><path d="M10.5 21l1.5-6 3 2.5v3.5"/>
+    <path d="M12 10l-2 5-3 2"/><path d="M13 9.5l3 2.5 2.5-.5"/><path d="M12 10l1.5-2.5"/>
+  </svg>
+`;
+
+export const ICON_TRANSIT = `
+  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14"/><path d="M8.5 15h.01"/><path d="M15.5 15h.01"/>
+    <path d="M8 18l-2 3"/><path d="M16 18l2 3"/>
+  </svg>
+`;
+
 const MEDALLION_SPECS = {
   // === DINING (7) ===
   sushi_seafood: {
@@ -214,8 +248,37 @@ const MEDALLION_SPECS = {
       <path d="M5 12v7.5h14V12"/>
       <path d="M9.5 19.5v-4.5h5v4.5"/>
     </svg>`
+  },
+  // === CUSTOM STOP MEDALLIONS ===
+  flight_transit: {
+    id: "flight_transit",
+    label: "Flight & Transit",
+    fg: "#36558F",
+    bg: "#EEF2FA",
+    svg: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>
+    </svg>`
+  },
+  personal_free: {
+    id: "personal_free",
+    label: "Personal / Free Time",
+    fg: "#4A6B5C",
+    bg: "#EDF4F0",
+    svg: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>
+      <circle cx="12" cy="10" r="2"/>
+    </svg>`
   }
 };
+
+export const CUSTOM_STOP_CATEGORIES = [
+  { id: "dining",   label: "Dining",               medallionId: "bistro_brasserie", category: "restaurant", defaultSlot: "Evening" },
+  { id: "cafe_bar", label: "Cafe & Bar",           medallionId: "cafe_bakery",      category: "restaurant", defaultSlot: "Morning" },
+  { id: "sight",    label: "Sight & Activity",     medallionId: "viewpoint_arch",   category: "attraction", defaultSlot: "Morning" },
+  { id: "flight",   label: "Flight & Transit",     medallionId: "flight_transit",   category: "attraction", defaultSlot: "Morning" },
+  { id: "stay",     label: "Stay",                 medallionId: "boutique_stay",    category: "hotel",      defaultSlot: "Stay" },
+  { id: "personal", label: "Personal / Free Time", medallionId: "personal_free",    category: "attraction", defaultSlot: "Afternoon" }
+];
 
 export const SUBTYPE_FILTERS_BY_CATEGORY = {
   restaurant: [
@@ -248,6 +311,9 @@ export function getSubTypeMeta(subTypeId) {
 
 export function getPlaceSubType(place) {
   if (!place) return "viewpoint_arch";
+  if (place.customMedallionId && MEDALLION_SPECS[place.customMedallionId]) {
+    return place.customMedallionId;
+  }
   const cat = place.category;
   const tier = String(place.guide_tier || "").toLowerCase();
   const text = `${place.cuisine_or_type || ""} ${place.name || ""} ${place.summary || ""}`.toLowerCase();
@@ -280,7 +346,17 @@ export function getPlaceSubType(place) {
 
 export function renderMedallionHtml(place, size = "md") {
   const spec = getSubTypeMeta(getPlaceSubType(place));
-  const cls = size === "lg" ? "medallion medallion-lg" : "medallion";
+  const cls = size === "lg" ? "medallion medallion-lg" : (size === "sm" ? "medallion medallion-sm" : (size === "xs" ? "medallion medallion-xs" : "medallion"));
+  return `
+    <span class="${cls}" style="background:${spec.bg};color:${spec.fg};" aria-hidden="true" title="${spec.label}">
+      ${spec.svg}
+    </span>
+  `;
+}
+
+export function renderMedallionById(medallionId, size = "sm") {
+  const spec = getSubTypeMeta(medallionId);
+  const cls = size === "lg" ? "medallion medallion-lg" : (size === "sm" ? "medallion medallion-sm" : "medallion");
   return `
     <span class="${cls}" style="background:${spec.bg};color:${spec.fg};" aria-hidden="true" title="${spec.label}">
       ${spec.svg}
