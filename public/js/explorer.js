@@ -11,6 +11,8 @@ import {
   appState,
   SOURCE_LABELS,
   getPlaceSources,
+  sanitizeConsumerLabel,
+  sanitizeConsumerSummary,
   formatAnnualViews,
   setSelectedCitySlug,
   getActiveCityMeta,
@@ -52,6 +54,7 @@ import {
 } from "./icons.js";
 import { renderItineraryStudio, bindItineraryToolbar } from "./itinerary.js";
 import { openPdfPreviewModal, bindPdfModalControls } from "./pdfExport.js";
+import { getTripHashFromLocation, hydrateSharedTripFromHash } from "./shareTrip.js";
 
 let globe = null;
 let cityMap = null;
@@ -500,10 +503,16 @@ function openDetailDrawer(place) {
   if (!backdrop || !drawer) return;
 
   const saved = isShortlisted(place.id);
-  const allBadges = Array.isArray(place.badges) && place.badges.length
-    ? place.badges
-    : [place.guide_label];
-  const sources = getPlaceSources(place).map((s) => SOURCE_LABELS[s] || s);
+  const cleanGuideLabel = sanitizeConsumerLabel(place.guide_label);
+  const allBadges = Array.from(
+    new Set(
+      (Array.isArray(place.badges) && place.badges.length ? place.badges : [cleanGuideLabel])
+        .map(sanitizeConsumerLabel)
+        .filter(Boolean)
+    )
+  );
+  const sources = Array.from(new Set(getPlaceSources(place).map((s) => SOURCE_LABELS[s] || sanitizeConsumerLabel(s)).filter(Boolean)));
+  const cleanSummary = sanitizeConsumerSummary(place);
   const viewsLabel = formatAnnualViews(place.annual_views);
   const hasRating = place.guest_rating !== null && place.guest_rating !== undefined && Number(place.guest_rating) > 0;
   const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.lat},${place.lon}`)}`;
@@ -526,12 +535,12 @@ function openDetailDrawer(place) {
 
     <div class="drawer-scroll">
       <div class="drawer-badges">
-        <span class="tier-badge primary-tier">${escapeHtml(place.guide_label)}</span>
-        ${allBadges.filter((b) => b && b !== place.guide_label).map((b) => `<span class="tier-badge">${escapeHtml(b)}</span>`).join("")}
+        <span class="tier-badge primary-tier">${escapeHtml(cleanGuideLabel)}</span>
+        ${allBadges.filter((b) => b && b !== cleanGuideLabel).map((b) => `<span class="tier-badge">${escapeHtml(b)}</span>`).join("")}
         <span class="price-tag" style="margin-left:auto;">${escapeHtml(formatCardPrice(place))}</span>
       </div>
 
-      <p class="drawer-summary">${escapeHtml(place.summary)}</p>
+      <p class="drawer-summary">${escapeHtml(cleanSummary)}</p>
 
       ${renderDrawerSocialProofHtml(place, place.social)}
 
@@ -561,7 +570,7 @@ function openDetailDrawer(place) {
           </div>
         ` : ""}
         <div class="drawer-meta-row">
-          <span class="drawer-meta-lbl">Verified Sources</span>
+          <span class="drawer-meta-lbl">Curated Collection</span>
           <span class="drawer-meta-val">${escapeHtml(sources.join(" · "))}</span>
         </div>
       </div>
@@ -688,7 +697,7 @@ function renderPlaceCardHtml(p) {
         </button>
       </div>
       <div class="place-card-bottom">
-        <span class="tier-badge primary-tier">${escapeHtml(p.guide_label)}</span>
+        <span class="tier-badge primary-tier">${escapeHtml(sanitizeConsumerLabel(p.guide_label))}</span>
         <span class="price-tag">${escapeHtml(formatCardPrice(p))}</span>
       </div>
     </article>
@@ -1684,12 +1693,37 @@ async function boot() {
       }
     });
 
-    // First-time visitors see the frictionless 3-step overlay over the slowly rotating 3D globe
-    if (!appState.onboarded) {
-      globe.setAmbientSpin(true);
-      onboarding.open(null);
-    } else if (appState.tripProfile?.region && appState.tripProfile.region !== "global") {
-      setTimeout(() => globe && globe.focusRegion(appState.tripProfile.region), 260);
+    // Check for zero-backend shared trip hash (#trip=...) BEFORE onboarding so recipients land directly on the trip!
+    const tryOpenSharedHash = async () => {
+      if (!getTripHashFromLocation()) return false;
+      const sharedTrip = await hydrateSharedTripFromHash({
+        loadCityPlaces,
+        loadCitySocial,
+        loadCityHostels
+      });
+      if (!sharedTrip) {
+        showToast("Could not decode shared trip link — exploring Walkish instead.");
+        return false;
+      }
+      appState.sharedView = sharedTrip;
+      setActiveView("itinerary");
+      return true;
+    };
+
+    window.addEventListener("hashchange", () => {
+      if (getTripHashFromLocation()) tryOpenSharedHash();
+    });
+
+    const openedShared = await tryOpenSharedHash();
+
+    // First-time visitors see the frictionless 3-step overlay over the slowly rotating 3D globe (bypassed for shared links)
+    if (!openedShared) {
+      if (!appState.onboarded) {
+        globe.setAmbientSpin(true);
+        onboarding.open(null);
+      } else if (appState.tripProfile?.region && appState.tripProfile.region !== "global") {
+        setTimeout(() => globe && globe.focusRegion(appState.tripProfile.region), 260);
+      }
     }
   } catch (err) {
     console.error("[Walkish] Boot failed:", err);

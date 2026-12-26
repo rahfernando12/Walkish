@@ -865,15 +865,16 @@ export class WalkishCityMap {
 }
 
 /* ==========================================================================
-   ITINERARY STUDIO COLLAPSIBLE DAY ROUTE MAP (NUMBERED PINS + DASHED LINE)
+   WALKLIST COLLAPSIBLE DAY ROUTE MAP (STAY ANCHOR + NUMBERED PINS + DASHED LINE)
    ========================================================================== */
 export class WalkishDayMap {
-  constructor(containerEl) {
+  constructor(containerEl, { onSelectStop = null } = {}) {
     this.containerEl = containerEl;
+    this.onSelectStop = onSelectStop;
     this.map = null;
     this.ready = false;
     this.markers = [];
-    this.pendingPlaces = null;
+    this.pendingArgs = null;
   }
 
   ensureInitialized(centerLon = 2.3522, centerLat = 48.8566) {
@@ -915,10 +916,10 @@ export class WalkishDayMap {
         }
       });
 
-      if (this.pendingPlaces) {
-        const list = this.pendingPlaces;
-        this.pendingPlaces = null;
-        this.renderDayStops(list);
+      if (this.pendingArgs) {
+        const args = this.pendingArgs;
+        this.pendingArgs = null;
+        this.renderDayStops(args.stops, args.options);
       }
     });
   }
@@ -932,65 +933,125 @@ export class WalkishDayMap {
     this.markers = [];
   }
 
-  renderDayStops(stops) {
-    const valid = (stops || []).filter(
-      (s) =>
-        s.place &&
-        !s.place.approx_location &&
-        Number.isFinite(Number(s.place.lon)) &&
-        Number.isFinite(Number(s.place.lat))
-    );
+  renderDayStops(stops, options = {}) {
+    const isValidCoord = (p) =>
+      p &&
+      !p.approx_location &&
+      !p.coord_outlier &&
+      Number.isFinite(Number(p.lon)) &&
+      Number.isFinite(Number(p.lat)) &&
+      !(Math.abs(Number(p.lat)) < 1e-5 && Math.abs(Number(p.lon)) < 1e-5);
+
+    const validStops = (stops || []).filter((s) => isValidCoord(s.place));
+    const validStays = (options.stays || []).filter(isValidCoord);
+    const routeGroups = Array.isArray(options.routeGroups) ? options.routeGroups : null;
 
     if (!this.map) {
-      this.pendingPlaces = valid;
-      const first = valid[0]?.place;
+      this.pendingArgs = { stops: validStops, options };
+      const first = validStops[0]?.place || validStays[0];
       this.ensureInitialized(first ? Number(first.lon) : 2.3522, first ? Number(first.lat) : 48.8566);
       return;
     }
 
     if (!this.ready) {
-      this.pendingPlaces = valid;
+      this.pendingArgs = { stops: validStops, options };
       return;
     }
 
     this.clearMarkers();
 
-    const coords = valid.map((s) => [Number(s.place.lon), Number(s.place.lat)]);
-    const src = this.map.getSource("walkish-day-route");
-    if (src) {
-      src.setData({
-        type: "FeatureCollection",
-        features: coords.length >= 2
-          ? [{ type: "Feature", geometry: { type: "LineString", coordinates: coords }, properties: {} }]
-          : []
-      });
+    // Build dashed GeoJSON route line(s)
+    const lineFeatures = [];
+    if (routeGroups && routeGroups.length) {
+      for (const grp of routeGroups) {
+        const grpCoords = grp.filter((s) => isValidCoord(s.place)).map((s) => [Number(s.place.lon), Number(s.place.lat)]);
+        if (grpCoords.length >= 2) {
+          lineFeatures.push({ type: "Feature", geometry: { type: "LineString", coordinates: grpCoords }, properties: {} });
+        }
+      }
+    } else {
+      const coords = validStops.map((s) => [Number(s.place.lon), Number(s.place.lat)]);
+      if (coords.length >= 2) {
+        lineFeatures.push({ type: "Feature", geometry: { type: "LineString", coordinates: coords }, properties: {} });
+      }
     }
 
-    valid.forEach((s, idx) => {
-      const el = document.createElement("div");
-      el.className = `day-route-marker ${s.place.category || "hotel"}`;
-      el.textContent = String(idx + 1);
+    const src = this.map.getSource("walkish-day-route");
+    if (src) {
+      src.setData({ type: "FeatureCollection", features: lineFeatures });
+    }
 
+    const allPoints = [];
+
+    // 1. Plot Stay Anchor(s) as distinct rectangular bed pins
+    validStays.forEach((stay) => {
+      const lon = Number(stay.lon);
+      const lat = Number(stay.lat);
+      allPoints.push([lon, lat]);
+
+      const el = document.createElement("button");
+      el.type = "button";
+      el.className = "day-route-stay-pin";
+      el.setAttribute("aria-label", `Stay Anchor: ${stay.name}`);
+      el.innerHTML = `${MAP_ICON_BED}<span>Stay</span>`;
+
+      const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${lat},${lon}`)}`;
       const popup = new maplibregl.Popup({ offset: 16, className: "walkish-map-popup" }).setHTML(`
         <div class="map-popup-row">
-          <span class="map-popup-name">${idx + 1}. ${escapeHtml(s.place.name)}</span>
+          <span class="map-popup-name">${escapeHtml(stay.name)}</span>
         </div>
-        <div class="map-popup-sub">${escapeHtml(s.slot || "")} &middot; ${escapeHtml(s.place.guide_label || "")}</div>
+        <div class="map-popup-sub">Stay Anchor${Number(stay.est_cost_usd) > 0 ? ` · ~$${Math.round(stay.est_cost_usd)}/nt` : ""}</div>
+        <a class="day-popup-maps-link" href="${mapsUrl}" target="_blank" rel="noopener noreferrer">Open in Google Maps &rarr;</a>
       `);
 
       const marker = new maplibregl.Marker({ element: el })
-        .setLngLat([Number(s.place.lon), Number(s.place.lat)])
+        .setLngLat([lon, lat])
         .setPopup(popup)
         .addTo(this.map);
       this.markers.push(marker);
     });
 
-    if (coords.length >= 2) {
+    // 2. Plot chronological numbered stops (Morning -> Afternoon -> Evening)
+    validStops.forEach((s, idx) => {
+      const lon = Number(s.place.lon);
+      const lat = Number(s.place.lat);
+      allPoints.push([lon, lat]);
+
+      const el = document.createElement("button");
+      el.type = "button";
+      el.className = `day-route-marker ${s.place.category || "attraction"}`;
+      el.setAttribute("aria-label", `Stop ${idx + 1}: ${s.place.name}`);
+      el.textContent = String(idx + 1);
+
+      const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${lat},${lon}`)}`;
+      const dayPrefix = s.dayLabel ? `${s.dayLabel} · ` : "";
+      const popup = new maplibregl.Popup({ offset: 16, className: "walkish-map-popup" }).setHTML(`
+        <div class="map-popup-row">
+          <span class="map-popup-name">${idx + 1}. ${escapeHtml(s.place.name)}</span>
+        </div>
+        <div class="map-popup-sub">${escapeHtml(dayPrefix)}${escapeHtml(s.slot || "")}</div>
+        <a class="day-popup-maps-link" href="${mapsUrl}" target="_blank" rel="noopener noreferrer">Open in Google Maps &rarr;</a>
+      `);
+
+      el.addEventListener("click", () => {
+        if (typeof this.onSelectStop === "function") {
+          this.onSelectStop(s.place.id);
+        }
+      });
+
+      const marker = new maplibregl.Marker({ element: el })
+        .setLngLat([lon, lat])
+        .setPopup(popup)
+        .addTo(this.map);
+      this.markers.push(marker);
+    });
+
+    if (allPoints.length >= 2) {
       const bounds = new maplibregl.LngLatBounds();
-      for (const c of coords) bounds.extend(c);
+      for (const c of allPoints) bounds.extend(c);
       this.map.fitBounds(bounds, { padding: 48, maxZoom: 14.5, duration: 500 });
-    } else if (coords.length === 1) {
-      this.map.easeTo({ center: coords[0], zoom: 13.5, duration: 420 });
+    } else if (allPoints.length === 1) {
+      this.map.easeTo({ center: allPoints[0], zoom: 13.5, duration: 420 });
     }
   }
 }

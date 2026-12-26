@@ -8,6 +8,15 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Walkish">
   <title>Walkish — Map every city worth walking.</title>
+  <meta name="description" content="Map every city worth walking. Curated stays, Michelin dining, iconic sights, social buzz, and printable walking itineraries.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Walkish — Map every city worth walking.">
+  <meta property="og:description" content="Explore curated stays, Michelin dining, iconic sights, and trending social spots — then turn them into a walkable day-by-day trip.">
+  <meta property="og:image" content="assets/walkish-icon.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Walkish — Map every city worth walking.">
+  <meta name="twitter:description" content="Map every city worth walking. Curated stays, dining, sights, and shareable Walklists.">
+  <meta name="twitter:image" content="assets/walkish-icon.png">
 
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" href="assets/walkish-icon.png">
@@ -384,6 +393,21 @@
   <!-- WALKLIST BUILDER VIEW (TIME ON X-AXIS x DAYS ON Y-AXIS) -->
   <section id="itineraryView" class="view-section" aria-label="Walklist Itinerary Builder">
     <div class="walklist-shell">
+      <!-- Read-Only Shared Walklist Banner (Shown when opened via #trip=...) -->
+      <div id="sharedTripBanner" class="shared-trip-banner" style="display:none;" role="region" aria-label="Shared Walklist">
+        <div class="shared-banner-left">
+          <img src="assets/walkish-logo.png" alt="Walkish" class="shared-banner-logo">
+          <div class="shared-banner-meta">
+            <span class="shared-readonly-pill">Shared Walklist &middot; Read-Only</span>
+            <strong id="sharedBannerTitle" class="shared-banner-title">Shared Trip</strong>
+          </div>
+        </div>
+        <div class="shared-banner-actions">
+          <button id="sharedExploreGlobeBtn" class="btn btn-sm" type="button">Explore on Globe</button>
+          <button id="sharedDuplicateBtn" class="btn btn-sm btn-primary" type="button">Duplicate &amp; Edit in Walkish</button>
+        </div>
+      </div>
+
       <div class="studio-header">
         <div class="studio-header-top">
           <div class="trip-meta-inputs">
@@ -416,6 +440,34 @@
               <span>Show Day Map</span>
             </button>
             <button id="autoArrangeBtn" class="btn btn-sm" type="button">Auto-Arrange</button>
+
+            <div class="export-maps-wrap">
+              <button id="exportMapsBtn" class="btn btn-sm" type="button" aria-expanded="false" aria-haspopup="menu">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span>Export Maps</span>
+              </button>
+              <div id="exportMapsMenu" class="export-maps-menu" role="menu">
+                <button id="downloadKmlBtn" class="export-menu-item" type="button" role="menuitem">
+                  <strong>Download Google Maps KML (.kml)</strong>
+                  <span>Import into Google My Maps, Apple Maps or Organic Maps</span>
+                </button>
+                <button id="openActiveDayMapsBtn" class="export-menu-item" type="button" role="menuitem">
+                  <strong>Open Active Day in Google Maps</strong>
+                  <span>Multi-stop walking directions from your Stay Anchor</span>
+                </button>
+              </div>
+            </div>
+
+            <button id="shareTripBtn" class="btn btn-sm" type="button">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+              </svg>
+              <span>Share Trip</span>
+            </button>
+
             <button id="previewPdfBtn" class="btn btn-sm btn-primary" type="button">
               <span>Preview &amp; Export PDF</span>
             </button>

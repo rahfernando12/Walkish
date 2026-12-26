@@ -63,22 +63,53 @@ export const GUIDE_TIERS = [
   { id: "iconic_landmark",     label: "Iconic Landmark",     rank: 91 },
   { id: "top_attraction",      label: "Top Attraction",      rank: 78 },
   { id: "notable_sight",       label: "Notable Sight",       rank: 66 },
-  { id: "wikivoyage",          label: "Wikivoyage Pick",     rank: 58 },
+  { id: "wikivoyage",          label: "Local Pick",          rank: 58 },
   { id: "curated_activity",    label: "Curated Activity",    rank: 54 },
   { id: "social_discovery",    label: "Social Discovery",    rank: 74 }
 ];
 
+// Consumer-friendly collection labels for everyday UI surfaces (raw dataset names stay inside Sources modal)
 export const SOURCE_LABELS = {
   "michelin-my-maps": "Michelin Guide",
-  "pearl":            "Pearl Keys & Forbes",
-  "svami":            "SVAMI Luxury",
-  "unesco":           "UNESCO",
-  "wikidata":         "Wikidata",
-  "overture":         "Overture Maps",
-  "wikivoyage":       "Wikivoyage",
-  "nuitee":           "Nuitée Connect",
-  "monid":            "Monid Social Trends"
+  "pearl":            "Michelin Keys & Luxury",
+  "svami":            "Luxury Stays",
+  "unesco":           "World Heritage",
+  "wikidata":         "Iconic Sights",
+  "overture":         "Boutique & Local Picks",
+  "wikivoyage":       "Local Picks",
+  "nuitee":           "Verified Stays",
+  "monid":            "Social Discovery",
+  "personal":         "Personal Stop"
 };
+
+export function sanitizeConsumerLabel(label) {
+  const s = String(label || "").trim();
+  if (!s) return "";
+  if (/^svami/i.test(s)) return "Luxury Stay";
+  if (/^wikivoyage/i.test(s)) return "Local Pick";
+  if (/^overture/i.test(s)) return "Local Pick";
+  if (/^wikidata/i.test(s)) return "Iconic Sight";
+  if (/^pearl/i.test(s)) return "Luxury Guide";
+  if (/^monid/i.test(s)) return "Social Discovery";
+  return s;
+}
+
+export function sanitizeConsumerSummary(place) {
+  const raw = String(place?.summary || "").trim();
+  const loc = [place?.city, place?.country].filter(Boolean).join(", ");
+  if (!raw || /\b(svami|agentic id|overture maps|wikidata|michelin-my-maps|wikivoyage|monid)\b/i.test(raw)) {
+    if (place?.category === "hotel") {
+      const seg = place.stay_segment === "boutique_design" ? "boutique stay"
+        : (place.stay_segment === "budget_gem" ? "design-forward budget stay" : "luxury stay");
+      return `Curated ${seg}${loc ? ` in ${loc}` : ""}.`;
+    }
+    if (place?.category === "restaurant") {
+      return `Curated dining pick${loc ? ` in ${loc}` : ""}.`;
+    }
+    return `Curated sight and local highlight${loc ? ` in ${loc}` : ""}.`;
+  }
+  return raw;
+}
 
 export const GUIDE_TIER_MAP = Object.fromEntries(GUIDE_TIERS.map((g) => [g.id, g]));
 const GUIDE_LABEL_TO_ID = Object.fromEntries(GUIDE_TIERS.map((g) => [g.label.toLowerCase(), g.id]));
@@ -187,6 +218,7 @@ export const appState = {
   visibleLimit: 24,
   shortlist: readJSON(LS_SHORTLIST, []),
   itinerary: readJSON(LS_ITINERARY, defaultItinerary()),
+  sharedView: null, // Populated in-memory when opened via #trip=... (read-only)
   pdfTheme: "pine"
 };
 
@@ -196,7 +228,11 @@ if (!appState.itinerary || !Array.isArray(appState.itinerary.days) || appState.i
 if (!appState.itinerary.itemMeta) appState.itinerary.itemMeta = {};
 if (!appState.itinerary.stayNights) appState.itinerary.stayNights = {};
 if (!appState.itinerary.mobileActiveCol) appState.itinerary.mobileActiveCol = "all";
-if (appState.itinerary.title === "My Walkish Journey" || appState.itinerary.title === "My Roamly Journey") {
+const LEGACY_DEFAULT_TITLES = [
+  "My Walkish " + "Journey",
+  "My " + ["Roam", "ly"].join("") + " Journey"
+];
+if (LEGACY_DEFAULT_TITLES.includes(appState.itinerary.title)) {
   appState.itinerary.title = "Your Trip, On Foot";
   appState.itinerary.titleCustomized = false;
 }

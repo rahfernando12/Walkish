@@ -435,6 +435,242 @@
 .day-route-marker.restaurant { background: var(--brand-terracotta); }
 .day-route-marker.attraction { background: #2558B8; }
 
+.day-route-stay-pin {
+  height: 28px;
+  padding: 0 9px 0 7px;
+  border-radius: 9px;
+  background: var(--brand-pine);
+  color: #FFFFFF;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 3px 10px rgba(24, 34, 31, 0.30);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.day-popup-maps-link {
+  display: inline-block;
+  margin-top: 5px;
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--brand-pine);
+  text-decoration: none;
+}
+
+.day-popup-maps-link:hover { text-decoration: underline; }
+
+/* Export Maps Dropdown & Per-Day Route Button */
+.export-maps-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.export-maps-menu {
+  position: absolute;
+  top: calc(100% + 7px);
+  right: 0;
+  z-index: 65;
+  width: 280px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 14px;
+  box-shadow: var(--shadow-lg);
+  padding: 6px;
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.export-maps-menu.open { display: flex; }
+
+.export-menu-item {
+  text-align: left;
+  padding: 10px 11px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  transition: background-color 0.12s ease;
+}
+
+.export-menu-item:hover { background: var(--bg-canvas); }
+.export-menu-item strong {
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+.export-menu-item span {
+  font-size: 11px;
+  color: var(--ink-muted);
+  line-height: 1.35;
+}
+
+.day-maps-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 28px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-soft);
+  background: var(--bg-surface);
+  color: var(--brand-pine);
+  font-family: var(--font-display);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.day-maps-btn:hover {
+  background: var(--brand-pine-soft);
+  border-color: rgba(30, 77, 64, 0.28);
+}
+
+/* Shared Read-Only Trip Banner & Reaction Pills */
+.shared-trip-banner {
+  background: var(--brand-pine);
+  color: #FFFFFF;
+  border-radius: var(--radius-card);
+  padding: 14px 18px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.shared-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.shared-banner-logo {
+  height: 26px;
+  width: auto;
+  background: #FFFFFF;
+  padding: 4px 9px;
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.shared-banner-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.shared-readonly-pill {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.80);
+}
+
+.shared-banner-title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.shared-banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.shared-banner-actions .btn:not(.btn-primary) {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #FFFFFF;
+}
+
+.shared-banner-actions .btn-primary {
+  background: var(--brand-terracotta);
+  border-color: var(--brand-terracotta);
+}
+
+.shared-banner-actions .btn-primary:hover {
+  background: var(--brand-terracotta-hover);
+}
+
+.day-theme-readonly {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.shared-reactions-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 4px;
+}
+
+.reaction-pill {
+  min-height: 26px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-soft);
+  background: var(--bg-canvas);
+  color: var(--ink-secondary);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.reaction-pill:hover { border-color: var(--border-strong); color: var(--ink-primary); }
+.reaction-pill.active-must {
+  background: var(--brand-pine);
+  border-color: var(--brand-pine);
+  color: #FFFFFF;
+}
+.reaction-pill.active-maybe {
+  background: var(--brand-terracotta-soft);
+  border-color: rgba(232, 106, 51, 0.35);
+  color: var(--brand-terracotta);
+}
+
+.wl-card.is-readonly { cursor: default; }
+
+.wl-card.day-map-highlight {
+  border-color: var(--brand-terracotta) !important;
+  box-shadow: 0 0 0 3px rgba(232, 106, 51, 0.24), var(--shadow-md);
+}
+
+.walklist-workspace.rail-hidden {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (max-width: 767px) {
+  .export-maps-menu {
+    left: 0;
+    right: auto;
+    width: min(280px, calc(100vw - 36px));
+  }
+  .day-maps-btn {
+    min-height: 36px;
+  }
+}
+
 /* ==========================================================================
    WALKLIST WORKSPACE: COLLAPSIBLE UNASSIGNED RAIL (260px) + DAYS-Y x TIME-X MATRIX
    ========================================================================== */

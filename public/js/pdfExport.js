@@ -10,12 +10,12 @@
 import {
   appState,
   MATRIX_SLOTS,
-  getShortlistedStays,
-  getStayNights,
+  sanitizeConsumerLabel,
   escapeHtml,
   showToast
 } from "./state.js";
 import {
+  getActiveWalklistContext,
   computeWalklistBudget,
   computeDayCost,
   computeDayMovementSummary,
@@ -37,12 +37,13 @@ export function renderDossierPreview() {
   const sheet = document.getElementById("dossierSheet");
   if (!sheet) return;
 
-  const itin = appState.itinerary;
+  const ctx = getActiveWalklistContext();
+  const itin = ctx.itinerary;
   sheet.classList.toggle("monochrome", appState.pdfTheme === "monochrome");
 
   const cities = Array.from(
     new Set(
-      appState.shortlist
+      ctx.shortlist
         .map((p) => (p.city && p.city !== "Custom" ? (p.country ? `${p.city}, ${p.country}` : p.city) : ""))
         .filter(Boolean)
     )
@@ -53,7 +54,7 @@ export function renderDossierPreview() {
     : (itin.startDate || `${itin.days.length}-Day Trip`);
 
   const budget = computeWalklistBudget();
-  const stays = getShortlistedStays();
+  const stays = ctx.stays;
 
   // "Where You're Staying" Warm Parchment Spotlight Card
   const staysSpotlightHtml = stays.length ? `
@@ -64,7 +65,7 @@ export function renderDossierPreview() {
       </div>
       <div class="pdf-stay-cards">
         ${stays.map((h) => {
-          const nts = getStayNights(h.id);
+          const nts = ctx.getStayNights(h.id);
           const rate = Number(h.est_cost_usd || 0);
           const sub = rate * nts;
           return `
@@ -72,7 +73,7 @@ export function renderDossierPreview() {
               ${renderMedallionHtml(h, "xs")}
               <div class="pdf-stay-info">
                 <div class="pdf-stay-name">${escapeHtml(h.name)}</div>
-                <div class="pdf-stay-sub">${escapeHtml(h.guide_label)} &middot; ${escapeHtml(h.address || h.city)}</div>
+                <div class="pdf-stay-sub">${escapeHtml(sanitizeConsumerLabel(h.guide_label))} &middot; ${escapeHtml(h.address || h.city)}</div>
               </div>
               <div class="pdf-stay-cost telemetry-num">
                 <strong>$${sub.toLocaleString()}</strong>
@@ -223,10 +224,12 @@ export function bindPdfModalControls() {
       return;
     }
 
-    const safeTitle = (appState.itinerary.title || "walkish-walklist")
+    const ctx = getActiveWalklistContext();
+    const rawSlug = (ctx.citySlug || (ctx.itinerary.title || "trip").split(",")[0] || "trip")
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-+|-+$/g, "") || "walkish-walklist";
+      .replace(/^-+|-+$/g, "") || "trip";
+    const pdfFilename = `walkish-${rawSlug}-walklist.pdf`;
 
     btn.disabled = true;
     btn.textContent = "Generating Landscape PDF...";
@@ -234,7 +237,7 @@ export function bindPdfModalControls() {
       await window.html2pdf()
         .set({
           margin: [8, 8, 8, 8],
-          filename: `${safeTitle}.pdf`,
+          filename: pdfFilename,
           image: { type: "jpeg", quality: 0.96 },
           html2canvas: { scale: 2, useCORS: true, logging: false },
           jsPDF: { unit: "mm", format: "a4", orientation: "landscape" },

@@ -27,6 +27,7 @@ import {
   getUnassignedItemIds,
   defaultSlotForPlace,
   addCustomStopToWalklist,
+  sanitizeConsumerLabel,
   escapeHtml,
   showToast
 } from "./state.js";
@@ -43,6 +44,14 @@ import {
   getSubTypeMeta
 } from "./icons.js";
 import { WalkishDayMap } from "./cityMap.js";
+import { downloadWalklistKml, openDayInGoogleMaps } from "./exportMaps.js";
+import {
+  shareActiveWalklist,
+  duplicateSharedTripToLocal,
+  clearTripHashFromLocation,
+  getSharedReaction,
+  toggleSharedReaction
+} from "./shareTrip.js";
 
 const SLOT_ORDER = { Morning: 0, Afternoon: 1, Evening: 2 };
 const SLOT_ICONS = {
@@ -109,11 +118,58 @@ export function computeLegConnector(fromPlace, toPlace, { sameSlot = false } = {
   };
 }
 
+export function getActiveWalklistContext() {
+  const shared = appState.sharedView;
+  if (shared) {
+    const shortlist = shared.shortlist || [];
+    const itin = shared.itinerary;
+    const byId = new Map(shortlist.map((p) => [p.id, p]));
+    const stays = shortlist.filter((p) => isStayPlace(p));
+    const assigned = new Set();
+    for (const d of itin.days || []) {
+      for (const id of d.itemIds || []) assigned.add(id);
+    }
+    const unassignedIds = shortlist
+      .filter((p) => !isStayPlace(p) && !assigned.has(p.id))
+      .map((p) => p.id);
+
+    return {
+      isReadOnly: true,
+      hashKey: shared.hashKey || "shared",
+      citySlug: shared.citySlug || "",
+      shortlist,
+      itinerary: itin,
+      stays,
+      unassignedIds,
+      getPlaceById: (id) => byId.get(id) || null,
+      getStayNights: (id) => Math.max(1, Number(itin.stayNights?.[id] || 1))
+    };
+  }
+
+  const stays = getShortlistedStays();
+  const citySlug = appState.selectedCitySlug
+    || appState.shortlist.find((p) => p.city_slug && p.city_slug !== "custom")?.city_slug
+    || "";
+
+  return {
+    isReadOnly: false,
+    hashKey: "",
+    citySlug,
+    shortlist: appState.shortlist,
+    itinerary: appState.itinerary,
+    stays,
+    unassignedIds: getUnassignedItemIds(),
+    getPlaceById: getShortlistPlaceById,
+    getStayNights
+  };
+}
+
 export function getDaySlotBuckets(day) {
+  const ctx = getActiveWalklistContext();
   const buckets = { Morning: [], Afternoon: [], Evening: [] };
-  const itin = appState.itinerary;
+  const itin = ctx.itinerary;
   for (const id of day.itemIds || []) {
-    const place = getShortlistPlaceById(id);
+    const place = ctx.getPlaceById(id);
     if (!place || isStayPlace(place)) continue;
     const meta = itin.itemMeta[id] || {};
     const slot = normalizeMatrixSlot(meta.slot, place);
@@ -181,24 +237,27 @@ export function computeDayMovementSummary(day) {
 }
 
 export function computeStaysTotal() {
-  syncStayNightsDefaults(false);
-  return getShortlistedStays().reduce((sum, s) => {
-    return sum + Number(s.est_cost_usd || 0) * getStayNights(s.id);
+  const ctx = getActiveWalklistContext();
+  if (!ctx.isReadOnly) syncStayNightsDefaults(false);
+  return ctx.stays.reduce((sum, s) => {
+    return sum + Number(s.est_cost_usd || 0) * ctx.getStayNights(s.id);
   }, 0);
 }
 
 export function computeDayCost(itemIds) {
+  const ctx = getActiveWalklistContext();
   let sum = 0;
   for (const id of itemIds || []) {
-    const p = getShortlistPlaceById(id);
+    const p = ctx.getPlaceById(id);
     if (p && !isStayPlace(p)) sum += Number(p.est_cost_usd || 0);
   }
   return sum;
 }
 
 export function computeActivitiesTotal() {
+  const ctx = getActiveWalklistContext();
   let total = 0;
-  for (const day of appState.itinerary.days || []) {
+  for (const day of ctx.itinerary.days || []) {
     total += computeDayCost(day.itemIds);
   }
   return total;
@@ -209,11 +268,12 @@ export function computeTotalTripCost() {
 }
 
 export function computeWalklistBudget() {
-  const tripDays = Math.max(1, (appState.itinerary.days || []).length);
-  const stays = getShortlistedStays();
-  syncStayNightsDefaults(false);
+  const ctx = getActiveWalklistContext();
+  const tripDays = Math.max(1, (ctx.itinerary.days || []).length);
+  const stays = ctx.stays;
+  if (!ctx.isReadOnly) syncStayNightsDefaults(false);
   const stayNightsSum = stays.length
-    ? stays.reduce((s, h) => s + getStayNights(h.id), 0)
+    ? stays.reduce((s, h) => s + ctx.getStayNights(h.id), 0)
     : Math.max(1, tripDays - 1);
   const staysTotal = computeStaysTotal();
   const activitiesTotal = computeActivitiesTotal();
@@ -295,10 +355,22 @@ function deleteDayRow(dayId) {
   persistItinerary();
 }
 
-function nearestNeighborOrder(places) {
-  if (places.length <= 2) return places;
+function nearestNeighborOrder(places, anchorPlace = null) {
+  if (places.length <= 1) return places;
   const remaining = [...places];
-  const ordered = [remaining.shift()];
+  let startIdx = 0;
+  if (anchorPlace && hasRealCoords(anchorPlace)) {
+    let bestAnchorDist = Infinity;
+    for (let i = 0; i < remaining.length; i++) {
+      if (!hasRealCoords(remaining[i])) continue;
+      const d = haversineKm(Number(anchorPlace.lat), Number(anchorPlace.lon), Number(remaining[i].lat), Number(remaining[i].lon));
+      if (d < bestAnchorDist) {
+        bestAnchorDist = d;
+        startIdx = i;
+      }
+    }
+  }
+  const ordered = [remaining.splice(startIdx, 1)[0]];
   while (remaining.length) {
     const last = ordered[ordered.length - 1];
     let bestIdx = 0;
@@ -485,6 +557,9 @@ export function autoArrangeItinerary() {
     showToast(stays.length ? "Your stay is anchored—shortlist dining or sights to arrange days." : "Shortlist places in Explore or add a Custom Stop first.");
     return;
   }
+
+  // Snapshot before rearranging so user has a 1-click 6-second Undo safety net
+  const preArrangeSnapshot = snapshotWalklistState();
 
   const days = appState.itinerary.days;
   const numDays = days.length;
@@ -676,19 +751,21 @@ export function autoArrangeItinerary() {
   // Stage 4: Commit ordered slots to days (Sights -> Savory Meal -> Dessert/Light)
   let scheduledCount = 0;
   let activeDaysCount = 0;
+  const stayAnchor = stays.find(hasRealCoords) || null;
 
   for (let d = 0; d < numDays; d++) {
     const day = days[d];
     let dayHasItems = false;
+    let prevAnchor = stayAnchor;
 
     for (const slot of MATRIX_SLOTS) {
       const cell = plan[d][slot];
-      const orderedSights = nearestNeighborOrder(cell.sights);
+      const orderedSights = nearestNeighborOrder(cell.sights, prevAnchor);
       const slotSequence = [];
 
       if (slot === "Morning" && cell.light && !cell.savory) {
         // Morning coffee/bakery naturally kicks off the morning before sights
-        slotSequence.push(cell.light, ...orderedSights);
+        slotSequence.push(cell.light, ...nearestNeighborOrder(cell.sights, cell.light));
       } else {
         slotSequence.push(...orderedSights);
         if (cell.savory) slotSequence.push(cell.savory);
@@ -702,6 +779,7 @@ export function autoArrangeItinerary() {
           ...(appState.itinerary.itemMeta[p.id] || {}),
           slot
         };
+        if (hasRealCoords(p)) prevAnchor = p;
         scheduledCount++;
         dayHasItems = true;
       }
@@ -712,17 +790,35 @@ export function autoArrangeItinerary() {
 
   persistItinerary();
 
-  if (overflowDining.length > 0) {
-    const n = overflowDining.length;
-    showToast(`Arranged your days with no back-to-back meals — ${n} extra dining ${n === 1 ? "pick" : "picks"} kept in Unassigned`);
-  } else {
-    showToast(`Arranged ${scheduledCount} stops across ${activeDaysCount} ${activeDaysCount === 1 ? "day" : "days"} with balanced meal pacing.`);
-  }
+  const arrangeMsg = overflowDining.length > 0
+    ? `Arranged your days with no back-to-back meals — ${overflowDining.length} extra dining ${overflowDining.length === 1 ? "pick" : "picks"} kept in Unassigned`
+    : `Arranged ${scheduledCount} stops across ${activeDaysCount} ${activeDaysCount === 1 ? "day" : "days"} with balanced meal pacing.`;
+
+  showToast(arrangeMsg, {
+    duration: 6000,
+    actionLabel: "Undo",
+    onAction: () => {
+      restoreWalklistState(preArrangeSnapshot);
+      if (lastCallbacks.onShortlistChange) lastCallbacks.onShortlistChange();
+      renderItineraryStudio(lastCallbacks);
+      showToast("Restored your previous Walklist order.");
+    }
+  });
 }
 
 /* ==========================================================================
-   COLLAPSIBLE DAY MAP PREVIEW
+   COLLAPSIBLE DAY MAP PREVIEW (ALL DAYS + PER-DAY + STAY ANCHOR SYNC)
    ========================================================================== */
+function highlightWalklistCard(placeId) {
+  if (!placeId) return;
+  document.querySelectorAll(".wl-card.day-map-highlight").forEach((el) => el.classList.remove("day-map-highlight"));
+  const card = document.querySelector(`.wl-card[data-item-id="${CSS.escape(placeId)}"]`);
+  if (!card) return;
+  card.classList.add("day-map-highlight");
+  card.scrollIntoView({ behavior: "smooth", block: "center" });
+  setTimeout(() => card.classList.remove("day-map-highlight"), 2400);
+}
+
 function renderDayMapPreview() {
   const panel = document.getElementById("dayMapPanel");
   const tabsEl = document.getElementById("dayMapTabs");
@@ -740,19 +836,25 @@ function renderDayMapPreview() {
   }
   if (!dayMapVisible) return;
 
-  const days = appState.itinerary.days || [];
+  const ctx = getActiveWalklistContext();
+  const days = ctx.itinerary.days || [];
   if (!days.length) return;
-  if (!activeDayMapId || !days.some((d) => d.id === activeDayMapId)) {
+  if (!activeDayMapId || (activeDayMapId !== "all" && !days.some((d) => d.id === activeDayMapId))) {
     const firstWithStops = days.find((d) => d.itemIds.length > 0);
-    activeDayMapId = (firstWithStops || days[0]).id;
+    activeDayMapId = firstWithStops ? firstWithStops.id : "all";
   }
 
+  const totalScheduled = days.reduce((n, d) => n + (d.itemIds?.length || 0), 0);
+
   if (tabsEl) {
-    tabsEl.innerHTML = days.map((d) => `
-      <button class="day-map-tab ${d.id === activeDayMapId ? "active" : ""}" data-day-map-id="${escapeHtml(d.id)}" type="button">
-        ${escapeHtml(d.label)} (${d.itemIds.length})
-      </button>
-    `).join("");
+    tabsEl.innerHTML = [
+      `<button class="day-map-tab ${activeDayMapId === "all" ? "active" : ""}" data-day-map-id="all" type="button">All Days (${totalScheduled})</button>`,
+      ...days.map((d) => `
+        <button class="day-map-tab ${d.id === activeDayMapId ? "active" : ""}" data-day-map-id="${escapeHtml(d.id)}" type="button">
+          ${escapeHtml(d.label)} (${d.itemIds.length})
+        </button>
+      `)
+    ].join("");
 
     tabsEl.querySelectorAll("[data-day-map-id]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -762,21 +864,41 @@ function renderDayMapPreview() {
     });
   }
 
-  const day = days.find((d) => d.id === activeDayMapId) || days[0];
-  const stops = getOrderedDayStops(day);
+  let stops = [];
+  let routeGroups = null;
 
-  if (summaryEl) {
-    summaryEl.textContent = stops.length
-      ? `${day.label}: ${stops.length} chronological ${stops.length === 1 ? "stop" : "stops"} plotted`
-      : `${day.label}: Drop places into this day to preview their walking route`;
+  if (activeDayMapId === "all") {
+    routeGroups = [];
+    for (const d of days) {
+      const ds = getOrderedDayStops(d).map((s) => ({ ...s, dayLabel: d.label }));
+      if (ds.length) {
+        routeGroups.push(ds);
+        stops.push(...ds);
+      }
+    }
+    if (summaryEl) {
+      summaryEl.textContent = stops.length
+        ? `All Days: ${stops.length} chronological ${stops.length === 1 ? "stop" : "stops"}${ctx.stays.length ? ` + ${ctx.stays.length} Stay Anchor` : ""}`
+        : `Drop places into your days to preview walking routes`;
+    }
+  } else {
+    const day = days.find((d) => d.id === activeDayMapId) || days[0];
+    stops = getOrderedDayStops(day);
+    if (summaryEl) {
+      summaryEl.textContent = stops.length
+        ? `${day.label}: ${stops.length} chronological ${stops.length === 1 ? "stop" : "stops"}${ctx.stays.length ? ` + Stay Anchor` : ""}`
+        : `${day.label}: Drop places into this day to preview their walking route`;
+    }
   }
 
   if (!dayMapInstance) {
-    dayMapInstance = new WalkishDayMap(canvasEl);
+    dayMapInstance = new WalkishDayMap(canvasEl, {
+      onSelectStop: (pid) => highlightWalklistCard(pid)
+    });
   }
   requestAnimationFrame(() => {
     dayMapInstance.resize();
-    dayMapInstance.renderDayStops(stops);
+    dayMapInstance.renderDayStops(stops, { stays: ctx.stays, routeGroups });
   });
 }
 
@@ -898,19 +1020,21 @@ function renderConnectorHtml(leg) {
   `;
 }
 
-function renderWalklistCardHtml(place, meta, colDayId, slotName) {
+function renderWalklistCardHtml(place, meta, colDayId, slotName, ctx) {
+  const isReadOnly = Boolean(ctx?.isReadOnly);
   const subType = place.isCustom
     ? (place.cuisine_or_type || getSubTypeMeta(getPlaceSubType(place)).label)
     : getSubTypeMeta(getPlaceSubType(place)).label;
   const cost = Number(place.est_cost_usd || 0);
   const costTag = cost > 0 ? `$${Math.round(cost)}` : "Free";
   const note = String(meta?.note || "").trim();
-  const isNoteOpen = openNoteCardId === place.id;
-  const isMoveOpen = openMoveCardId === place.id;
-  const days = appState.itinerary.days || [];
+  const isNoteOpen = !isReadOnly && openNoteCardId === place.id;
+  const isMoveOpen = !isReadOnly && openMoveCardId === place.id;
+  const days = ctx.itinerary.days || [];
+  const reaction = isReadOnly ? getSharedReaction(ctx.hashKey, place.id) : null;
 
   return `
-    <div class="wl-card ${place.isCustom ? "is-custom" : ""}" draggable="true" data-item-id="${escapeHtml(place.id)}" data-day-id="${escapeHtml(colDayId)}" data-slot="${escapeHtml(slotName || "")}">
+    <div class="wl-card ${place.isCustom ? "is-custom" : ""} ${isReadOnly ? "is-readonly" : ""}" draggable="${!isReadOnly}" data-item-id="${escapeHtml(place.id)}" data-day-id="${escapeHtml(colDayId)}" data-slot="${escapeHtml(slotName || "")}">
       <div class="wl-card-main">
         ${renderMedallionHtml(place, "sm")}
         <div class="wl-card-info">
@@ -924,26 +1048,35 @@ function renderWalklistCardHtml(place, meta, colDayId, slotName) {
             <strong class="telemetry-num">${escapeHtml(costTag)}</strong>
           </div>
         </div>
-        <div class="wl-card-icons">
-          ${colDayId === "unassigned" ? `
-            <button class="wl-icon-btn quick-assign" data-quick-assign="${escapeHtml(place.id)}" type="button" title="Quick Assign to Day" aria-label="Quick Assign">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        ${!isReadOnly ? `
+          <div class="wl-card-icons">
+            ${colDayId === "unassigned" ? `
+              <button class="wl-icon-btn quick-assign" data-quick-assign="${escapeHtml(place.id)}" type="button" title="Quick Assign to Day" aria-label="Quick Assign">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+            ` : `
+              <button class="wl-icon-btn ${note ? "has-note" : ""}" data-toggle-note="${escapeHtml(place.id)}" type="button" title="Edit note" aria-label="Edit note">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              </button>
+              <button class="wl-icon-btn" data-toggle-move="${escapeHtml(place.id)}" type="button" title="Move to Day / Time" aria-label="Move stop">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 9 2 12 5 15"/><polyline points="9 5 12 2 15 5"/><polyline points="15 19 12 22 9 19"/><polyline points="19 9 22 12 19 15"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="12" y1="2" x2="12" y2="22"/></svg>
+              </button>
+            `}
+            <button class="wl-icon-btn danger" data-remove-item="${escapeHtml(place.id)}" type="button" title="Remove from Walklist" aria-label="Remove stop">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
             </button>
-          ` : `
-            <button class="wl-icon-btn ${note ? "has-note" : ""}" data-toggle-note="${escapeHtml(place.id)}" type="button" title="Edit note" aria-label="Edit note">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
-            </button>
-            <button class="wl-icon-btn" data-toggle-move="${escapeHtml(place.id)}" type="button" title="Move to Day / Time" aria-label="Move stop">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 9 2 12 5 15"/><polyline points="9 5 12 2 15 5"/><polyline points="15 19 12 22 9 19"/><polyline points="19 9 22 12 19 15"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="12" y1="2" x2="12" y2="22"/></svg>
-            </button>
-          `}
-          <button class="wl-icon-btn danger" data-remove-item="${escapeHtml(place.id)}" type="button" title="Remove from Walklist" aria-label="Remove stop">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-          </button>
-        </div>
+          </div>
+        ` : ""}
       </div>
 
       ${note && !isNoteOpen ? `<div class="wl-note-chip">${escapeHtml(note)}</div>` : ""}
+
+      ${isReadOnly ? `
+        <div class="shared-reactions-row" role="group" aria-label="Local reaction for ${escapeHtml(place.name)}">
+          <button class="reaction-pill ${reaction === "must_do" ? "active-must" : ""}" data-react-id="${escapeHtml(place.id)}" data-react-val="must_do" type="button" aria-pressed="${reaction === "must_do"}">Must Do</button>
+          <button class="reaction-pill ${reaction === "maybe" ? "active-maybe" : ""}" data-react-id="${escapeHtml(place.id)}" data-react-val="maybe" type="button" aria-pressed="${reaction === "maybe"}">Maybe</button>
+        </div>
+      ` : ""}
 
       ${isNoteOpen ? `
         <div class="wl-inline-pop">
@@ -974,10 +1107,15 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
     onShortlistChange: onShortlistChange || lastCallbacks.onShortlistChange,
     onReturnToGlobe: onReturnToGlobe || lastCallbacks.onReturnToGlobe
   };
-  syncStayNightsDefaults(false);
-  refreshAutoTripTitle();
+  const ctx = getActiveWalklistContext();
+  const isReadOnly = ctx.isReadOnly;
 
-  const itin = appState.itinerary;
+  if (!isReadOnly) {
+    syncStayNightsDefaults(false);
+    refreshAutoTripTitle();
+  }
+
+  const itin = ctx.itinerary;
   const titleInput = document.getElementById("tripTitleInput");
   const startInput = document.getElementById("tripStartInput");
   const endInput = document.getElementById("tripEndInput");
@@ -989,22 +1127,41 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
   const workspaceEl = document.getElementById("walklistWorkspace");
   const emptyStateEl = document.getElementById("walklistEmptyState");
   const clearBtn = document.getElementById("clearWalklistBtn");
+  const sharedBanner = document.getElementById("sharedTripBanner");
+  const sharedBannerTitle = document.getElementById("sharedBannerTitle");
 
   if (!matrixWrap || !railEl) return;
 
+  // Toggle Shared Read-Only Banner & editing controls
+  if (sharedBanner) {
+    sharedBanner.style.display = isReadOnly ? "flex" : "none";
+    if (sharedBannerTitle) sharedBannerTitle.textContent = itin.title || "Shared Walklist";
+  }
   titleInput.value = itin.title || "Your Trip, On Foot";
   startInput.value = itin.startDate || "";
   endInput.value = itin.endDate || "";
+  titleInput.readOnly = isReadOnly;
+  startInput.disabled = isReadOnly;
+  endInput.disabled = isReadOnly;
 
-  const stays = getShortlistedStays();
-  const unassignedIds = getUnassignedItemIds();
+  const stays = ctx.stays;
+  const unassignedIds = ctx.unassignedIds;
   const scheduledCount = (itin.days || []).reduce((n, d) => n + (d.itemIds?.length || 0), 0);
-  const isWalklistEmpty = stays.length === 0 && scheduledCount === 0 && unassignedIds.length === 0;
+  const isWalklistEmpty = !isReadOnly && stays.length === 0 && scheduledCount === 0 && unassignedIds.length === 0;
 
-  // Automatically hide & disable Clear Walklist when Walklist is empty
+  // Hide/show owner-only actions in Read-Only mode
+  const setVis = (id, show) => {
+    const el = document.getElementById(id);
+    if (el) el.style.display = show ? "" : "none";
+  };
+  setVis("openCustomStopBtn", !isReadOnly);
+  setVis("autoArrangeBtn", !isReadOnly);
+  setVis("shareTripBtn", !isReadOnly && !isWalklistEmpty);
+  setVis("exportMapsBtn", !isWalklistEmpty);
+
   if (clearBtn) {
-    clearBtn.disabled = isWalklistEmpty;
-    clearBtn.style.display = isWalklistEmpty ? "none" : "inline-flex";
+    clearBtn.disabled = isReadOnly || isWalklistEmpty;
+    clearBtn.style.display = (!isReadOnly && !isWalklistEmpty) ? "inline-flex" : "none";
   }
 
   // 1. Top 4 Telemetry Metrics (Accurate Multi-Night Stay Math)
@@ -1054,18 +1211,19 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
 
   // 2. Dedicated "Where You're Staying" Anchor Strip
   if (staysEl) {
+    staysEl.style.display = (isReadOnly && !stays.length) ? "none" : "";
     staysEl.innerHTML = `
       <div class="stays-anchor-head">
         <div class="stays-anchor-title-group">
           <h2 class="stays-anchor-title">Where You're Staying</h2>
           <span class="stays-anchor-sub telemetry-num">${stays.length ? `${stays.length} ${stays.length === 1 ? "stay" : "stays"} · ${b.stayNightsSum} total nights · $${b.staysTotal.toLocaleString()}` : "Pin your hotel or hostel here to auto-calculate multi-night totals"}</span>
         </div>
-        <button id="addCustomStayBtn" class="btn btn-sm" type="button">+ Custom Stay</button>
+        ${!isReadOnly ? `<button id="addCustomStayBtn" class="btn btn-sm" type="button">+ Custom Stay</button>` : ""}
       </div>
       ${stays.length ? `
         <div class="stays-anchor-grid">
           ${stays.map((h) => {
-            const nts = getStayNights(h.id);
+            const nts = ctx.getStayNights(h.id);
             const rate = Number(h.est_cost_usd || 0);
             const sub = rate * nts;
             return `
@@ -1074,20 +1232,22 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
                 <div class="stay-anchor-info">
                   <div class="stay-anchor-name">${escapeHtml(h.name)}</div>
                   <div class="stay-anchor-meta">
-                    <span>${escapeHtml(h.guide_label)}</span>
+                    <span>${escapeHtml(sanitizeConsumerLabel(h.guide_label))}</span>
                     <span class="wl-dot">&middot;</span>
                     <span class="telemetry-num">$${rate.toLocaleString()}/nt</span>
                   </div>
                 </div>
                 <div class="stay-nights-stepper" aria-label="Nights at ${escapeHtml(h.name)}">
-                  <button class="nts-btn" data-nts-delta="-1" data-nts-id="${escapeHtml(h.id)}" type="button" ${nts <= 1 ? "disabled" : ""} aria-label="Decrease nights">&minus;</button>
+                  ${!isReadOnly ? `<button class="nts-btn" data-nts-delta="-1" data-nts-id="${escapeHtml(h.id)}" type="button" ${nts <= 1 ? "disabled" : ""} aria-label="Decrease nights">&minus;</button>` : ""}
                   <span class="nts-val telemetry-num">${nts} ${nts === 1 ? "nt" : "nts"}</span>
-                  <button class="nts-btn" data-nts-delta="1" data-nts-id="${escapeHtml(h.id)}" type="button" aria-label="Increase nights">+</button>
+                  ${!isReadOnly ? `<button class="nts-btn" data-nts-delta="1" data-nts-id="${escapeHtml(h.id)}" type="button" aria-label="Increase nights">+</button>` : ""}
                 </div>
                 <div class="stay-subtotal telemetry-num">$${sub.toLocaleString()}</div>
-                <button class="wl-icon-btn danger" data-remove-item="${escapeHtml(h.id)}" type="button" title="Remove stay" aria-label="Remove stay">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-                </button>
+                ${!isReadOnly ? `
+                  <button class="wl-icon-btn danger" data-remove-item="${escapeHtml(h.id)}" type="button" title="Remove stay" aria-label="Remove stay">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                  </button>
+                ` : ""}
               </div>
             `;
           }).join("")}
@@ -1095,34 +1255,40 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
       ` : ""}
     `;
 
-    staysEl.querySelector("#addCustomStayBtn")?.addEventListener("click", () => {
-      openCustomStopModal({ defaultCat: "stay" });
-    });
-    staysEl.querySelectorAll("[data-nts-id]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const sid = btn.dataset.ntsId;
-        const next = getStayNights(sid) + Number(btn.dataset.ntsDelta);
-        setStayNights(sid, next);
-        renderItineraryStudio(lastCallbacks);
+    if (!isReadOnly) {
+      staysEl.querySelector("#addCustomStayBtn")?.addEventListener("click", () => {
+        openCustomStopModal({ defaultCat: "stay" });
       });
-    });
-    staysEl.querySelectorAll("[data-remove-item]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        removeWalklistItem(btn.dataset.removeItem);
-        if (onShortlistChange) onShortlistChange();
-        renderItineraryStudio(lastCallbacks);
+      staysEl.querySelectorAll("[data-nts-id]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const sid = btn.dataset.ntsId;
+          const next = getStayNights(sid) + Number(btn.dataset.ntsDelta);
+          setStayNights(sid, next);
+          renderItineraryStudio(lastCallbacks);
+        });
       });
-    });
+      staysEl.querySelectorAll("[data-remove-item]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          removeWalklistItem(btn.dataset.removeItem);
+          if (onShortlistChange) onShortlistChange();
+          renderItineraryStudio(lastCallbacks);
+        });
+      });
+    }
   }
 
   // 3. Mobile Horizontal Day Pill Selector (< 1024px)
-  const validMobileTabs = ["all", "unassigned", ...itin.days.map((d) => d.id)];
+  const validMobileTabs = isReadOnly
+    ? ["all", ...(unassignedIds.length ? ["unassigned"] : []), ...itin.days.map((d) => d.id)]
+    : ["all", "unassigned", ...itin.days.map((d) => d.id)];
   if (!validMobileTabs.includes(itin.mobileActiveCol)) itin.mobileActiveCol = "all";
 
   if (mobileTabsEl) {
     mobileTabsEl.innerHTML = [
       `<button class="mobile-day-tab ${itin.mobileActiveCol === "all" ? "active" : ""}" data-mob-col="all" type="button">All Days</button>`,
-      `<button class="mobile-day-tab ${itin.mobileActiveCol === "unassigned" ? "active" : ""}" data-mob-col="unassigned" type="button">Unassigned (${unassignedIds.length})</button>`,
+      ...((!isReadOnly || unassignedIds.length > 0)
+        ? [`<button class="mobile-day-tab ${itin.mobileActiveCol === "unassigned" ? "active" : ""}" data-mob-col="unassigned" type="button">Unassigned (${unassignedIds.length})</button>`]
+        : []),
       ...itin.days.map((d) => `
         <button class="mobile-day-tab ${itin.mobileActiveCol === d.id ? "active" : ""}" data-mob-col="${escapeHtml(d.id)}" type="button">${escapeHtml(d.label)} (${d.itemIds.length})</button>
       `)
@@ -1131,18 +1297,21 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
     mobileTabsEl.querySelectorAll("[data-mob-col]").forEach((btn) => {
       btn.addEventListener("click", () => {
         itin.mobileActiveCol = btn.dataset.mobCol;
-        persistItinerary();
+        if (!isReadOnly) persistItinerary();
         renderItineraryStudio(lastCallbacks);
       });
     });
   }
 
-  // 4. Left Collapsible Unassigned Rail (260px)
+  // 4. Left Collapsible Unassigned Rail (260px; hidden cleanly in read-only when empty)
+  const hideRail = isReadOnly && unassignedIds.length === 0;
   if (workspaceEl) {
-    workspaceEl.classList.toggle("rail-collapsed", Boolean(itin.railCollapsed));
+    workspaceEl.classList.toggle("rail-collapsed", !hideRail && Boolean(itin.railCollapsed));
+    workspaceEl.classList.toggle("rail-hidden", hideRail);
     workspaceEl.dataset.mobileTab = itin.mobileActiveCol;
   }
 
+  railEl.style.display = hideRail ? "none" : "";
   railEl.innerHTML = `
     <div class="rail-head">
       <div class="rail-title-group">
@@ -1150,9 +1319,11 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
         <span class="rail-count telemetry-num">${unassignedIds.length}</span>
       </div>
       <div class="rail-head-actions">
-        <button id="railCustomStopBtn" class="wl-icon-btn" type="button" title="Add Custom Stop" aria-label="Add Custom Stop">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-        </button>
+        ${!isReadOnly ? `
+          <button id="railCustomStopBtn" class="wl-icon-btn" type="button" title="Add Custom Stop" aria-label="Add Custom Stop">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </button>
+        ` : ""}
         <button id="toggleRailBtn" class="wl-icon-btn desktop-only" type="button" title="${itin.railCollapsed ? "Expand unassigned rail" : "Collapse unassigned rail"}" aria-label="Toggle unassigned rail">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             ${itin.railCollapsed ? `<polyline points="9 18 15 12 9 6"/>` : `<polyline points="15 18 9 12 15 6"/>`}
@@ -1163,8 +1334,8 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
     <div class="rail-list" data-drop-day="unassigned" data-drop-slot="">
       ${unassignedIds.length
         ? unassignedIds.map((id) => {
-            const p = getShortlistPlaceById(id);
-            return p ? renderWalklistCardHtml(p, itin.itemMeta[id] || {}, "unassigned", "") : "";
+            const p = ctx.getPlaceById(id);
+            return p ? renderWalklistCardHtml(p, itin.itemMeta[id] || {}, "unassigned", "", ctx) : "";
           }).join("")
         : `<div class="rail-empty">All stops scheduled! Save spots in Explore or tap <strong>+ Custom Stop</strong>.</div>`}
     </div>
@@ -1172,7 +1343,7 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
 
   railEl.querySelector("#toggleRailBtn")?.addEventListener("click", () => {
     itin.railCollapsed = !itin.railCollapsed;
-    persistItinerary();
+    if (!isReadOnly) persistItinerary();
     renderItineraryStudio(lastCallbacks);
   });
   railEl.querySelector("#railCustomStopBtn")?.addEventListener("click", () => {
@@ -1207,18 +1378,18 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
                   computeLegConnector(prevStopInDay, place, { sameSlot: idxInSlot > 0 })
                 );
               }
-              inner += renderWalklistCardHtml(place, meta, day.id, slot);
+              inner += renderWalklistCardHtml(place, meta, day.id, slot, ctx);
               prevStopInDay = place;
             });
           } else {
-            inner = `<div class="cell-empty-hint">Drop here</div>`;
+            inner = `<div class="cell-empty-hint">${isReadOnly ? "Open time" : "Drop here"}</div>`;
           }
 
           return `
             <div class="matrix-cell" data-drop-day="${escapeHtml(day.id)}" data-drop-slot="${slot}">
               <div class="matrix-cell-head">
                 <span class="cell-mobile-slot">${SLOT_ICONS[slot]}<span>${slot}</span></span>
-                <button class="cell-add-btn" data-add-cell-day="${escapeHtml(day.id)}" data-add-cell-slot="${slot}" type="button" title="Add custom stop to ${escapeHtml(day.label)} ${slot}" aria-label="Add custom stop to ${escapeHtml(day.label)} ${slot}">+</button>
+                ${!isReadOnly ? `<button class="cell-add-btn" data-add-cell-day="${escapeHtml(day.id)}" data-add-cell-slot="${slot}" type="button" title="Add custom stop to ${escapeHtml(day.label)} ${slot}" aria-label="Add custom stop to ${escapeHtml(day.label)} ${slot}">+</button>` : ""}
               </div>
               <div class="matrix-cell-cards">${inner}</div>
             </div>
@@ -1238,23 +1409,33 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
             <div class="day-band-head">
               <div class="day-band-left">
                 <span class="day-pill-badge">${escapeHtml(day.label)}</span>
-                <input
-                  class="day-theme-input"
-                  type="text"
-                  data-day-theme="${escapeHtml(day.id)}"
-                  placeholder="Neighborhood theme (e.g. Old Town & Riverside)..."
-                  value="${escapeHtml(day.theme || "")}">
+                ${isReadOnly
+                  ? `<span class="day-theme-readonly">${escapeHtml(day.theme || "")}</span>`
+                  : `<input
+                      class="day-theme-input"
+                      type="text"
+                      data-day-theme="${escapeHtml(day.id)}"
+                      placeholder="Neighborhood theme (e.g. Old Town & Riverside)..."
+                      value="${escapeHtml(day.theme || "")}">`}
               </div>
               <div class="day-band-meta">
                 ${movePillHtml}
                 <span class="day-stat-pill cost telemetry-num">$${dayCost.toLocaleString()} est.</span>
-                <div class="day-band-actions">
-                  <button class="wl-icon-btn" data-day-move="${escapeHtml(day.id)}" data-delta="-1" type="button" ${dIdx === 0 ? "disabled" : ""} title="Move day up" aria-label="Move day up">&uarr;</button>
-                  <button class="wl-icon-btn" data-day-move="${escapeHtml(day.id)}" data-delta="1" type="button" ${dIdx === itin.days.length - 1 ? "disabled" : ""} title="Move day down" aria-label="Move day down">&darr;</button>
-                  <button class="wl-icon-btn danger" data-day-delete="${escapeHtml(day.id)}" type="button" ${itin.days.length <= 1 ? "disabled" : ""} title="Delete day" aria-label="Delete day">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-                  </button>
-                </div>
+                <button class="day-maps-btn" data-open-day-maps="${escapeHtml(day.id)}" type="button" title="Open ${escapeHtml(day.label)} walking route in Google Maps" aria-label="Open ${escapeHtml(day.label)} in Google Maps">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                  </svg>
+                  <span>Open Day in Maps</span>
+                </button>
+                ${!isReadOnly ? `
+                  <div class="day-band-actions">
+                    <button class="wl-icon-btn" data-day-move="${escapeHtml(day.id)}" data-delta="-1" type="button" ${dIdx === 0 ? "disabled" : ""} title="Move day up" aria-label="Move day up">&uarr;</button>
+                    <button class="wl-icon-btn" data-day-move="${escapeHtml(day.id)}" data-delta="1" type="button" ${dIdx === itin.days.length - 1 ? "disabled" : ""} title="Move day down" aria-label="Move day down">&darr;</button>
+                    <button class="wl-icon-btn danger" data-day-delete="${escapeHtml(day.id)}" type="button" ${itin.days.length <= 1 ? "disabled" : ""} title="Delete day" aria-label="Delete day">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                    </button>
+                  </div>
+                ` : ""}
               </div>
             </div>
 
@@ -1264,20 +1445,41 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
       }).join("")}
     </div>
 
-    <div class="add-day-footer">
-      <button id="addAnotherDayBtn" class="btn btn-sm" type="button">+ Add Another Day</button>
-    </div>
+    ${!isReadOnly ? `
+      <div class="add-day-footer">
+        <button id="addAnotherDayBtn" class="btn btn-sm" type="button">+ Add Another Day</button>
+      </div>
+    ` : ""}
   `;
 
   matrixWrap.innerHTML = matrixHtml;
 
-  // Bind all workspace events cleanly
-  bindWorkspaceInteractions(workspaceEl);
+  // Bind workspace events cleanly (read-only routes + reactions vs full editing)
+  bindWorkspaceInteractions(workspaceEl, ctx);
   renderDayMapPreview();
 }
 
-function bindWorkspaceInteractions(root) {
-  const itin = appState.itinerary;
+function bindWorkspaceInteractions(root, ctx) {
+  const itin = ctx.itinerary;
+
+  // Per-day quick Google Maps walking route (available in both Editable & Shared Read-Only modes!)
+  root.querySelectorAll("[data-open-day-maps]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const day = itin.days.find((d) => d.id === btn.dataset.openDayMaps);
+      if (day) openDayInGoogleMaps(day, ctx.stays, getOrderedDayStops);
+    });
+  });
+
+  // Read-only local reaction pills ("Must Do" / "Maybe" stored in sessionStorage)
+  if (ctx.isReadOnly) {
+    root.querySelectorAll("[data-react-id]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        toggleSharedReaction(ctx.hashKey, btn.dataset.reactId, btn.dataset.reactVal);
+        renderItineraryStudio(lastCallbacks);
+      });
+    });
+    return;
+  }
 
   // Day Theme edits
   root.querySelectorAll("[data-day-theme]").forEach((inp) => {
@@ -1569,6 +1771,68 @@ export function bindItineraryToolbar({ onOpenPdf, onShortlistChange, onReturnToG
   document.getElementById("autoArrangeBtn")?.addEventListener("click", () => {
     autoArrangeItinerary();
     renderItineraryStudio(lastCallbacks);
+  });
+
+  // Export Maps Dropdown (KML + Open Active Day in Google Maps)
+  const exportBtn = document.getElementById("exportMapsBtn");
+  const exportMenu = document.getElementById("exportMapsMenu");
+  const closeExportMenu = () => {
+    exportMenu?.classList.remove("open");
+    exportBtn?.setAttribute("aria-expanded", "false");
+  };
+  exportBtn?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const next = !exportMenu?.classList.contains("open");
+    exportMenu?.classList.toggle("open", next);
+    exportBtn.setAttribute("aria-expanded", String(next));
+  });
+  document.addEventListener("click", (e) => {
+    if (exportMenu?.classList.contains("open") && !e.target.closest(".export-maps-wrap")) {
+      closeExportMenu();
+    }
+  });
+
+  document.getElementById("downloadKmlBtn")?.addEventListener("click", () => {
+    closeExportMenu();
+    const ctx = getActiveWalklistContext();
+    downloadWalklistKml({
+      title: ctx.itinerary.title,
+      citySlug: ctx.citySlug,
+      stays: ctx.stays,
+      days: ctx.itinerary.days,
+      getDayStops: getOrderedDayStops,
+      getStayNights: ctx.getStayNights
+    });
+  });
+
+  document.getElementById("openActiveDayMapsBtn")?.addEventListener("click", () => {
+    closeExportMenu();
+    const ctx = getActiveWalklistContext();
+    const days = ctx.itinerary.days || [];
+    const targetDay = days.find((d) => d.id === activeDayMapId)
+      || days.find((d) => d.itemIds.length > 0)
+      || days[0];
+    if (targetDay) openDayInGoogleMaps(targetDay, ctx.stays, getOrderedDayStops);
+  });
+
+  // Share Trip (Zero-Backend #trip=... compressed link)
+  document.getElementById("shareTripBtn")?.addEventListener("click", () => {
+    shareActiveWalklist();
+  });
+
+  // Shared Read-Only Banner Actions
+  document.getElementById("sharedDuplicateBtn")?.addEventListener("click", () => {
+    if (!appState.sharedView) return;
+    duplicateSharedTripToLocal(appState.sharedView);
+    if (lastCallbacks.onShortlistChange) lastCallbacks.onShortlistChange();
+    renderItineraryStudio(lastCallbacks);
+    showToast("Duplicated into your Walklist — ready to customize!");
+  });
+
+  document.getElementById("sharedExploreGlobeBtn")?.addEventListener("click", () => {
+    appState.sharedView = null;
+    clearTripHashFromLocation();
+    if (lastCallbacks.onReturnToGlobe) lastCallbacks.onReturnToGlobe();
   });
 
   document.getElementById("previewPdfBtn")?.addEventListener("click", () => {
