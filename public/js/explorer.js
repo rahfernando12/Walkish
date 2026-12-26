@@ -38,11 +38,30 @@ let cityMap = null;
 let activeDrawerPlace = null;
 let lastFilteredPlaces = [];
 let activeCardHighlightId = null;
+let mapMovedByUser = false;
 
 window.__ROAMLY_MAP_META__ = {
   maplibreVersion: MAPLIBRE_VERSION,
   styleUrl: OPENFREEMAP_LIBERTY_STYLE
 };
+
+function updateSearchAreaPill(filteredCount = 0) {
+  const wrap = document.getElementById("searchAreaWrap");
+  const pill = document.getElementById("searchAreaPill");
+  const label = document.getElementById("searchAreaLabel");
+  if (!wrap || !pill || !label) return;
+
+  const isFiltered = Boolean(appState.filters.mapBounds);
+  const shouldShow = isFiltered || mapMovedByUser;
+  wrap.classList.toggle("visible", shouldShow);
+  pill.classList.toggle("active", isFiltered);
+
+  if (isFiltered) {
+    label.textContent = `Showing area (${filteredCount.toLocaleString()}) · Reset`;
+  } else {
+    label.textContent = "Search this area";
+  }
+}
 
 function formatCardPrice(place) {
   if (place.category === "hotel" && Number(place.est_cost_usd) >= 40) {
@@ -214,7 +233,10 @@ async function openCity(slug) {
   appState.filters.guideTier = null;
   appState.filters.source = null;
   appState.filters.query = "";
+  appState.filters.mapBounds = null;
+  mapMovedByUser = false;
   appState.visibleLimit = 24;
+  updateSearchAreaPill(0);
 
   const placeSearch = document.getElementById("placeSearchInput");
   if (placeSearch) placeSearch.value = "";
@@ -233,6 +255,9 @@ async function openCity(slug) {
 function returnToGlobe() {
   closeDetailDrawer();
   setMapExpanded(false);
+  appState.filters.mapBounds = null;
+  mapMovedByUser = false;
+  updateSearchAreaPill(0);
   setSelectedCitySlug(null);
   setExploreState("globe");
   if (globe) {
@@ -323,7 +348,7 @@ function openDetailDrawer(place) {
         </div>
         <div class="drawer-meta-row">
           <span class="drawer-meta-lbl">Coordinates</span>
-          <span class="drawer-meta-val telemetry-num">${Math.abs(place.lat).toFixed(4)}°${place.lat >= 0 ? "N" : "S"}, ${Math.abs(place.lon).toFixed(4)}°${place.lon >= 0 ? "E" : "W"}</span>
+          <span class="drawer-meta-val telemetry-num">${place.approx_location ? "City center approx." : `${Math.abs(place.lat).toFixed(4)}°${place.lat >= 0 ? "N" : "S"}, ${Math.abs(place.lon).toFixed(4)}°${place.lon >= 0 ? "E" : "W"}`}</span>
         </div>
         <div class="drawer-meta-row">
           <span class="drawer-meta-lbl">Estimated Spend</span>
@@ -401,7 +426,7 @@ function renderPlaceCardHtml(p) {
         ${renderMedallionHtml(p)}
         <div class="place-title-group">
           <h3 class="place-name">${escapeHtml(p.name)}</h3>
-          <div class="place-sub">${escapeHtml(extractAreaLabel(p))}</div>
+          <div class="place-sub">${escapeHtml(extractAreaLabel(p))}${p.approx_location ? `<span class="approx-note">&middot; City center approx.</span>` : ""}</div>
         </div>
         <button
           class="heart-btn ${shortlisted ? "active" : ""}"
@@ -470,14 +495,21 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
   const f = appState.filters;
   lastFilteredPlaces = filtered;
 
-  // Update 2D City Map Pins
+  // Update 2D City Map Pins (returns exact count of plottable geocoded pins)
+  let plottableCount = filtered.filter((p) => !p.approx_location && !p.coord_outlier).length;
+  if (cityMap) {
+    plottableCount = cityMap.setPlaces(filtered, {
+      fit: fitMap,
+      cityMeta: getActiveCityMeta(),
+      activeCategory: f.category,
+      animateFit: true
+    });
+  }
   const pinCountEl = document.getElementById("cityMapPinCount");
   if (pinCountEl) {
-    pinCountEl.textContent = `${filtered.length.toLocaleString()} ${filtered.length === 1 ? "pin" : "pins"}`;
+    pinCountEl.textContent = `${plottableCount.toLocaleString()} ${plottableCount === 1 ? "pin" : "pins"}`;
   }
-  if (cityMap) {
-    cityMap.setPlaces(filtered, { fit: fitMap, cityMeta: getActiveCityMeta(), animateFit: true });
-  }
+  updateSearchAreaPill(filtered.length);
 
   // 1. Category Pills (Overview, Stays, Dining, Sights)
   const catPillsEl = document.getElementById("categoryPills");
@@ -610,6 +642,7 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
     f.priceTiers.length > 0 ||
     f.guideTier !== null ||
     f.source !== null ||
+    f.mapBounds !== null ||
     (f.query || "").trim() !== "";
   document.getElementById("resetFiltersBtn").style.display = hasAnyFilter ? "inline-block" : "none";
 
@@ -618,7 +651,8 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
     f.category === "all" &&
     !(f.query || "").trim() &&
     f.guideTier === null &&
-    f.source === null;
+    f.source === null &&
+    f.mapBounds === null;
 
   const container = document.getElementById("placesContainer");
   const loadMoreWrap = document.getElementById("loadMoreWrap");
@@ -741,10 +775,12 @@ function resetAllFilters() {
   appState.filters.guideTier = null;
   appState.filters.source = null;
   appState.filters.query = "";
+  appState.filters.mapBounds = null;
+  mapMovedByUser = false;
   appState.visibleLimit = 24;
   const inp = document.getElementById("placeSearchInput");
   if (inp) inp.value = "";
-  renderPlacesAndFilters();
+  renderPlacesAndFilters({ fitMap: true });
 }
 
 /* ==========================================================================
@@ -965,6 +1001,37 @@ function bindGlobalEvents() {
     setMapExpanded(!appState.mapExpanded);
   });
 
+  // Floating "Search this area" / "Showing area (N) · Reset" Pill
+  document.getElementById("searchAreaPill")?.addEventListener("click", () => {
+    if (!cityMap) return;
+    if (appState.filters.mapBounds) {
+      appState.filters.mapBounds = null;
+      mapMovedByUser = false;
+      appState.visibleLimit = 24;
+      renderPlacesAndFilters();
+      showToast("Cleared map area filter.");
+    } else {
+      const b = cityMap.getVisibleBounds();
+      if (!b) return;
+      appState.filters.mapBounds = b;
+      mapMovedByUser = false;
+      appState.visibleLimit = 24;
+      renderPlacesAndFilters();
+      showToast("Filtered list to visible map area.");
+    }
+  });
+
+  // Floating Bottom-Right Map Controls (+ / - / Recenter)
+  document.getElementById("mapZoomInBtn")?.addEventListener("click", () => { if (cityMap) cityMap.zoomIn(); });
+  document.getElementById("mapZoomOutBtn")?.addEventListener("click", () => { if (cityMap) cityMap.zoomOut(); });
+  document.getElementById("mapRecenterBtn")?.addEventListener("click", () => {
+    appState.filters.mapBounds = null;
+    mapMovedByUser = false;
+    updateSearchAreaPill(0);
+    if (cityMap) cityMap.recenter();
+    renderPlacesAndFilters();
+  });
+
   document.getElementById("mobileExportQuickBtn")?.addEventListener("click", () => {
     if (!appState.shortlist.length) {
       showToast("Save a place first to preview your Roamly dossier.");
@@ -1103,7 +1170,13 @@ async function boot() {
     cityMap = new RoamlyCityMap(document.getElementById("cityMapCanvas"), {
       fallbackEl: document.getElementById("cityMapFallback"),
       onSelectPlace: (placeId) => handleMapPinClick(placeId),
-      onHoverPlace: (placeId) => highlightListCard(placeId, false)
+      onHoverPlace: (placeId) => highlightListCard(placeId, false),
+      onUserMoveMap: () => {
+        if (!appState.filters.mapBounds) {
+          mapMovedByUser = true;
+          updateSearchAreaPill(lastFilteredPlaces.length);
+        }
+      }
     });
   } catch (err) {
     console.error("[Roamly] Boot failed:", err);

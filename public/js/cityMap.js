@@ -1,65 +1,131 @@
 /**
- * Roamly Shape-Differentiated 2D City Map & Itinerary Day Route Map
+ * Roamly Zoom-Adaptive 2D City Map & Itinerary Day Route Map
  * Powered by MapLibre GL JS v6.23.1 + OpenFreeMap Liberty Vector Tiles.
  *
- * Pin Shapes (No Color-Legend Clutter):
- * - Stays:  White rectangular price pill ($240 or $$$) with dark border
- * - Dining: Charcoal circle with crisp white fork-and-knife SVG icon
- * - Sights: Pure white rounded-square (squircle) with dark border & landmark SVG icon
- * - Hovered / Active / Shortlisted: Sunset Terracotta (#E86A33)
+ * Architecture:
+ * - Strict coordinate guardrails: excludes approx_location, 0,0, NaN, and >40km outliers.
+ * - Core-cluster fitBounds: 10th-90th percentile within 12km of median pin, clamped zoom 11.8..13.8.
+ * - Hybrid WebGL GeoJSON Clustering (cluster: true, clusterMaxZoom: 13.5, clusterRadius: 48)
+ *   paired with 3 progressive zoom tiers + fast screen-space collision culling (<= 45 DOM markers).
+ *   - Tier 1 (< 12.2): Cluster bubbles + up to 12 compact mini-pins (zero wide price pills)
+ *   - Tier 2 (12.2 - 13.9): Compact 24-26px category icons (>= 8px gap) + clickable anchor dots
+ *   - Tier 3 (>= 14.0): Full shape-coded stays price pills, 30px dining circles, 30px sight squircles
+ *     + micro-labels on top non-overlapping spots at zoom >= 15.2
+ * - Priority bypass: Shortlisted, Hovered, and Selected pins always render cleanly on top in Terracotta.
  */
 
 import * as maplibregl from "https://unpkg.com/maplibre-gl@6.23.1/dist/maplibre-gl.mjs";
-import { isShortlisted, escapeHtml } from "./state.js";
-import { MAP_ICON_FORK_KNIFE, MAP_ICON_LANDMARK } from "./icons.js";
+import { isShortlisted, escapeHtml, GUIDE_TIER_MAP } from "./state.js";
+import { MAP_ICON_FORK_KNIFE, MAP_ICON_LANDMARK, MAP_ICON_BED } from "./icons.js";
 
 export const OPENFREEMAP_LIBERTY_STYLE = "https://tiles.openfreemap.org/styles/liberty";
 export const MAPLIBRE_VERSION = typeof maplibregl.getVersion === "function"
   ? maplibregl.getVersion()
   : "6.23.1";
 
-const DENSITY_SOURCE_ID = "roamly-density-dots";
-const MAX_DOM_MARKERS = 120;
+const PLACES_SOURCE_ID = "places-source";
+const PULSE_SOURCE_ID = "places-hover-pulse-source";
+const MAX_DOM_MARKERS = 45;
+const COLLISION_PAD_PX = 8;
 
-function formatStayPillLabel(place) {
+function haversineKm(lat1, lon1, lat2, lon2) {
+  const R = 6371;
+  const p1 = (lat1 * Math.PI) / 180;
+  const p2 = (lat2 * Math.PI) / 180;
+  const dp = ((lat2 - lat1) * Math.PI) / 180;
+  const dl = ((lon2 - lon1) * Math.PI) / 180;
+  const a = Math.sin(dp / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(Math.min(1, a)));
+}
+
+function percentile(sortedArr, p) {
+  if (!sortedArr.length) return 0;
+  const idx = Math.max(0, Math.min(sortedArr.length - 1, Math.floor((sortedArr.length - 1) * p)));
+  return sortedArr[idx];
+}
+
+function placeRankScore(p) {
+  const meta = GUIDE_TIER_MAP[p.guide_tier];
+  const base = (meta ? meta.rank : 40) * 10;
+  const viewBoost = p.annual_views ? Math.min(9, Math.log10(p.annual_views + 1)) : 0;
+  return base + viewBoost;
+}
+
+function formatStayPillLabel(place, compactTier2 = false) {
+  if (compactTier2) return place.price_label || "$$";
   const cost = Number(place.est_cost_usd || 0);
   if (cost >= 40) return `$${Math.round(cost)}`;
   return place.price_label || "$$";
 }
 
-function buildDensityGeoJSON(places) {
+function filterPlottablePlaces(places, cityMeta) {
+  const candidates = (places || []).filter((p) => {
+    if (!p || p.approx_location || p.coord_outlier) return false;
+    const lat = Number(p.lat);
+    const lon = Number(p.lon);
+    if (!Number.isFinite(lat) || !Number.isFinite(lon)) return false;
+    if (Math.abs(lat) < 1e-5 && Math.abs(lon) < 1e-5) return false;
+    if (lat < -90 || lat > 90 || lon < -180 || lon > 180) return false;
+    return true;
+  });
+
+  if (!candidates.length) return [];
+
+  const lats = candidates.map((p) => Number(p.lat)).sort((a, b) => a - b);
+  const lons = candidates.map((p) => Number(p.lon)).sort((a, b) => a - b);
+  const medLat = lats[Math.floor(lats.length / 2)];
+  const medLon = lons[Math.floor(lons.length / 2)];
+
+  // Defensive outlier guardrail: exclude > 40 km from city's median valid coordinate cluster
+  return candidates.filter((p) => haversineKm(medLat, medLon, Number(p.lat), Number(p.lon)) <= 40.0);
+}
+
+function buildPlacesGeoJSON(places) {
   return {
     type: "FeatureCollection",
-    features: (places || [])
-      .filter((p) => Number.isFinite(Number(p.lon)) && Number.isFinite(Number(p.lat)))
-      .map((p) => ({
-        type: "Feature",
-        geometry: { type: "Point", coordinates: [Number(p.lon), Number(p.lat)] },
-        properties: { id: p.id }
-      }))
+    features: (places || []).map((p) => ({
+      type: "Feature",
+      geometry: {
+        type: "Point",
+        coordinates: [Number(p.lon), Number(p.lat)]
+      },
+      properties: {
+        id: p.id,
+        category: p.category,
+        shortlisted: isShortlisted(p.id) ? 1 : 0,
+        rank: placeRankScore(p)
+      }
+    }))
   };
 }
 
 export class RoamlyCityMap {
-  constructor(containerEl, { fallbackEl = null, onSelectPlace = null, onHoverPlace = null } = {}) {
+  constructor(
+    containerEl,
+    { fallbackEl = null, onSelectPlace = null, onHoverPlace = null, onUserMoveMap = null } = {}
+  ) {
     this.containerEl = containerEl;
     this.fallbackEl = fallbackEl;
     this.onSelectPlace = onSelectPlace;
     this.onHoverPlace = onHoverPlace;
+    this.onUserMoveMap = onUserMoveMap;
 
     this.map = null;
     this.ready = false;
-    this.places = [];
+    this.plottablePlaces = [];
     this.placeById = new Map();
     this.markersById = new Map();
+    this.activeCityMeta = null;
+    this.activeCategory = "all";
     this.pendingSync = null;
     this.hoverPopup = null;
     this.hoveredId = null;
     this.activeId = null;
     this.tileErrorCount = 0;
+    this.isProgrammaticMove = false;
   }
 
-  ensureInitialized(centerLon = 2.3522, centerLat = 48.8566, zoom = 12) {
+  ensureInitialized(centerLon = 2.3522, centerLat = 48.8566, zoom = 12.6) {
     if (this.map) return;
 
     try {
@@ -84,11 +150,6 @@ export class RoamlyCityMap {
       "bottom-right"
     );
 
-    this.map.addControl(
-      new maplibregl.NavigationControl({ showCompass: false }),
-      "bottom-right"
-    );
-
     this.hoverPopup = new maplibregl.Popup({
       closeButton: false,
       closeOnClick: false,
@@ -106,36 +167,166 @@ export class RoamlyCityMap {
     this.map.on("load", () => {
       this.ready = true;
       if (this.fallbackEl) this.fallbackEl.classList.remove("visible");
-      this.setupDensityLayer();
+      this.setupWebGLLayers();
       if (this.pendingSync) {
         const { cityMeta, fit } = this.pendingSync;
         this.pendingSync = null;
-        if (fit) this.fitPlaces(cityMeta, false);
+        if (fit) this.fitCoreBounds(cityMeta, false);
       }
-      this.syncMarkers();
+      this.syncViewportMarkers();
     });
 
-    this.map.on("moveend", () => {
-      if (this.ready) this.syncMarkers();
+    const handleViewSettled = (e) => {
+      if (!this.ready) return;
+      this.syncViewportMarkers();
+      // Detect manual user pan/zoom (ignore programmatic fitBounds/easeTo)
+      const isUser = Boolean(e && e.originalEvent);
+      if (isUser && !this.isProgrammaticMove && typeof this.onUserMoveMap === "function") {
+        this.onUserMoveMap();
+      }
+      this.isProgrammaticMove = false;
+    };
+
+    this.map.on("moveend", handleViewSettled);
+    this.map.on("zoomend", handleViewSettled);
+    this.map.on("idle", () => {
+      if (this.ready) this.syncViewportMarkers();
     });
   }
 
-  setupDensityLayer() {
-    if (!this.map || this.map.getSource(DENSITY_SOURCE_ID)) return;
-    this.map.addSource(DENSITY_SOURCE_ID, {
+  setupWebGLLayers() {
+    if (!this.map || this.map.getSource(PLACES_SOURCE_ID)) return;
+
+    this.map.addSource(PLACES_SOURCE_ID, {
       type: "geojson",
-      data: buildDensityGeoJSON(this.places)
+      data: buildPlacesGeoJSON(this.plottablePlaces),
+      cluster: true,
+      clusterMaxZoom: 13.5,
+      clusterRadius: 48
     });
+
+    // Subtle clickable 7px anchor dots for unclustered places (shows density under culled DOM pins)
     this.map.addLayer({
-      id: "roamly-density-layer",
+      id: "places-anchor-dots",
       type: "circle",
-      source: DENSITY_SOURCE_ID,
+      source: PLACES_SOURCE_ID,
+      filter: ["!", ["has", "point_count"]],
       paint: {
         "circle-radius": 3.5,
-        "circle-color": "rgba(24, 34, 31, 0.32)",
-        "circle-stroke-width": 1,
-        "circle-stroke-color": "rgba(255, 255, 255, 0.7)"
+        "circle-color": [
+          "case",
+          ["==", ["get", "shortlisted"], 1], "#E86A33",
+          "#18221F"
+        ],
+        "circle-opacity": 0.72,
+        "circle-stroke-width": 1.5,
+        "circle-stroke-color": "#FFFFFF"
       }
+    });
+
+    // Deep Pine WebGL Cluster Bubbles (16px <10, 20px 10-35, 24px 35+)
+    this.map.addLayer({
+      id: "places-clusters",
+      type: "circle",
+      source: PLACES_SOURCE_ID,
+      filter: ["has", "point_count"],
+      paint: {
+        "circle-color": "#1E4D40",
+        "circle-radius": [
+          "step",
+          ["get", "point_count"],
+          16,
+          10, 20,
+          35, 24
+        ],
+        "circle-stroke-width": 2,
+        "circle-stroke-color": "#FFFFFF"
+      }
+    });
+
+    this.map.addLayer({
+      id: "places-cluster-count",
+      type: "symbol",
+      source: PLACES_SOURCE_ID,
+      filter: ["has", "point_count"],
+      layout: {
+        "text-field": ["get", "point_count_abbreviated"],
+        "text-font": ["Noto Sans Bold"],
+        "text-size": 12
+      },
+      paint: {
+        "text-color": "#FFFFFF"
+      }
+    });
+
+    // Hover Pulse Ring (visible even when a hovered card's pin is inside a cluster)
+    this.map.addSource(PULSE_SOURCE_ID, {
+      type: "geojson",
+      data: { type: "FeatureCollection", features: [] }
+    });
+    this.map.addLayer({
+      id: "places-hover-pulse",
+      type: "circle",
+      source: PULSE_SOURCE_ID,
+      paint: {
+        "circle-radius": 22,
+        "circle-color": "rgba(232, 106, 51, 0.24)",
+        "circle-stroke-width": 2.5,
+        "circle-stroke-color": "#E86A33"
+      }
+    });
+
+    // Cluster Click -> Smooth Zoom into Neighborhood
+    this.map.on("click", "places-clusters", async (e) => {
+      const feat = e.features?.[0];
+      if (!feat) return;
+      const clusterId = feat.properties.cluster_id;
+      const src = this.map.getSource(PLACES_SOURCE_ID);
+      if (!src) return;
+      try {
+        const expZoom = await src.getClusterExpansionZoom(clusterId);
+        this.isProgrammaticMove = true;
+        this.map.easeTo({
+          center: feat.geometry.coordinates,
+          zoom: Math.min(16.2, expZoom + 0.5),
+          duration: 450
+        });
+      } catch {
+        this.isProgrammaticMove = true;
+        this.map.easeTo({
+          center: feat.geometry.coordinates,
+          zoom: Math.min(16.2, this.map.getZoom() + 1.8),
+          duration: 450
+        });
+      }
+    });
+
+    this.map.on("mouseenter", "places-clusters", () => {
+      this.map.getCanvas().style.cursor = "pointer";
+    });
+    this.map.on("mouseleave", "places-clusters", () => {
+      this.map.getCanvas().style.cursor = "";
+    });
+
+    // Clickable Anchor Dots (for culled nearby spots)
+    this.map.on("mouseenter", "places-anchor-dots", (e) => {
+      this.map.getCanvas().style.cursor = "pointer";
+      const pid = e.features?.[0]?.properties?.id;
+      if (pid) {
+        this.setHoveredPlace(pid);
+        if (this.onHoverPlace) this.onHoverPlace(pid);
+      }
+    });
+    this.map.on("mouseleave", "places-anchor-dots", () => {
+      this.map.getCanvas().style.cursor = "";
+      if (this.hoveredId && this.hoveredId !== this.activeId) {
+        this.setHoveredPlace(null);
+        if (this.onHoverPlace) this.onHoverPlace(null);
+      }
+    });
+    this.map.on("click", "places-anchor-dots", (e) => {
+      const pid = e.features?.[0]?.properties?.id;
+      if (pid && this.onSelectPlace) this.onSelectPlace(pid);
     });
   }
 
@@ -143,32 +334,173 @@ export class RoamlyCityMap {
     if (this.map) this.map.resize();
   }
 
-  clearAllMarkers() {
-    for (const entry of this.markersById.values()) {
-      entry.marker.remove();
-    }
-    this.markersById.clear();
+  zoomIn() {
+    if (!this.map) return;
+    this.isProgrammaticMove = false;
+    this.map.zoomIn({ duration: 260 });
+    if (typeof this.onUserMoveMap === "function") this.onUserMoveMap();
   }
 
-  createMarkerElement(place) {
+  zoomOut() {
+    if (!this.map) return;
+    this.isProgrammaticMove = false;
+    this.map.zoomOut({ duration: 260 });
+    if (typeof this.onUserMoveMap === "function") this.onUserMoveMap();
+  }
+
+  recenter() {
+    this.fitCoreBounds(this.activeCityMeta, true);
+  }
+
+  getVisibleBounds() {
+    if (!this.map || !this.ready) return null;
+    const b = this.map.getBounds();
+    return {
+      west: b.getWest(),
+      south: b.getSouth(),
+      east: b.getEast(),
+      north: b.getNorth()
+    };
+  }
+
+  getZoom() {
+    return this.map ? this.map.getZoom() : 12.6;
+  }
+
+  /**
+   * Core-Cluster Bounding Box (10th-90th percentile within 12 km of median pin),
+   * clamped cleanly to zoom 11.8 .. 13.8 so every city opens on walkable neighborhoods.
+   */
+  fitCoreBounds(cityMeta = null, animate = true) {
+    if (!this.map || !this.ready) return;
+    const meta = cityMeta || this.activeCityMeta;
+    const valid = this.plottablePlaces;
+
+    if (!valid.length) {
+      if (meta && Number.isFinite(meta.lon) && Number.isFinite(meta.lat)) {
+        this.isProgrammaticMove = true;
+        this.map.easeTo({ center: [Number(meta.lon), Number(meta.lat)], zoom: 12.6, duration: animate ? 480 : 0 });
+      }
+      return;
+    }
+
+    const allLats = valid.map((p) => Number(p.lat)).sort((a, b) => a - b);
+    const allLons = valid.map((p) => Number(p.lon)).sort((a, b) => a - b);
+    const medLat = allLats[Math.floor(allLats.length / 2)];
+    const medLon = allLons[Math.floor(allLons.length / 2)];
+
+    let core = valid.filter((p) => haversineKm(medLat, medLon, Number(p.lat), Number(p.lon)) <= 12.0);
+    if (core.length < 3) core = valid;
+
+    if (core.length === 1) {
+      this.isProgrammaticMove = true;
+      this.map.easeTo({
+        center: [Number(core[0].lon), Number(core[0].lat)],
+        zoom: 13.4,
+        duration: animate ? 480 : 0
+      });
+      return;
+    }
+
+    const coreLats = core.map((p) => Number(p.lat)).sort((a, b) => a - b);
+    const coreLons = core.map((p) => Number(p.lon)).sort((a, b) => a - b);
+
+    const south = percentile(coreLats, 0.10);
+    const north = percentile(coreLats, 0.90);
+    const west = percentile(coreLons, 0.10);
+    const east = percentile(coreLons, 0.90);
+
+    const bounds = new maplibregl.LngLatBounds([west, south], [east, north]);
+    const cam = this.map.cameraForBounds(bounds, {
+      padding: { top: 76, right: 56, bottom: 56, left: 56 }
+    });
+
+    this.isProgrammaticMove = true;
+    if (cam && cam.center) {
+      const clampedZoom = Math.max(11.8, Math.min(13.8, Number(cam.zoom || 12.6)));
+      this.map.easeTo({
+        center: cam.center,
+        zoom: clampedZoom,
+        duration: animate ? 520 : 0
+      });
+    } else {
+      this.map.easeTo({ center: [medLon, medLat], zoom: 12.6, duration: animate ? 520 : 0 });
+    }
+  }
+
+  getZoomTier(zoom) {
+    if (zoom < 12.2) return 1;      // City Overview: Clusters + <=12 mini-pins
+    if (zoom < 14.0) return 2;      // Neighborhood: Compact 24-26px category icons
+    return 3;                        // Street Level: Full shape-coded pills & 30px icons
+  }
+
+  estimateMarkerBox(place, tier, isPriority) {
+    if (tier === 1 && !isPriority) return { w: 16, h: 16 };
+    if (tier === 2) {
+      if (place.category === "hotel" && this.activeCategory === "hotel") {
+        return { w: 42, h: 24 };
+      }
+      return place.category === "hotel" ? { w: 26, h: 26 } : { w: 24, h: 24 };
+    }
+    // Tier 3 (Street Level)
+    if (place.category === "hotel") {
+      const txt = formatStayPillLabel(place, false);
+      return { w: Math.max(46, txt.length * 8 + 18), h: 26 };
+    }
+    return { w: 30, h: 30 };
+  }
+
+  buildMarkerElement(place, tier, showMicroLabel) {
     const el = document.createElement("button");
     el.type = "button";
     el.dataset.pinId = place.id;
+    el.dataset.pinTier = String(tier);
     el.setAttribute("aria-label", `${place.name} (${place.guide_label})`);
 
-    if (place.category === "hotel") {
-      el.className = "roamly-pin pin-stay";
-      el.textContent = formatStayPillLabel(place);
-    } else if (place.category === "restaurant") {
-      el.className = "roamly-pin pin-dining";
-      el.innerHTML = MAP_ICON_FORK_KNIFE;
+    const saved = isShortlisted(place.id);
+    const activeOrHover = this.hoveredId === place.id || this.activeId === place.id;
+
+    if (tier === 1 && !activeOrHover) {
+      el.className = `roamly-pin pin-mini pin-cat-${place.category}`;
+      el.innerHTML = `<span class="pin-mini-dot"></span>`;
+    } else if (tier === 2) {
+      if (place.category === "hotel") {
+        if (this.activeCategory === "hotel") {
+          el.className = "roamly-pin pin-stay pin-compact";
+          el.textContent = formatStayPillLabel(place, true);
+        } else {
+          el.className = "roamly-pin pin-stay-icon pin-compact";
+          el.innerHTML = MAP_ICON_BED;
+        }
+      } else if (place.category === "restaurant") {
+        el.className = "roamly-pin pin-dining pin-compact";
+        el.innerHTML = MAP_ICON_FORK_KNIFE;
+      } else {
+        el.className = "roamly-pin pin-sight pin-compact";
+        el.innerHTML = MAP_ICON_LANDMARK;
+      }
     } else {
-      el.className = "roamly-pin pin-sight";
-      el.innerHTML = MAP_ICON_LANDMARK;
+      // Tier 3 (Street Level) or active priority pin
+      if (place.category === "hotel") {
+        el.className = "roamly-pin pin-stay";
+        el.textContent = formatStayPillLabel(place, false);
+      } else if (place.category === "restaurant") {
+        el.className = "roamly-pin pin-dining";
+        el.innerHTML = MAP_ICON_FORK_KNIFE;
+      } else {
+        el.className = "roamly-pin pin-sight";
+        el.innerHTML = MAP_ICON_LANDMARK;
+      }
+      if (showMicroLabel) {
+        const lbl = document.createElement("span");
+        lbl.className = "pin-micro-label";
+        lbl.textContent = place.name.length > 22 ? `${place.name.slice(0, 21)}…` : place.name;
+        el.appendChild(lbl);
+      }
     }
 
-    if (isShortlisted(place.id)) el.classList.add("is-saved");
-    if (this.hoveredId === place.id || this.activeId === place.id) el.classList.add("is-hovered");
+    if (saved) el.classList.add("is-saved");
+    if (activeOrHover) el.classList.add("is-hovered");
 
     el.addEventListener("mouseenter", () => {
       this.setHoveredPlace(place.id);
@@ -188,163 +520,176 @@ export class RoamlyCityMap {
     return el;
   }
 
-  selectVisiblePlacesForMarkers() {
-    const valid = this.places.filter(
-      (p) => Number.isFinite(Number(p.lon)) && Number.isFinite(Number(p.lat))
-    );
-    if (valid.length <= MAX_DOM_MARKERS) return valid;
-
-    const bounds = this.map ? this.map.getBounds() : null;
-    const picked = [];
-    const seen = new Set();
-
-    const add = (p) => {
-      if (!p || seen.has(p.id)) return;
-      seen.add(p.id);
-      picked.push(p);
-    };
-
-    // Always include active, hovered, and shortlisted pins
-    if (this.activeId && this.placeById.has(this.activeId)) add(this.placeById.get(this.activeId));
-    if (this.hoveredId && this.placeById.has(this.hoveredId)) add(this.placeById.get(this.hoveredId));
-    for (const p of valid) {
-      if (isShortlisted(p.id)) add(p);
-    }
-
-    const inView = bounds
-      ? valid.filter((p) => bounds.contains([Number(p.lon), Number(p.lat)]))
-      : valid;
-    const pool = inView.length ? inView : valid;
-
-    // Guarantee balanced category representation (Stays price pills + Dining circles + Sights squircles)
-    const quotas = [
-      { cat: "hotel",      limit: 30 },
-      { cat: "restaurant", limit: 45 },
-      { cat: "attraction", limit: 35 }
-    ];
-    for (const { cat, limit } of quotas) {
-      let count = 0;
-      for (const p of pool) {
-        if (count >= limit || picked.length >= MAX_DOM_MARKERS) break;
-        if (p.category === cat) {
-          if (!seen.has(p.id)) {
-            add(p);
-            count++;
-          }
-        }
-      }
-    }
-
-    // Fill remaining slots from in-viewport, then overall top-ranked list
-    for (const p of pool) {
-      if (picked.length >= MAX_DOM_MARKERS) break;
-      add(p);
-    }
-    for (const p of valid) {
-      if (picked.length >= MAX_DOM_MARKERS) break;
-      add(p);
-    }
-
-    return picked;
-  }
-
-  syncMarkers() {
+  /**
+   * Computes non-overlapping viewport DOM markers (<= 45) according to the active zoom tier.
+   * Priority: 1. Hovered/Selected -> 2. Shortlisted -> 3. Unclustered visible places by rank.
+   */
+  syncViewportMarkers() {
     if (!this.map || !this.ready) return;
 
-    const densitySrc = this.map.getSource(DENSITY_SOURCE_ID);
-    if (densitySrc) {
-      densitySrc.setData(
-        this.places.length > MAX_DOM_MARKERS
-          ? buildDensityGeoJSON(this.places)
-          : { type: "FeatureCollection", features: [] }
-      );
+    const zoom = this.map.getZoom();
+    const tier = this.getZoomTier(zoom);
+    const showMicroLabels = zoom >= 15.2;
+    const bounds = this.map.getBounds();
+
+    // Collect unclustered feature IDs currently rendered by MapLibre
+    let unclusteredIds = null;
+    if (zoom < 13.6 && this.map.getLayer("places-anchor-dots")) {
+      const feats = this.map.queryRenderedFeatures({ layers: ["places-anchor-dots"] });
+      unclusteredIds = new Set(feats.map((f) => f.properties?.id).filter(Boolean));
     }
 
-    const desired = this.selectVisiblePlacesForMarkers();
-    const desiredIds = new Set(desired.map((p) => p.id));
+    // Build prioritized candidate pools inside current viewport
+    const priorityPlaces = [];
+    const regularPlaces = [];
+    const seenIds = new Set();
 
-    // Remove stale markers
+    const pushPriority = (p) => {
+      if (!p || seenIds.has(p.id)) return;
+      if (!bounds.contains([Number(p.lon), Number(p.lat)])) return;
+      seenIds.add(p.id);
+      priorityPlaces.push(p);
+    };
+
+    if (this.activeId && this.placeById.has(this.activeId)) pushPriority(this.placeById.get(this.activeId));
+    if (this.hoveredId && this.placeById.has(this.hoveredId)) pushPriority(this.placeById.get(this.hoveredId));
+    for (const p of this.plottablePlaces) {
+      if (isShortlisted(p.id)) pushPriority(p);
+    }
+
+    for (const p of this.plottablePlaces) {
+      if (seenIds.has(p.id)) continue;
+      if (!bounds.contains([Number(p.lon), Number(p.lat)])) continue;
+      if (unclusteredIds && !unclusteredIds.has(p.id)) continue;
+      seenIds.add(p.id);
+      regularPlaces.push(p);
+    }
+
+    regularPlaces.sort((a, b) => placeRankScore(b) - placeRankScore(a));
+
+    const maxRegular = tier === 1 ? 12 : MAX_DOM_MARKERS;
+    const placedBoxes = [];
+    const overlaps = (box) =>
+      placedBoxes.some(
+        (b) => !(box.x2 < b.x1 || box.x1 > b.x2 || box.y2 < b.y1 || box.y1 > b.y2)
+      );
+
+    const selected = [];
+    const canvasRect = this.containerEl.getBoundingClientRect();
+    const cw = canvasRect.width || 600;
+    const ch = canvasRect.height || 600;
+
+    // 1. Priority pins (Hovered, Selected, Shortlisted) bypass collision culling
+    for (const p of priorityPlaces) {
+      if (selected.length >= MAX_DOM_MARKERS) break;
+      const pt = this.map.project([Number(p.lon), Number(p.lat)]);
+      const sz = this.estimateMarkerBox(p, tier, true);
+      placedBoxes.push({
+        x1: pt.x - sz.w / 2 - COLLISION_PAD_PX,
+        y1: pt.y - sz.h / 2 - COLLISION_PAD_PX,
+        x2: pt.x + sz.w / 2 + COLLISION_PAD_PX,
+        y2: pt.y + sz.h / 2 + COLLISION_PAD_PX
+      });
+      selected.push({ place: p, isPriority: true, showLabel: false });
+    }
+
+    // 2. Regular unclustered pins with strict >= 8px screen-space collision culling
+    let regCount = 0;
+    let labelsUsed = 0;
+    for (const p of regularPlaces) {
+      if (selected.length >= MAX_DOM_MARKERS || regCount >= maxRegular) break;
+      const pt = this.map.project([Number(p.lon), Number(p.lat)]);
+      if (pt.x < 16 || pt.x > cw - 16 || pt.y < 64 || pt.y > ch - 24) continue;
+      const sz = this.estimateMarkerBox(p, tier, false);
+      const box = {
+        x1: pt.x - sz.w / 2 - COLLISION_PAD_PX,
+        y1: pt.y - sz.h / 2 - COLLISION_PAD_PX,
+        x2: pt.x + sz.w / 2 + COLLISION_PAD_PX,
+        y2: pt.y + sz.h / 2 + COLLISION_PAD_PX
+      };
+      if (overlaps(box)) continue;
+
+      let giveLabel = false;
+      if (showMicroLabels && labelsUsed < 10) {
+        const lblBox = { x1: pt.x - 54, y1: pt.y + sz.h / 2 + 2, x2: pt.x + 54, y2: pt.y + sz.h / 2 + 20 };
+        if (!overlaps(lblBox)) {
+          placedBoxes.push(lblBox);
+          giveLabel = true;
+          labelsUsed++;
+        }
+      }
+
+      placedBoxes.push(box);
+      selected.push({ place: p, isPriority: false, showLabel: giveLabel });
+      regCount++;
+    }
+
+    // Reconcile DOM markers cleanly (only recreate if tier/category/label mode changed)
+    const desiredMap = new Map(selected.map((s) => [s.place.id, s]));
+    const modeSig = `${tier}:${this.activeCategory}`;
+
     for (const [id, entry] of this.markersById.entries()) {
-      if (!desiredIds.has(id)) {
+      const next = desiredMap.get(id);
+      if (!next || entry.modeSig !== modeSig || entry.showLabel !== next.showLabel) {
         entry.marker.remove();
         this.markersById.delete(id);
       }
     }
 
-    // Add or update desired markers
-    for (const p of desired) {
-      const existing = this.markersById.get(p.id);
+    for (const { place, showLabel } of selected) {
+      const existing = this.markersById.get(place.id);
       if (existing) {
-        existing.el.classList.toggle("is-saved", isShortlisted(p.id));
-        existing.el.classList.toggle("is-hovered", this.hoveredId === p.id || this.activeId === p.id);
+        existing.el.classList.toggle("is-saved", isShortlisted(place.id));
+        existing.el.classList.toggle("is-hovered", this.hoveredId === place.id || this.activeId === place.id);
       } else {
-        const el = this.createMarkerElement(p);
+        const el = this.buildMarkerElement(place, tier, showLabel);
         const marker = new maplibregl.Marker({ element: el, anchor: "center" })
-          .setLngLat([Number(p.lon), Number(p.lat)])
+          .setLngLat([Number(place.lon), Number(place.lat)])
           .addTo(this.map);
-        this.markersById.set(p.id, { marker, el, place: p });
+        this.markersById.set(place.id, { marker, el, place, modeSig, showLabel });
       }
     }
   }
 
-  setPlaces(places, { fit = false, cityMeta = null, animateFit = true } = {}) {
-    this.places = places || [];
-    this.placeById = new Map(this.places.map((p) => [p.id, p]));
+  setPlaces(places, { fit = false, cityMeta = null, activeCategory = "all", animateFit = true } = {}) {
+    if (cityMeta) this.activeCityMeta = cityMeta;
+    this.activeCategory = activeCategory || "all";
+
+    this.plottablePlaces = filterPlottablePlaces(places, this.activeCityMeta);
+    this.placeById = new Map(this.plottablePlaces.map((p) => [p.id, p]));
 
     if (!this.map) {
-      const lon = cityMeta?.lon ?? this.places[0]?.lon ?? 2.3522;
-      const lat = cityMeta?.lat ?? this.places[0]?.lat ?? 48.8566;
-      this.pendingSync = { cityMeta, fit };
-      this.ensureInitialized(lon, lat, 12);
-      return;
+      const lon = this.activeCityMeta?.lon ?? this.plottablePlaces[0]?.lon ?? 2.3522;
+      const lat = this.activeCityMeta?.lat ?? this.plottablePlaces[0]?.lat ?? 48.8566;
+      this.pendingSync = { cityMeta: this.activeCityMeta, fit };
+      this.ensureInitialized(lon, lat, 12.6);
+      return this.plottablePlaces.length;
     }
 
     if (!this.ready) {
-      this.pendingSync = { cityMeta, fit };
-      return;
+      this.pendingSync = { cityMeta: this.activeCityMeta, fit };
+      return this.plottablePlaces.length;
     }
+
+    const src = this.map.getSource(PLACES_SOURCE_ID);
+    if (src) src.setData(buildPlacesGeoJSON(this.plottablePlaces));
 
     if (this.hoveredId && !this.placeById.has(this.hoveredId)) {
       this.setHoveredPlace(null);
     }
+
     if (fit) {
-      this.fitPlaces(cityMeta, animateFit);
+      this.fitCoreBounds(this.activeCityMeta, animateFit);
     }
-    this.syncMarkers();
-  }
 
-  fitPlaces(cityMeta = null, animate = true) {
-    if (!this.map || !this.ready) return;
-    const valid = this.places.filter(
-      (p) => Number.isFinite(Number(p.lon)) && Number.isFinite(Number(p.lat))
-    );
-
-    if (valid.length >= 2) {
-      const bounds = new maplibregl.LngLatBounds();
-      for (const p of valid) bounds.extend([Number(p.lon), Number(p.lat)]);
-      this.map.fitBounds(bounds, {
-        padding: { top: 76, right: 48, bottom: 48, left: 48 },
-        maxZoom: 14.5,
-        duration: animate ? 520 : 0
-      });
-    } else if (valid.length === 1) {
-      this.map.easeTo({
-        center: [Number(valid[0].lon), Number(valid[0].lat)],
-        zoom: 13.5,
-        duration: animate ? 480 : 0
-      });
-    } else if (cityMeta && Number.isFinite(cityMeta.lon) && Number.isFinite(cityMeta.lat)) {
-      this.map.easeTo({
-        center: [Number(cityMeta.lon), Number(cityMeta.lat)],
-        zoom: 12,
-        duration: animate ? 480 : 0
-      });
-    }
+    // Allow MapLibre cluster index to settle one frame before querying rendered features
+    requestAnimationFrame(() => this.syncViewportMarkers());
+    return this.plottablePlaces.length;
   }
 
   setActivePlace(placeId) {
     this.activeId = placeId;
-    this.syncMarkers();
+    this.syncViewportMarkers();
   }
 
   setHoveredPlace(placeId) {
@@ -357,22 +702,32 @@ export class RoamlyCityMap {
 
     if (!this.map || !this.ready) return;
 
+    const pulseSrc = this.map.getSource(PULSE_SOURCE_ID);
+
     if (!placeId || !this.placeById.has(placeId)) {
+      if (pulseSrc) pulseSrc.setData({ type: "FeatureCollection", features: [] });
       if (this.hoverPopup) this.hoverPopup.remove();
       return;
-    }
-
-    // Ensure hovered place has an active DOM marker even if beyond top 120
-    if (!this.markersById.has(placeId)) {
-      this.syncMarkers();
-    }
-    if (this.markersById.has(placeId)) {
-      this.markersById.get(placeId).el.classList.add("is-hovered");
     }
 
     const p = this.placeById.get(placeId);
     const coords = [Number(p.lon), Number(p.lat)];
     if (!Number.isFinite(coords[0]) || !Number.isFinite(coords[1])) return;
+
+    // Gently pulse WebGL ring even if pin is currently inside a cluster
+    if (pulseSrc) {
+      pulseSrc.setData({
+        type: "FeatureCollection",
+        features: [{ type: "Feature", geometry: { type: "Point", coordinates: coords }, properties: {} }]
+      });
+    }
+
+    if (!this.markersById.has(placeId)) {
+      this.syncViewportMarkers();
+    }
+    if (this.markersById.has(placeId)) {
+      this.markersById.get(placeId).el.classList.add("is-hovered");
+    }
 
     if (this.hoverPopup) {
       const priceDisplay = p.category === "hotel" && Number(p.est_cost_usd) >= 40
@@ -385,21 +740,22 @@ export class RoamlyCityMap {
             <span class="map-popup-name">${escapeHtml(p.name)}</span>
             <span class="price-tag">${escapeHtml(priceDisplay)}</span>
           </div>
-          <div class="map-popup-sub">${escapeHtml(p.guide_label || "")}</div>
+          <div class="map-popup-sub">${escapeHtml(p.cuisine_or_type || p.guide_label || "")}</div>
         `)
         .addTo(this.map);
     }
   }
 
   focusPlace(place) {
-    if (!this.map || !this.ready || !place) return;
+    if (!this.map || !this.ready || !place || place.approx_location || place.coord_outlier) return;
     const lon = Number(place.lon);
     const lat = Number(place.lat);
     if (!Number.isFinite(lon) || !Number.isFinite(lat)) return;
+    this.isProgrammaticMove = true;
     this.map.easeTo({
       center: [lon, lat],
-      zoom: Math.max(this.map.getZoom(), 13.5),
-      duration: 400
+      zoom: Math.max(this.map.getZoom(), 14.4),
+      duration: 420
     });
   }
 }
@@ -423,7 +779,7 @@ export class RoamlyDayMap {
       container: this.containerEl,
       style: OPENFREEMAP_LIBERTY_STYLE,
       center: [centerLon, centerLat],
-      zoom: 12,
+      zoom: 12.6,
       attributionControl: false
     });
 
@@ -474,7 +830,11 @@ export class RoamlyDayMap {
 
   renderDayStops(stops) {
     const valid = (stops || []).filter(
-      (s) => s.place && Number.isFinite(Number(s.place.lon)) && Number.isFinite(Number(s.place.lat))
+      (s) =>
+        s.place &&
+        !s.place.approx_location &&
+        Number.isFinite(Number(s.place.lon)) &&
+        Number.isFinite(Number(s.place.lat))
     );
 
     if (!this.map) {

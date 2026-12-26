@@ -18,6 +18,13 @@ export const MAP_ICON_LANDMARK = `
   </svg>
 `;
 
+export const MAP_ICON_BED = `
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M3 18v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7"/>
+    <path d="M3 15h18"/><path d="M6 9V6.5a1.5 1.5 0 0 1 1.5-1.5h9A1.5 1.5 0 0 1 18 6.5V9"/>
+  </svg>
+`;
+
 const MEDALLION_SPECS = {
   // === DINING (7) ===
   sushi_seafood: {

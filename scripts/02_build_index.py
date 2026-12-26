@@ -489,9 +489,12 @@ def deduplicate_city_stays(places: list[dict[str, Any]]) -> tuple[list[dict[str,
 
         matched = None
         for existing in merged:
+            either_approx = bool(existing.get("approx_location")) or bool(item.get("approx_location"))
             dist_m = haversine_km(existing["lat"], existing["lon"], item["lat"], item["lon"]) * 1000.0
-            # Match if within 100m AND similar name, OR exact normalized name when one uses city centroid coords
+            # Match if within 100m AND similar name, OR similar name when either side only has approx city-center coords
             if (dist_m <= 100.0 and stay_names_similar(existing["name"], item["name"])) or (
+                either_approx and stay_names_similar(existing["name"], item["name"])
+            ) or (
                 norm_text(existing["name"]) == norm_text(item["name"])
             ):
                 matched = existing
@@ -528,11 +531,19 @@ def deduplicate_city_stays(places: list[dict[str, Any]]) -> tuple[list[dict[str,
             matched["review_count"] = item.get("review_count")
         if len(item.get("summary") or "") > len(matched.get("summary") or ""):
             matched["summary"] = item["summary"]
-        # Upgrade coordinates if existing had generic city centroid and incoming has real address/coords
-        if matched.get("address") == f"{matched['city']}, {matched['country']}" and item.get("address") and item["address"] != matched["address"]:
-            matched["address"] = item["address"]
+        # Upgrade coordinates if existing had approximate city centroid and incoming has genuine geocoded coords
+        if matched.get("approx_location") and not item.get("approx_location"):
             matched["lat"] = item["lat"]
             matched["lon"] = item["lon"]
+            matched["approx_location"] = False
+            if item.get("address") and item["address"] != f"{matched['city']}, {matched['country']}":
+                matched["address"] = item["address"]
+        elif matched.get("address") == f"{matched['city']}, {matched['country']}" and item.get("address") and item["address"] != matched["address"]:
+            matched["address"] = item["address"]
+            if not item.get("approx_location"):
+                matched["lat"] = item["lat"]
+                matched["lon"] = item["lon"]
+                matched["approx_location"] = False
 
     # Enforce strict hostel visibility rule after merging
     for h in merged:
@@ -668,8 +679,14 @@ def main() -> int:
                 continue
             cobj = city_index.cities[slug]
 
-            lat = safe_float(row.get("Latitude")) or cobj["lat"]
-            lon = safe_float(row.get("Longitude")) or cobj["lon"]
+            raw_lat = safe_float(row.get("Latitude"))
+            raw_lon = safe_float(row.get("Longitude"))
+            has_real_coords = (
+                raw_lat is not None and raw_lon is not None
+                and not (abs(raw_lat) < 1e-5 and abs(raw_lon) < 1e-5)
+            )
+            lat = raw_lat if has_real_coords else cobj["lat"]
+            lon = raw_lon if has_real_coords else cobj["lon"]
             guide_tier, guide_label, stars = map_michelin_award(clean_str(row.get("Award")))
             green_star = str(row.get("GreenStar") or "").strip() in ("1", "1.0", "true", "True")
             price_tier, price_label, est_cost = map_michelin_price(clean_str(row.get("Price")), guide_tier)
@@ -697,6 +714,7 @@ def main() -> int:
                 "cuisine_or_type": cuisine,
                 "lat": round(lat, 6),
                 "lon": round(lon, 6),
+                "approx_location": not has_real_coords,
                 "address": address,
                 "summary": summary,
                 "url": url,
@@ -776,6 +794,7 @@ def main() -> int:
                     "cuisine_or_type": f"Luxury Hotel{forbes_note}",
                     "lat": cobj["lat"],
                     "lon": cobj["lon"],
+                    "approx_location": True,
                     "address": f"{cobj['name']}, {cobj['country']}",
                     "summary": summary,
                     "url": url,
@@ -911,6 +930,10 @@ def main() -> int:
                 f"{f' ({aid})' if aid else ''}, located in {cobj['name']}, {cobj['country']}."
             )
 
+            has_svami_coords = (
+                lat is not None and lon is not None
+                and not (abs(lat) < 1e-5 and abs(lon) < 1e-5)
+            )
             places_by_city[slug].append(
                 {
                     "id": unique_id(f"svami-{slug}-{slugify(hname)}"),
@@ -933,8 +956,9 @@ def main() -> int:
                     "review_count": None,
                     "image_url": None,
                     "cuisine_or_type": subtype,
-                    "lat": round(lat if lat is not None else cobj["lat"], 6),
-                    "lon": round(lon if lon is not None else cobj["lon"], 6),
+                    "lat": round(lat if has_svami_coords else cobj["lat"], 6),
+                    "lon": round(lon if has_svami_coords else cobj["lon"], 6),
+                    "approx_location": not has_svami_coords,
                     "address": f"{cobj['name']}, {cobj['country']}",
                     "summary": summary,
                     "url": url,
@@ -1280,8 +1304,14 @@ def main() -> int:
             est_cost = int(safe_float(rec.get("est_cost_usd")) or 150)
             src_name = clean_str(rec.get("source")) or src_key
             badges = rec.get("badges") if isinstance(rec.get("badges"), list) and rec.get("badges") else [g_label]
-            la = safe_float(rec.get("lat")) or cobj["lat"]
-            lo = safe_float(rec.get("lon")) or cobj["lon"]
+            raw_la = safe_float(rec.get("lat"))
+            raw_lo = safe_float(rec.get("lon"))
+            has_stay_coords = (
+                raw_la is not None and raw_lo is not None
+                and not (abs(raw_la) < 1e-5 and abs(raw_lo) < 1e-5)
+            )
+            la = raw_la if has_stay_coords else cobj["lat"]
+            lo = raw_lo if has_stay_coords else cobj["lon"]
 
             places_by_city[slug].append(
                 {
@@ -1292,7 +1322,7 @@ def main() -> int:
                     "country": cobj["country"],
                     "category": "hotel",
                     "stay_segment": seg,
-                    "visibility": vis,
+                    "visibility": "published" if vis != "staged" else "staged",
                     "guide_tier": g_tier,
                     "guide_label": g_label,
                     "source": src_name,
@@ -1307,6 +1337,7 @@ def main() -> int:
                     "cuisine_or_type": clean_str(rec.get("cuisine_or_type")) or g_label,
                     "lat": round(la, 6),
                     "lon": round(lo, 6),
+                    "approx_location": not has_stay_coords,
                     "address": clean_str(rec.get("address")) or f"{cobj['name']}, {cobj['country']}",
                     "summary": trim_summary(rec.get("summary") or f"{g_label} in {cobj['name']}."),
                     "url": clean_str(rec.get("url")),
@@ -1323,13 +1354,23 @@ def main() -> int:
             }
 
     # =========================================================================
-    # 9. SPATIAL + NAME DEDUPLICATION, STRICT HOSTEL STAGING & VOLUME RANKING
+    # 9. SPATIAL + NAME DEDUPLICATION, COORDINATE GUARDRAILS & VOLUME RANKING
     # =========================================================================
+    geocode_cache_path = stays_dir / "geocode_cache.json"
+    geocode_cache: dict[str, Any] = {}
+    if geocode_cache_path.exists():
+        try:
+            geocode_cache = json.loads(geocode_cache_path.read_text(encoding="utf-8"))
+        except Exception:
+            geocode_cache = {}
+
     all_cities: list[dict[str, Any]] = []
     staged_hostels_by_city: dict[str, list[dict[str, Any]]] = {}
     staged_hostels_index: list[dict[str, Any]] = []
     total_dups_merged = 0
     total_stay_dups_merged = 0
+    total_approx_flagged = 0
+    total_outliers_flagged = 0
     per_city_dedup_stats: dict[str, dict[str, int]] = {}
     published_stay_totals = {"flagship_luxury": 0, "boutique_design": 0, "budget_gem": 0}
 
@@ -1338,10 +1379,57 @@ def main() -> int:
         if not raw_places:
             continue
 
+        # Apply optional cached Nominatim coordinates to ungeocoded places before deduplication
+        if geocode_cache:
+            for p in raw_places:
+                if p.get("approx_location"):
+                    gkey = f"{slug}::{norm_text(p.get('name', ''))}"
+                    hit = geocode_cache.get(gkey)
+                    if isinstance(hit, dict) and hit.get("lat") is not None and hit.get("lon") is not None:
+                        gla, glo = safe_float(hit.get("lat")), safe_float(hit.get("lon"))
+                        if gla is not None and glo is not None and haversine_km(cobj["lat"], cobj["lon"], gla, glo) <= 40.0:
+                            p["lat"] = round(gla, 6)
+                            p["lon"] = round(glo, 6)
+                            p["approx_location"] = False
+                            if hit.get("address") and p.get("address") == f"{cobj['name']}, {cobj['country']}":
+                                p["address"] = clean_str(hit["address"])
+
         places, attr_dups = deduplicate_city_attractions(raw_places)
         places, stay_dups = deduplicate_city_stays(places)
         total_dups_merged += attr_dups
         total_stay_dups_merged += stay_dups
+
+        # Coordinate validation & outlier guardrail (> 40 km from median valid cluster)
+        valid_lats = sorted(
+            float(p["lat"]) for p in places
+            if not p.get("approx_location")
+            and p.get("lat") is not None and p.get("lon") is not None
+            and not (abs(float(p["lat"])) < 1e-5 and abs(float(p["lon"])) < 1e-5)
+        )
+        valid_lons = sorted(
+            float(p["lon"]) for p in places
+            if not p.get("approx_location")
+            and p.get("lat") is not None and p.get("lon") is not None
+            and not (abs(float(p["lat"])) < 1e-5 and abs(float(p["lon"])) < 1e-5)
+        )
+        med_lat = valid_lats[len(valid_lats) // 2] if valid_lats else cobj["lat"]
+        med_lon = valid_lons[len(valid_lons) // 2] if valid_lons else cobj["lon"]
+
+        for p in places:
+            la = safe_float(p.get("lat"))
+            lo = safe_float(p.get("lon"))
+            is_zero = la is None or lo is None or (abs(la) < 1e-5 and abs(lo) < 1e-5)
+            is_approx = bool(p.get("approx_location")) or is_zero
+            is_outlier = False
+            if not is_approx and haversine_km(med_lat, med_lon, la, lo) > 40.0:
+                is_outlier = True
+                is_approx = True
+                total_outliers_flagged += 1
+            p["approx_location"] = is_approx
+            if is_outlier:
+                p["coord_outlier"] = True
+            if is_approx:
+                total_approx_flagged += 1
 
         # Separate strictly staged hostels from published items
         staged_hostels = [p for p in places if p.get("stay_segment") == "hostel" or p.get("visibility") == "staged"]

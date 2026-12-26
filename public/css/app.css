@@ -1446,27 +1446,92 @@ body.has-city .topbar-search {
   color: var(--ink-primary);
 }
 
+.approx-note {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
 /* ==========================================================================
-   SHAPE-DIFFERENTIATED 2D MAP PINS
-   - Stays: White rectangular price pill with dark border
-   - Dining: Charcoal circle with crisp white fork-and-knife SVG
-   - Sights: Pure white rounded-square (squircle) with dark border & column SVG
-   - Hovered / Active / Shortlisted: Sunset Terracotta (#E86A33)
+   SHAPE-DIFFERENTIATED 2D MAP PINS (ZOOM-ADAPTIVE TIERS 1-3)
+   CRITICAL: Preserve MapLibre's position:absolute on .maplibregl-marker!
    ========================================================================== */
+.maplibregl-marker {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+}
+
 .roamly-pin {
-  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   user-select: none;
+  padding: 0;
   transition: transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
   box-shadow: 0 3px 10px rgba(24, 34, 31, 0.22);
 }
 
-/* Stays: White rectangular price pill */
+/* Tier 1 (< 12.2): Compact 16x16 mini-pins (never wide price pills) */
+.roamly-pin.pin-mini {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 2px solid var(--ink-primary);
+  box-shadow: 0 2px 6px rgba(24, 34, 31, 0.22);
+}
+
+.roamly-pin.pin-mini .pin-mini-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ink-primary);
+}
+
+.roamly-pin.pin-mini.pin-cat-hotel .pin-mini-dot { background: var(--brand-pine); }
+.roamly-pin.pin-mini.pin-cat-restaurant .pin-mini-dot { background: var(--ink-primary); }
+.roamly-pin.pin-mini.pin-cat-attraction .pin-mini-dot { background: #2558B8; }
+
+.roamly-pin.pin-mini.is-saved .pin-mini-dot,
+.roamly-pin.pin-mini.is-hovered .pin-mini-dot {
+  background: #FFFFFF;
+}
+
+/* Tier 2 (12.2 - 13.9): Compact 24-26px category icons */
+.roamly-pin.pin-stay-icon.pin-compact {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: #FFFFFF;
+  color: var(--ink-primary);
+  border: 1.6px solid var(--ink-primary);
+}
+
+.roamly-pin.pin-stay.pin-compact {
+  min-width: 36px;
+  height: 24px;
+  padding: 0 7px;
+  font-size: 10.5px;
+}
+
+.roamly-pin.pin-dining.pin-compact {
+  width: 24px;
+  height: 24px;
+}
+
+.roamly-pin.pin-sight.pin-compact {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+}
+
+/* Tier 3 (>= 14.0): Full signature shape-differentiated pins */
 .roamly-pin.pin-stay {
-  min-width: 42px;
+  min-width: 44px;
   height: 26px;
   padding: 0 8px;
   border-radius: 7px;
@@ -1479,24 +1544,41 @@ body.has-city .topbar-search {
   font-weight: 700;
 }
 
-/* Dining: Charcoal circle with white fork-and-knife icon */
 .roamly-pin.pin-dining {
-  width: 28px;
-  height: 28px;
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
   background: var(--ink-primary);
   color: #FFFFFF;
   border: 2px solid #FFFFFF;
 }
 
-/* Sights: Pure white squircle with dark border & landmark column icon */
 .roamly-pin.pin-sight {
-  width: 28px;
-  height: 28px;
+  width: 30px;
+  height: 30px;
   border-radius: 8px;
   background: #FFFFFF;
   color: var(--ink-primary);
   border: 1.75px solid var(--ink-primary);
+}
+
+/* Street-level micro-label (>= 15.2) */
+.pin-micro-label {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--border-soft);
+  color: var(--ink-primary);
+  font-family: var(--font-display);
+  font-size: 10.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 2px 6px rgba(24, 34, 31, 0.14);
 }
 
 /* Sunset Terracotta strictly for Saved, Hovered, or Active pins */
@@ -1508,15 +1590,105 @@ body.has-city .topbar-search {
   border-color: #FFFFFF !important;
 }
 
+.roamly-pin.is-saved { z-index: 20; }
 .roamly-pin.is-hovered,
 .roamly-pin:hover {
-  transform: scale(1.18);
-  z-index: 20;
+  z-index: 30;
   box-shadow: 0 6px 18px rgba(232, 106, 51, 0.42);
 }
 
-.roamly-pin.is-saved {
-  z-index: 12;
+/* Floating "Search this area" Pill (Top-Center of 2D Map) */
+.search-area-wrap {
+  position: absolute;
+  top: 62px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 7;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.search-area-wrap.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.search-area-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 0 15px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(24, 34, 31, 0.14);
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+  color: var(--ink-primary);
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--shadow-md);
+  transition: all 0.14s ease;
+}
+
+.search-area-pill:hover {
+  background: #FFFFFF;
+  border-color: var(--brand-pine);
+  color: var(--brand-pine);
+}
+
+.search-area-pill.active {
+  background: var(--brand-pine);
+  border-color: var(--brand-pine);
+  color: #FFFFFF;
+}
+
+/* Floating Bottom-Right Map Controls Stack (+ / - / Recenter) */
+.map-controls-stack {
+  position: absolute;
+  right: 16px;
+  bottom: 42px;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.map-ctrl-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(24, 34, 31, 0.12);
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  color: var(--ink-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow-md);
+  transition: all 0.14s ease;
+}
+
+.map-ctrl-btn:hover {
+  background: #FFFFFF;
+  border-color: var(--brand-pine);
+  color: var(--brand-pine);
+}
+
+.map-ctrl-btn:active { transform: scale(0.95); }
+
+@media (max-width: 767px) {
+  .map-controls-stack {
+    right: 12px;
+    bottom: 84px;
+  }
+  .map-ctrl-btn {
+    width: 44px;
+    height: 44px;
+  }
 }
 
 /* MapLibre Popup */
