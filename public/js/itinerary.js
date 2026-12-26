@@ -16,8 +16,74 @@ import {
   escapeHtml,
   showToast
 } from "./state.js";
+import { RoamlyDayMap } from "./cityMap.js";
 
 const SLOT_ORDER = Object.fromEntries(TIME_SLOTS.map((s, i) => [s, i]));
+let dayMapInstance = null;
+let dayMapVisible = false;
+let activeDayMapId = null;
+
+function renderDayMapPreview() {
+  const panel = document.getElementById("dayMapPanel");
+  const tabsEl = document.getElementById("dayMapTabs");
+  const summaryEl = document.getElementById("dayMapSummary");
+  const canvasEl = document.getElementById("dayMapCanvas");
+  const toggleBtn = document.getElementById("toggleDayMapBtn");
+
+  if (!panel || !canvasEl) return;
+  panel.style.display = dayMapVisible ? "block" : "none";
+  if (toggleBtn) {
+    toggleBtn.setAttribute("aria-expanded", String(dayMapVisible));
+    toggleBtn.classList.toggle("btn-primary", dayMapVisible);
+    const span = toggleBtn.querySelector("span");
+    if (span) span.textContent = dayMapVisible ? "Hide Day Map" : "Show Day Map";
+  }
+  if (!dayMapVisible) return;
+
+  const days = appState.itinerary.days || [];
+  if (!days.length) return;
+  if (!activeDayMapId || !days.some((d) => d.id === activeDayMapId)) {
+    const firstWithStops = days.find((d) => d.itemIds.length > 0);
+    activeDayMapId = (firstWithStops || days[0]).id;
+  }
+
+  if (tabsEl) {
+    tabsEl.innerHTML = days.map((d) => `
+      <button class="day-map-tab ${d.id === activeDayMapId ? "active" : ""}" data-day-map-id="${escapeHtml(d.id)}" type="button">
+        ${escapeHtml(d.label)} (${d.itemIds.length})
+      </button>
+    `).join("");
+
+    tabsEl.querySelectorAll("[data-day-map-id]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeDayMapId = btn.dataset.dayMapId;
+        renderDayMapPreview();
+      });
+    });
+  }
+
+  const day = days.find((d) => d.id === activeDayMapId) || days[0];
+  const stops = day.itemIds
+    .map((id) => ({
+      place: getShortlistPlaceById(id),
+      slot: appState.itinerary.itemMeta[id]?.slot || defaultSlotForPlace(getShortlistPlaceById(id))
+    }))
+    .filter((s) => s.place);
+
+  if (summaryEl) {
+    summaryEl.textContent = stops.length
+      ? `${day.label}: ${stops.length} chronological ${stops.length === 1 ? "stop" : "stops"} plotted`
+      : `${day.label}: Drop places into this day to preview their route`;
+  }
+
+  if (!dayMapInstance) {
+    dayMapInstance = new RoamlyDayMap(canvasEl);
+  }
+  requestAnimationFrame(() => {
+    dayMapInstance.resize();
+    dayMapInstance.renderDayStops(stops);
+  });
+}
 
 export function computeDayCost(itemIds) {
   let sum = 0;
@@ -401,6 +467,8 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange }) {
       renderItineraryStudio({ onOpenPdf, onShortlistChange });
     });
   });
+
+  renderDayMapPreview();
 }
 
 export function bindItineraryToolbar({ onOpenPdf, onShortlistChange }) {
@@ -419,6 +487,11 @@ export function bindItineraryToolbar({ onOpenPdf, onShortlistChange }) {
   endInput?.addEventListener("change", () => {
     appState.itinerary.endDate = endInput.value;
     persistItinerary();
+  });
+
+  document.getElementById("toggleDayMapBtn")?.addEventListener("click", () => {
+    dayMapVisible = !dayMapVisible;
+    renderDayMapPreview();
   });
 
   document.getElementById("addDayBtn")?.addEventListener("click", () => {

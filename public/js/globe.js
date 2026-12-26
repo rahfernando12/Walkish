@@ -1,6 +1,10 @@
 /**
  * Roamly Interactive 3D Orthographic Canvas Globe (D3 v7 + TopoJSON)
- * Sunlit Modern Cartography Palette (Deep Pine & Sunset Terracotta)
+ * Sunlit Modern Cartography Palette:
+ *   Ocean: Deep Botanical Slate-Pine (#183932 -> #0F2621)
+ *   Land:  Warm Sand / Parchment (#E9E3D7) with subtle stone borders
+ *   Pins:  Deep Pine + Ivory hubs, Sunset Terracotta (#E86A33) active pulse
+ *   Sizing: ResizeObserver-driven full-height canvas with devicePixelRatio
  */
 
 import { appState } from "./state.js";
@@ -27,16 +31,17 @@ export class RoamlyGlobe {
 
     this.land = null;
     this.borders = null;
-    this.rotation = [-139.65, -35.67, 0];
+    this.rotation = [-15, -26, 0];
     this.autoSpin = false;
     this.isDragging = false;
     this.hoveredCity = null;
     this.animFrame = null;
     this.transitionTimer = null;
+    this.resizeObserver = null;
 
-    this.width = 400;
-    this.height = 300;
-    this.baseScale = 126;
+    this.width = 640;
+    this.height = 640;
+    this.baseScale = 240;
     this.minZoom = 0.9;
     this.maxZoom = 6.5;
     this.zoomFactor = 1.0;
@@ -50,16 +55,21 @@ export class RoamlyGlobe {
 
   async init() {
     if (!window.d3) {
-      setTimeout(() => this.init(), 200);
+      setTimeout(() => this.init(), 160);
       return;
     }
 
-    this.projection = window.d3.geoOrthographic().clipAngle(90).precision(0.35);
+    this.projection = window.d3.geoOrthographic().clipAngle(90).precision(0.32);
     this.path = window.d3.geoPath(this.projection, this.ctx);
     this.graticule = window.d3.geoGraticule10();
 
     this.resize();
+    if (typeof ResizeObserver !== "undefined" && this.canvas.parentElement) {
+      this.resizeObserver = new ResizeObserver(() => this.resize());
+      this.resizeObserver.observe(this.canvas.parentElement);
+    }
     window.addEventListener("resize", () => this.resize());
+
     this.bindInteractions();
     this.notifyZoom();
     this.startLoop();
@@ -87,8 +97,10 @@ export class RoamlyGlobe {
   }
 
   resize() {
-    const rect = this.canvas.getBoundingClientRect();
+    const host = this.canvas.parentElement || this.canvas;
+    const rect = host.getBoundingClientRect();
     if (!rect.width || !rect.height) return;
+
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     this.width = rect.width;
     this.height = rect.height;
@@ -96,7 +108,7 @@ export class RoamlyGlobe {
     this.canvas.height = Math.round(rect.height * dpr);
     this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-    this.baseScale = Math.min(this.width, this.height) * 0.44;
+    this.baseScale = Math.min(this.width, this.height) * 0.41;
     if (this.projection) {
       this.projection
         .translate([this.width / 2, this.height / 2])
@@ -104,8 +116,8 @@ export class RoamlyGlobe {
     }
   }
 
-  animateView({ targetRotation = null, targetZoom = null, duration = 700 }) {
-    if (!window.d3) return;
+  animateView({ targetRotation = null, targetZoom = null, duration = 680 }) {
+    if (!window.d3) return Promise.resolve();
     const startRot = [...this.rotation];
     const endRot = targetRotation ? [...targetRotation] : startRot;
     const startZoom = this.zoomFactor;
@@ -116,52 +128,69 @@ export class RoamlyGlobe {
     const startTime = performance.now();
 
     if (this.transitionTimer) cancelAnimationFrame(this.transitionTimer);
-    const step = (now) => {
-      const t = Math.min(1, (now - startTime) / duration);
-      const eased = 1 - Math.pow(1 - t, 3);
-      this.rotation = interpRot(eased);
-      this.zoomFactor = this.clampZoom(interpZoom(eased));
-      this.notifyZoom();
-      if (t < 1 && !this.isDragging) {
-        this.transitionTimer = requestAnimationFrame(step);
-      }
-    };
-    this.transitionTimer = requestAnimationFrame(step);
+    return new Promise((resolve) => {
+      const step = (now) => {
+        const t = Math.min(1, (now - startTime) / duration);
+        const eased = 1 - Math.pow(1 - t, 3);
+        this.rotation = interpRot(eased);
+        this.zoomFactor = this.clampZoom(interpZoom(eased));
+        this.notifyZoom();
+        if (t < 1 && !this.isDragging) {
+          this.transitionTimer = requestAnimationFrame(step);
+        } else {
+          resolve();
+        }
+      };
+      this.transitionTimer = requestAnimationFrame(step);
+    });
   }
 
   zoomBy(factor, duration = 260) {
-    this.animateView({ targetZoom: this.clampZoom(this.zoomFactor * factor), duration });
+    return this.animateView({ targetZoom: this.clampZoom(this.zoomFactor * factor), duration });
   }
 
   setZoom(targetZoom, duration = 260) {
-    this.animateView({ targetZoom: this.clampZoom(targetZoom), duration });
+    return this.animateView({ targetZoom: this.clampZoom(targetZoom), duration });
   }
 
   resetView() {
-    this.animateView({ targetRotation: [-15, -22, 0], targetZoom: 1.0, duration: 680 });
+    return this.animateView({ targetRotation: [-15, -22, 0], targetZoom: 1.0, duration: 640 });
   }
 
   focusRegion(regionKey) {
     const preset = REGION_PRESETS[regionKey];
-    if (!preset) return;
-    this.animateView({
+    if (!preset) return Promise.resolve();
+    return this.animateView({
       targetRotation: [-preset.lon, -preset.lat, 0],
       targetZoom: preset.zoom,
-      duration: 780
+      duration: 720
+    });
+  }
+
+  rotateToCity(city, autoFocusZoom = false) {
+    if (!city || !window.d3 || !Number.isFinite(city.lon) || !Number.isFinite(city.lat)) {
+      return Promise.resolve();
+    }
+    const targetZoom = autoFocusZoom && this.zoomFactor < 1.5 ? 2.1 : this.zoomFactor;
+    return this.animateView({
+      targetRotation: [-city.lon, -city.lat, 0],
+      targetZoom,
+      duration: 680
     });
   }
 
   /**
-   * Smoothly rotates to the chosen city and gently zooms to 2.0x if currently zoomed out below 1.5x
-   * (preserving deeper user zoom levels).
+   * Short, crisp rotation + gentle zoom right before cross-fading into the 2D MapLibre city map.
    */
-  rotateToCity(city, autoFocusZoom = false) {
-    if (!city || !window.d3 || !Number.isFinite(city.lon) || !Number.isFinite(city.lat)) return;
-    const targetZoom = autoFocusZoom && this.zoomFactor < 1.5 ? 2.0 : this.zoomFactor;
-    this.animateView({
+  flyToCityForHandoff(city, duration = 440) {
+    if (!city || !window.d3 || !Number.isFinite(city.lon) || !Number.isFinite(city.lat)) {
+      return Promise.resolve();
+    }
+    const targetZoom = Math.min(this.maxZoom, Math.max(2.3, this.zoomFactor * 1.25));
+    return this.animateView({
       targetRotation: [-city.lon, -city.lat, 0],
       targetZoom,
-      duration: 820
+      duration
     });
   }
 
@@ -175,12 +204,6 @@ export class RoamlyGlobe {
     return window.d3.geoDistance([lon, lat], center) < Math.PI / 2 - 0.04;
   }
 
-  /**
-   * Progressive Regional Pin Reveal:
-   * - Global zoom (< 1.6x): Popular Hubs (or top 180 cities when All Cities is toggled)
-   * - Regional zoom (>= 1.6x): Also reveals secondary cities inside visible canvas (volume >= 8)
-   * - Close regional zoom (>= 2.5x): Reveals even smaller curated towns inside visible canvas (volume >= 2)
-   */
   getRenderableCities() {
     const z = this.zoomFactor;
     const margin = 24;
@@ -200,7 +223,6 @@ export class RoamlyGlobe {
       }
     };
 
-    // Always include active city if visible
     const active = appState.cities.find((c) => c.slug === appState.activeCitySlug);
     if (active && inViewport(active)) pushCity(active);
 
@@ -211,7 +233,6 @@ export class RoamlyGlobe {
       return result;
     }
 
-    // Progressive thresholds based on zoomFactor & hubMode
     const minVol = z >= 3.6 ? 1 : (z >= 2.5 ? 2 : (z >= 1.6 ? 8 : 5));
     const maxPins = z >= 2.5 ? 260 : (appState.hubMode === "all" ? 220 : 120);
 
@@ -228,7 +249,7 @@ export class RoamlyGlobe {
     if (!this.projection) return null;
     const cities = this.getRenderableCities();
     let best = null;
-    let bestDist = Math.max(14, 18 - this.zoomFactor * 0.6);
+    let bestDist = Math.max(15, 19 - this.zoomFactor * 0.6);
     for (const c of cities) {
       const pt = this.projection([c.lon, c.lat]);
       if (!pt) continue;
@@ -248,13 +269,13 @@ export class RoamlyGlobe {
     }
     const cnt = city.counts || {};
     this.tooltipEl.innerHTML = `
-      <strong>${city.name}</strong> <span style="opacity:0.75">${city.country}</span>
-      <div class="mono" style="font-size:10px;opacity:0.85;margin-top:2px;">
-        ${cnt.restaurants || 0} dining &middot; ${cnt.hotels || 0} hotels &middot; ${cnt.attractions || 0} sights
+      <strong>${city.name}</strong> <span style="opacity:0.78">${city.country}</span>
+      <div class="telemetry-num" style="font-size:10.5px;opacity:0.88;margin-top:2px;">
+        ${cnt.restaurants || 0} dining &middot; ${cnt.hotels || 0} stays &middot; ${cnt.attractions || 0} sights
       </div>
     `;
-    const clampedX = Math.max(10, Math.min(this.width - 175, x + 12));
-    const clampedY = Math.max(10, Math.min(this.height - 56, y - 42));
+    const clampedX = Math.max(12, Math.min(this.width - 190, x + 14));
+    const clampedY = Math.max(66, Math.min(this.height - 62, y - 46));
     this.tooltipEl.style.left = `${clampedX}px`;
     this.tooltipEl.style.top = `${clampedY}px`;
     this.tooltipEl.classList.add("visible");
@@ -267,12 +288,10 @@ export class RoamlyGlobe {
     let startY = 0;
     let moved = false;
 
-    // Two-finger pinch state
     let pinchStartDist = 0;
     let pinchStartZoom = 1.0;
     let isPinching = false;
 
-    // Desktop Mouse Drag
     this.canvas.addEventListener("mousedown", (e) => {
       if (this.transitionTimer) cancelAnimationFrame(this.transitionTimer);
       this.isDragging = true;
@@ -292,7 +311,6 @@ export class RoamlyGlobe {
         if (Math.hypot(e.clientX - startX, e.clientY - startY) > 4) moved = true;
         lastX = e.clientX;
         lastY = e.clientY;
-        // Inverse drag sensitivity so zoomed-in panning is crisp & slow
         const sens = 0.42 / Math.max(0.9, this.zoomFactor);
         this.rotation = [
           this.rotation[0] + dx * sens,
@@ -314,7 +332,7 @@ export class RoamlyGlobe {
       if (!moved) {
         const rect = this.canvas.getBoundingClientRect();
         const hit = this.findCityAtPoint(e.clientX - rect.left, e.clientY - rect.top);
-        if (hit && this.onSelectCity) this.onSelectCity(hit.slug, false);
+        if (hit && this.onSelectCity) this.onSelectCity(hit.slug, true);
       }
     });
 
@@ -325,18 +343,17 @@ export class RoamlyGlobe {
       }
     });
 
-    // Desktop Wheel / Trackpad Pinch Zoom (only when pointer is over canvas)
+    // Wheel / Trackpad zoom over globe canvas
     this.canvas.addEventListener("wheel", (e) => {
       e.preventDefault();
       if (this.transitionTimer) cancelAnimationFrame(this.transitionTimer);
       const delta = -e.deltaY;
       const intensity = e.ctrlKey ? 0.012 : 0.0022;
-      const nextZoom = this.clampZoom(this.zoomFactor * Math.exp(delta * intensity));
-      this.zoomFactor = nextZoom;
+      this.zoomFactor = this.clampZoom(this.zoomFactor * Math.exp(delta * intensity));
       this.notifyZoom();
     }, { passive: false });
 
-    // Double-Click to Center & Zoom 1.7x
+    // Double-click to center & zoom 1.7x
     this.canvas.addEventListener("dblclick", (e) => {
       if (!this.projection) return;
       const rect = this.canvas.getBoundingClientRect();
@@ -347,11 +364,10 @@ export class RoamlyGlobe {
       this.animateView({
         targetRotation: [-geo[0], -geo[1], 0],
         targetZoom: this.clampZoom(this.zoomFactor * 1.7),
-        duration: 520
+        duration: 500
       });
     });
 
-    // Mobile Touch: 1-finger drag rotation + 2-finger pinch-to-zoom
     const touchDist = (t1, t2) => Math.hypot(t2.clientX - t1.clientX, t2.clientY - t1.clientY);
 
     this.canvas.addEventListener("touchstart", (e) => {
@@ -377,12 +393,10 @@ export class RoamlyGlobe {
       if (isPinching && e.touches.length === 2) {
         e.preventDefault();
         const curDist = touchDist(e.touches[0], e.touches[1]);
-        const ratio = curDist / pinchStartDist;
-        this.zoomFactor = this.clampZoom(pinchStartZoom * ratio);
+        this.zoomFactor = this.clampZoom(pinchStartZoom * (curDist / pinchStartDist));
         this.notifyZoom();
         return;
       }
-
       if (this.isDragging && e.touches.length === 1) {
         e.preventDefault();
         const t = e.touches[0];
@@ -411,7 +425,7 @@ export class RoamlyGlobe {
         const t = e.changedTouches[0];
         const rect = this.canvas.getBoundingClientRect();
         const hit = this.findCityAtPoint(t.clientX - rect.left, t.clientY - rect.top);
-        if (hit && this.onSelectCity) this.onSelectCity(hit.slug, false);
+        if (hit && this.onSelectCity) this.onSelectCity(hit.slug, true);
       }
     });
   }
@@ -419,7 +433,7 @@ export class RoamlyGlobe {
   startLoop() {
     const draw = (now) => {
       if (this.autoSpin && !this.isDragging) {
-        this.rotation = [this.rotation[0] + (0.16 / Math.max(1, this.zoomFactor * 0.7)), this.rotation[1], 0];
+        this.rotation = [this.rotation[0] + (0.15 / Math.max(1, this.zoomFactor * 0.7)), this.rotation[1], 0];
       }
       this.render(now);
       this.animFrame = requestAnimationFrame(draw);
@@ -428,66 +442,75 @@ export class RoamlyGlobe {
   }
 
   render(now) {
-    if (!this.projection || !this.ctx) return;
+    if (!this.projection || !this.ctx || !this.width || !this.height) return;
     const ctx = this.ctx;
     ctx.clearRect(0, 0, this.width, this.height);
 
     const scaledRadius = this.baseScale * this.zoomFactor;
-    this.projection
-      .translate([this.width / 2, this.height / 2])
-      .scale(scaledRadius)
-      .rotate(this.rotation);
-
     const cx = this.width / 2;
     const cy = this.height / 2;
 
-    // 1. Deep Pine Cartographic Sphere
+    this.projection
+      .translate([cx, cy])
+      .scale(scaledRadius)
+      .rotate(this.rotation);
+
+    // 0. Soft Atmospheric Rim Glow
+    const haloGrad = ctx.createRadialGradient(cx, cy, scaledRadius * 0.92, cx, cy, scaledRadius * 1.12);
+    haloGrad.addColorStop(0, "rgba(233, 227, 215, 0.16)");
+    haloGrad.addColorStop(1, "rgba(233, 227, 215, 0)");
+    ctx.beginPath();
+    ctx.arc(cx, cy, scaledRadius * 1.12, 0, Math.PI * 2);
+    ctx.fillStyle = haloGrad;
+    ctx.fill();
+
+    // 1. Deep Botanical Slate-Pine Ocean Sphere (#183932 -> #0F2621)
     const oceanGrad = ctx.createRadialGradient(
-      cx - scaledRadius * 0.32,
-      cy - scaledRadius * 0.32,
-      scaledRadius * 0.12,
+      cx - scaledRadius * 0.30,
+      cy - scaledRadius * 0.30,
+      scaledRadius * 0.08,
       cx,
       cy,
       scaledRadius
     );
-    oceanGrad.addColorStop(0, "#256050");
-    oceanGrad.addColorStop(0.62, "#194338");
-    oceanGrad.addColorStop(1, "#0D261F");
+    oceanGrad.addColorStop(0, "#235147");
+    oceanGrad.addColorStop(0.55, "#183932");
+    oceanGrad.addColorStop(1, "#0F2621");
 
     ctx.beginPath();
     this.path({ type: "Sphere" });
     ctx.fillStyle = oceanGrad;
     ctx.fill();
-    ctx.lineWidth = 1.2;
-    ctx.strokeStyle = "rgba(233, 242, 239, 0.25)";
+    ctx.lineWidth = 1.4;
+    ctx.strokeStyle = "rgba(233, 227, 215, 0.30)";
     ctx.stroke();
 
-    // 2. Graticule
+    // 2. Delicate Warm Graticule Grid
     ctx.beginPath();
     this.path(this.graticule);
     ctx.lineWidth = 0.55;
-    ctx.strokeStyle = "rgba(249, 248, 246, 0.10)";
+    ctx.strokeStyle = "rgba(233, 227, 215, 0.10)";
     ctx.stroke();
 
-    // 3. Warm Sage Landmasses & Borders
+    // 3. Warm Sand / Parchment Landmasses (#E9E3D7) + Stone Borders
     if (this.land) {
       ctx.beginPath();
       this.path(this.land);
-      ctx.fillStyle = "#31705E";
+      ctx.fillStyle = "#E9E3D7";
       ctx.fill();
-      ctx.lineWidth = 0.85;
-      ctx.strokeStyle = "rgba(249, 248, 246, 0.42)";
+      ctx.lineWidth = 0.75;
+      ctx.strokeStyle = "rgba(24, 34, 31, 0.22)";
       ctx.stroke();
     }
     if (this.borders) {
       ctx.beginPath();
       this.path(this.borders);
-      ctx.lineWidth = 0.5;
-      ctx.strokeStyle = "rgba(249, 248, 246, 0.20)";
+      ctx.lineWidth = 0.55;
+      ctx.strokeStyle = "rgba(24, 34, 31, 0.16)";
       ctx.stroke();
     }
 
-    // 4. Scale-Balanced City Pins
+    // 4. City Pins (Deep Pine + Ivory for Popular Hubs, Glowing Terracotta on Hover/Active)
     const cities = this.getRenderableCities();
     const zoomScaleBoost = Math.pow(this.zoomFactor, 0.2);
     const projectedList = [];
@@ -503,17 +526,24 @@ export class RoamlyGlobe {
       }
 
       const isHovered = this.hoveredCity && this.hoveredCity.slug === c.slug;
-      const baseR = c.is_popular ? 3.8 : 2.6;
-      const r = Math.min(6.2, Math.max(2.2, (isHovered ? baseR + 1.4 : baseR) * zoomScaleBoost));
+      const baseR = c.is_popular ? 4.2 : 2.7;
+      const r = Math.min(6.8, Math.max(2.3, (isHovered ? baseR + 1.5 : baseR) * zoomScaleBoost));
+
+      if (isHovered) {
+        ctx.beginPath();
+        ctx.arc(pt[0], pt[1], r + 4.5, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(232, 106, 51, 0.28)";
+        ctx.fill();
+      }
 
       ctx.beginPath();
       ctx.arc(pt[0], pt[1], r, 0, Math.PI * 2);
       ctx.fillStyle = isHovered
-        ? "#FFFFFF"
-        : (c.is_popular ? "#F3C79B" : "rgba(249, 248, 246, 0.72)");
+        ? "#E86A33"
+        : (c.is_popular ? "#1E4D40" : "rgba(30, 77, 64, 0.72)");
       ctx.fill();
-      ctx.lineWidth = 1;
-      ctx.strokeStyle = "rgba(13, 38, 31, 0.85)";
+      ctx.lineWidth = c.is_popular || isHovered ? 1.6 : 1;
+      ctx.strokeStyle = "#F9F8F6";
       ctx.stroke();
 
       projectedList.push({ pt, city: c, r });
@@ -523,17 +553,17 @@ export class RoamlyGlobe {
     if (activeEntry) {
       const [px, py] = activeEntry.pt;
       const pulse = ((now || 0) % 1800) / 1800;
-      const ringR = 5.5 + pulse * 14;
-      const ringAlpha = (1 - pulse) * 0.88;
+      const ringR = 6 + pulse * 16;
+      const ringAlpha = (1 - pulse) * 0.9;
 
       ctx.beginPath();
       ctx.arc(px, py, ringR, 0, Math.PI * 2);
-      ctx.lineWidth = 2;
+      ctx.lineWidth = 2.2;
       ctx.strokeStyle = `rgba(232, 106, 51, ${ringAlpha.toFixed(2)})`;
       ctx.stroke();
 
       ctx.beginPath();
-      ctx.arc(px, py, Math.min(6.5, 5.2 * zoomScaleBoost), 0, Math.PI * 2);
+      ctx.arc(px, py, Math.min(6.8, 5.4 * zoomScaleBoost), 0, Math.PI * 2);
       ctx.fillStyle = "#E86A33";
       ctx.fill();
       ctx.lineWidth = 2;
@@ -541,7 +571,7 @@ export class RoamlyGlobe {
       ctx.stroke();
     }
 
-    // 6. Collision-Avoided Crisp City Name Labels when zoomed past 1.6x (plus active city always)
+    // 6. Collision-Avoided Crisp City Labels (zoom >= 1.6x, plus active city)
     if (this.zoomFactor >= 1.6 || activeEntry) {
       const placedBoxes = [];
       const overlaps = (box) =>
@@ -550,23 +580,23 @@ export class RoamlyGlobe {
         );
 
       const drawLabel = (pt, name, isPrimary) => {
-        const fontSize = isPrimary ? 11.5 : 10;
+        const fontSize = isPrimary ? 11.5 : 10.5;
         ctx.font = `${isPrimary ? "600" : "500"} ${fontSize}px 'Outfit', sans-serif`;
         const textW = ctx.measureText(name).width;
-        const lx = pt[0] + 8;
-        const ly = pt[1] + 3.5;
-        const box = { x1: lx - 3, y1: ly - fontSize - 2, x2: lx + textW + 4, y2: ly + 3 };
+        const lx = pt[0] + 9;
+        const ly = pt[1] + 4;
+        const box = { x1: lx - 4, y1: ly - fontSize - 2, x2: lx + textW + 5, y2: ly + 3 };
 
-        if (box.x2 > this.width - 52 || box.x1 < 4 || box.y1 < 6 || box.y2 > this.height - 6) return;
+        if (box.x2 > this.width - 56 || box.x1 < 6 || box.y1 < 62 || box.y2 > this.height - 46) return;
         if (overlaps(box)) return;
         placedBoxes.push(box);
 
-        ctx.fillStyle = isPrimary ? "rgba(13, 38, 31, 0.88)" : "rgba(13, 38, 31, 0.68)";
+        ctx.fillStyle = isPrimary ? "rgba(24, 34, 31, 0.90)" : "rgba(24, 34, 31, 0.74)";
         ctx.beginPath();
-        ctx.roundRect(box.x1, box.y1, box.x2 - box.x1, box.y2 - box.y1, 4);
+        ctx.roundRect(box.x1, box.y1, box.x2 - box.x1, box.y2 - box.y1, 5);
         ctx.fill();
 
-        ctx.fillStyle = isPrimary ? "#FFFFFF" : "rgba(249, 248, 246, 0.92)";
+        ctx.fillStyle = "#FFFFFF";
         ctx.fillText(name, lx, ly);
       };
 
@@ -575,9 +605,8 @@ export class RoamlyGlobe {
       }
 
       if (this.zoomFactor >= 1.6) {
-        // Prioritize highest volume cities for labels
         projectedList.sort((a, b) => (b.city.volume_score || 0) - (a.city.volume_score || 0));
-        const labelCap = this.zoomFactor >= 2.5 ? 24 : 12;
+        const labelCap = this.zoomFactor >= 2.5 ? 26 : 14;
         let drawn = 0;
         for (const item of projectedList) {
           if (drawn >= labelCap) break;

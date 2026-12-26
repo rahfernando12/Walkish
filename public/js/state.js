@@ -125,6 +125,8 @@ function defaultItinerary() {
 
 export const appState = {
   view: "explore",
+  mapMode: "globe", // "globe" | "city"
+  mobileExploreMode: "list", // "list" | "map"
   manifest: null,
   cities: [],
   hubMode: "popular",
@@ -137,6 +139,7 @@ export const appState = {
     guideTier: null,
     source: null,
     query: "",
+    mapBounds: null, // { west, south, east, north } when "Search This Area" is active
     sort: "distinction"
   },
   visibleLimit: 24,
@@ -246,8 +249,15 @@ function matchesSearch(place, q) {
 function applyFilters(places, filters, ignoreDim = null) {
   const q = (filters.query || "").trim().toLowerCase();
   const activePrices = Array.isArray(filters.priceTiers) ? filters.priceTiers : [];
+  const bounds = filters.mapBounds;
 
   return places.filter((p) => {
+    if (bounds) {
+      const lon = Number(p.lon);
+      const lat = Number(p.lat);
+      if (!Number.isFinite(lon) || !Number.isFinite(lat)) return false;
+      if (lon < bounds.west || lon > bounds.east || lat < bounds.south || lat > bounds.north) return false;
+    }
     if (q && !matchesSearch(p, q)) return false;
     if (ignoreDim !== "category" && filters.category !== "all" && p.category !== filters.category) return false;
     if (ignoreDim !== "priceTiers" && activePrices.length > 0 && !activePrices.includes(Number(p.price_tier))) return false;

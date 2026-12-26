@@ -1,9 +1,9 @@
 /**
  * Roamly Main Explorer Orchestrator
- * - Interactive 3D Cartographic Globe with smooth zoom & regional presets
- * - Single-row collapsed Filter Toolbar (Category + Multi-Select Budget + More Filters Popover)
- * - Decluttered Place Cards with tactile Heart Toggle + Slide-Over Detail Drawer
- * - Itinerary Studio Kanban Board & Editorial A4 PDF Dossier
+ * - Edge-to-Edge 60/40 Desktop Split Map Workspace + Mobile Map/List Toggle
+ * - 3D Sunlit Cartography Globe -> 2D Interactive MapLibre City Map Handoff
+ * - Bidirectional Card <-> Pin Sync, Single-Row Filters + More Filters Popover
+ * - Slide-Over Detail Drawer, Floating Shortlist Dock, Itinerary Studio & A4 PDF Dossier
  */
 
 import {
@@ -28,18 +28,31 @@ import {
   mergeCustomMichelinCsv
 } from "./dataLoader.js";
 import { RoamlyGlobe } from "./globe.js";
+import { RoamlyCityMap, MAPLIBRE_VERSION, OPENFREEMAP_LIBERTY_STYLE } from "./cityMap.js";
 import { renderItineraryStudio, bindItineraryToolbar } from "./itinerary.js";
 import { openPdfPreviewModal, bindPdfModalControls } from "./pdfExport.js";
 
 let globe = null;
+let cityMap = null;
 let dropdownHighlightIdx = -1;
 let dropdownFlatList = [];
 let activeDrawerPlace = null;
+let lastFilteredPlaces = [];
+let activeCardHighlightId = null;
+
+// Expose lightweight diagnostics for verification without touching app behavior
+window.__ROAMLY_MAP_META__ = {
+  maplibreVersion: MAPLIBRE_VERSION,
+  styleUrl: OPENFREEMAP_LIBERTY_STYLE
+};
 
 function updateShortlistBadges() {
   const count = appState.shortlist.length;
   const desktopBadge = document.getElementById("desktopShortlistBadge");
   const mobileBadge = document.getElementById("mobileShortlistBadge");
+  const dockWrap = document.getElementById("shortlistDockWrap");
+  const dockCount = document.getElementById("shortlistDockCount");
+
   if (desktopBadge) {
     desktopBadge.textContent = String(count);
     desktopBadge.classList.toggle("has-items", count > 0);
@@ -48,10 +61,62 @@ function updateShortlistBadges() {
     mobileBadge.textContent = String(count);
     mobileBadge.style.display = count > 0 ? "inline-flex" : "none";
   }
+  if (dockWrap && dockCount) {
+    dockCount.textContent = String(count);
+    dockWrap.style.display = count > 0 ? "flex" : "none";
+  }
+}
+
+function setMobileExploreMode(mode) {
+  appState.mobileExploreMode = mode === "map" ? "map" : "list";
+  const exploreEl = document.getElementById("exploreView");
+  if (exploreEl) exploreEl.dataset.mobileMode = appState.mobileExploreMode;
+
+  const iconMap = document.getElementById("mobileToggleIconMap");
+  const iconList = document.getElementById("mobileToggleIconList");
+  const label = document.getElementById("mobileToggleLabel");
+  if (iconMap && iconList && label) {
+    const showingMap = appState.mobileExploreMode === "map";
+    iconMap.style.display = showingMap ? "none" : "block";
+    iconList.style.display = showingMap ? "block" : "none";
+    label.textContent = showingMap ? "Show List" : "Show Map";
+  }
+
+  requestAnimationFrame(() => {
+    if (appState.mapMode === "city" && cityMap) cityMap.resize();
+    else if (globe) globe.resize();
+  });
+}
+
+function setMapMode(mode) {
+  appState.mapMode = mode === "city" ? "city" : "globe";
+  const mapPane = document.getElementById("mapPane");
+  const globeLayer = document.getElementById("globeStageLayer");
+  const cityLayer = document.getElementById("cityMapLayer");
+  const streetCta = document.getElementById("openStreetMapBtn");
+
+  if (mapPane) mapPane.dataset.mapMode = appState.mapMode;
+  if (globeLayer) {
+    globeLayer.classList.toggle("active", appState.mapMode === "globe");
+    globeLayer.setAttribute("aria-hidden", String(appState.mapMode !== "globe"));
+  }
+  if (cityLayer) {
+    cityLayer.classList.toggle("active", appState.mapMode === "city");
+    cityLayer.setAttribute("aria-hidden", String(appState.mapMode !== "city"));
+  }
+  if (streetCta) {
+    streetCta.classList.toggle("hidden", appState.mapMode === "city");
+  }
+
+  requestAnimationFrame(() => {
+    if (appState.mapMode === "city" && cityMap) cityMap.resize();
+    else if (globe) globe.resize();
+  });
 }
 
 function setActiveView(view) {
   appState.view = view;
+  document.body.classList.toggle("view-explore", view === "explore");
   document.getElementById("exploreView")?.classList.toggle("active", view === "explore");
   document.getElementById("itineraryView")?.classList.toggle("active", view === "itinerary");
 
@@ -60,6 +125,7 @@ function setActiveView(view) {
   });
 
   if (view === "itinerary") {
+    closeDetailDrawer();
     renderItineraryStudio({
       onOpenPdf: openPdfPreviewModal,
       onShortlistChange: () => {
@@ -67,8 +133,11 @@ function setActiveView(view) {
         renderPlacesAndFilters();
       }
     });
-  } else if (globe) {
-    requestAnimationFrame(() => globe.resize());
+  } else {
+    requestAnimationFrame(() => {
+      if (appState.mapMode === "city" && cityMap) cityMap.resize();
+      else if (globe) globe.resize();
+    });
   }
   window.scrollTo({ top: 0, behavior: "instant" });
 }
@@ -97,7 +166,7 @@ function renderHubsStrip() {
   `).join("");
 
   strip.querySelectorAll("[data-hub-slug]").forEach((btn) => {
-    btn.addEventListener("click", () => selectCity(btn.dataset.hubSlug, false));
+    btn.addEventListener("click", () => selectCity(btn.dataset.hubSlug, { transitionToCityMap: true }));
   });
 }
 
@@ -117,6 +186,9 @@ function renderVerdictCard(city) {
     `${Math.abs(city.lat).toFixed(2)}°${city.lat >= 0 ? "N" : "S"}, ${Math.abs(city.lon).toFixed(2)}°${city.lon >= 0 ? "E" : "W"}`;
   document.getElementById("verdictTotalNum").textContent = total.toLocaleString();
 
+  const cityMapNameEl = document.getElementById("cityMapCityName");
+  if (cityMapNameEl) cityMapNameEl.textContent = city.name;
+
   const hlSpan = document.querySelector("#verdictHighlight span");
   if (hlSpan) {
     const parts = [];
@@ -125,9 +197,9 @@ function renderVerdictCard(city) {
       parts.push(`${cnt.stars_total} Michelin Stars`);
     }
     if (cnt.unesco_total > 0 && !String(city.pearl_highlight || "").includes("UNESCO")) {
-      parts.push(`${cnt.unesco_total} UNESCO Heritage`);
+      parts.push(`${cnt.unesco_total} UNESCO`);
     }
-    hlSpan.textContent = parts.join(" · ") || `${total} Verified Curated Picks`;
+    hlSpan.textContent = parts.join(" · ") || `${total} Curated Picks`;
   }
 
   const pctH = total ? (hotels / total) * 100 : 0;
@@ -141,6 +213,20 @@ function renderVerdictCard(city) {
   document.getElementById("cntHotels").textContent = hotels.toLocaleString();
   document.getElementById("cntRestaurants").textContent = restaurants.toLocaleString();
   document.getElementById("cntAttractions").textContent = attractions.toLocaleString();
+}
+
+function highlightListCard(placeId, scrollIntoView = false) {
+  activeCardHighlightId = placeId;
+  document.querySelectorAll(".place-card.map-active").forEach((el) => el.classList.remove("map-active"));
+  if (!placeId) return;
+
+  const card = document.querySelector(`.place-card[data-place-id="${CSS.escape(placeId)}"]`);
+  if (card) {
+    card.classList.add("map-active");
+    if (scrollIntoView) {
+      card.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  }
 }
 
 /* ==========================================================================
@@ -242,6 +328,11 @@ function openDetailDrawer(place) {
   `;
 
   backdrop.classList.add("open");
+  highlightListCard(place.id, false);
+  if (appState.mapMode === "city" && cityMap) {
+    cityMap.focusPlace(place);
+    cityMap.setHoveredPlace(place.id);
+  }
 
   drawer.querySelector("#closeDrawerBtn")?.addEventListener("click", closeDetailDrawer);
   drawer.querySelector("#drawerShortlistBtn")?.addEventListener("click", () => {
@@ -256,18 +347,30 @@ function openDetailDrawer(place) {
 function closeDetailDrawer() {
   activeDrawerPlace = null;
   document.getElementById("detailDrawerBackdrop")?.classList.remove("open");
+  highlightListCard(null, false);
+  if (cityMap) cityMap.setHoveredPlace(null);
 }
 
 /* ==========================================================================
-   SINGLE-ROW FILTER TOOLBAR + MORE FILTERS POPOVER + DECLUTTERED CARDS
+   SINGLE-ROW FILTER TOOLBAR + MORE FILTERS POPOVER + CARDS + LIVE 2D MAP SYNC
    ========================================================================== */
-function renderPlacesAndFilters() {
+function renderPlacesAndFilters({ fitMap = false } = {}) {
   const places = getActiveCityPlaces();
   const { filtered, categoryCounts, priceOptions, guideOptions, sourceOptions, totalInCity } =
     computeCrossFilteredState(places);
   const f = appState.filters;
+  lastFilteredPlaces = filtered;
 
-  // 1. Category Segmented Pills (All, Stays, Dining, Sights)
+  // Live Sync to 2D City Map & Pin Counter
+  const pinCountEl = document.getElementById("cityMapPinCount");
+  if (pinCountEl) {
+    pinCountEl.textContent = `${filtered.length.toLocaleString()} ${filtered.length === 1 ? "pin" : "pins"}`;
+  }
+  if (cityMap && appState.mapMode === "city") {
+    cityMap.setPlaces(filtered, { fit: fitMap, cityMeta: getActiveCityMeta(), animateFit: true });
+  }
+
+  // 1. Category Segmented Pills
   const catPillsEl = document.getElementById("categoryPills");
   const categories = [
     { id: "all",        label: "All",    count: categoryCounts.all },
@@ -290,7 +393,7 @@ function renderPlacesAndFilters() {
     });
   });
 
-  // 2. Multi-Select Budget Pills ($, $$, $$$, $$$$)
+  // 2. Multi-Select Budget Pills
   const budgetEl = document.getElementById("budgetPills");
   budgetEl.innerHTML = priceOptions.map((pt) => {
     const active = f.priceTiers.includes(pt.tier);
@@ -314,7 +417,7 @@ function renderPlacesAndFilters() {
     });
   });
 
-  // 3. More Filters Popover (Guide Tiers + Sources + Live Badge Count)
+  // 3. More Filters Popover
   const subFilterCount = (f.guideTier ? 1 : 0) + (f.source ? 1 : 0);
   const moreBtn = document.getElementById("moreFiltersBtn");
   const moreLabel = document.getElementById("moreFiltersLabel");
@@ -365,34 +468,39 @@ function renderPlacesAndFilters() {
     });
   });
 
-  // 4. Results Meta & Reset Link
+  // 4. Results Meta & Map Area Pill
   const hasAnyFilter =
     f.category !== "all" ||
     f.priceTiers.length > 0 ||
     f.guideTier !== null ||
     f.source !== null ||
+    f.mapBounds !== null ||
     (f.query || "").trim() !== "";
   document.getElementById("resetFiltersBtn").style.display = hasAnyFilter ? "inline-block" : "none";
 
+  const clearBoundsBtn = document.getElementById("clearMapBoundsBtn");
+  if (clearBoundsBtn) clearBoundsBtn.style.display = f.mapBounds ? "inline-flex" : "none";
+  document.getElementById("searchAreaBtn")?.classList.toggle("active", Boolean(f.mapBounds));
+
   const cityMeta = getActiveCityMeta();
   document.getElementById("resultsCount").innerHTML = `
-    Showing <strong>${Math.min(appState.visibleLimit, filtered.length).toLocaleString()}</strong> of
-    <strong>${filtered.length.toLocaleString()}</strong> curated picks in ${escapeHtml(cityMeta?.name || "City")}
+    <strong>${Math.min(appState.visibleLimit, filtered.length).toLocaleString()}</strong> of
+    <strong>${filtered.length.toLocaleString()}</strong> picks in ${escapeHtml(cityMeta?.name || "City")}
     <span style="color:var(--ink-muted);">(${totalInCity.toLocaleString()} total)</span>
   `;
 
-  // 5. Decluttered Place Cards Grid
+  // 5. Decluttered Place Cards
   const grid = document.getElementById("placesGrid");
   const loadMoreWrap = document.getElementById("loadMoreWrap");
 
   if (!filtered.length) {
     grid.innerHTML = `
-      <div class="empty-state" style="grid-column: 1 / -1;">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#7C8B85" stroke-width="1.8">
+      <div class="empty-state">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7C8B85" stroke-width="1.8">
           <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
         </svg>
         <h3>No matching curated picks</h3>
-        <p style="margin:0 0 14px;font-size:13px;">Try clearing one of your active filters or search terms.</p>
+        <p style="margin:0 0 14px;font-size:13px;">Try clearing one of your active filters or widening the map area.</p>
         <button id="emptyResetBtn" class="btn btn-primary btn-sm" type="button">Reset Filters</button>
       </div>
     `;
@@ -405,12 +513,13 @@ function renderPlacesAndFilters() {
   grid.innerHTML = slice.map((p) => {
     const shortlisted = isShortlisted(p.id);
     const tierMeta = GUIDE_TIER_MAP[p.guide_tier] || {};
+    const isHighlighted = activeCardHighlightId === p.id;
     const topVisual = p.image_url
       ? `<div class="place-thumb-wrap"><img class="place-thumb" src="${escapeHtml(p.image_url)}" alt="${escapeHtml(p.name)}" loading="lazy" onerror="this.closest('.place-thumb-wrap').outerHTML='<div class=&quot;place-accent-strip ${escapeHtml(p.category)}&quot;></div>'"></div>`
       : `<div class="place-accent-strip ${escapeHtml(p.category)}"></div>`;
 
     return `
-      <article class="place-card ${shortlisted ? "shortlisted" : ""}" data-place-id="${escapeHtml(p.id)}" tabindex="0" role="button" aria-label="View details for ${escapeHtml(p.name)}">
+      <article class="place-card ${shortlisted ? "shortlisted" : ""} ${isHighlighted ? "map-active" : ""}" data-place-id="${escapeHtml(p.id)}" tabindex="0" role="button" aria-label="View details for ${escapeHtml(p.name)}">
         ${topVisual}
         <div class="place-card-body">
           <div class="place-card-top">
@@ -454,8 +563,9 @@ function renderPlacesAndFilters() {
   });
 
   grid.querySelectorAll(".place-card").forEach((card) => {
+    const pid = card.dataset.placeId;
     const open = () => {
-      const place = placeById.get(card.dataset.placeId);
+      const place = placeById.get(pid);
       if (place) openDetailDrawer(place);
     };
     card.addEventListener("click", open);
@@ -463,6 +573,17 @@ function renderPlacesAndFilters() {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
         open();
+      }
+    });
+    // Bidirectional Card Hover -> 2D Map Pin Highlight & Tooltip
+    card.addEventListener("mouseenter", () => {
+      if (appState.mapMode === "city" && cityMap) {
+        cityMap.setHoveredPlace(pid);
+      }
+    });
+    card.addEventListener("mouseleave", () => {
+      if (appState.mapMode === "city" && cityMap && (!activeDrawerPlace || activeDrawerPlace.id !== pid)) {
+        cityMap.setHoveredPlace(null);
       }
     });
   });
@@ -476,22 +597,40 @@ function renderPlacesAndFilters() {
   }
 }
 
+function handleMapPinClick(placeId) {
+  const idx = lastFilteredPlaces.findIndex((p) => p.id === placeId);
+  const place = idx >= 0
+    ? lastFilteredPlaces[idx]
+    : getActiveCityPlaces().find((p) => p.id === placeId);
+  if (!place) return;
+
+  if (idx >= appState.visibleLimit) {
+    appState.visibleLimit = idx + 12;
+    renderPlacesAndFilters();
+  }
+
+  highlightListCard(place.id, true);
+  openDetailDrawer(place);
+}
+
 function resetAllFilters() {
   appState.filters.category = "all";
   appState.filters.priceTiers = [];
   appState.filters.guideTier = null;
   appState.filters.source = null;
   appState.filters.query = "";
+  appState.filters.mapBounds = null;
   appState.visibleLimit = 24;
   const inp = document.getElementById("placeSearchInput");
   if (inp) inp.value = "";
-  renderPlacesAndFilters();
+  renderPlacesAndFilters({ fitMap: appState.mapMode === "city" });
 }
 
-async function selectCity(slug, autoFocusZoom = false) {
+async function selectCity(slug, { transitionToCityMap = false } = {}) {
   const city = appState.cities.find((c) => c.slug === slug) || appState.cities[0];
   if (!city) return;
 
+  closeDetailDrawer();
   persistActiveCity(city.slug);
   appState.visibleLimit = 24;
   appState.filters.category = "all";
@@ -499,20 +638,36 @@ async function selectCity(slug, autoFocusZoom = false) {
   appState.filters.guideTier = null;
   appState.filters.source = null;
   appState.filters.query = "";
+  appState.filters.mapBounds = null;
+
   const placeSearch = document.getElementById("placeSearchInput");
   if (placeSearch) placeSearch.value = "";
 
   renderHubsStrip();
   renderVerdictCard(city);
-  if (globe) globe.rotateToCity(city, autoFocusZoom);
-
   document.getElementById("resultsCount").textContent = `Loading curated picks for ${city.name}...`;
-  await loadCityPlaces(city.slug);
-  renderPlacesAndFilters();
+
+  const loadPromise = loadCityPlaces(city.slug);
+
+  if (transitionToCityMap) {
+    // Animate 3D globe toward the city (~440ms) while fetching data, then cross-fade into 2D MapLibre city map
+    const animPromise = appState.mapMode === "globe" && globe
+      ? globe.flyToCityForHandoff(city, 440)
+      : Promise.resolve();
+
+    await Promise.all([loadPromise, animPromise]);
+    setMapMode("city");
+    renderPlacesAndFilters({ fitMap: true });
+    requestAnimationFrame(() => cityMap && cityMap.resize());
+  } else {
+    await loadPromise;
+    if (globe) globe.rotateToCity(city, false);
+    renderPlacesAndFilters({ fitMap: appState.mapMode === "city" });
+  }
 }
 
 /* ==========================================================================
-   GLOBAL CITY AUTOCOMPLETE SEARCH
+   GLOBAL CITY AUTOCOMPLETE SEARCH (TOP BAR)
    ========================================================================== */
 function bindCityAutocomplete() {
   const input = document.getElementById("citySearchInput");
@@ -567,7 +722,7 @@ function bindCityAutocomplete() {
         dropdown.classList.remove("open");
         input.value = "";
         clearBtn.classList.remove("visible");
-        selectCity(slug, true);
+        selectCity(slug, { transitionToCityMap: true });
       });
     });
   };
@@ -603,7 +758,7 @@ function bindCityAutocomplete() {
         dropdown.classList.remove("open");
         input.value = "";
         clearBtn.classList.remove("visible");
-        selectCity(target.slug, true);
+        selectCity(target.slug, { transitionToCityMap: true });
       }
     } else if (e.key === "Escape") {
       dropdown.classList.remove("open");
@@ -704,10 +859,78 @@ function bindSourcesModal() {
 }
 
 function bindGlobalEvents() {
-  document.getElementById("brandHomeBtn")?.addEventListener("click", () => setActiveView("explore"));
+  document.getElementById("brandHomeBtn")?.addEventListener("click", () => {
+    setActiveView("explore");
+    if (appState.mapMode === "city") {
+      appState.filters.mapBounds = null;
+      closeDetailDrawer();
+      setMapMode("globe");
+      renderPlacesAndFilters();
+    }
+  });
+
   document.querySelectorAll("[data-view]").forEach((btn) => {
     btn.addEventListener("click", () => setActiveView(btn.dataset.view));
   });
+
+  // Floating Shortlist Dock -> Itinerary Studio
+  document.getElementById("shortlistDockBtn")?.addEventListener("click", () => {
+    setActiveView("itinerary");
+  });
+
+  // Mobile Map / List Toggle Pill
+  document.getElementById("mobileMapListToggle")?.addEventListener("click", () => {
+    setMobileExploreMode(appState.mobileExploreMode === "list" ? "map" : "list");
+  });
+
+  // Open 2D Street Map directly from City Summary Bar
+  document.getElementById("openStreetMapBtn")?.addEventListener("click", async () => {
+    const city = getActiveCityMeta();
+    if (!city) return;
+    if (window.innerWidth < 1024) setMobileExploreMode("map");
+    if (globe) await globe.flyToCityForHandoff(city, 380);
+    setMapMode("city");
+    renderPlacesAndFilters({ fitMap: true });
+    requestAnimationFrame(() => cityMap && cityMap.resize());
+  });
+
+  // Back to 3D Globe button on 2D City Map
+  document.getElementById("backToGlobeBtn")?.addEventListener("click", () => {
+    appState.filters.mapBounds = null;
+    closeDetailDrawer();
+    setMapMode("globe");
+    const city = getActiveCityMeta();
+    if (globe && city) {
+      globe.animateView({
+        targetRotation: [-city.lon, -city.lat, 0],
+        targetZoom: 1.9,
+        duration: 480
+      });
+    }
+    renderPlacesAndFilters();
+  });
+
+  // 2D Map Quick Controls: Search This Area + Fit Pins
+  document.getElementById("searchAreaBtn")?.addEventListener("click", () => {
+    if (!cityMap) return;
+    const bounds = cityMap.getVisibleBounds();
+    if (!bounds) return;
+    appState.filters.mapBounds = bounds;
+    appState.visibleLimit = 24;
+    renderPlacesAndFilters();
+    showToast("Filtered places to current map view.");
+  });
+
+  document.getElementById("clearMapBoundsBtn")?.addEventListener("click", () => {
+    appState.filters.mapBounds = null;
+    appState.visibleLimit = 24;
+    renderPlacesAndFilters();
+  });
+
+  document.getElementById("fitPinsBtn")?.addEventListener("click", () => {
+    if (cityMap) cityMap.fitPlaces(getActiveCityMeta(), true);
+  });
+
   document.getElementById("mobileExportQuickBtn")?.addEventListener("click", () => {
     if (!appState.shortlist.length) {
       showToast("Save a place first to preview your Roamly dossier.");
@@ -753,7 +976,7 @@ function bindGlobalEvents() {
     });
   });
 
-  // More Filters Popover toggle
+  // More Filters Popover
   const moreBtn = document.getElementById("moreFiltersBtn");
   const popover = document.getElementById("moreFiltersPopover");
   const togglePopover = (open) => {
@@ -844,6 +1067,8 @@ async function boot() {
     }
   });
   updateShortlistBadges();
+  setMapMode("globe");
+  setMobileExploreMode("list");
 
   try {
     await Promise.all([loadManifest(), loadCitiesIndex()]);
@@ -852,23 +1077,28 @@ async function boot() {
     globe = new RoamlyGlobe(
       document.getElementById("globeCanvas"),
       document.getElementById("globeTooltip"),
-      (slug, autoZoom) => selectCity(slug, autoZoom),
+      (slug) => selectCity(slug, { transitionToCityMap: true }),
       (z) => {
         if (zoomReadout) zoomReadout.textContent = `${z.toFixed(1)}x`;
       }
     );
+
+    cityMap = new RoamlyCityMap(document.getElementById("cityMapCanvas"), {
+      onSelectPlace: (placeId) => handleMapPinClick(placeId),
+      onHoverPlace: (placeId) => highlightListCard(placeId, false)
+    });
 
     const initialSlug = appState.cities.some((c) => c.slug === appState.activeCitySlug)
       ? appState.activeCitySlug
       : (appState.cities.find((c) => c.is_popular)?.slug || appState.cities[0]?.slug);
 
     if (initialSlug) {
-      await selectCity(initialSlug, false);
+      await selectCity(initialSlug, { transitionToCityMap: false });
     }
   } catch (err) {
     console.error("[Roamly] Boot failed:", err);
     document.getElementById("placesGrid").innerHTML = `
-      <div class="empty-state" style="grid-column:1 / -1;">
+      <div class="empty-state">
         <h3>Roamly Index Not Loaded</h3>
         <p style="margin:0;font-size:13px;">Run <code>scripts/01_fetch_datasets.py</code> and <code>scripts/02_build_index.py</code>, then serve <code>public/</code> over HTTP.</p>
       </div>
