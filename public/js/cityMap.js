@@ -1,5 +1,5 @@
 /**
- * Roamly Zoom-Adaptive 2D City Map & Itinerary Day Route Map
+ * Walkish Zoom-Adaptive 2D City Map & Itinerary Day Route Map
  * Powered by MapLibre GL JS v6.23.1 + OpenFreeMap Liberty Vector Tiles.
  *
  * Architecture:
@@ -99,7 +99,7 @@ function buildPlacesGeoJSON(places) {
   };
 }
 
-export class RoamlyCityMap {
+export class WalkishCityMap {
   constructor(
     containerEl,
     { fallbackEl = null, onSelectPlace = null, onHoverPlace = null, onUserMoveMap = null } = {}
@@ -137,7 +137,7 @@ export class RoamlyCityMap {
         attributionControl: false
       });
     } catch (err) {
-      console.warn("[Roamly] MapLibre init fallback:", err);
+      console.warn("[Walkish] MapLibre init fallback:", err);
       if (this.fallbackEl) this.fallbackEl.classList.add("visible");
       return;
     }
@@ -154,7 +154,7 @@ export class RoamlyCityMap {
       closeButton: false,
       closeOnClick: false,
       offset: 18,
-      className: "roamly-map-popup"
+      className: "walkish-map-popup"
     });
 
     this.map.on("error", () => {
@@ -461,34 +461,34 @@ export class RoamlyCityMap {
     const activeOrHover = this.hoveredId === place.id || this.activeId === place.id;
 
     if (tier === 1 && !activeOrHover) {
-      el.className = `roamly-pin pin-mini pin-cat-${place.category}`;
+      el.className = `walkish-pin pin-mini pin-cat-${place.category}`;
       el.innerHTML = `<span class="pin-mini-dot"></span>`;
     } else if (tier === 2) {
       if (place.category === "hotel") {
         if (this.activeCategory === "hotel") {
-          el.className = "roamly-pin pin-stay pin-compact";
+          el.className = "walkish-pin pin-stay pin-compact";
           el.textContent = formatStayPillLabel(place, true);
         } else {
-          el.className = "roamly-pin pin-stay-icon pin-compact";
+          el.className = "walkish-pin pin-stay-icon pin-compact";
           el.innerHTML = MAP_ICON_BED;
         }
       } else if (place.category === "restaurant") {
-        el.className = "roamly-pin pin-dining pin-compact";
+        el.className = "walkish-pin pin-dining pin-compact";
         el.innerHTML = MAP_ICON_FORK_KNIFE;
       } else {
-        el.className = "roamly-pin pin-sight pin-compact";
+        el.className = "walkish-pin pin-sight pin-compact";
         el.innerHTML = MAP_ICON_LANDMARK;
       }
     } else {
       // Tier 3 (Street Level) or active priority pin
       if (place.category === "hotel") {
-        el.className = "roamly-pin pin-stay";
+        el.className = "walkish-pin pin-stay";
         el.textContent = formatStayPillLabel(place, false);
       } else if (place.category === "restaurant") {
-        el.className = "roamly-pin pin-dining";
+        el.className = "walkish-pin pin-dining";
         el.innerHTML = MAP_ICON_FORK_KNIFE;
       } else {
-        el.className = "roamly-pin pin-sight";
+        el.className = "walkish-pin pin-sight";
         el.innerHTML = MAP_ICON_LANDMARK;
       }
       if (showMicroLabel) {
@@ -763,7 +763,7 @@ export class RoamlyCityMap {
 /* ==========================================================================
    ITINERARY STUDIO COLLAPSIBLE DAY ROUTE MAP (NUMBERED PINS + DASHED LINE)
    ========================================================================== */
-export class RoamlyDayMap {
+export class WalkishDayMap {
   constructor(containerEl) {
     this.containerEl = containerEl;
     this.map = null;
@@ -794,14 +794,14 @@ export class RoamlyDayMap {
 
     this.map.on("load", () => {
       this.ready = true;
-      this.map.addSource("roamly-day-route", {
+      this.map.addSource("walkish-day-route", {
         type: "geojson",
         data: { type: "FeatureCollection", features: [] }
       });
       this.map.addLayer({
-        id: "roamly-day-route-line",
+        id: "walkish-day-route-line",
         type: "line",
-        source: "roamly-day-route",
+        source: "walkish-day-route",
         layout: { "line-join": "round", "line-cap": "round" },
         paint: {
           "line-color": "#1E4D40",
@@ -852,7 +852,7 @@ export class RoamlyDayMap {
     this.clearMarkers();
 
     const coords = valid.map((s) => [Number(s.place.lon), Number(s.place.lat)]);
-    const src = this.map.getSource("roamly-day-route");
+    const src = this.map.getSource("walkish-day-route");
     if (src) {
       src.setData({
         type: "FeatureCollection",
@@ -867,7 +867,7 @@ export class RoamlyDayMap {
       el.className = `day-route-marker ${s.place.category || "hotel"}`;
       el.textContent = String(idx + 1);
 
-      const popup = new maplibregl.Popup({ offset: 16, className: "roamly-map-popup" }).setHTML(`
+      const popup = new maplibregl.Popup({ offset: 16, className: "walkish-map-popup" }).setHTML(`
         <div class="map-popup-row">
           <span class="map-popup-name">${idx + 1}. ${escapeHtml(s.place.name)}</span>
         </div>

@@ -1,5 +1,5 @@
 /**
- * Roamly Full-Page Itinerary Studio (Kanban Board)
+ * Walkish Full-Page Itinerary Studio (Kanban Board)
  * - Desktop: Native HTML5 Drag-and-Drop across Unassigned & Day columns + vertical reordering.
  * - Mobile (< 768px): Day Tab Strip + Move-to-Day selector + Up/Down reorder buttons.
  * - Rich controls: Trip title & dates, Day theme, clickable Time Slot pill, Concierge Note, Auto-Arrange, Live Budget.
@@ -16,7 +16,7 @@ import {
   escapeHtml,
   showToast
 } from "./state.js";
-import { RoamlyDayMap } from "./cityMap.js";
+import { WalkishDayMap } from "./cityMap.js";
 
 const SLOT_ORDER = Object.fromEntries(TIME_SLOTS.map((s, i) => [s, i]));
 let dayMapInstance = null;
@@ -77,7 +77,7 @@ function renderDayMapPreview() {
   }
 
   if (!dayMapInstance) {
-    dayMapInstance = new RoamlyDayMap(canvasEl);
+    dayMapInstance = new WalkishDayMap(canvasEl);
   }
   requestAnimationFrame(() => {
     dayMapInstance.resize();
@@ -214,7 +214,7 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange }) {
 
   if (!boardEl) return;
 
-  titleInput.value = itin.title || "My Roamly Journey";
+  titleInput.value = itin.title || "My Walkish Journey";
   startInput.value = itin.startDate || "";
   endInput.value = itin.endDate || "";
 

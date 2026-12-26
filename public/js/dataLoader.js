@@ -1,5 +1,5 @@
 /**
- * Roamly Data Loader — Lazy Per-City JSON Fetcher + Live In-Browser CSV Override
+ * Walkish Data Loader — Lazy Per-City JSON Fetcher + Live In-Browser CSV Override
  */
 
 import { appState } from "./state.js";
@@ -11,7 +11,7 @@ export async function loadManifest() {
     appState.manifest = await res.json();
     return appState.manifest;
   } catch (err) {
-    console.warn("[Roamly] manifest.json load failed:", err);
+    console.warn("[Walkish] manifest.json load failed:", err);
     return null;
   }
 }
@@ -31,7 +31,7 @@ export async function loadCityPlaces(slug) {
   }
   const res = await fetch(`./data/cities/${encodeURIComponent(slug)}.json`, { cache: "no-cache" });
   if (!res.ok) {
-    console.warn(`[Roamly] Could not load city file for ${slug}: HTTP ${res.status}`);
+    console.warn(`[Walkish] Could not load city file for ${slug}: HTTP ${res.status}`);
     appState.cityCache.set(slug, []);
     return [];
   }

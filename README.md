@@ -1,6 +1,6 @@
-# Roamly — Smart Map-First Trip Planner
+# Walkish — Map every city worth walking.
 
-Roamly aggregates open global datasets for **Michelin dining**, **flagship luxury, boutique & design-budget stays (SVAMI, Pearl, Overture, Wikivoyage, optional Nuitée)**, **UNESCO World Heritage Sites**, **Wikidata/Wikimedia iconic landmarks**, and **Overture curated activities** into a fast, static, GitHub Pages-ready desktop + mobile PWA explorer with an interactive zoomable 3D globe, single-row cross-filtering, a Kanban Itinerary Studio, and an editorial A4 PDF dossier exporter.
+Walkish aggregates open global datasets for **Michelin dining**, **flagship luxury, boutique & design-budget stays (SVAMI, Pearl, Overture, Wikivoyage, optional Nuitée)**, **UNESCO World Heritage Sites**, **Wikidata/Wikimedia iconic landmarks**, and **Overture curated activities** into a fast, static, GitHub Pages-ready desktop + mobile PWA explorer with a full-viewport 3D globe, balanced 58/42 split city map workspace, bespoke SVG category medallions, single-row cross-filtering, a Kanban Itinerary Studio, and an editorial A4 PDF dossier exporter.
 
 ## Quick Start
 

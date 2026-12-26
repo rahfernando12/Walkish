@@ -1,24 +1,32 @@
 /**
- * Roamly State Management, Storage Migration & Strict Bidirectional Cross-Filter Engine
+ * Walkish State Management, Storage Migration & Strict Bidirectional Cross-Filter Engine
  * Starts with selectedCitySlug = null (Empty 100% 3D Globe Landing).
  */
 
 import { getPlaceSubType, SUBTYPE_FILTERS_BY_CATEGORY, getSubTypeMeta } from "./icons.js";
 
-const LS_SHORTLIST = "roamly_shortlist_v1";
-const LS_ITINERARY = "roamly_itinerary_v1";
+const LS_SHORTLIST = "walkish_shortlist_v1";
+const LS_ITINERARY = "walkish_itinerary_v1";
 
 function migrateLegacyStorage() {
-  const legacyPrefix = ["atlas", "lab"].join("");
-  const pairs = [
-    [`${legacyPrefix}_shortlist_v1`, LS_SHORTLIST],
-    [`${legacyPrefix}_itinerary_v1`, LS_ITINERARY]
+  // Automatically migrate prior namespace keys into walkish_* without losing saved trips
+  const legacyPrefixes = [
+    ["roam", "ly"].join(""),
+    ["atlas", "lab"].join("")
+  ];
+  const targets = [
+    ["shortlist_v1", LS_SHORTLIST],
+    ["itinerary_v1", LS_ITINERARY]
   ];
   try {
-    for (const [oldKey, newKey] of pairs) {
-      if (!localStorage.getItem(newKey)) {
-        const prev = localStorage.getItem(oldKey);
-        if (prev) localStorage.setItem(newKey, prev);
+    for (const [suffix, newKey] of targets) {
+      if (localStorage.getItem(newKey)) continue;
+      for (const prefix of legacyPrefixes) {
+        const prev = localStorage.getItem(`${prefix}_${suffix}`);
+        if (prev) {
+          localStorage.setItem(newKey, prev);
+          break;
+        }
       }
     }
   } catch { /* ignore storage errors */ }
@@ -110,7 +118,7 @@ function defaultItinerary() {
   const iso = (d) => d.toISOString().slice(0, 10);
 
   return {
-    title: "My Roamly Journey",
+    title: "My Walkish Journey",
     startDate: iso(start),
     endDate: iso(end),
     days: [

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Roamly — Two-State Clean Cartographic UI
+   Walkish — Two-State Clean Cartographic UI
    State 1: Empty 100% Full-Viewport 3D Globe
    State 2: Balanced 58% Editorial Visual Gallery / 42% Sticky 2D Map
    ========================================================================== */
@@ -71,35 +71,26 @@ body {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
   text-decoration: none;
   color: var(--ink-primary);
   cursor: pointer;
   border: none;
   background: transparent;
-  padding: 0;
+  padding: 4px 0;
   justify-self: start;
 }
 
-.brand-mark {
-  width: 32px;
-  height: 32px;
-  border-radius: 10px;
-  background: var(--brand-pine);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: #FFFFFF;
-  flex-shrink: 0;
-  box-shadow: 0 2px 8px rgba(30, 77, 64, 0.22);
+.brand-logo {
+  height: 30px;
+  width: auto;
+  object-fit: contain;
+  display: block;
 }
 
-.brand-name {
-  font-family: var(--font-display);
-  font-size: 18px;
-  font-weight: 700;
-  letter-spacing: -0.025em;
-  color: var(--brand-pine);
+@media (max-width: 480px) {
+  .brand-logo {
+    height: 26px;
+  }
 }
 
 /* Center Compact Switch-City Search (Visible ONLY in State 2 when city selected) */
@@ -463,6 +454,50 @@ body.has-city .topbar-search {
 
 .globe-hero-overlay > * {
   pointer-events: auto;
+}
+
+.hero-brand-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 16px;
+  border-radius: var(--radius-pill);
+  background: rgba(249, 248, 246, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: var(--shadow-md);
+}
+
+.hero-brand-logo {
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.hero-brand-sep {
+  width: 1px;
+  height: 18px;
+  background: var(--border-strong);
+  flex-shrink: 0;
+}
+
+.hero-brand-tagline {
+  font-family: var(--font-body);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .hero-brand-pill {
+    gap: 8px;
+    padding: 6px 12px;
+  }
+  .hero-brand-logo { height: 24px; }
+  .hero-brand-tagline { font-size: 11.5px; }
 }
 
 .hero-search-capsule {
@@ -1464,7 +1499,7 @@ body.has-city .topbar-search {
   left: 0;
 }
 
-.roamly-pin {
+.walkish-pin {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1476,7 +1511,7 @@ body.has-city .topbar-search {
 }
 
 /* Tier 1 (< 12.2): Compact 16x16 mini-pins (never wide price pills) */
-.roamly-pin.pin-mini {
+.walkish-pin.pin-mini {
   width: 16px;
   height: 16px;
   border-radius: 50%;
@@ -1485,24 +1520,24 @@ body.has-city .topbar-search {
   box-shadow: 0 2px 6px rgba(24, 34, 31, 0.22);
 }
 
-.roamly-pin.pin-mini .pin-mini-dot {
+.walkish-pin.pin-mini .pin-mini-dot {
   width: 6px;
   height: 6px;
   border-radius: 50%;
   background: var(--ink-primary);
 }
 
-.roamly-pin.pin-mini.pin-cat-hotel .pin-mini-dot { background: var(--brand-pine); }
-.roamly-pin.pin-mini.pin-cat-restaurant .pin-mini-dot { background: var(--ink-primary); }
-.roamly-pin.pin-mini.pin-cat-attraction .pin-mini-dot { background: #2558B8; }
+.walkish-pin.pin-mini.pin-cat-hotel .pin-mini-dot { background: var(--brand-pine); }
+.walkish-pin.pin-mini.pin-cat-restaurant .pin-mini-dot { background: var(--ink-primary); }
+.walkish-pin.pin-mini.pin-cat-attraction .pin-mini-dot { background: #2558B8; }
 
-.roamly-pin.pin-mini.is-saved .pin-mini-dot,
-.roamly-pin.pin-mini.is-hovered .pin-mini-dot {
+.walkish-pin.pin-mini.is-saved .pin-mini-dot,
+.walkish-pin.pin-mini.is-hovered .pin-mini-dot {
   background: #FFFFFF;
 }
 
 /* Tier 2 (12.2 - 13.9): Compact 24-26px category icons */
-.roamly-pin.pin-stay-icon.pin-compact {
+.walkish-pin.pin-stay-icon.pin-compact {
   width: 26px;
   height: 26px;
   border-radius: 7px;
@@ -1511,26 +1546,26 @@ body.has-city .topbar-search {
   border: 1.6px solid var(--ink-primary);
 }
 
-.roamly-pin.pin-stay.pin-compact {
+.walkish-pin.pin-stay.pin-compact {
   min-width: 36px;
   height: 24px;
   padding: 0 7px;
   font-size: 10.5px;
 }
 
-.roamly-pin.pin-dining.pin-compact {
+.walkish-pin.pin-dining.pin-compact {
   width: 24px;
   height: 24px;
 }
 
-.roamly-pin.pin-sight.pin-compact {
+.walkish-pin.pin-sight.pin-compact {
   width: 24px;
   height: 24px;
   border-radius: 7px;
 }
 
 /* Tier 3 (>= 14.0): Full signature shape-differentiated pins */
-.roamly-pin.pin-stay {
+.walkish-pin.pin-stay {
   min-width: 44px;
   height: 26px;
   padding: 0 8px;
@@ -1544,7 +1579,7 @@ body.has-city .topbar-search {
   font-weight: 700;
 }
 
-.roamly-pin.pin-dining {
+.walkish-pin.pin-dining {
   width: 30px;
   height: 30px;
   border-radius: 50%;
@@ -1553,7 +1588,7 @@ body.has-city .topbar-search {
   border: 2px solid #FFFFFF;
 }
 
-.roamly-pin.pin-sight {
+.walkish-pin.pin-sight {
   width: 30px;
   height: 30px;
   border-radius: 8px;
@@ -1582,17 +1617,17 @@ body.has-city .topbar-search {
 }
 
 /* Sunset Terracotta strictly for Saved, Hovered, or Active pins */
-.roamly-pin.is-saved,
-.roamly-pin.is-hovered,
-.roamly-pin:hover {
+.walkish-pin.is-saved,
+.walkish-pin.is-hovered,
+.walkish-pin:hover {
   background: var(--brand-terracotta) !important;
   color: #FFFFFF !important;
   border-color: #FFFFFF !important;
 }
 
-.roamly-pin.is-saved { z-index: 20; }
-.roamly-pin.is-hovered,
-.roamly-pin:hover {
+.walkish-pin.is-saved { z-index: 20; }
+.walkish-pin.is-hovered,
+.walkish-pin:hover {
   z-index: 30;
   box-shadow: 0 6px 18px rgba(232, 106, 51, 0.42);
 }
@@ -1692,7 +1727,7 @@ body.has-city .topbar-search {
 }
 
 /* MapLibre Popup */
-.roamly-map-popup .maplibregl-popup-content {
+.walkish-map-popup .maplibregl-popup-content {
   padding: 8px 12px;
   border-radius: 12px;
   background: var(--bg-surface);
@@ -1702,7 +1737,7 @@ body.has-city .topbar-search {
   color: var(--ink-primary);
 }
 
-.roamly-map-popup .maplibregl-popup-tip { border-top-color: var(--bg-surface); }
+.walkish-map-popup .maplibregl-popup-tip { border-top-color: var(--bg-surface); }
 
 .map-popup-row { display: flex; align-items: center; gap: 8px; }
 .map-popup-name { font-family: var(--font-display); font-size: 12.5px; font-weight: 600; color: var(--ink-primary); }

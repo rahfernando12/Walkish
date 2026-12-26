@@ -1,5 +1,5 @@
 /**
- * Roamly Bespoke Colored Inline SVG Icon Medallions & Category Sub-Type Taxonomy
+ * Walkish Bespoke Colored Inline SVG Icon Medallions & Category Sub-Type Taxonomy
  * 15 distinct sub-types across Dining (7), Stays (3), and Sights (5).
  * Lightweight, zero external images, zero raw emojis.
  */

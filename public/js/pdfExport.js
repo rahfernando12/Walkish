@@ -1,5 +1,5 @@
 /**
- * Roamly Editorial A4 PDF Dossier Preview & Export (html2pdf.js + @media print fallback)
+ * Walkish Editorial A4 PDF Dossier Preview & Export (html2pdf.js + @media print fallback)
  */
 
 import {
@@ -99,8 +99,13 @@ export function renderDossierPreview() {
 
   sheet.innerHTML = `
     <header class="dossier-masthead">
-      <div class="dossier-kicker">Roamly Travel Dossier</div>
-      <h1 class="dossier-title">${escapeHtml(itin.title || "My Roamly Journey")}</h1>
+      <div class="dossier-brand-row">
+        <span class="dossier-brand-plate">
+          <img src="assets/walkish-logo.png" alt="Walkish" class="dossier-logo">
+        </span>
+        <span class="dossier-tagline">Map every city worth walking.</span>
+      </div>
+      <h1 class="dossier-title">${escapeHtml(itin.title || "My Walkish Journey")}</h1>
       <div style="font-size:13px;opacity:0.9;">${escapeHtml(citiesLabel)}</div>
       <div class="dossier-meta-row">
         <span>DATES: ${escapeHtml(dateRange)}</span>
@@ -112,6 +117,10 @@ export function renderDossierPreview() {
       ${staysHtml}
       ${daysHtml}
     </div>
+    <footer class="dossier-footer">
+      <span>Prepared with Walkish &middot; Map every city worth walking.</span>
+      <span class="telemetry-num">${escapeHtml(dateRange)}</span>
+    </footer>
   `;
 }
 
@@ -146,10 +155,10 @@ export function bindPdfModalControls() {
       return;
     }
 
-    const safeTitle = (appState.itinerary.title || "roamly-dossier")
+    const safeTitle = (appState.itinerary.title || "walkish-dossier")
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-+|-+$/g, "") || "roamly-dossier";
+      .replace(/^-+|-+$/g, "") || "walkish-dossier";
 
     btn.disabled = true;
     btn.textContent = "Generating PDF...";
@@ -165,9 +174,9 @@ export function bindPdfModalControls() {
         })
         .from(sheet)
         .save();
-      showToast("Downloaded Roamly A4 PDF dossier.");
+      showToast("Downloaded Walkish A4 PDF dossier.");
     } catch (err) {
-      console.error("[Roamly] PDF export error:", err);
+      console.error("[Walkish] PDF export error:", err);
       showToast("PDF export failed — falling back to Print dialog.");
       window.print();
     } finally {

@@ -6,11 +6,12 @@
   <meta name="theme-color" content="#1E4D40">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="Roamly">
-  <title>Roamly — Smart Map-First Trip Planner</title>
+  <meta name="apple-mobile-web-app-title" content="Walkish">
+  <title>Walkish — Map every city worth walking.</title>
 
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E4D40'/%3E%3Cpath d='M32 13 C24.5 13 19 18.5 19 26 C19 35.5 32 49 32 49 C32 49 45 35.5 45 26 C45 18.5 39.5 13 32 13 Z' fill='none' stroke='%23F9F8F6' stroke-width='3.5' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='26' r='5' fill='%23E86A33'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/png" href="assets/walkish-icon.png">
+  <link rel="apple-touch-icon" href="assets/walkish-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
@@ -32,15 +33,8 @@
   <!-- Slim Sticky Full-Width Top Bar (56px) -->
   <header class="topbar">
     <div class="topbar-inner">
-      <button id="brandHomeBtn" class="brand" type="button" aria-label="Roamly Home — Return to 3D Globe">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2.5C8.1 2.5 5 5.6 5 9.5C5 14.7 12 21.5 12 21.5C12 21.5 19 14.7 19 9.5C19 5.6 15.9 2.5 12 2.5Z"/>
-            <path d="M4.5 18.5C7 16.5 17 16.5 19.5 18.5" stroke-opacity="0.55" stroke-width="1.6"/>
-            <circle cx="12" cy="9.5" r="2.8" fill="#E86A33" stroke="none"/>
-          </svg>
-        </span>
-        <span class="brand-name">Roamly</span>
+      <button id="brandHomeBtn" class="brand" type="button" aria-label="Walkish Home — Return to 3D Globe">
+        <img src="assets/walkish-logo.png" alt="Walkish" class="brand-logo">
       </button>
 
       <!-- Center Switch-City Search (Visible when a city is selected in State 2) -->
@@ -108,8 +102,14 @@
       <canvas id="globeCanvas" aria-label="Interactive 3D world globe"></canvas>
       <div id="globeTooltip" class="globe-tooltip" role="tooltip"></div>
 
-      <!-- Floating Top-Center Search Overlay + Region Jump Pills -->
+      <!-- Floating Top-Center Brand Tagline + Search Overlay + Region Jump Pills -->
       <div class="globe-hero-overlay">
+        <div class="hero-brand-pill">
+          <img src="assets/walkish-logo.png" alt="Walkish" class="hero-brand-logo">
+          <span class="hero-brand-sep" aria-hidden="true"></span>
+          <span class="hero-brand-tagline">Map every city worth walking.</span>
+        </div>
+
         <div class="city-search-wrap" data-search-scope="hero">
           <div class="hero-search-capsule">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#51605A" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
@@ -359,7 +359,7 @@
         <div class="studio-header-top">
           <div class="trip-meta-inputs">
             <span class="city-kicker">Itinerary Studio</span>
-            <input id="tripTitleInput" class="trip-title-input" type="text" value="My Roamly Journey" aria-label="Trip title">
+            <input id="tripTitleInput" class="trip-title-input" type="text" value="My Walkish Journey" aria-label="Trip title">
             <div class="trip-dates-row">
               <label style="font-size:12px;color:var(--ink-muted);">
                 Start <input id="tripStartInput" class="trip-date-input" type="date">
@@ -446,7 +446,7 @@
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/>
             </svg>
             <p style="margin:8px 0 4px;font-weight:600;">Drag &amp; drop a custom <code>michelin_my_maps.csv</code> here</p>
-            <p style="margin:0;font-size:12px;color:var(--ink-muted);">Or click to browse &middot; Parses client-side and merges into Roamly</p>
+            <p style="margin:0;font-size:12px;color:var(--ink-muted);">Or click to browse &middot; Parses client-side and merges into Walkish</p>
             <input id="csvFileInput" type="file" accept=".csv,text/csv" class="sr-only">
           </div>
           <div id="csvUploadStatus" style="margin-top:8px;font-size:12px;color:var(--brand-pine);font-weight:600;"></div>
@@ -459,7 +459,7 @@
   <div id="pdfModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle">
     <div class="modal-dialog pdf-modal-dialog">
       <div class="modal-header">
-        <h2 id="pdfModalTitle">Roamly Editorial A4 Dossier</h2>
+        <h2 id="pdfModalTitle">Walkish Editorial A4 Dossier</h2>
         <button class="modal-close" data-close-modal="pdfModal" type="button" aria-label="Close">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
             <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>

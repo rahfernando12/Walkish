@@ -1,5 +1,5 @@
 /**
- * Roamly Main Explorer Orchestrator
+ * Walkish Main Explorer Orchestrator
  * - State 1: Empty 100% Full-Viewport 3D Globe (selectedCitySlug = null)
  * - State 2: Balanced 58% Scrollable Editorial Gallery / 42% Sticky 2D City Map
  * - 3 Grouped Shelves on City Overview + Category Drill-Down with Sub-Type Pills
@@ -27,8 +27,8 @@ import {
   loadCityPlaces,
   mergeCustomMichelinCsv
 } from "./dataLoader.js";
-import { RoamlyGlobe } from "./globe.js";
-import { RoamlyCityMap, MAPLIBRE_VERSION, OPENFREEMAP_LIBERTY_STYLE } from "./cityMap.js";
+import { WalkishGlobe } from "./globe.js";
+import { WalkishCityMap, MAPLIBRE_VERSION, OPENFREEMAP_LIBERTY_STYLE } from "./cityMap.js";
 import { renderMedallionHtml, getPlaceSubType, getSubTypeMeta } from "./icons.js";
 import { renderItineraryStudio, bindItineraryToolbar } from "./itinerary.js";
 import { openPdfPreviewModal, bindPdfModalControls } from "./pdfExport.js";
@@ -40,7 +40,7 @@ let lastFilteredPlaces = [];
 let activeCardHighlightId = null;
 let mapMovedByUser = false;
 
-window.__ROAMLY_MAP_META__ = {
+window.__WALKISH_MAP_META__ = {
   maplibreVersion: MAPLIBRE_VERSION,
   styleUrl: OPENFREEMAP_LIBERTY_STYLE
 };
@@ -952,7 +952,7 @@ function bindSourcesModal() {
     try {
       const text = await file.text();
       const { importedCount, cityCount } = mergeCustomMichelinCsv(text);
-      statusEl.textContent = `Merged ${importedCount.toLocaleString()} places across ${cityCount.toLocaleString()} cities into Roamly.`;
+      statusEl.textContent = `Merged ${importedCount.toLocaleString()} places across ${cityCount.toLocaleString()} cities into Walkish.`;
       renderGlobeDiscoveryStrip();
       if (appState.selectedCitySlug) {
         renderCityHeader(getActiveCityMeta());
@@ -1034,7 +1034,7 @@ function bindGlobalEvents() {
 
   document.getElementById("mobileExportQuickBtn")?.addEventListener("click", () => {
     if (!appState.shortlist.length) {
-      showToast("Save a place first to preview your Roamly dossier.");
+      showToast("Save a place first to preview your Walkish dossier.");
       return;
     }
     openPdfPreviewModal();
@@ -1158,7 +1158,7 @@ async function boot() {
     renderGlobeDiscoveryStrip();
 
     const zoomReadout = document.getElementById("globeZoomReadout");
-    globe = new RoamlyGlobe(
+    globe = new WalkishGlobe(
       document.getElementById("globeCanvas"),
       document.getElementById("globeTooltip"),
       (slug) => openCity(slug),
@@ -1167,7 +1167,7 @@ async function boot() {
       }
     );
 
-    cityMap = new RoamlyCityMap(document.getElementById("cityMapCanvas"), {
+    cityMap = new WalkishCityMap(document.getElementById("cityMapCanvas"), {
       fallbackEl: document.getElementById("cityMapFallback"),
       onSelectPlace: (placeId) => handleMapPinClick(placeId),
       onHoverPlace: (placeId) => highlightListCard(placeId, false),
@@ -1179,8 +1179,8 @@ async function boot() {
       }
     });
   } catch (err) {
-    console.error("[Roamly] Boot failed:", err);
-    showToast("Failed to load Roamly destination index.");
+    console.error("[Walkish] Boot failed:", err);
+    showToast("Failed to load Walkish destination index.");
   }
 }
 

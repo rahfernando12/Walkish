@@ -1,5 +1,5 @@
 /**
- * Roamly Interactive 3D Orthographic Canvas Globe (D3 v7 + TopoJSON)
+ * Walkish Interactive 3D Orthographic Canvas Globe (D3 v7 + TopoJSON)
  * State 1 Full-Viewport Sunlit Cartography Palette:
  *   Ocean: Deep Slate-Pine (#1C423A -> #0E241F)
  *   Land:  Warm Parchment (#E9E2D4) with subtle stone borders
@@ -19,7 +19,7 @@ export const REGION_PRESETS = {
   north_america: { label: "North America", lon: -96,  lat: 39,  zoom: 2.2 }
 };
 
-export class RoamlyGlobe {
+export class WalkishGlobe {
   constructor(canvas, tooltipEl, onSelectCity, onZoomChange = null) {
     this.canvas = canvas;
     this.ctx = canvas.getContext("2d");
@@ -79,7 +79,7 @@ export class RoamlyGlobe {
         this.borders = window.topojson.mesh(topo, topo.objects.countries, (a, b) => a !== b);
       }
     } catch (err) {
-      console.warn("[Roamly] World TopoJSON fallback (graticule-only mode):", err);
+      console.warn("[Walkish] World TopoJSON fallback (graticule-only mode):", err);
     }
   }
 
