@@ -1,0 +1,418 @@
+[
+  {
+    "id": "paris-le-relais-de-l-entrecote",
+    "matched_place_id": null,
+    "name": "Le Relais de l'Entrecôte",
+    "city_slug": "paris",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Saint-Germain",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 48.854643,
+    "lon": 2.332772,
+    "buzz_score": 63,
+    "creator_count": 2,
+    "total_views": 682,
+    "platforms": [
+      "instagram",
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Instagram & Reddit — \"We’re not just a pretty face. We’re serving up some seriously good food too 💖✨🤌🏼 • • •\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 18,
+      "views": 17,
+      "cross_platform": 20,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@cafesainthonore",
+        "metric_label": "682 views",
+        "age": "3w ago",
+        "excerpt": "We’re not just a pretty face. We’re serving up some seriously good food too 💖✨🤌🏼 • • •",
+        "url": "https://www.instagram.com/reel/Dgib84hIvdX/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/ParisTravelGuide",
+        "metric_label": "45 upvotes",
+        "age": "4w ago",
+        "excerpt": "My Paris Restaurant Ratings",
+        "url": "https://www.reddit.com/r/ParisTravelGuide/comments/1y6hcb8/my_paris_restaurant_ratings/"
+      }
+    ]
+  },
+  {
+    "id": "paris-eiffel-tower",
+    "matched_place_id": "wd-paris-eiffel-tower",
+    "name": "Eiffel Tower",
+    "city_slug": "paris",
+    "category": "sight",
+    "subtype": "viewpoint",
+    "neighborhood": "Paris",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 48.858296,
+    "lon": 2.294479,
+    "buzz_score": 61,
+    "creator_count": 3,
+    "total_views": 0,
+    "platforms": [
+      "instagram",
+      "reddit",
+      "tiktok"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Instagram & Reddit & TikTok with mixed Reddit wait-time notes — \"The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next trip to t…\"",
+    "guide_match": "Iconic Landmark",
+    "score_breakdown": {
+      "creators": 23,
+      "views": 20,
+      "cross_platform": 12,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@amelieboilt",
+        "metric_label": "408 likes",
+        "age": "6w ago",
+        "excerpt": "•save this for later• Gast, best bakeshop & coffee shop in Paris 7th arr next to the Eiffel Tower and Les Invalides ! 🥐🤭 📍GAST 16…",
+        "url": "https://www.tiktok.com/@amelieboilt/video/7708491358763224352"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@theasia.collective",
+        "metric_label": "27 comments",
+        "age": "3mo ago",
+        "excerpt": "The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next trip to the city of love Think soari…",
+        "url": "https://www.instagram.com/p/Dd6ATOAkcoO/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/TrueUnpopularOpinion",
+        "metric_label": "3 upvotes",
+        "age": "4mo ago",
+        "excerpt": "Paris as tourist city is overrated",
+        "url": "https://www.reddit.com/r/TrueUnpopularOpinion/comments/1vz60j1/paris_as_tourist_city_is_overrated/"
+      }
+    ]
+  },
+  {
+    "id": "paris-mamiche",
+    "matched_place_id": null,
+    "name": "Mamiche",
+    "city_slug": "paris",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "9th Arr.",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 48.880108,
+    "lon": 2.343584,
+    "buzz_score": 61,
+    "creator_count": 2,
+    "total_views": 0,
+    "platforms": [
+      "reddit",
+      "tiktok"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Reddit & TikTok — \"BEST BAKERY IN PARIS, MAMICHE 📍🥐\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 18,
+      "views": 19,
+      "cross_platform": 20,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lilozworld",
+        "metric_label": "268 likes",
+        "age": "6mo ago",
+        "excerpt": "BEST BAKERY IN PARIS, MAMICHE 📍🥐",
+        "url": "https://www.tiktok.com/@lilozworld/video/7657979354302942482"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/ParisTravelGuide",
+        "metric_label": "20 comments",
+        "age": "6mo ago",
+        "excerpt": "🥐 Best Baked Goods 🥐",
+        "url": "https://www.reddit.com/r/ParisTravelGuide/comments/1ul2kdf/best_baked_goods/"
+      }
+    ]
+  },
+  {
+    "id": "paris-boulangerie-utopie",
+    "matched_place_id": null,
+    "name": "Boulangerie Utopie",
+    "city_slug": "paris",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "11th Arr.",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 48.865336,
+    "lon": 2.368738,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Reddit — \"I’ve tried the bakery « utopie » (Paris 11th district), best bakery I have ever tried in my life\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 17,
+      "cross_platform": 16,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/Not_a_pigeon",
+        "metric_label": "112 upvotes",
+        "age": "6w ago",
+        "excerpt": "I’ve tried the bakery « utopie » (Paris 11th district), best bakery I have ever tried in my life",
+        "url": "https://www.reddit.com/r/Not_a_pigeon/comments/1xtoem8/ive_tried_the_bakery_utopie_paris_11th_district/"
+      }
+    ]
+  },
+  {
+    "id": "paris-il-ristorante-niko-romito",
+    "matched_place_id": "mich-paris-il-ristorante-niko-romito",
+    "name": "Il Ristorante - Niko Romito",
+    "city_slug": "paris",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "30 avenue George-V",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 48.868371,
+    "lon": 2.301504,
+    "buzz_score": 48,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Michelin Selected spot trending on TikTok: \"⚲ Il Ristorante – Niko Romito, Bvlgari Hotel Paris\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 21,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@carolina.ldno",
+        "metric_label": "1.2K likes",
+        "age": "7w ago",
+        "excerpt": "⚲ Il Ristorante – Niko Romito, Bvlgari Hotel Paris",
+        "url": "https://www.tiktok.com/@carolina.ldno/video/7706285246911630625"
+      }
+    ]
+  },
+  {
+    "id": "paris-bistrot-paul-bert",
+    "matched_place_id": "mich-paris-bistrot-paul-bert",
+    "name": "Bistrot Paul Bert",
+    "city_slug": "paris",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Paris",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 48.852261,
+    "lon": 2.384821,
+    "buzz_score": 47,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Frequently recommended across Reddit travel threads for standout quality.",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 15,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/ParisTravelGuide",
+        "metric_label": "15 comments",
+        "age": "4mo ago",
+        "excerpt": "Best local bistro?",
+        "url": "https://www.reddit.com/r/ParisTravelGuide/comments/1w50doc/best_local_bistro/"
+      }
+    ]
+  },
+  {
+    "id": "paris-cedric-grolet-opera",
+    "matched_place_id": null,
+    "name": "Cédric Grolet Opéra",
+    "city_slug": "paris",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Opéra",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 48.867957,
+    "lon": 2.333196,
+    "buzz_score": 47,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Frequently recommended across Reddit travel threads for standout quality.",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 15,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/ParisTravelGuide",
+        "metric_label": "20 comments",
+        "age": "6mo ago",
+        "excerpt": "🥐 Best Baked Goods 🥐",
+        "url": "https://www.reddit.com/r/ParisTravelGuide/comments/1ul2kdf/best_baked_goods/"
+      }
+    ]
+  },
+  {
+    "id": "paris-palais-garnier",
+    "matched_place_id": "wd-paris-palais-garnier",
+    "name": "Palais Garnier",
+    "city_slug": "paris",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Paris",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 48.871944,
+    "lon": 2.331667,
+    "buzz_score": 47,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Frequently recommended across Reddit travel threads for standout quality.",
+    "guide_match": "Top Attraction",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 15,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/ParisTravelGuide",
+        "metric_label": "20 comments",
+        "age": "6mo ago",
+        "excerpt": "🥐 Best Baked Goods 🥐",
+        "url": "https://www.reddit.com/r/ParisTravelGuide/comments/1ul2kdf/best_baked_goods/"
+      }
+    ]
+  },
+  {
+    "id": "paris-occasion",
+    "matched_place_id": "mich-paris-occasion",
+    "name": "occasion.",
+    "city_slug": "paris",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Paris",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 48.871253,
+    "lon": 2.369702,
+    "buzz_score": 43,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Michelin Selected spot trending on Instagram: \"The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next trip to t…\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 16,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@theasia.collective",
+        "metric_label": "27 comments",
+        "age": "3mo ago",
+        "excerpt": "The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next trip to the city of love Think soari…",
+        "url": "https://www.instagram.com/p/Dd6ATOAkcoO/"
+      }
+    ]
+  },
+  {
+    "id": "paris-angelina-paris",
+    "matched_place_id": null,
+    "name": "Angelina Paris",
+    "city_slug": "paris",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "Tuileries",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 48.865078,
+    "lon": 2.32841,
+    "buzz_score": 42,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"✨🇫🇷 WHERE TO EAT IN PARIS 🇫🇷 A little Paris food guide!! Croissants, buttery baguettes, steak tartare…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 15,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@kenzingaround",
+        "metric_label": "19 comments",
+        "age": "5w ago",
+        "excerpt": "✨🇫🇷 WHERE TO EAT IN PARIS 🇫🇷 A little Paris food guide!! Croissants, buttery baguettes, steak tartare and chocolate mousse… basic…",
+        "url": "https://www.instagram.com/p/Df46_5Tgnqj/"
+      }
+    ]
+  }
+]

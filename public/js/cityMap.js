@@ -435,6 +435,9 @@ export class WalkishCityMap {
   }
 
   estimateMarkerBox(place, tier, isPriority) {
+    if (this.activeCategory === "social") {
+      return { w: 32, h: 32 };
+    }
     if (tier === 1 && !isPriority) return { w: 16, h: 16 };
     if (tier === 2) {
       if (place.category === "hotel" && this.activeCategory === "hotel") {
@@ -460,7 +463,18 @@ export class WalkishCityMap {
     const saved = isShortlisted(place.id);
     const activeOrHover = this.hoveredId === place.id || this.activeId === place.id;
 
-    if (tier === 1 && !activeOrHover) {
+    // Dedicated Social Buzz numeric score pins (with terracotta halo for >= 85)
+    if (this.activeCategory === "social" && (place.buzz_score || place.social?.buzz_score)) {
+      const score = Math.round(Number(place.social?.buzz_score ?? place.buzz_score ?? 0));
+      el.className = `walkish-pin pin-buzz${score >= 85 ? " is-hot" : ""}`;
+      el.innerHTML = `<span class="telemetry-num">${score}</span>`;
+      if (showMicroLabel) {
+        const lbl = document.createElement("span");
+        lbl.className = "pin-micro-label";
+        lbl.textContent = place.name.length > 22 ? `${place.name.slice(0, 21)}…` : place.name;
+        el.appendChild(lbl);
+      }
+    } else if (tier === 1 && !activeOrHover) {
       el.className = `walkish-pin pin-mini pin-cat-${place.category}`;
       el.innerHTML = `<span class="pin-mini-dot"></span>`;
     } else if (tier === 2) {
@@ -531,10 +545,18 @@ export class WalkishCityMap {
     const tier = this.getZoomTier(zoom);
     const showMicroLabels = zoom >= 15.2;
     const bounds = this.map.getBounds();
+    const isSocialMode = this.activeCategory === "social";
 
-    // Collect unclustered feature IDs currently rendered by MapLibre
+    // In Social Buzz mode (10-40 viral spots), show Buzz Score pins directly instead of hiding them in pine clusters
+    for (const lid of ["places-clusters", "places-cluster-count"]) {
+      if (this.map.getLayer(lid)) {
+        this.map.setLayoutProperty(lid, "visibility", isSocialMode ? "none" : "visible");
+      }
+    }
+
+    // Collect unclustered feature IDs currently rendered by MapLibre (regular modes only)
     let unclusteredIds = null;
-    if (zoom < 13.6 && this.map.getLayer("places-anchor-dots")) {
+    if (!isSocialMode && zoom < 13.6 && this.map.getLayer("places-anchor-dots")) {
       const feats = this.map.queryRenderedFeatures({ layers: ["places-anchor-dots"] });
       unclusteredIds = new Set(feats.map((f) => f.properties?.id).filter(Boolean));
     }
@@ -565,9 +587,14 @@ export class WalkishCityMap {
       regularPlaces.push(p);
     }
 
-    regularPlaces.sort((a, b) => placeRankScore(b) - placeRankScore(a));
+    regularPlaces.sort((a, b) => {
+      if (isSocialMode) {
+        return Number(b.social?.buzz_score ?? b.buzz_score ?? 0) - Number(a.social?.buzz_score ?? a.buzz_score ?? 0);
+      }
+      return placeRankScore(b) - placeRankScore(a);
+    });
 
-    const maxRegular = tier === 1 ? 12 : MAX_DOM_MARKERS;
+    const maxRegular = (!isSocialMode && tier === 1) ? 12 : MAX_DOM_MARKERS;
     const placedBoxes = [];
     const overlaps = (box) =>
       placedBoxes.some(
@@ -730,17 +757,23 @@ export class WalkishCityMap {
     }
 
     if (this.hoverPopup) {
-      const priceDisplay = p.category === "hotel" && Number(p.est_cost_usd) >= 40
-        ? `~$${Math.round(p.est_cost_usd)}/nt`
-        : (p.price_label || "$$");
+      const buzz = Number(p.social?.buzz_score ?? p.buzz_score ?? 0);
+      const badgeText = this.activeCategory === "social" && buzz > 0
+        ? `${Math.round(buzz)} Buzz`
+        : (p.category === "hotel" && Number(p.est_cost_usd) >= 40
+            ? `~$${Math.round(p.est_cost_usd)}/nt`
+            : (p.price_label || "$$"));
+      const subText = this.activeCategory === "social" && p.social?.sentiment_tag
+        ? `${p.social.sentiment_tag}${p.neighborhood ? ` · ${p.neighborhood}` : ""}`
+        : (p.cuisine_or_type || p.guide_label || "");
       this.hoverPopup
         .setLngLat(coords)
         .setHTML(`
           <div class="map-popup-row">
             <span class="map-popup-name">${escapeHtml(p.name)}</span>
-            <span class="price-tag">${escapeHtml(priceDisplay)}</span>
+            <span class="price-tag">${escapeHtml(badgeText)}</span>
           </div>
-          <div class="map-popup-sub">${escapeHtml(p.cuisine_or_type || p.guide_label || "")}</div>
+          <div class="map-popup-sub">${escapeHtml(subText)}</div>
         `)
         .addTo(this.map);
     }

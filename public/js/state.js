@@ -64,7 +64,8 @@ export const GUIDE_TIERS = [
   { id: "top_attraction",      label: "Top Attraction",      rank: 78 },
   { id: "notable_sight",       label: "Notable Sight",       rank: 66 },
   { id: "wikivoyage",          label: "Wikivoyage Pick",     rank: 58 },
-  { id: "curated_activity",    label: "Curated Activity",    rank: 54 }
+  { id: "curated_activity",    label: "Curated Activity",    rank: 54 },
+  { id: "social_discovery",    label: "Social Discovery",    rank: 74 }
 ];
 
 export const SOURCE_LABELS = {
@@ -75,7 +76,8 @@ export const SOURCE_LABELS = {
   "wikidata":         "Wikidata",
   "overture":         "Overture Maps",
   "wikivoyage":       "Wikivoyage",
-  "nuitee":           "Nuitée Connect"
+  "nuitee":           "Nuitée Connect",
+  "monid":            "Monid Social Trends"
 };
 
 export const GUIDE_TIER_MAP = Object.fromEntries(GUIDE_TIERS.map((g) => [g.id, g]));
@@ -166,6 +168,8 @@ export const appState = {
   cityCache: new Map(),
   hostelCache: new Map(),
   hostelCitiesSet: new Set(),
+  socialCache: new Map(),
+  socialCitiesSet: new Set(),
   customPlacesByCity: new Map(),
   filters: {
     category: "all",
@@ -174,6 +178,9 @@ export const appState = {
     guideTier: null,
     source: null,
     includeHostels: false,
+    socialPlatform: null,
+    redditVerifiedOnly: false,
+    socialSort: "buzz",
     query: "",
     mapBounds: null,
     sort: "distinction"
@@ -394,10 +401,25 @@ export function getActiveCityPlaces() {
   const base = appState.cityCache.get(slug) || [];
   const custom = appState.customPlacesByCity.get(slug) || [];
   const hostels = shouldIncludeHostels() ? (appState.hostelCache.get(slug) || []) : [];
+  const socials = appState.socialCache.get(slug) || [];
+
+  const socialByMatchedId = new Map();
+  for (const s of socials) {
+    if (s && s.matched_place_id && s.social) {
+      socialByMatchedId.set(s.matched_place_id, s.social);
+    }
+  }
 
   const map = new Map();
   for (const p of base) {
-    if (p && p.visibility !== "staged") map.set(p.id, p);
+    if (p && p.visibility !== "staged") {
+      const attachedSocial = socialByMatchedId.get(p.id);
+      if (attachedSocial && !p.social) {
+        map.set(p.id, { ...p, social: attachedSocial, buzz_score: attachedSocial.buzz_score });
+      } else {
+        map.set(p.id, p);
+      }
+    }
   }
   for (const p of custom) {
     if (p && p.visibility !== "staged") map.set(p.id, p);
@@ -408,6 +430,108 @@ export function getActiveCityPlaces() {
     }
   }
   return Array.from(map.values());
+}
+
+export function getActiveCitySocialPlaces() {
+  const slug = appState.selectedCitySlug;
+  if (!slug) return [];
+  const rawSocial = appState.socialCache.get(slug) || [];
+  if (!rawSocial.length) return [];
+
+  const catalogById = new Map((appState.cityCache.get(slug) || []).map((p) => [p.id, p]));
+  return rawSocial.map((s) => {
+    const matched = s.matched_place_id ? catalogById.get(s.matched_place_id) : null;
+    if (!matched) return s;
+    return {
+      ...matched,
+      id: matched.id,
+      social_id: s.social_id,
+      matched_place_id: matched.id,
+      isSocialDiscovery: false,
+      subtype: s.subtype || matched.subtype || "",
+      neighborhood: s.neighborhood || matched.neighborhood || "",
+      buzz_score: s.social.buzz_score,
+      social: s.social
+    };
+  });
+}
+
+export function computeSocialFilteredState(socialPlaces) {
+  const f = appState.filters;
+  const q = (f.query || "").trim().toLowerCase();
+  const activePrices = Array.isArray(f.priceTiers) ? f.priceTiers : [];
+  const bounds = f.mapBounds;
+
+  const baseMatches = (p, ignoreDim = null) => {
+    if (bounds) {
+      if (p.approx_location || p.coord_outlier) return false;
+      const lon = Number(p.lon);
+      const lat = Number(p.lat);
+      if (!Number.isFinite(lon) || !Number.isFinite(lat)) return false;
+      if (lon < bounds.west || lon > bounds.east || lat < bounds.south || lat > bounds.north) return false;
+    }
+    if (q) {
+      const hay = [
+        p.name,
+        p.neighborhood,
+        p.cuisine_or_type,
+        p.social?.viral_hook,
+        p.social?.sentiment_tag,
+        ...(p.social?.platforms || [])
+      ].join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    if (ignoreDim !== "priceTiers" && activePrices.length > 0 && !activePrices.includes(Number(p.price_tier))) return false;
+    if (ignoreDim !== "platform" && f.socialPlatform && !(p.social?.platforms || []).includes(f.socialPlatform)) return false;
+    if (ignoreDim !== "redditVerified" && f.redditVerifiedOnly && p.social?.sentiment_tag !== "Reddit Verified") return false;
+    return true;
+  };
+
+  // Prune zero-count priceTiers cleanly
+  if (activePrices.length > 0) {
+    const pool = socialPlaces.filter((p) => baseMatches(p, "priceTiers"));
+    const avail = new Set(pool.map((p) => Number(p.price_tier)));
+    f.priceTiers = f.priceTiers.filter((t) => avail.has(t));
+  }
+
+  const pricePool = socialPlaces.filter((p) => baseMatches(p, "priceTiers"));
+  const priceMap = new Map();
+  for (const p of pricePool) {
+    const t = Number(p.price_tier) || 2;
+    priceMap.set(t, (priceMap.get(t) || 0) + 1);
+  }
+  const priceOptions = PRICE_TIERS
+    .filter((pt) => (priceMap.get(pt.tier) || 0) > 0)
+    .map((pt) => ({ ...pt, count: priceMap.get(pt.tier) }));
+
+  const platPool = socialPlaces.filter((p) => baseMatches(p, "platform"));
+  const platformCounts = { all: platPool.length, tiktok: 0, instagram: 0, reddit: 0 };
+  for (const p of platPool) {
+    for (const pl of p.social?.platforms || []) {
+      if (platformCounts[pl] !== undefined) platformCounts[pl]++;
+    }
+  }
+
+  const redditVerifiedCount = socialPlaces.filter(
+    (p) => baseMatches(p, "redditVerified") && p.social?.sentiment_tag === "Reddit Verified"
+  ).length;
+
+  const filtered = socialPlaces.filter((p) => baseMatches(p, null));
+  filtered.sort((a, b) => {
+    const sa = a.social || {};
+    const sb = b.social || {};
+    if (f.socialSort === "creators") return (sb.creator_count - sa.creator_count) || (sb.buzz_score - sa.buzz_score);
+    if (f.socialSort === "views") return (sb.total_views - sa.total_views) || (sb.buzz_score - sa.buzz_score);
+    return (sb.buzz_score - sa.buzz_score) || (sb.creator_count - sa.creator_count) || a.name.localeCompare(b.name);
+  });
+
+  return {
+    filtered,
+    platformCounts,
+    redditVerifiedCount,
+    priceOptions,
+    totalSocial: socialPlaces.length
+  };
 }
 
 export function isShortlisted(placeId) {

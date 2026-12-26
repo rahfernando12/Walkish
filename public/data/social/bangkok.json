@@ -1,0 +1,1159 @@
+[
+  {
+    "id": "bangkok-banthat-thong-night-market",
+    "matched_place_id": null,
+    "name": "Banthat Thong Night Market",
+    "city_slug": "bangkok",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Banthat Thong",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 13.7438,
+    "lon": 100.5227,
+    "buzz_score": 73,
+    "creator_count": 3,
+    "total_views": 190603,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram & TikTok — \"The Bangkok food street that tourists don’t know about! Follow @thefoodinbox for all things FOOD, to y…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 23,
+      "views": 27,
+      "cross_platform": 15,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@itskatandalex",
+        "metric_label": "8.8K likes",
+        "age": "3mo ago",
+        "excerpt": "The Bangkok food street that tourists don't know about! 🇹🇭 This is a must visit foodie spot that your average tourist walks strai…",
+        "url": "https://www.tiktok.com/@itskatandalex/video/7687202159355596053"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@itskatandalex",
+        "metric_label": "100.8K views",
+        "age": "6w ago",
+        "excerpt": "30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls to put on your food list…",
+        "url": "https://www.instagram.com/reel/DfoXzEXhIvV/"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@itskatandalex",
+        "metric_label": "59.1K views",
+        "age": "3mo ago",
+        "excerpt": "The Bangkok food street that tourists don’t know about! Follow @thefoodinbox for all things FOOD, to your inbox 🍜🇹🇭 This is a mus…",
+        "url": "https://www.instagram.com/reel/DdnO6o1TpJg/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-iconsiam",
+    "matched_place_id": null,
+    "name": "ICONSIAM",
+    "city_slug": "bangkok",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Riverside",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 13.726823,
+    "lon": 100.510294,
+    "buzz_score": 71,
+    "creator_count": 2,
+    "total_views": 100778,
+    "platforms": [
+      "instagram",
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Instagram & Reddit — \"30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 18,
+      "views": 25,
+      "cross_platform": 20,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@itskatandalex",
+        "metric_label": "100.8K views",
+        "age": "6w ago",
+        "excerpt": "30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls to put on your food list…",
+        "url": "https://www.instagram.com/reel/DfoXzEXhIvV/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/ThailandTourism",
+        "metric_label": "82 comments",
+        "age": "2w ago",
+        "excerpt": "Extremely Disappointed in Bangkok",
+        "url": "https://www.reddit.com/r/ThailandTourism/comments/1yi2jkx/extremely_disappointed_in_bangkok/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-phed-mark",
+    "matched_place_id": null,
+    "name": "Phed Mark",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "street_food",
+    "neighborhood": "Ekkamai",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 13.720303,
+    "lon": 100.583861,
+    "buzz_score": 67,
+    "creator_count": 2,
+    "total_views": 45871,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram & TikTok — \"Part 2 | Where To Eat in Bangkok 🇹🇭 Sukhumvit Food Guide 🍜 If you’re staying in Sukhumvit, Bangkok, yo…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 18,
+      "views": 24,
+      "cross_platform": 15,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@foodietravellersguide",
+        "metric_label": "619 likes",
+        "age": "4d ago",
+        "excerpt": "Part 2 | Where To Eat in Bangkok 🇹🇭 Sukhumvit Food Guide 🍜 If you’re staying in Sukhumvit, Bangkok, you need to save this list! A…",
+        "url": "https://www.tiktok.com/@foodietravellersguide/video/7722226892740234518"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@foodietravellersguide",
+        "metric_label": "45.9K views",
+        "age": "2w ago",
+        "excerpt": "Part 2 | Where To Eat in Bangkok 🇹🇭 Sukhumvit Food Guide 🍜 If you’re staying in Sukhumvit, Bangkok, you need to save this list! A…",
+        "url": "https://www.instagram.com/reel/Dg21nKzoj9C/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-jeh-o-chula",
+    "matched_place_id": null,
+    "name": "Jeh O Chula",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "ramen",
+    "neighborhood": "Banthat Thong",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 13.742543,
+    "lon": 100.522507,
+    "buzz_score": 66,
+    "creator_count": 2,
+    "total_views": 159903,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram & TikTok — \"The Bangkok food street that tourists don’t know about! Follow @thefoodinbox for all things FOOD, to y…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 18,
+      "views": 27,
+      "cross_platform": 15,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@itskatandalex",
+        "metric_label": "8.8K likes",
+        "age": "3mo ago",
+        "excerpt": "The Bangkok food street that tourists don't know about! 🇹🇭 This is a must visit foodie spot that your average tourist walks strai…",
+        "url": "https://www.tiktok.com/@itskatandalex/video/7687202159355596053"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@itskatandalex",
+        "metric_label": "100.8K views",
+        "age": "6w ago",
+        "excerpt": "30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls to put on your food list…",
+        "url": "https://www.instagram.com/reel/DfoXzEXhIvV/"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@itskatandalex",
+        "metric_label": "59.1K views",
+        "age": "3mo ago",
+        "excerpt": "The Bangkok food street that tourists don’t know about! Follow @thefoodinbox for all things FOOD, to your inbox 🍜🇹🇭 This is a mus…",
+        "url": "https://www.instagram.com/reel/DdnO6o1TpJg/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-chinatown-yaowarat",
+    "matched_place_id": null,
+    "name": "Chinatown Yaowarat",
+    "city_slug": "bangkok",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Yaowarat",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 13.739494,
+    "lon": 100.509213,
+    "buzz_score": 64,
+    "creator_count": 2,
+    "total_views": 100778,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram & TikTok — \"30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 18,
+      "views": 25,
+      "cross_platform": 15,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@globalworkandtravel",
+        "metric_label": "198 likes",
+        "age": "3mo ago",
+        "excerpt": "What Nic said 🤌🏼You cannot miss Yaowarat Street Food Market in Bangkok! 👀🇹🇭",
+        "url": "https://www.tiktok.com/@globalworkandtravel/video/7693338825317289234"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@itskatandalex",
+        "metric_label": "100.8K views",
+        "age": "6w ago",
+        "excerpt": "30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls to put on your food list…",
+        "url": "https://www.instagram.com/reel/DfoXzEXhIvV/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-tichuca-rooftop-bar",
+    "matched_place_id": null,
+    "name": "Tichuca Rooftop Bar",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "bar",
+    "neighborhood": "Thonglor",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 13.72208,
+    "lon": 100.580442,
+    "buzz_score": 60,
+    "creator_count": 2,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on TikTok — \"Save this for your next Bangkok trip! 🍸🌃 Here are my Top 5 Rooftop Bars in Bangkok that you need to ad…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 18,
+      "views": 23,
+      "cross_platform": 9,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@bangkok.secret",
+        "metric_label": "2.6K likes",
+        "age": "6w ago",
+        "excerpt": "Save this for your next Bangkok trip! 🍸🌃 Here are my Top 5 Rooftop Bars in Bangkok that you need to add to your bucket list! ✨ SI…",
+        "url": "https://www.tiktok.com/@bangkok.secret/video/7706942213028138258"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@gianaarmellini",
+        "metric_label": "149 likes",
+        "age": "11d ago",
+        "excerpt": "5 Bangkok rooftops you can’t miss after dark 🌃✨ One of them is so close to the BTS, you can watch the train roll past your table.…",
+        "url": "https://www.tiktok.com/@gianaarmellini/video/7719723892738215201"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-le-du",
+    "matched_place_id": "mich-bangkok-le-du",
+    "name": "Le Du",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "fine_dining",
+    "neighborhood": "Si Lom",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 13.725042,
+    "lon": 100.529359,
+    "buzz_score": 54,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Gaining momentum across TikTok travel & food creators right now.",
+    "guide_match": "1 Michelin Star",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 29,
+      "cross_platform": 9,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sofiaescapes",
+        "metric_label": "52.8K likes",
+        "age": "5mo ago",
+        "excerpt": "📍Le Du Kaan, Bangkok",
+        "url": "https://www.tiktok.com/@sofiaescapes/video/7669410821000432898"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-k-panich",
+    "matched_place_id": "mich-bangkok-k-panich",
+    "name": "K. Panich",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "street_food",
+    "neighborhood": "Sao Chingcha",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 13.752091,
+    "lon": 100.498363,
+    "buzz_score": 52,
+    "creator_count": 1,
+    "total_views": 100778,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Bib Gourmand spot trending on Instagram: \"30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls…\"",
+    "guide_match": "Bib Gourmand",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 25,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@itskatandalex",
+        "metric_label": "100.8K views",
+        "age": "6w ago",
+        "excerpt": "30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls to put on your food list…",
+        "url": "https://www.instagram.com/reel/DfoXzEXhIvV/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-polo-fried-chicken",
+    "matched_place_id": null,
+    "name": "Polo Fried Chicken",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "street_food",
+    "neighborhood": "Lumphini",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 13.732278,
+    "lon": 100.546054,
+    "buzz_score": 52,
+    "creator_count": 1,
+    "total_views": 100778,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 25,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@itskatandalex",
+        "metric_label": "100.8K views",
+        "age": "6w ago",
+        "excerpt": "30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls to put on your food list…",
+        "url": "https://www.instagram.com/reel/DfoXzEXhIvV/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-garlic",
+    "matched_place_id": "mich-bangkok-garlic",
+    "name": "Garlic",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "sushi",
+    "neighborhood": "Bang Sue",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 13.816952,
+    "lon": 100.537258,
+    "buzz_score": 52,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Michelin Selected spot trending on Instagram: \"🇹🇭 PAD KRA PAO ผัดกะเพรา & TOM YUM GOONG ต้มยำกุ้ง Late-night Thai food fix post concert! 🌶️ Anan's Ki…\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 21,
+      "cross_platform": 9,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@whatsoeva",
+        "metric_label": "221 likes",
+        "age": "2mo ago",
+        "excerpt": "🇹🇭 Michelin Bib Gourmand Crabmeat Heaven Nong Rim Klong is simply CRABtivating! 🦀 A local favourite in Bangkok, this spot went fr…",
+        "url": "https://www.instagram.com/p/De9jC5djxSM/"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@whatsoeva",
+        "metric_label": "147 likes",
+        "age": "2w ago",
+        "excerpt": "🇹🇭 BBQ meets Hotpot Hoi Kraeng Luak (หอยแครงลวก) — Thai Blanched Cockles First up, a little side dish we had with our Mookata. Th…",
+        "url": "https://www.instagram.com/p/DgwGKlKEzXl/"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@whatsoeva",
+        "metric_label": "100 likes",
+        "age": "6d ago",
+        "excerpt": "🇹🇭 PAD KRA PAO ผัดกะเพรา & TOM YUM GOONG ต้มยำกุ้ง Late-night Thai food fix post concert! 🌶️ Anan's Kitchen was conveniently clos…",
+        "url": "https://www.instagram.com/p/DhLcG4an3MI/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-wallflowers-cafe",
+    "matched_place_id": null,
+    "name": "Wallflowers Cafe",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 13.73975,
+    "lon": 100.51429,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 470,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"🇹🇭 A little secret garden tucked away in Bangkok's Chinatown~ Housed in a century-old building, Wallfl…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 20,
+      "cross_platform": 9,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@whatsoeva",
+        "metric_label": "470 views",
+        "age": "11d ago",
+        "excerpt": "🇹🇭 A little secret garden tucked away in Bangkok's Chinatown~ Housed in a century-old building, Wallflowers Café is where vintage…",
+        "url": "https://www.instagram.com/reel/Dg_xclXTvlB/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-songwat-lane",
+    "matched_place_id": null,
+    "name": "Songwat Lane",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 13.73826,
+    "lon": 100.50699,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"🇹🇭 Thai's most MANGOficent dessert MANGO STICKY RICE ข้าวเหนียวมะม่วง Khao Niao Mamuang One of Thailan…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 20,
+      "cross_platform": 9,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@whatsoeva",
+        "metric_label": "172 likes",
+        "age": "14d ago",
+        "excerpt": "🇹🇭 Thai's most MANGOficent dessert MANGO STICKY RICE ข้าวเหนียวมะม่วง Khao Niao Mamuang One of Thailand's best-loved desserts, ma…",
+        "url": "https://www.instagram.com/p/Dg3-jvwEzmU/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-signature",
+    "matched_place_id": "mich-bangkok-signature",
+    "name": "Signature",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "fine_dining",
+    "neighborhood": "117/39-40 Phayathai Road",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 13.750541,
+    "lon": 100.531967,
+    "buzz_score": 50,
+    "creator_count": 1,
+    "total_views": 241,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "1 Michelin Star spot trending on Instagram: \"🇹🇭 where local Thai ingredients meet French bistro flair! Housed in a beautifully restored wooden home…\"",
+    "guide_match": "1 Michelin Star",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 21,
+      "cross_platform": 9,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@whatsoeva",
+        "metric_label": "241 views",
+        "age": "3mo ago",
+        "excerpt": "🇹🇭 where local Thai ingredients meet French bistro flair! Housed in a beautifully restored wooden home, VIVIN Suk 22 gives reclai…",
+        "url": "https://www.instagram.com/reel/DeZhQHyvj8F/"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@whatsoeva",
+        "metric_label": "163 likes",
+        "age": "3w ago",
+        "excerpt": "🇹🇭 Back again at Thong Smith, and this visit actually changed my mind about it a little. I really enjoyed it the first time I vis…",
+        "url": "https://www.instagram.com/p/Dgrm2yEE6Xc/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-100-mahaseth",
+    "matched_place_id": "mich-bangkok-100-mahaseth",
+    "name": "100 Mahaseth",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Si Phraya",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 13.729045,
+    "lon": 100.518321,
+    "buzz_score": 50,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Michelin Selected spot trending on Instagram: \"My Bangkok food diaries! 🇹🇭 The food in Bangkok was insaneeee! I had way too many bowls of Tom yum sou…\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 21,
+      "cross_platform": 9,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@theonaedit",
+        "metric_label": "670 likes",
+        "age": "2w ago",
+        "excerpt": "My Bangkok food diaries! 🇹🇭 The food in Bangkok was insaneeee! I had way too many bowls of Tom yum soup and I don’t regret it! Ho…",
+        "url": "https://www.instagram.com/p/DguC3jajgvm/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-somboon-seafood-bang-rak",
+    "matched_place_id": "mich-bangkok-somboon-seafood-bang-rak",
+    "name": "Somboon Seafood (Bang Rak)",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "sushi",
+    "neighborhood": "169/7-12 Surawong Road",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 13.728326,
+    "lon": 100.52668,
+    "buzz_score": 50,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Michelin Selected spot trending on Instagram: \"My Bangkok food diaries! 🇹🇭 The food in Bangkok was insaneeee! I had way too many bowls of Tom yum sou…\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 21,
+      "cross_platform": 9,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@theonaedit",
+        "metric_label": "670 likes",
+        "age": "2w ago",
+        "excerpt": "My Bangkok food diaries! 🇹🇭 The food in Bangkok was insaneeee! I had way too many bowls of Tom yum soup and I don’t regret it! Ho…",
+        "url": "https://www.instagram.com/p/DguC3jajgvm/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-the-local",
+    "matched_place_id": "mich-bangkok-the-local",
+    "name": "The Local",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Sukhumvit Road",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 13.740922,
+    "lon": 100.5635,
+    "buzz_score": 50,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Michelin Selected spot trending on Reddit: \"Food recommendations in Bangkok\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 14,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/ThailandTourism",
+        "metric_label": "1 upvotes",
+        "age": "4w ago",
+        "excerpt": "Food recommendations in Bangkok?",
+        "url": "https://www.reddit.com/r/ThailandTourism/comments/1y8bktb/food_recommendations_in_bangkok/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-banthat-thong-estate",
+    "matched_place_id": null,
+    "name": "บรรทัดทอง เอสเตท Banthat Thong Estate",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 13.743142048867,
+    "lon": 100.52427202463,
+    "buzz_score": 49,
+    "creator_count": 1,
+    "total_views": 59125,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"The Bangkok food street that tourists don’t know about! Follow @thefoodinbox for all things FOOD, to y…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 24,
+      "cross_platform": 9,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@itskatandalex",
+        "metric_label": "59.1K views",
+        "age": "3mo ago",
+        "excerpt": "The Bangkok food street that tourists don’t know about! Follow @thefoodinbox for all things FOOD, to your inbox 🍜🇹🇭 This is a mus…",
+        "url": "https://www.instagram.com/reel/DdnO6o1TpJg/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-80-20",
+    "matched_place_id": "mich-bangkok-80-20",
+    "name": "80/20",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "street_food",
+    "neighborhood": "Bang Rak",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 13.731112,
+    "lon": 100.515497,
+    "buzz_score": 49,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "1 Michelin Star spot trending on Reddit: \"Non-starred hidden gems in Bangkok\"",
+    "guide_match": "1 Michelin Star",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 17,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/finedining",
+        "metric_label": "7 upvotes",
+        "age": "5mo ago",
+        "excerpt": "Non-starred hidden gems in Bangkok?",
+        "url": "https://www.reddit.com/r/finedining/comments/1uy3b08/nonstarred_hidden_gems_in_bangkok/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-anans-kitchen-shukumvit22",
+    "matched_place_id": null,
+    "name": "Anan’s Kitchen shukumvit22",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 13.72345,
+    "lon": 100.56484,
+    "buzz_score": 49,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"🇹🇭 PAD KRA PAO ผัดกะเพรา & TOM YUM GOONG ต้มยำกุ้ง Late-night Thai food fix post concert! 🌶️ Anan's Ki…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 9,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@whatsoeva",
+        "metric_label": "100 likes",
+        "age": "6d ago",
+        "excerpt": "🇹🇭 PAD KRA PAO ผัดกะเพรา & TOM YUM GOONG ต้มยำกุ้ง Late-night Thai food fix post concert! 🌶️ Anan's Kitchen was conveniently clos…",
+        "url": "https://www.instagram.com/p/DhLcG4an3MI/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-baan-tepa",
+    "matched_place_id": "mich-bangkok-baan-tepa",
+    "name": "Baan Tepa",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "fine_dining",
+    "neighborhood": "Hua Mak",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 13.760827,
+    "lon": 100.626351,
+    "buzz_score": 49,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "2 Michelin Stars spot trending on Reddit: \"Non-starred hidden gems in Bangkok\"",
+    "guide_match": "2 Michelin Stars",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 17,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/finedining",
+        "metric_label": "7 upvotes",
+        "age": "5mo ago",
+        "excerpt": "Non-starred hidden gems in Bangkok?",
+        "url": "https://www.reddit.com/r/finedining/comments/1uy3b08/nonstarred_hidden_gems_in_bangkok/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-samrub-samrub-thai",
+    "matched_place_id": "mich-bangkok-samrub-samrub-thai",
+    "name": "Samrub Samrub Thai",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "fine_dining",
+    "neighborhood": "Si Lom",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 13.726894,
+    "lon": 100.537382,
+    "buzz_score": 49,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "1 Michelin Star spot trending on Reddit: \"Non-starred hidden gems in Bangkok\"",
+    "guide_match": "1 Michelin Star",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 17,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/finedining",
+        "metric_label": "7 upvotes",
+        "age": "5mo ago",
+        "excerpt": "Non-starred hidden gems in Bangkok?",
+        "url": "https://www.reddit.com/r/finedining/comments/1uy3b08/nonstarred_hidden_gems_in_bangkok/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-wana-yook",
+    "matched_place_id": "mich-bangkok-wana-yook",
+    "name": "Wana Yook",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "fine_dining",
+    "neighborhood": "Thanon Phaya Thai",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 13.763206,
+    "lon": 100.537689,
+    "buzz_score": 49,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "1 Michelin Star spot trending on Reddit: \"Non-starred hidden gems in Bangkok\"",
+    "guide_match": "1 Michelin Star",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 17,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/finedining",
+        "metric_label": "7 upvotes",
+        "age": "5mo ago",
+        "excerpt": "Non-starred hidden gems in Bangkok?",
+        "url": "https://www.reddit.com/r/finedining/comments/1uy3b08/nonstarred_hidden_gems_in_bangkok/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-thongsmith-terminal21-asok",
+    "matched_place_id": null,
+    "name": "ทองสมิทธ์ ThongSmith Terminal21 Asok",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 13.737696741834,
+    "lon": 100.56042551994,
+    "buzz_score": 49,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"🇹🇭 Back again at Thong Smith, and this visit actually changed my mind about it a little. I really enjo…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 20,
+      "cross_platform": 9,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@whatsoeva",
+        "metric_label": "163 likes",
+        "age": "3w ago",
+        "excerpt": "🇹🇭 Back again at Thong Smith, and this visit actually changed my mind about it a little. I really enjoyed it the first time I vis…",
+        "url": "https://www.instagram.com/p/Dgrm2yEE6Xc/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-phra-nakhon",
+    "matched_place_id": "mich-bangkok-phra-nakhon",
+    "name": "Phra Nakhon",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Capella Bangkok",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 13.713079,
+    "lon": 100.510654,
+    "buzz_score": 48,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Michelin Selected spot trending on TikTok: \"30 years of perfecting what might be the BEST fried chicken I have eaten in Bangkok! 🍗 Tucked away in…\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 23,
+      "cross_platform": 9,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@talmagemitchell",
+        "metric_label": "3.7K likes",
+        "age": "4mo ago",
+        "excerpt": "30 years of perfecting what might be the BEST fried chicken I have eaten in Bangkok! 🍗 Tucked away in Bangkok's Chinatown, J Poon…",
+        "url": "https://www.tiktok.com/@talmagemitchell/video/7674198228580961566"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-the-secret-mookrata-sukhumvit-22",
+    "matched_place_id": null,
+    "name": "The Secret Mookrata Sukhumvit 22",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 13.72749,
+    "lon": 100.56401,
+    "buzz_score": 48,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"🇹🇭 BBQ meets Hotpot Hoi Kraeng Luak (หอยแครงลวก) — Thai Blanched Cockles First up, a little side dish…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 19,
+      "cross_platform": 9,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@whatsoeva",
+        "metric_label": "147 likes",
+        "age": "2w ago",
+        "excerpt": "🇹🇭 BBQ meets Hotpot Hoi Kraeng Luak (หอยแครงลวก) — Thai Blanched Cockles First up, a little side dish we had with our Mookata. Th…",
+        "url": "https://www.instagram.com/p/DgwGKlKEzXl/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-grand-palace",
+    "matched_place_id": "wd-bangkok-grand-palace",
+    "name": "Grand Palace",
+    "city_slug": "bangkok",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Bangkok",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 13.750139,
+    "lon": 100.492028,
+    "buzz_score": 47,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Iconic Landmark spot trending on Reddit: \"🇹🇭 Zero interest in tourist traps: What’s actually good in Bangkok? (28M/F)\"",
+    "guide_match": "Iconic Landmark",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 13,
+      "cross_platform": 16,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/InfoTravelThailand",
+        "metric_label": "7 comments",
+        "age": "3mo ago",
+        "excerpt": "🇹🇭 Zero interest in tourist traps: What’s actually good in Bangkok? (28M/F)",
+        "url": "https://www.reddit.com/r/InfoTravelThailand/comments/1wxjdq4/zero_interest_in_tourist_traps_whats_actually/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-nong-rimkhlong",
+    "matched_place_id": null,
+    "name": "Nong Rimkhlong",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 13.7386537,
+    "lon": 100.5881313,
+    "buzz_score": 47,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"🇹🇭 Michelin Bib Gourmand Crabmeat Heaven Nong Rim Klong is simply CRABtivating! 🦀 A local favourite in…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 20,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@whatsoeva",
+        "metric_label": "221 likes",
+        "age": "2mo ago",
+        "excerpt": "🇹🇭 Michelin Bib Gourmand Crabmeat Heaven Nong Rim Klong is simply CRABtivating! 🦀 A local favourite in Bangkok, this spot went fr…",
+        "url": "https://www.instagram.com/p/De9jC5djxSM/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-rung-rueang-pork-noodle-26",
+    "matched_place_id": null,
+    "name": "Rung Rueang Pork Noodle-รุ่งเรืองตั๋ง ห้องมุม-ก๋วยเตี๋ยวหมูสุขุมวิท26",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 13.72835,
+    "lon": 100.57039,
+    "buzz_score": 47,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"🇹🇭 Michelin Bib Gourmand Pork Noodles 🍜 It totally worth the hype! Rung Rueang Pork Noodle was a must…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 20,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@whatsoeva",
+        "metric_label": "242 likes",
+        "age": "2mo ago",
+        "excerpt": "🇹🇭 Michelin Bib Gourmand Pork Noodles 🍜 It totally worth the hype! Rung Rueang Pork Noodle was a must-stop on our Bangkok food cr…",
+        "url": "https://www.instagram.com/p/De3qwHWD_pf/"
+      }
+    ]
+  }
+]

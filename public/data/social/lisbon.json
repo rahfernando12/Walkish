@@ -1,0 +1,743 @@
+[
+  {
+    "id": "lisbon-pasteis-de-belem",
+    "matched_place_id": null,
+    "name": "Pastéis de Belém",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Belém",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.69748,
+    "lon": -9.20332,
+    "buzz_score": 87,
+    "creator_count": 7,
+    "total_views": 0,
+    "platforms": [
+      "reddit",
+      "tiktok"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Reddit & TikTok — \"First time in Lisbon — tips, cafés, or hidden gems\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 35,
+      "views": 22,
+      "cross_platform": 20,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@jessesaah",
+        "metric_label": "641 likes",
+        "age": "12d ago",
+        "excerpt": "Apparently here you can find the best Pasteis de Nata in the world!",
+        "url": "https://www.tiktok.com/@jessesaah/video/7719160035858812182"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/VisitPortugalGuide",
+        "metric_label": "9 upvotes",
+        "age": "9mo ago",
+        "excerpt": "Is Lisbon actually worth visiting or is it overhyped?",
+        "url": "https://www.reddit.com/r/VisitPortugalGuide/comments/1seswkx/is_lisbon_actually_worth_visiting_or_is_it/"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@mataharidharma",
+        "metric_label": "624 likes",
+        "age": "5mo ago",
+        "excerpt": "4 of the Best Pastéis de Nata in Lisbon (in my opinion!!) 🇵🇹🍮✨ If you’re visiting Lisbon, do not leave without trying at least on…",
+        "url": "https://www.tiktok.com/@mataharidharma/video/7665774421482671382"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-manteigaria",
+    "matched_place_id": null,
+    "name": "Manteigaria",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Chiado",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.70677,
+    "lon": -9.14582,
+    "buzz_score": 77,
+    "creator_count": 5,
+    "total_views": 0,
+    "platforms": [
+      "instagram",
+      "reddit",
+      "tiktok"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Instagram & Reddit & TikTok — \"Everything I ate in Lisbon and you should too 🍒🍒 O Triangulo da Ribeira - steak, egg, cheese sandwich…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 30,
+      "views": 23,
+      "cross_platform": 20,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mataharidharma",
+        "metric_label": "624 likes",
+        "age": "5mo ago",
+        "excerpt": "4 of the Best Pastéis de Nata in Lisbon (in my opinion!!) 🇵🇹🍮✨ If you’re visiting Lisbon, do not leave without trying at least on…",
+        "url": "https://www.tiktok.com/@mataharidharma/video/7665774421482671382"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@chefmelissaking",
+        "metric_label": "1.8K likes",
+        "age": "5mo ago",
+        "excerpt": "Everything I ate in Lisbon and you should too 🍒🍒 O Triangulo da Ribeira - steak, egg, cheese sandwich @cervejariaramirooficial…",
+        "url": "https://www.instagram.com/p/DbjC-mEGK7V/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/Portugaldigitalguides",
+        "metric_label": "71 upvotes",
+        "age": "5mo ago",
+        "excerpt": "Must-Tries in Lisbon and Where to Try Them",
+        "url": "https://www.reddit.com/r/Portugaldigitalguides/comments/1vhv9km/musttries_in_lisbon_and_where_to_try_them/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-cervejaria-ramiro",
+    "matched_place_id": null,
+    "name": "Cervejaria Ramiro",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "sushi",
+    "neighborhood": "Intendente",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 38.720198,
+    "lon": -9.135706,
+    "buzz_score": 73,
+    "creator_count": 3,
+    "total_views": 127195,
+    "platforms": [
+      "instagram",
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Instagram & Reddit — \"Lisbon Food Guide 🇵🇹 Save this for your trip 📌 👉 Full food map in bio to plan where to eat (and what’s…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 23,
+      "views": 26,
+      "cross_platform": 20,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@foodietravellersguide",
+        "metric_label": "127.2K views",
+        "age": "9mo ago",
+        "excerpt": "Lisbon Food Guide 🇵🇹 Save this for your trip 📌 👉 Full food map in bio to plan where to eat (and what’s actually worth it). Avoid…",
+        "url": "https://www.instagram.com/reel/DWM2DonuSnW/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/TravelPortugal",
+        "metric_label": "13 upvotes",
+        "age": "7mo ago",
+        "excerpt": "10 places and experiences I personally recommend in Lisbon",
+        "url": "https://www.reddit.com/r/TravelPortugal/comments/1tlfs0r/10_places_and_experiences_i_personally_recommend/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/Lisbon",
+        "metric_label": "10 comments",
+        "age": "3mo ago",
+        "excerpt": "Recommended cervejarias",
+        "url": "https://www.reddit.com/r/Lisbon/comments/1wnzt2m/recommended_cervejarias/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-castro-atelier",
+    "matched_place_id": null,
+    "name": "Castro Atelier",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Chiado",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.710922,
+    "lon": -9.140418,
+    "buzz_score": 63,
+    "creator_count": 2,
+    "total_views": 127195,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram & TikTok — \"Lisbon Food Guide 🇵🇹 Save this for your trip 📌 👉 Full food map in bio to plan where to eat (and what’s…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 18,
+      "views": 26,
+      "cross_platform": 15,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mataharidharma",
+        "metric_label": "624 likes",
+        "age": "5mo ago",
+        "excerpt": "4 of the Best Pastéis de Nata in Lisbon (in my opinion!!) 🇵🇹🍮✨ If you’re visiting Lisbon, do not leave without trying at least on…",
+        "url": "https://www.tiktok.com/@mataharidharma/video/7665774421482671382"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@foodietravellersguide",
+        "metric_label": "127.2K views",
+        "age": "9mo ago",
+        "excerpt": "Lisbon Food Guide 🇵🇹 Save this for your trip 📌 👉 Full food map in bio to plan where to eat (and what’s actually worth it). Avoid…",
+        "url": "https://www.instagram.com/reel/DWM2DonuSnW/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-lx-factory",
+    "matched_place_id": null,
+    "name": "LX Factory",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Alcântara",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.7026,
+    "lon": -9.178662,
+    "buzz_score": 62,
+    "creator_count": 3,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Reddit — \"First time in Lisbon — tips, cafés, or hidden gems\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 23,
+      "views": 21,
+      "cross_platform": 16,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LisbonPortugalTravel",
+        "metric_label": "135 upvotes",
+        "age": "8mo ago",
+        "excerpt": "20 things I personally would not recommend in Lisbon",
+        "url": "https://www.reddit.com/r/LisbonPortugalTravel/comments/1taxtft/20_things_i_personally_would_not_recommend_in/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/LisbonPortugalTravel",
+        "metric_label": "48 upvotes",
+        "age": "7mo ago",
+        "excerpt": "Why I don’t recommend these things in Lisbon",
+        "url": "https://www.reddit.com/r/LisbonPortugalTravel/comments/1twjfmt/why_i_dont_recommend_these_things_in_lisbon/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/TravelPortugal",
+        "metric_label": "48 upvotes",
+        "age": "8mo ago",
+        "excerpt": "20 things I would not recommend in Lisbon",
+        "url": "https://www.reddit.com/r/TravelPortugal/comments/1taxu08/20_things_i_would_not_recommend_in_lisbon/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-time-out-market-lisboa",
+    "matched_place_id": null,
+    "name": "Time Out Market Lisboa",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Cais do Sodré",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 38.707093,
+    "lon": -9.145897,
+    "buzz_score": 61,
+    "creator_count": 3,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Reddit — \"20 things I would not recommend in Lisbon\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 23,
+      "views": 20,
+      "cross_platform": 16,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LisbonPortugalTravel",
+        "metric_label": "135 upvotes",
+        "age": "8mo ago",
+        "excerpt": "20 things I personally would not recommend in Lisbon",
+        "url": "https://www.reddit.com/r/LisbonPortugalTravel/comments/1taxtft/20_things_i_personally_would_not_recommend_in/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/TravelPortugal",
+        "metric_label": "48 upvotes",
+        "age": "8mo ago",
+        "excerpt": "20 things I would not recommend in Lisbon",
+        "url": "https://www.reddit.com/r/TravelPortugal/comments/1taxu08/20_things_i_would_not_recommend_in_lisbon/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/VisitPortugalGuide",
+        "metric_label": "11 upvotes",
+        "age": "10mo ago",
+        "excerpt": "What’s one thing in Lisbon that tourists ALWAYS miss but shouldn’t?",
+        "url": "https://www.reddit.com/r/VisitPortugalGuide/comments/1rizl7x/whats_one_thing_in_lisbon_that_tourists_always/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-bifanas-do-afonso",
+    "matched_place_id": null,
+    "name": "Bifanas do Afonso",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "street_food",
+    "neighborhood": "Baixa",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.711531,
+    "lon": -9.135644,
+    "buzz_score": 59,
+    "creator_count": 2,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Reddit — \"20 things I would not recommend in Lisbon\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 18,
+      "views": 21,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LisbonPortugalTravel",
+        "metric_label": "135 upvotes",
+        "age": "8mo ago",
+        "excerpt": "20 things I personally would not recommend in Lisbon",
+        "url": "https://www.reddit.com/r/LisbonPortugalTravel/comments/1taxtft/20_things_i_personally_would_not_recommend_in/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/TravelPortugal",
+        "metric_label": "48 upvotes",
+        "age": "8mo ago",
+        "excerpt": "20 things I would not recommend in Lisbon",
+        "url": "https://www.reddit.com/r/TravelPortugal/comments/1taxu08/20_things_i_would_not_recommend_in_lisbon/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/LisbonPortugalTravel",
+        "metric_label": "42 upvotes",
+        "age": "3mo ago",
+        "excerpt": "Things I Don’t Recommend in Lisbon (And What I’d Do Instead)",
+        "url": "https://www.reddit.com/r/LisbonPortugalTravel/comments/1wldnd8/things_i_dont_recommend_in_lisbon_and_what_id_do/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-lisboa",
+    "matched_place_id": null,
+    "name": "Lisboa",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Lisbon",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": -25.393478552558,
+    "lon": -57.546884247906,
+    "buzz_score": 53,
+    "creator_count": 2,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"My personal take on where to have dinner in Lisbon ⭐️ Complete favorites: Ofício and Skizzo Restaurant…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 18,
+      "views": 16,
+      "cross_platform": 9,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@tugceuluurgun",
+        "metric_label": "16 comments",
+        "age": "5d ago",
+        "excerpt": "Camera eats first",
+        "url": "https://www.instagram.com/p/DhUBtUMjaeR/"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@taste2tell.co",
+        "metric_label": "15 likes",
+        "age": "3mo ago",
+        "excerpt": "My personal take on where to have dinner in Lisbon ⭐️ Complete favorites: Ofício and Skizzo Restaurants: 1. @skizzolisboa 2. @pom…",
+        "url": "https://www.instagram.com/p/DdkdacKjKg1/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-o-velho-eurico",
+    "matched_place_id": null,
+    "name": "O Velho Eurico",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Mouraria",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 38.712715,
+    "lon": -9.135417,
+    "buzz_score": 52,
+    "creator_count": 2,
+    "total_views": 3274,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"8 restaurants in Lisbon I can highly recommend 🥘🇵🇹 ✨ All my recommendations and favourite places in th…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 18,
+      "views": 23,
+      "cross_platform": 9,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@_patriciaribeiro_",
+        "metric_label": "2.9K likes",
+        "age": "6mo ago",
+        "excerpt": "8 restaurants in Lisbon I can highly recommend 🥘🇵🇹 ✨ All my recommendations and favourite places in the city are in my Lisbon Gui…",
+        "url": "https://www.instagram.com/p/DZu9OSRjGjM/"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@gastrogays",
+        "metric_label": "3.3K views",
+        "age": "8mo ago",
+        "excerpt": "Lisbon 🇵🇹 13 places to eat and drink across the city, from old favourites to some very in-demand tables. Save this for your next…",
+        "url": "https://www.instagram.com/reel/DXugNABDFpM/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-prado",
+    "matched_place_id": "mich-lisbon-prado",
+    "name": "Prado",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "1100-404",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 38.710809,
+    "lon": -9.135017,
+    "buzz_score": 49,
+    "creator_count": 2,
+    "total_views": 3274,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Michelin Selected spot trending on Instagram: \"Lisbon 🇵🇹 13 places to eat and drink across the city, from old favourites to some very in-demand table…\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 18,
+      "views": 20,
+      "cross_platform": 9,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@gastrogays",
+        "metric_label": "3.3K views",
+        "age": "8mo ago",
+        "excerpt": "Lisbon 🇵🇹 13 places to eat and drink across the city, from old favourites to some very in-demand tables. Save this for your next…",
+        "url": "https://www.instagram.com/reel/DXugNABDFpM/"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@realrobbentley",
+        "metric_label": "41 comments",
+        "age": "11mo ago",
+        "excerpt": "A couple of the restaurants I visited in Lisbon that I would recommend. I didn’t pre-book anywhere before my trip (and most of th…",
+        "url": "https://www.instagram.com/p/DUiSIZDjHNC/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-tapisco",
+    "matched_place_id": null,
+    "name": "Tapisco",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Príncipe Real",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 38.715688,
+    "lon": -9.14664,
+    "buzz_score": 46,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on TikTok — \"Starting off Lisbon STRONG Tapisco is a must-try tapas spot in Lisbon!! We ordered the octopus salad…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 19,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hannahsmunchies",
+        "metric_label": "412 likes",
+        "age": "7w ago",
+        "excerpt": "Starting off Lisbon STRONG Tapisco is a must-try tapas spot in Lisbon!! We ordered the octopus salad, bacalhau à brás and duck ri…",
+        "url": "https://www.tiktok.com/@hannahsmunchies/video/7705236291620818190"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-fabrica-da-nata",
+    "matched_place_id": null,
+    "name": "Fábrica da Nata",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Baixa",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.712668,
+    "lon": -9.138559,
+    "buzz_score": 45,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on TikTok — \"4 of the Best Pastéis de Nata in Lisbon (in my opinion!!) 🇵🇹🍮✨ If you’re visiting Lisbon, do not leave…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 20,
+      "cross_platform": 9,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mataharidharma",
+        "metric_label": "624 likes",
+        "age": "5mo ago",
+        "excerpt": "4 of the Best Pastéis de Nata in Lisbon (in my opinion!!) 🇵🇹🍮✨ If you’re visiting Lisbon, do not leave without trying at least on…",
+        "url": "https://www.tiktok.com/@mataharidharma/video/7665774421482671382"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-ze-da-mouraria",
+    "matched_place_id": null,
+    "name": "Zé da Mouraria",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Mouraria",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 38.716104,
+    "lon": -9.134939,
+    "buzz_score": 45,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Reddit — \"Visiting Lisbon? Here Are 5 Authentic Places to Eat\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 15,
+      "cross_platform": 16,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LisbonPortugalTravel",
+        "metric_label": "35 upvotes",
+        "age": "10mo ago",
+        "excerpt": "Visiting Lisbon? Here Are 5 Authentic Places to Eat",
+        "url": "https://www.reddit.com/r/LisbonPortugalTravel/comments/1robp75/visiting_lisbon_here_are_5_authentic_places_to_eat/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-canalha",
+    "matched_place_id": "mich-lisbon-canalha",
+    "name": "Canalha",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "1300-338",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 38.697446,
+    "lon": -9.19325,
+    "buzz_score": 44,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Bib Gourmand spot trending on Reddit: \"10 places and experiences I personally recommend in Lisbon\"",
+    "guide_match": "Bib Gourmand",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 14,
+      "cross_platform": 16,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/TravelPortugal",
+        "metric_label": "13 upvotes",
+        "age": "7mo ago",
+        "excerpt": "10 places and experiences I personally recommend in Lisbon",
+        "url": "https://www.reddit.com/r/TravelPortugal/comments/1tlfs0r/10_places_and_experiences_i_personally_recommend/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-pomme-eatery",
+    "matched_place_id": null,
+    "name": "Pomme Eatery",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Lisbon",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 38.71882085045,
+    "lon": -9.1517038345337,
+    "buzz_score": 43,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"FROM 12 TO 00 Lunch begins with a few plates in the middle. Then comes another bottle, the room fills…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 9,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@pomme_eatery",
+        "metric_label": "142 likes",
+        "age": "4mo ago",
+        "excerpt": "FROM 12 TO 00 Lunch begins with a few plates in the middle. Then comes another bottle, the room fills up, and suddenly it’s dinne…",
+        "url": "https://www.instagram.com/p/DceH9W4iLUa/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-oficio",
+    "matched_place_id": "mich-lisbon-oficio",
+    "name": "Ofício",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "1200-301",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 38.712452,
+    "lon": -9.142621,
+    "buzz_score": 39,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Bib Gourmand spot trending on Instagram: \"My personal take on where to have dinner in Lisbon ⭐️ Complete favorites: Ofício and Skizzo Restaurant…\"",
+    "guide_match": "Bib Gourmand",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 14,
+      "cross_platform": 9,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@taste2tell.co",
+        "metric_label": "15 likes",
+        "age": "3mo ago",
+        "excerpt": "My personal take on where to have dinner in Lisbon ⭐️ Complete favorites: Ofício and Skizzo Restaurants: 1. @skizzolisboa 2. @pom…",
+        "url": "https://www.instagram.com/p/DdkdacKjKg1/"
+      }
+    ]
+  }
+]

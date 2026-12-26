@@ -79,6 +79,113 @@ export async function loadCityHostels(slug) {
   }
 }
 
+export async function loadSocialIndex() {
+  try {
+    const res = await fetch("./data/social/index.json", { cache: "no-cache" });
+    if (!res.ok) return new Set();
+    const rows = await res.json();
+    const set = new Set((Array.isArray(rows) ? rows : []).map((r) => (typeof r === "string" ? r : r.slug)).filter(Boolean));
+    appState.socialCitiesSet = set;
+    return set;
+  } catch {
+    return new Set();
+  }
+}
+
+function mapSocialCategory(cat) {
+  const c = String(cat || "").toLowerCase();
+  if (c === "stay" || c === "hotel") return "hotel";
+  if (c === "sight" || c === "attraction") return "attraction";
+  return "restaurant";
+}
+
+function estimateSocialCostUsd(socialItem, mappedCategory) {
+  const pt = Math.max(1, Math.min(4, Number(socialItem.price_tier) || 2));
+  if (mappedCategory === "hotel") return [110, 210, 390, 680][pt - 1];
+  if (mappedCategory === "attraction") return [0, 20, 45, 90][pt - 1];
+  return [18, 48, 125, 260][pt - 1];
+}
+
+export function normalizeSocialItem(item, cityMeta = null) {
+  const mappedCat = mapSocialCategory(item.category);
+  const priceTier = Math.max(1, Math.min(4, Number(item.price_tier) || 2));
+  const priceLabel = item.price_label || ["$", "$$", "$$$", "$$$$"][priceTier - 1];
+  const hasGeo = Number.isFinite(Number(item.lat)) && Number.isFinite(Number(item.lon))
+    && !(Math.abs(Number(item.lat)) < 1e-5 && Math.abs(Number(item.lon)) < 1e-5);
+
+  const socialMeta = {
+    buzz_score: Number(item.buzz_score || 0),
+    creator_count: Number(item.creator_count || 0),
+    total_views: Number(item.total_views || 0),
+    platforms: Array.isArray(item.platforms) ? item.platforms : [],
+    sentiment_tag: item.sentiment_tag || "Rising on TikTok",
+    viral_hook: item.viral_hook || "",
+    guide_match: item.guide_match || null,
+    score_breakdown: item.score_breakdown || { creators: 0, views: 0, cross_platform: 0, recency: 0 },
+    top_mentions: Array.isArray(item.top_mentions) ? item.top_mentions : []
+  };
+
+  return {
+    id: item.matched_place_id || item.id,
+    social_id: item.id,
+    matched_place_id: item.matched_place_id || null,
+    isSocialDiscovery: !item.matched_place_id,
+    name: item.name,
+    city_slug: item.city_slug,
+    city: cityMeta?.name || item.city || item.city_slug,
+    country: cityMeta?.country || item.country || "",
+    category: mappedCat,
+    social_category: item.category || "dining",
+    subtype: item.subtype || "",
+    neighborhood: item.neighborhood || "",
+    guide_tier: item.guide_match ? "social_matched" : "social_discovery",
+    guide_label: item.guide_match || "Social Discovery",
+    source: "monid",
+    sources: ["monid"],
+    badges: item.guide_match ? [item.guide_match, "Social Buzz"] : ["Social Discovery"],
+    price_tier: priceTier,
+    price_label: priceLabel,
+    est_cost_usd: estimateSocialCostUsd(item, mappedCat),
+    cuisine_or_type: item.neighborhood ? `${item.subtype || "Trending"} · ${item.neighborhood}` : (item.subtype || "Social Discovery"),
+    lat: hasGeo ? Number(item.lat) : (cityMeta?.lat ?? null),
+    lon: hasGeo ? Number(item.lon) : (cityMeta?.lon ?? null),
+    approx_location: !hasGeo,
+    address: item.neighborhood
+      ? `${item.neighborhood}, ${cityMeta?.name || item.city_slug}`
+      : `${cityMeta?.name || item.city_slug}${cityMeta?.country ? `, ${cityMeta.country}` : ""}`,
+    summary: item.viral_hook || "Trending across TikTok, Instagram, and Reddit.",
+    url: socialMeta.top_mentions[0]?.url || "",
+    buzz_score: socialMeta.buzz_score,
+    social: socialMeta
+  };
+}
+
+export async function loadCitySocial(slug) {
+  if (!slug) return [];
+  if (appState.socialCache.has(slug)) {
+    return appState.socialCache.get(slug);
+  }
+  if (appState.socialCitiesSet.size > 0 && !appState.socialCitiesSet.has(slug)) {
+    appState.socialCache.set(slug, []);
+    return [];
+  }
+  try {
+    const res = await fetch(`./data/social/${encodeURIComponent(slug)}.json`, { cache: "no-cache" });
+    if (!res.ok) {
+      appState.socialCache.set(slug, []);
+      return [];
+    }
+    const data = await res.json();
+    const cityMeta = appState.cities.find((c) => c.slug === slug) || null;
+    const list = (Array.isArray(data) ? data : []).map((it) => normalizeSocialItem(it, cityMeta));
+    appState.socialCache.set(slug, list);
+    return list;
+  } catch {
+    appState.socialCache.set(slug, []);
+    return [];
+  }
+}
+
 /**
  * RFC-4180 CSV parser supporting quoted fields, embedded commas, and newlines.
  */

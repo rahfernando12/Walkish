@@ -59,6 +59,32 @@ export const ICON_TRANSIT = `
   </svg>
 `;
 
+export const ICON_FLAME = `
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+  </svg>
+`;
+
+export const ICON_TIKTOK = `
+  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+  </svg>
+`;
+
+export const ICON_INSTAGRAM = `
+  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+  </svg>
+`;
+
+export const ICON_REDDIT = `
+  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="12" cy="14" r="7"/><path d="M12 7l2-4 4 1"/><circle cx="19" cy="4.5" r="1.2"/>
+    <circle cx="9.5" cy="13.5" r="1" fill="currentColor" stroke="none"/><circle cx="14.5" cy="13.5" r="1" fill="currentColor" stroke="none"/>
+    <path d="M9.5 16.5c.8.8 1.6 1 2.5 1s1.7-.2 2.5-1"/>
+  </svg>
+`;
+
 const MEDALLION_SPECS = {
   // === DINING (7) ===
   sushi_seafood: {
@@ -309,10 +335,44 @@ export function getSubTypeMeta(subTypeId) {
   return MEDALLION_SPECS[subTypeId] || MEDALLION_SPECS.viewpoint_arch;
 }
 
+const SOCIAL_SUBTYPE_MAP = {
+  sushi: "sushi_seafood",
+  seafood: "sushi_seafood",
+  ramen: "ramen_noodles",
+  noodles: "ramen_noodles",
+  udon: "ramen_noodles",
+  fine_dining: "fine_dining",
+  bistro: "bistro_brasserie",
+  dining: "bistro_brasserie",
+  cafe: "cafe_bakery",
+  bakery: "cafe_bakery",
+  dessert: "cafe_bakery",
+  matcha: "cafe_bakery",
+  street_food: "street_food",
+  bar: "bar_wine",
+  cocktail: "bar_wine",
+  rooftop: "bar_wine",
+  luxury: "luxury_stay",
+  boutique: "boutique_stay",
+  budget: "budget_stay",
+  hostel: "hostel_stay",
+  museum: "museum_art",
+  landmark: "historic_heritage",
+  temple: "historic_heritage",
+  park: "park_garden",
+  viewpoint: "viewpoint_arch",
+  market: "market_district"
+};
+
 export function getPlaceSubType(place) {
   if (!place) return "viewpoint_arch";
   if (place.customMedallionId && MEDALLION_SPECS[place.customMedallionId]) {
     return place.customMedallionId;
+  }
+  if (place.subtype) {
+    const mapped = SOCIAL_SUBTYPE_MAP[String(place.subtype).toLowerCase()];
+    if (mapped && MEDALLION_SPECS[mapped]) return mapped;
+    if (MEDALLION_SPECS[place.subtype]) return place.subtype;
   }
   const cat = place.category;
   const tier = String(place.guide_tier || "").toLowerCase();

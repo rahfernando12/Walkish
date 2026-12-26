@@ -1610,6 +1610,19 @@ def main() -> int:
         if (STAGED_DIR / "hostels_index.json").exists():
             shutil.copy2(STAGED_DIR / "hostels_index.json", PUBLIC_DATA_DIR / "hostels" / "index.json")
 
+    # Hook in Social Buzz index builder if cached Monid social data exists
+    raw_social_dir = RAW_DIR / "social"
+    if raw_social_dir.exists() and any(p.is_dir() for p in raw_social_dir.iterdir()):
+        try:
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("build_social_index", ROOT / "scripts" / "02b_build_social_index.py")
+            if spec and spec.loader:
+                mod = importlib.util.module_from_spec(spec)
+                spec.loader.exec_module(mod)
+                mod.main()
+        except Exception as exc:
+            log.warning("Social index hook skipped: %s", exc)
+
     log.info(
         "ETL complete: %d published places across %d cities (%d Popular Hubs; %d stay dups merged; %d hostels staged privately).",
         total_indexed_places,

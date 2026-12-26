@@ -74,6 +74,28 @@
       "raw_rows": 76,
       "indexed_rows": 76,
       "file": "stays/wikivoyage_stays.json"
+    },
+    "monid": {
+      "label": "Monid Social Trends (TikTok · IG · Reddit)",
+      "raw_rows": 425,
+      "indexed_rows": 145,
+      "file": "data/raw/social/spend_ledger.json"
     }
+  },
+  "monid_social": {
+    "last_synced_at": "2026-12-26T19:10:50.863942+00:00",
+    "total_spent_usd": 0.03222,
+    "max_budget_usd": 0.5,
+    "cities_synced": [
+      "bangkok",
+      "lisbon",
+      "london",
+      "new-york",
+      "paris",
+      "tokyo"
+    ],
+    "total_social_venues": 145,
+    "matched_catalog_venues": 86,
+    "net_new_discoveries": 59
   }
 }

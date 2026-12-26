@@ -1,0 +1,1387 @@
+[
+  {
+    "id": "london-buns-from-home",
+    "matched_place_id": null,
+    "name": "Buns From Home",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Notting Hill",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.516147,
+    "lon": -0.204471,
+    "buzz_score": 60,
+    "creator_count": 2,
+    "total_views": 0,
+    "platforms": [
+      "reddit",
+      "tiktok"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit & TikTok with mixed Reddit wait-time notes — \"London Food! Help me cut this list\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 18,
+      "views": 24,
+      "cross_platform": 12,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@martinisandmunch",
+        "metric_label": "4.7K likes",
+        "age": "3mo ago",
+        "excerpt": "📍Best Bakeries in LONDON Pastries are my friends, I LOVE them!! I do think the bakery scene and queue is getting out of control i…",
+        "url": "https://www.tiktok.com/@martinisandmunch/video/7693984750167395606"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "48 upvotes",
+        "age": "3mo ago",
+        "excerpt": "London Food! Help me cut this list!",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
+      }
+    ]
+  },
+  {
+    "id": "london-the-wolseley",
+    "matched_place_id": "mich-london-the-wolseley",
+    "name": "The Wolseley",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "St James’s",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 51.50746,
+    "lon": -0.141024,
+    "buzz_score": 57,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Michelin Selected spot trending on TikTok: \"Taste over gimmicks, always. Here are my top five London spots for hot chocolate purists. Featuring: P…\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 30,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sibearita",
+        "metric_label": "90.7K likes",
+        "age": "7w ago",
+        "excerpt": "Taste over gimmicks, always. Here are my top five London spots for hot chocolate purists. Featuring: Pierre Marcolini William Cur…",
+        "url": "https://www.tiktok.com/@sibearita/video/7705881521621748995"
+      }
+    ]
+  },
+  {
+    "id": "london-ambassadors-clubhouse",
+    "matched_place_id": "mich-london-ambassadors-clubhouse",
+    "name": "Ambassadors Clubhouse",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "Mayfair",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 51.511207,
+    "lon": -0.139931,
+    "buzz_score": 54,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "1 Michelin Star spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "guide_match": "1 Michelin Star",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "208 upvotes",
+        "age": "5w ago",
+        "excerpt": "London most upvoted restaurants on a map",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
+      }
+    ]
+  },
+  {
+    "id": "london-berenjak",
+    "matched_place_id": "mich-london-berenjak",
+    "name": "Berenjak",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Soho",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.513031,
+    "lon": -0.130729,
+    "buzz_score": 54,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Bib Gourmand spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "guide_match": "Bib Gourmand",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "208 upvotes",
+        "age": "5w ago",
+        "excerpt": "London most upvoted restaurants on a map",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
+      }
+    ]
+  },
+  {
+    "id": "london-bocca-di-lupo",
+    "matched_place_id": "mich-london-bocca-di-lupo",
+    "name": "Bocca di Lupo",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Soho",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.511651,
+    "lon": -0.133937,
+    "buzz_score": 54,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Michelin Selected spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "208 upvotes",
+        "age": "5w ago",
+        "excerpt": "London most upvoted restaurants on a map",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
+      }
+    ]
+  },
+  {
+    "id": "london-brigadiers",
+    "matched_place_id": "mich-london-brigadiers",
+    "name": "Brigadiers",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "street_food",
+    "neighborhood": "City of London",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 51.512686,
+    "lon": -0.091956,
+    "buzz_score": 54,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Michelin Selected spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "208 upvotes",
+        "age": "5w ago",
+        "excerpt": "London most upvoted restaurants on a map",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
+      }
+    ]
+  },
+  {
+    "id": "london-brutto",
+    "matched_place_id": "mich-london-brutto",
+    "name": "Brutto",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Clerkenwell",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.519858,
+    "lon": -0.102447,
+    "buzz_score": 54,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Bib Gourmand spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "guide_match": "Bib Gourmand",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "208 upvotes",
+        "age": "5w ago",
+        "excerpt": "London most upvoted restaurants on a map",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
+      }
+    ]
+  },
+  {
+    "id": "london-bubala",
+    "matched_place_id": "mich-london-bubala",
+    "name": "Bubala",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bar",
+    "neighborhood": "Spitalfields",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.517936,
+    "lon": -0.07421,
+    "buzz_score": 54,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Michelin Selected spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "208 upvotes",
+        "age": "5w ago",
+        "excerpt": "London most upvoted restaurants on a map",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
+      }
+    ]
+  },
+  {
+    "id": "london-charing-cross",
+    "matched_place_id": "wd-london-charing-cross",
+    "name": "Charing Cross",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "London",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.5073,
+    "lon": -0.12755,
+    "buzz_score": 54,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Top Attraction spot trending on TikTok: \"ad This is Secretly Affordable London, cheap eats around the city where you’d least expect them! This…\"",
+    "guide_match": "Top Attraction",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 29,
+      "cross_platform": 9,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@exploringlondon.uk",
+        "metric_label": "58K likes",
+        "age": "4mo ago",
+        "excerpt": "ad This is Secretly Affordable London, cheap eats around the city where you’d least expect them! This is funkynoodlelondon in Soh…",
+        "url": "https://www.tiktok.com/@exploringlondon.uk/video/7677134961245195552"
+      }
+    ]
+  },
+  {
+    "id": "london-dishoom",
+    "matched_place_id": null,
+    "name": "Dishoom",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.512427,
+    "lon": -0.126856,
+    "buzz_score": 54,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Reddit — \"London most upvoted restaurants on a map\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "208 upvotes",
+        "age": "5w ago",
+        "excerpt": "London most upvoted restaurants on a map",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
+      }
+    ]
+  },
+  {
+    "id": "london-fallow",
+    "matched_place_id": "mich-london-fallow",
+    "name": "Fallow",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "St James’s",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 51.509407,
+    "lon": -0.132808,
+    "buzz_score": 54,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Michelin Selected spot trending on Reddit: \"My London experience, helped by this sub\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 22,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "1.3K upvotes",
+        "age": "3mo ago",
+        "excerpt": "My London experience, helped by this sub",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1wjxd6e/my_london_experience_helped_by_this_sub/"
+      }
+    ]
+  },
+  {
+    "id": "london-padella",
+    "matched_place_id": "mich-london-padella",
+    "name": "Padella",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Borough Market",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.505121,
+    "lon": -0.08986,
+    "buzz_score": 54,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Bib Gourmand spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "guide_match": "Bib Gourmand",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "208 upvotes",
+        "age": "5w ago",
+        "excerpt": "London most upvoted restaurants on a map",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
+      }
+    ]
+  },
+  {
+    "id": "london-the-tamil-prince",
+    "matched_place_id": "mich-london-the-tamil-prince",
+    "name": "The Tamil Prince",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Barnsbury",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.540915,
+    "lon": -0.113693,
+    "buzz_score": 54,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Michelin Selected spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "208 upvotes",
+        "age": "5w ago",
+        "excerpt": "London most upvoted restaurants on a map",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
+      }
+    ]
+  },
+  {
+    "id": "london-trullo",
+    "matched_place_id": "mich-london-trullo",
+    "name": "Trullo",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "Canonbury",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.546241,
+    "lon": -0.10179,
+    "buzz_score": 54,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Michelin Selected spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "208 upvotes",
+        "age": "5w ago",
+        "excerpt": "London most upvoted restaurants on a map",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
+      }
+    ]
+  },
+  {
+    "id": "london-manteca",
+    "matched_place_id": "mich-london-manteca",
+    "name": "manteca",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.52404,
+    "lon": -0.080472,
+    "buzz_score": 54,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Bib Gourmand spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "guide_match": "Bib Gourmand",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "208 upvotes",
+        "age": "5w ago",
+        "excerpt": "London most upvoted restaurants on a map",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
+      }
+    ]
+  },
+  {
+    "id": "london-battersea-park",
+    "matched_place_id": "wd-london-battersea-park",
+    "name": "Battersea Park",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "park",
+    "neighborhood": "London",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.4793,
+    "lon": -0.1573,
+    "buzz_score": 53,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Notable Sight spot trending on TikTok: \"london’s newest spot for seriously good pastries + coffee 🥐☕️ this cute café recently opened in batter…\"",
+    "guide_match": "Notable Sight",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 22,
+      "cross_platform": 9,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@whereis.tal",
+        "metric_label": "1.8K likes",
+        "age": "3d ago",
+        "excerpt": "london’s newest spot for seriously good pastries + coffee 🥐☕️ this cute café recently opened in battersea and is sooo good for a…",
+        "url": "https://www.tiktok.com/@whereis.tal/video/7722425753274486034"
+      }
+    ]
+  },
+  {
+    "id": "london-six-senses-london",
+    "matched_place_id": "svami-london-six-senses-london",
+    "name": "Six Senses London",
+    "city_slug": "london",
+    "category": "stay",
+    "subtype": "luxury",
+    "neighborhood": "London",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 51.50958,
+    "lon": -0.13454,
+    "buzz_score": 53,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Luxury Guide spot trending on TikTok: \"one of london’s most beautiful coffee spots ☕️ tucked inside @sixsenseslondon, this café is such a hid…\"",
+    "guide_match": "Luxury Guide",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 22,
+      "cross_platform": 9,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@whereis.tal",
+        "metric_label": "2.3K likes",
+        "age": "2d ago",
+        "excerpt": "one of london’s most beautiful coffee spots ☕️ tucked inside @sixsenseslondon, this café is such a hidden gem in bayswater. the s…",
+        "url": "https://www.tiktok.com/@whereis.tal/video/7722945463988571410"
+      }
+    ]
+  },
+  {
+    "id": "london-toad-bakery",
+    "matched_place_id": null,
+    "name": "Toad Bakery",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Camberwell",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.473515,
+    "lon": -0.081122,
+    "buzz_score": 53,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Reddit — \"The Ultimate London Bakery List: Recommended by Londoners\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 21,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "370 upvotes",
+        "age": "3mo ago",
+        "excerpt": "The Ultimate London Bakery List: Recommended by Londoners",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1wnbpoo/the_ultimate_london_bakery_list_recommended_by/"
+      }
+    ]
+  },
+  {
+    "id": "london-rambutan",
+    "matched_place_id": "mich-london-rambutan",
+    "name": "Rambutan",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Borough Market",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.505552,
+    "lon": -0.091451,
+    "buzz_score": 52,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Michelin Selected spot trending on Reddit: \"Best hidden gem you’ve discovered in London\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 22,
+      "cross_platform": 16,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "495 upvotes",
+        "age": "12mo ago",
+        "excerpt": "Best hidden gem you’ve discovered in London?",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1pxph3e/best_hidden_gem_youve_discovered_in_london/"
+      }
+    ]
+  },
+  {
+    "id": "london-angelina",
+    "matched_place_id": "mich-london-angelina",
+    "name": "Angelina",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Dalston",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 51.546152,
+    "lon": -0.071286,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Michelin Selected spot trending on Reddit: \"Banging London Restaurant Recommendations\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 19,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "302 upvotes",
+        "age": "4mo ago",
+        "excerpt": "Banging London Restaurant Recommendations",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1vpsgp3/banging_london_restaurant_recommendations/"
+      }
+    ]
+  },
+  {
+    "id": "london-fonda",
+    "matched_place_id": "mich-london-fonda",
+    "name": "Fonda",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Mayfair",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 51.511229,
+    "lon": -0.13961,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Michelin Selected spot trending on Reddit: \"Banging London Restaurant Recommendations\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 19,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "302 upvotes",
+        "age": "4mo ago",
+        "excerpt": "Banging London Restaurant Recommendations",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1vpsgp3/banging_london_restaurant_recommendations/"
+      }
+    ]
+  },
+  {
+    "id": "london-layla-bakery",
+    "matched_place_id": null,
+    "name": "Layla Bakery",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Portobello",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.521698,
+    "lon": -0.210542,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on TikTok — \"📍Best Bakeries in LONDON Pastries are my friends, I LOVE them!! I do think the bakery scene and queue…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 24,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@martinisandmunch",
+        "metric_label": "4.7K likes",
+        "age": "3mo ago",
+        "excerpt": "📍Best Bakeries in LONDON Pastries are my friends, I LOVE them!! I do think the bakery scene and queue is getting out of control i…",
+        "url": "https://www.tiktok.com/@martinisandmunch/video/7693984750167395606"
+      }
+    ]
+  },
+  {
+    "id": "london-osteria-angelina",
+    "matched_place_id": "mich-london-osteria-angelina",
+    "name": "Osteria Angelina",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "E1 6SH",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.521883,
+    "lon": -0.077435,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Michelin Selected spot trending on Reddit: \"Banging London Restaurant Recommendations\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 19,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "302 upvotes",
+        "age": "4mo ago",
+        "excerpt": "Banging London Restaurant Recommendations",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1vpsgp3/banging_london_restaurant_recommendations/"
+      }
+    ]
+  },
+  {
+    "id": "london-borough-market",
+    "matched_place_id": null,
+    "name": "Borough Market",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.505581,
+    "lon": -0.090198,
+    "buzz_score": 48,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"First Time Travelling to London - Overwhelmed by options\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 21,
+      "cross_platform": 11,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "48 upvotes",
+        "age": "3mo ago",
+        "excerpt": "London Food! Help me cut this list!",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "2 upvotes",
+        "age": "11mo ago",
+        "excerpt": "First Time Travelling to London - Overwhelmed by options!",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1qql5tv/first_time_travelling_to_london_overwhelmed_by/"
+      }
+    ]
+  },
+  {
+    "id": "london-the-langham-london",
+    "matched_place_id": "pearl-london-the-langham-london",
+    "name": "The Langham, London",
+    "city_slug": "london",
+    "category": "stay",
+    "subtype": "luxury",
+    "neighborhood": "London",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 51.50958,
+    "lon": -0.13454,
+    "buzz_score": 48,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "2 Michelin Keys spot trending on TikTok: \"Italian coastal flavors in the heart of London 🍋🍝✨ 📍Sale e Pepe Mare, The Langham, London, England [ S…\"",
+    "guide_match": "2 Michelin Keys",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 23,
+      "cross_platform": 9,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@luxurynsider",
+        "metric_label": "2.7K likes",
+        "age": "6mo ago",
+        "excerpt": "Italian coastal flavors in the heart of London 🍋🍝✨ 📍Sale e Pepe Mare, The Langham, London, England [ Sale e Pepe Mare, The Langha…",
+        "url": "https://www.tiktok.com/@luxurynsider/video/7661354439780928801"
+      }
+    ]
+  },
+  {
+    "id": "london-arome-bakery",
+    "matched_place_id": null,
+    "name": "Arôme Bakery",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Covent Garden",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.512993,
+    "lon": -0.126142,
+    "buzz_score": 47,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"London Food! Help me cut this list\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 20,
+      "cross_platform": 11,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "48 upvotes",
+        "age": "3mo ago",
+        "excerpt": "London Food! Help me cut this list!",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
+      }
+    ]
+  },
+  {
+    "id": "london-hawksmoor",
+    "matched_place_id": "mich-london-hawksmoor",
+    "name": "Hawksmoor",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "Spitalfields",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 51.521439,
+    "lon": -0.075865,
+    "buzz_score": 47,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"London Food! Help me cut this list\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 20,
+      "cross_platform": 11,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "48 upvotes",
+        "age": "3mo ago",
+        "excerpt": "London Food! Help me cut this list!",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
+      }
+    ]
+  },
+  {
+    "id": "london-humble-crumble",
+    "matched_place_id": null,
+    "name": "Humble Crumble",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "dessert",
+    "neighborhood": "Borough Market",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.513834,
+    "lon": -0.125532,
+    "buzz_score": 47,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"London Food! Help me cut this list\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 20,
+      "cross_platform": 11,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "48 upvotes",
+        "age": "3mo ago",
+        "excerpt": "London Food! Help me cut this list!",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
+      }
+    ]
+  },
+  {
+    "id": "london-jolene",
+    "matched_place_id": "mich-london-jolene",
+    "name": "Jolene",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Islington",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.551129,
+    "lon": -0.084572,
+    "buzz_score": 47,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"London Food! Help me cut this list\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 20,
+      "cross_platform": 11,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "48 upvotes",
+        "age": "3mo ago",
+        "excerpt": "London Food! Help me cut this list!",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
+      }
+    ]
+  },
+  {
+    "id": "london-pophams-bakery",
+    "matched_place_id": null,
+    "name": "Pophams Bakery",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Islington",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.543558,
+    "lon": -0.057637,
+    "buzz_score": 47,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"London Food! Help me cut this list\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 20,
+      "cross_platform": 11,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "48 upvotes",
+        "age": "3mo ago",
+        "excerpt": "London Food! Help me cut this list!",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
+      }
+    ]
+  },
+  {
+    "id": "london-carbone-london",
+    "matched_place_id": "mich-london-carbone-london",
+    "name": "CARBONE London",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Mayfair",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 51.51162,
+    "lon": -0.15315,
+    "buzz_score": 44,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Michelin Selected spot trending on Instagram: \"Inside one of London’s most talked-about restaurants Tableside Caesar salad Caesar alla ZZ: A must ord…\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 17,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@digitaldiarylondon",
+        "metric_label": "41 comments",
+        "age": "2mo ago",
+        "excerpt": "Inside one of London’s most talked-about restaurants Tableside Caesar salad Caesar alla ZZ: A must order! A few plates for the ta…",
+        "url": "https://www.instagram.com/p/DeeZ66SDXQv/"
+      }
+    ]
+  },
+  {
+    "id": "london-blacklock",
+    "matched_place_id": null,
+    "name": "Blacklock",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Soho",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.511773,
+    "lon": -0.134641,
+    "buzz_score": 42,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"First Time Travelling to London - Overwhelmed by options\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 17,
+      "cross_platform": 11,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "2 upvotes",
+        "age": "11mo ago",
+        "excerpt": "First Time Travelling to London - Overwhelmed by options!",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1qql5tv/first_time_travelling_to_london_overwhelmed_by/"
+      }
+    ]
+  },
+  {
+    "id": "london-legado",
+    "matched_place_id": "mich-london-legado",
+    "name": "Legado",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bar",
+    "neighborhood": "E1 6HU",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 51.524417,
+    "lon": -0.078376,
+    "buzz_score": 42,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "1 Michelin Star spot trending on Instagram: \"6 London food spots actually worth the hype ✨ 📍 @chunk_provisions 📍 @legado_ldn 📍 @dumboparis 📍 @taver…\"",
+    "guide_match": "1 Michelin Star",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 19,
+      "cross_platform": 9,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@eatinguplondon",
+        "metric_label": "359 likes",
+        "age": "8mo ago",
+        "excerpt": "6 London food spots actually worth the hype ✨ 📍 @chunk_provisions 📍 @legado_ldn 📍 @dumboparis 📍 @tavernaermou 📍 @farha.london 📍 @…",
+        "url": "https://www.instagram.com/p/DYMTaBcDEZX/"
+      }
+    ]
+  },
+  {
+    "id": "london-the-landmark-london",
+    "matched_place_id": "svami-london-the-landmark-london",
+    "name": "The Landmark London",
+    "city_slug": "london",
+    "category": "stay",
+    "subtype": "luxury",
+    "neighborhood": "London",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 51.50958,
+    "lon": -0.13454,
+    "buzz_score": 40,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Luxury Guide spot trending on TikTok: \"This is probably one of the most magnificent restaurants in London, hidden inside one of the city's mo…\"",
+    "guide_match": "Luxury Guide",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 15,
+      "cross_platform": 9,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@igorfain",
+        "metric_label": "70 likes",
+        "age": "5mo ago",
+        "excerpt": "This is probably one of the most magnificent restaurants in London, hidden inside one of the city's most luxurious five-star hote…",
+        "url": "https://www.tiktok.com/@igorfain/video/7663087159120907542"
+      }
+    ]
+  },
+  {
+    "id": "london-london-eye",
+    "matched_place_id": "wd-london-london-eye",
+    "name": "London Eye",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "London",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.503333,
+    "lon": -0.119722,
+    "buzz_score": 37,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Iconic Landmark spot trending on Instagram: \"From street food to chic dining, options are endless in London 😋 Which one would you choose ? 👇\"",
+    "guide_match": "Iconic Landmark",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 10,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@atelierdekinza",
+        "metric_label": "2 comments",
+        "age": "7w ago",
+        "excerpt": "From street food to chic dining, options are endless in London 😋 Which one would you choose ? 👇",
+        "url": "https://www.instagram.com/p/DfjzKxwjpoW/"
+      }
+    ]
+  },
+  {
+    "id": "london-restaurant-story",
+    "matched_place_id": "mich-london-restaurant-story",
+    "name": "Restaurant Story",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "fine_dining",
+    "neighborhood": "Southwark",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 51.502809,
+    "lon": -0.077787,
+    "buzz_score": 25,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Gaining momentum across Instagram travel & food creators right now.",
+    "guide_match": "2 Michelin Stars",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 0,
+      "cross_platform": 9,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@rest_story",
+        "metric_label": "0 comments",
+        "age": "4mo ago",
+        "excerpt": "Food chain.",
+        "url": "https://www.instagram.com/p/DcRW2qyjCJn/"
+      }
+    ]
+  }
+]

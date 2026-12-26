@@ -15,6 +15,8 @@ import {
   setSelectedCitySlug,
   getActiveCityMeta,
   getActiveCityPlaces,
+  getActiveCitySocialPlaces,
+  computeSocialFilteredState,
   isShortlisted,
   toggleShortlist,
   computeCrossFilteredState,
@@ -30,14 +32,24 @@ import {
   loadManifest,
   loadCitiesIndex,
   loadHostelsIndex,
+  loadSocialIndex,
   loadCityPlaces,
   loadCityHostels,
+  loadCitySocial,
   mergeCustomMichelinCsv
 } from "./dataLoader.js";
 import { WalkishGlobe } from "./globe.js";
 import { WalkishCityMap, MAPLIBRE_VERSION, OPENFREEMAP_LIBERTY_STYLE } from "./cityMap.js";
 import { WalkishOnboarding, formatProfileSummary } from "./onboarding.js";
-import { renderMedallionHtml, getPlaceSubType, getSubTypeMeta } from "./icons.js";
+import {
+  renderMedallionHtml,
+  getPlaceSubType,
+  getSubTypeMeta,
+  ICON_FLAME,
+  ICON_TIKTOK,
+  ICON_INSTAGRAM,
+  ICON_REDDIT
+} from "./icons.js";
 import { renderItineraryStudio, bindItineraryToolbar } from "./itinerary.js";
 import { openPdfPreviewModal, bindPdfModalControls } from "./pdfExport.js";
 
@@ -289,15 +301,19 @@ async function openCity(slug) {
 
   const loadPromise = loadCityPlaces(city.slug);
   const hostelPromise = shouldIncludeHostels() ? loadCityHostels(city.slug) : Promise.resolve([]);
+  const socialPromise = loadCitySocial(city.slug);
   const animPromise = wasGlobe && globe
     ? globe.flyToCityForHandoff(city, 350)
     : Promise.resolve();
 
-  await Promise.all([loadPromise, hostelPromise, animPromise]);
+  await Promise.all([loadPromise, hostelPromise, socialPromise, animPromise]);
 
   setSelectedCitySlug(city.slug);
   appState.filters.category = "all";
   appState.filters.subType = null;
+  appState.filters.socialPlatform = null;
+  appState.filters.redditVerifiedOnly = false;
+  appState.filters.socialSort = "buzz";
   // Soft pre-filtering from Trip Profile (never hard-locked; user can toggle any tier freely)
   appState.filters.priceTiers = getSoftBudgetTiersForProfile(appState.tripProfile);
   appState.filters.guideTier = null;
@@ -367,6 +383,98 @@ function highlightListCard(placeId, scrollIntoView = false) {
   }
 }
 
+function formatCompactViews(n) {
+  const v = Number(n || 0);
+  if (v >= 1_000_000) return `${(v / 1_000_000).toFixed(1).replace(/\.0$/, "")}M views`;
+  if (v >= 1_000) return `${Math.round(v / 1_000)}K views`;
+  return v > 0 ? `${v} views` : "";
+}
+
+function getPlatformIconSvg(platform) {
+  if (platform === "tiktok") return ICON_TIKTOK;
+  if (platform === "instagram") return ICON_INSTAGRAM;
+  if (platform === "reddit") return ICON_REDDIT;
+  return "";
+}
+
+function getPlatformLabel(platform) {
+  if (platform === "tiktok") return "TikTok";
+  if (platform === "instagram") return "Instagram";
+  if (platform === "reddit") return "Reddit";
+  return platform;
+}
+
+function getSentimentClass(tag) {
+  const t = String(tag || "").toLowerCase();
+  if (t.includes("verified")) return "verified";
+  if (t.includes("mixed")) return "mixed";
+  return "rising";
+}
+
+function renderDrawerSocialProofHtml(social) {
+  if (!social || !Number(social.buzz_score)) return "";
+  const bd = social.score_breakdown || {};
+  const bars = [
+    { label: "Unique Creators", val: Number(bd.creators || 0), max: 40 },
+    { label: "Views & Engagement", val: Number(bd.views || 0), max: 30 },
+    { label: "Cross-Platform Consensus", val: Number(bd.cross_platform || 0), max: 20 },
+    { label: "Recency Momentum", val: Number(bd.recency || 0), max: 10 }
+  ];
+  const mentions = Array.isArray(social.top_mentions) ? social.top_mentions.slice(0, 3) : [];
+  const viewsText = formatCompactViews(social.total_views);
+
+  return `
+    <section class="drawer-social-card" aria-label="Social Proof">
+      <div class="drawer-social-head">
+        <div class="drawer-social-title-wrap">
+          <span class="drawer-buzz-pill telemetry-num">${ICON_FLAME}<span>${Math.round(social.buzz_score)} / 100 Buzz</span></span>
+          <span class="sentiment-pill ${getSentimentClass(social.sentiment_tag)}">${escapeHtml(social.sentiment_tag)}</span>
+        </div>
+        <div class="drawer-social-stats telemetry-num">
+          ${social.creator_count ? `${social.creator_count} ${social.creator_count === 1 ? "creator" : "creators"}` : ""}${viewsText ? ` · ${viewsText}` : ""}
+        </div>
+      </div>
+
+      ${social.viral_hook ? `<p class="drawer-viral-hook">${escapeHtml(social.viral_hook)}</p>` : ""}
+
+      <div class="buzz-breakdown">
+        ${bars.map((b) => {
+          const pct = Math.max(4, Math.min(100, Math.round((b.val / b.max) * 100)));
+          return `
+            <div class="buzz-bar-row">
+              <div class="buzz-bar-top">
+                <span>${b.label}</span>
+                <span class="telemetry-num">${b.val}/${b.max}</span>
+              </div>
+              <div class="buzz-bar-track"><span class="buzz-bar-fill" style="width:${pct}%;"></span></div>
+            </div>
+          `;
+        }).join("")}
+      </div>
+
+      ${mentions.length ? `
+        <div class="drawer-mentions-wrap">
+          <div class="drawer-mentions-kicker">Top Mentions</div>
+          <div class="drawer-mentions-list">
+            ${mentions.map((m) => `
+              <a class="mention-card" href="${escapeHtml(m.url || "#")}" target="_blank" rel="noopener noreferrer">
+                <div class="mention-head">
+                  <span class="mention-plat-chip plat-${escapeHtml(m.platform)}">
+                    ${getPlatformIconSvg(m.platform)}
+                    <span>${escapeHtml(m.handle || getPlatformLabel(m.platform))}</span>
+                  </span>
+                  <span class="mention-metric telemetry-num">${escapeHtml(m.metric_label || "")}${m.age ? ` · ${escapeHtml(m.age)}` : ""}</span>
+                </div>
+                ${m.excerpt ? `<p class="mention-excerpt">${escapeHtml(m.excerpt)}</p>` : ""}
+              </a>
+            `).join("")}
+          </div>
+        </div>
+      ` : ""}
+    </section>
+  `;
+}
+
 /* ==========================================================================
    PHOTO-FREE SLIDE-OVER PLACE DETAIL DRAWER
    ========================================================================== */
@@ -410,6 +518,8 @@ function openDetailDrawer(place) {
       </div>
 
       <p class="drawer-summary">${escapeHtml(place.summary)}</p>
+
+      ${renderDrawerSocialProofHtml(place.social)}
 
       <div class="drawer-meta-card">
         <div class="drawer-meta-row">
@@ -487,6 +597,59 @@ function closeDetailDrawer() {
 /* ==========================================================================
    PHOTO-FREE PLACE CARD RENDERER (SVG MEDALLION + CALM WHITE SURFACE)
    ========================================================================== */
+function renderSocialCardHtml(p) {
+  const s = p.social || {};
+  const shortlisted = isShortlisted(p.id);
+  const isHighlighted = activeCardHighlightId === p.id;
+  const buzz = Math.round(Number(s.buzz_score || p.buzz_score || 0));
+  const viewsText = formatCompactViews(s.total_views);
+  const platforms = Array.isArray(s.platforms) ? s.platforms : [];
+  const metaBits = [
+    s.creator_count ? `${s.creator_count} ${s.creator_count === 1 ? "creator" : "creators"}` : "",
+    viewsText
+  ].filter(Boolean).join(" · ");
+
+  return `
+    <article class="place-card social-card ${isHighlighted ? "map-active" : ""}" data-place-id="${escapeHtml(p.id)}" tabindex="0" role="button" aria-label="View social proof for ${escapeHtml(p.name)}">
+      <div class="place-card-top">
+        ${renderMedallionHtml(p)}
+        <div class="place-title-group">
+          <div class="social-title-row">
+            <h3 class="place-name">${escapeHtml(p.name)}</h3>
+            <span class="buzz-badge telemetry-num ${buzz >= 85 ? "hot" : ""}">${buzz} Buzz</span>
+          </div>
+          <div class="place-sub">${escapeHtml(p.neighborhood || extractAreaLabel(p))}${s.guide_match ? ` · ${escapeHtml(s.guide_match)}` : ""}</div>
+        </div>
+        <button
+          class="heart-btn ${shortlisted ? "active" : ""}"
+          data-shortlist-id="${escapeHtml(p.id)}"
+          type="button"
+          aria-label="${shortlisted ? "Remove from shortlist" : "Save to shortlist"}"
+          aria-pressed="${shortlisted}">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="${shortlisted ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </button>
+      </div>
+
+      ${s.viral_hook ? `<p class="social-viral-hook">${escapeHtml(s.viral_hook)}</p>` : ""}
+
+      <div class="social-card-footer">
+        <div class="social-platforms-group">
+          <span class="platform-icons-row" aria-label="Trending platforms">
+            ${platforms.map((pl) => `<span class="plat-dot plat-${escapeHtml(pl)}" title="${escapeHtml(getPlatformLabel(pl))}">${getPlatformIconSvg(pl)}</span>`).join("")}
+          </span>
+          ${metaBits ? `<span class="social-stats-txt telemetry-num">${escapeHtml(metaBits)}</span>` : ""}
+        </div>
+        <div class="social-badges-right">
+          <span class="sentiment-pill ${getSentimentClass(s.sentiment_tag)}">${escapeHtml(s.sentiment_tag || "Rising on TikTok")}</span>
+          <span class="price-tag">${escapeHtml(p.price_label || "$$")}</span>
+        </div>
+      </div>
+    </article>
+  `;
+}
+
 function renderPlaceCardHtml(p) {
   const shortlisted = isShortlisted(p.id);
   const isHighlighted = activeCardHighlightId === p.id;
@@ -560,15 +723,33 @@ function bindCardEvents(container, placeById) {
 function renderPlacesAndFilters({ fitMap = false } = {}) {
   if (!appState.selectedCitySlug) return;
   const places = getActiveCityPlaces();
-  const { filtered, categoryCounts, subTypeOptions, priceOptions, guideOptions, sourceOptions, totalInCity } =
-    computeCrossFilteredState(places);
+  const socialPlaces = getActiveCitySocialPlaces();
   const f = appState.filters;
-  lastFilteredPlaces = filtered;
+  const isSocialMode = f.category === "social";
+
+  let regularState;
+  if (isSocialMode) {
+    // Preserve f.priceTiers for Social Buzz; only read category counts from catalog places
+    const savedCat = f.category;
+    const savedPrices = [...f.priceTiers];
+    f.category = "all";
+    f.priceTiers = [];
+    regularState = computeCrossFilteredState(places);
+    f.category = savedCat;
+    f.priceTiers = savedPrices;
+  } else {
+    regularState = computeCrossFilteredState(places);
+  }
+  const socialState = computeSocialFilteredState(socialPlaces);
+
+  const activeFiltered = isSocialMode ? socialState.filtered : regularState.filtered;
+  const activePriceOptions = isSocialMode ? socialState.priceOptions : regularState.priceOptions;
+  lastFilteredPlaces = activeFiltered;
 
   // Update 2D City Map Pins (returns exact count of plottable geocoded pins)
-  let plottableCount = filtered.filter((p) => !p.approx_location && !p.coord_outlier).length;
+  let plottableCount = activeFiltered.filter((p) => !p.approx_location && !p.coord_outlier).length;
   if (cityMap) {
-    plottableCount = cityMap.setPlaces(filtered, {
+    plottableCount = cityMap.setPlaces(activeFiltered, {
       fit: fitMap,
       cityMeta: getActiveCityMeta(),
       activeCategory: f.category,
@@ -579,18 +760,44 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
   if (pinCountEl) {
     pinCountEl.textContent = `${plottableCount.toLocaleString()} ${plottableCount === 1 ? "pin" : "pins"}`;
   }
-  updateSearchAreaPill(filtered.length);
+  updateSearchAreaPill(activeFiltered.length);
 
-  // 1. Category Pills (Overview, Stays, Dining, Sights)
+  // Sync Sort Dropdown options between regular categories and Social Buzz
+  const sortSel = document.getElementById("sortSelect");
+  if (sortSel) {
+    const mode = isSocialMode ? "social" : "regular";
+    if (sortSel.dataset.sortMode !== mode) {
+      sortSel.dataset.sortMode = mode;
+      if (isSocialMode) {
+        sortSel.innerHTML = `
+          <option value="buzz">Buzz Score</option>
+          <option value="creators">Most Creators</option>
+          <option value="views">Most Views</option>
+        `;
+      } else {
+        sortSel.innerHTML = `
+          <option value="distinction">Recommended</option>
+          <option value="price_asc">Price: Low &rarr; High</option>
+          <option value="price_desc">Price: High &rarr; Low</option>
+          <option value="name_asc">Name A&ndash;Z</option>
+        `;
+      }
+    }
+    sortSel.value = isSocialMode ? (f.socialSort || "buzz") : (f.sort || "distinction");
+  }
+
+  // 1. Category Pills (Overview, Stays, Dining, Sights, Social Buzz)
   const catPillsEl = document.getElementById("categoryPills");
   const categories = [
-    { id: "all",        label: "Overview", count: categoryCounts.all },
-    { id: "hotel",      label: "Stays",    count: categoryCounts.hotel },
-    { id: "restaurant", label: "Dining",   count: categoryCounts.restaurant },
-    { id: "attraction", label: "Sights",   count: categoryCounts.attraction }
+    { id: "all",        label: "Overview",    count: regularState.categoryCounts.all,        icon: "" },
+    { id: "hotel",      label: "Stays",       count: regularState.categoryCounts.hotel,      icon: "" },
+    { id: "restaurant", label: "Dining",      count: regularState.categoryCounts.restaurant, icon: "" },
+    { id: "attraction", label: "Sights",      count: regularState.categoryCounts.attraction, icon: "" },
+    { id: "social",     label: "Social Buzz", count: socialState.totalSocial,                icon: ICON_FLAME }
   ];
   catPillsEl.innerHTML = categories.map((c) => `
-    <button class="cat-pill ${f.category === c.id ? "active" : ""}" data-cat="${c.id}" type="button" role="tab" aria-selected="${f.category === c.id}">
+    <button class="cat-pill ${c.id === "social" ? "cat-pill-social" : ""} ${f.category === c.id ? "active" : ""}" data-cat="${c.id}" type="button" role="tab" aria-selected="${f.category === c.id}">
+      ${c.icon}
       <span>${c.label}</span>
       <span class="pill-count">${c.count}</span>
     </button>
@@ -605,9 +812,9 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
     });
   });
 
-  // 2. Neutral Multi-Select Budget Pills
+  // 2. Neutral Multi-Select Budget Pills (bidirectional across regular AND Social Buzz)
   const budgetEl = document.getElementById("budgetPills");
-  budgetEl.innerHTML = priceOptions.map((pt) => {
+  budgetEl.innerHTML = activePriceOptions.map((pt) => {
     const active = f.priceTiers.includes(pt.tier);
     return `
       <button class="budget-pill ${active ? "active" : ""}" data-price="${pt.tier}" type="button" aria-pressed="${active}" title="${pt.label} (${pt.count})">
@@ -635,6 +842,10 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
     cntHotelsEl.textContent = places.filter((p) => p.category === "hotel").length.toLocaleString();
   }
 
+  // Toggle Guide Filters button cleanly when inside Social Buzz (platform sub-filters take over)
+  const moreFiltersWrap = document.querySelector(".more-filters-wrap");
+  if (moreFiltersWrap) moreFiltersWrap.style.display = isSocialMode ? "none" : "";
+
   // Hostels Opt-In Chip inside Guide Filters Popover (under Stays / Overview)
   const hostelsRow = document.getElementById("hostelsOptRow");
   const hostelsChip = document.getElementById("includeHostelsChip");
@@ -648,6 +859,7 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
   }
 
   // 3. Guide Filters Popover (Guide Tiers + Data Sources)
+  const { filtered, subTypeOptions, guideOptions, sourceOptions, totalInCity } = regularState;
   const subFilterCount = (f.guideTier ? 1 : 0) + (f.source ? 1 : 0) + (appState.filters.includeHostels ? 1 : 0);
   const moreBtn = document.getElementById("moreFiltersBtn");
   const moreLabel = document.getElementById("moreFiltersLabel");
@@ -695,9 +907,44 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
     });
   });
 
-  // 4. Contextual Sub-Type Pills Strip (visible on Stays / Dining / Sights drill-down)
+  // 4. Contextual Sub-Type / Social Platform Pills Strip
   const subtypeStrip = document.getElementById("subtypeStrip");
-  if (f.category !== "all" && subTypeOptions.length > 1) {
+  if (isSocialMode && socialState.totalSocial > 0) {
+    const pc = socialState.platformCounts;
+    subtypeStrip.classList.add("visible");
+    subtypeStrip.innerHTML = `
+      <button class="subtype-pill ${f.socialPlatform === null ? "active" : ""}" data-social-plat="all" type="button">
+        <span>All Platforms</span>
+        <span class="pill-count">${pc.all}</span>
+      </button>
+      <button class="subtype-pill ${f.socialPlatform === "tiktok" ? "active" : ""}" data-social-plat="tiktok" type="button">
+        ${ICON_TIKTOK}<span>TikTok</span><span class="pill-count">${pc.tiktok}</span>
+      </button>
+      <button class="subtype-pill ${f.socialPlatform === "instagram" ? "active" : ""}" data-social-plat="instagram" type="button">
+        ${ICON_INSTAGRAM}<span>Instagram</span><span class="pill-count">${pc.instagram}</span>
+      </button>
+      <button class="subtype-pill ${f.socialPlatform === "reddit" ? "active" : ""}" data-social-plat="reddit" type="button">
+        ${ICON_REDDIT}<span>Reddit</span><span class="pill-count">${pc.reddit}</span>
+      </button>
+      <button class="subtype-pill reddit-verified-chip ${f.redditVerifiedOnly ? "active" : ""}" id="redditVerifiedToggleBtn" type="button" aria-pressed="${f.redditVerifiedOnly}">
+        <span>Reddit Verified Only</span>
+        <span class="pill-count">${socialState.redditVerifiedCount}</span>
+      </button>
+    `;
+    subtypeStrip.querySelectorAll("[data-social-plat]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const val = btn.dataset.socialPlat;
+        appState.filters.socialPlatform = val === "all" ? null : (appState.filters.socialPlatform === val ? null : val);
+        appState.visibleLimit = 24;
+        renderPlacesAndFilters();
+      });
+    });
+    subtypeStrip.querySelector("#redditVerifiedToggleBtn")?.addEventListener("click", () => {
+      appState.filters.redditVerifiedOnly = !appState.filters.redditVerifiedOnly;
+      appState.visibleLimit = 24;
+      renderPlacesAndFilters();
+    });
+  } else if (!isSocialMode && f.category !== "all" && subTypeOptions.length > 1) {
     subtypeStrip.classList.add("visible");
     subtypeStrip.innerHTML = `
       <button class="subtype-pill ${f.subType === null ? "active" : ""}" data-subtype="all" type="button">
@@ -731,20 +978,78 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
     f.guideTier !== null ||
     f.source !== null ||
     f.includeHostels === true ||
+    f.socialPlatform !== null ||
+    f.redditVerifiedOnly === true ||
     f.mapBounds !== null ||
     (f.query || "").trim() !== "";
   document.getElementById("resetFiltersBtn").style.display = hasAnyFilter ? "inline-block" : "none";
 
   const cityMeta = getActiveCityMeta();
+  const container = document.getElementById("placesContainer");
+  const loadMoreWrap = document.getElementById("loadMoreWrap");
+
+  // 6S. Social Buzz Dedicated View
+  if (isSocialMode) {
+    if (socialState.totalSocial === 0) {
+      document.getElementById("resultsCount").innerHTML = `Social Buzz &middot; <strong>${escapeHtml(cityMeta?.name || "City")}</strong>`;
+      container.innerHTML = `
+        <div class="empty-state">
+          <h3>Social trends coming soon for ${escapeHtml(cityMeta?.name || "this city")}</h3>
+          <p style="margin:0 0 14px;font-size:13px;">Social trends coming soon for this city &mdash; add any TikTok or IG spot directly inside Walklist!</p>
+          <button id="emptyOpenWalklistBtn" class="btn btn-primary btn-sm" type="button">Open Walklist</button>
+        </div>
+      `;
+      container.querySelector("#emptyOpenWalklistBtn")?.addEventListener("click", () => setActiveView("itinerary"));
+      loadMoreWrap.style.display = "none";
+      return;
+    }
+
+    if (!socialState.filtered.length) {
+      document.getElementById("resultsCount").innerHTML = `<strong>0</strong> matching social buzz spots in ${escapeHtml(cityMeta?.name || "City")}`;
+      container.innerHTML = `
+        <div class="empty-state">
+          <h3>No matching Social Buzz picks</h3>
+          <p style="margin:0 0 14px;font-size:13px;">Try clearing your platform, Reddit Verified, or budget filter.</p>
+          <button id="emptySocialResetBtn" class="btn btn-primary btn-sm" type="button">Reset Social Filters</button>
+        </div>
+      `;
+      container.querySelector("#emptySocialResetBtn")?.addEventListener("click", () => {
+        appState.filters.socialPlatform = null;
+        appState.filters.redditVerifiedOnly = false;
+        appState.filters.priceTiers = [];
+        appState.filters.query = "";
+        const inp = document.getElementById("placeSearchInput");
+        if (inp) inp.value = "";
+        renderPlacesAndFilters();
+      });
+      loadMoreWrap.style.display = "none";
+      return;
+    }
+
+    const slice = socialState.filtered.slice(0, appState.visibleLimit);
+    const sliceMap = new Map(slice.map((p) => [p.id, p]));
+    document.getElementById("resultsCount").innerHTML = `
+      Trending on Social &middot; <strong>${slice.length.toLocaleString()}</strong> of <strong>${socialState.filtered.length.toLocaleString()}</strong> viral spots in ${escapeHtml(cityMeta?.name || "City")}
+    `;
+    container.innerHTML = `<div class="places-grid">${slice.map(renderSocialCardHtml).join("")}</div>`;
+    bindCardEvents(container, sliceMap);
+
+    if (socialState.filtered.length > appState.visibleLimit) {
+      loadMoreWrap.style.display = "flex";
+      const rem = socialState.filtered.length - appState.visibleLimit;
+      document.getElementById("loadMoreBtn").textContent = `Load More (${rem.toLocaleString()} remaining)`;
+    } else {
+      loadMoreWrap.style.display = "none";
+    }
+    return;
+  }
+
   const isOverviewShelves =
     f.category === "all" &&
     !(f.query || "").trim() &&
     f.guideTier === null &&
     f.source === null &&
     f.mapBounds === null;
-
-  const container = document.getElementById("placesContainer");
-  const loadMoreWrap = document.getElementById("loadMoreWrap");
 
   if (!filtered.length) {
     document.getElementById("resultsCount").innerHTML = `<strong>0</strong> matching picks in ${escapeHtml(cityMeta?.name || "City")}`;
@@ -760,7 +1065,7 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
     return;
   }
 
-  // 6A. Grouped Shelves on City Overview (Where to Stay / Where to Eat / What to See & Do)
+  // 6A. Grouped Shelves on City Overview (Trending on Social + Where to Stay / Where to Eat / What to See & Do)
   if (isOverviewShelves) {
     const stays = filtered.filter((p) => p.category === "hotel");
     const dining = filtered.filter((p) => p.category === "restaurant");
@@ -777,8 +1082,26 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
     `;
 
     const shownMap = new Map();
+    const topSocial = socialState.filtered.slice(0, 4);
+    topSocial.forEach((p) => shownMap.set(p.id, p));
+
+    const socialShelfHtml = topSocial.length > 0 ? `
+      <section class="shelf-section shelf-social" data-shelf-cat="social">
+        <div class="shelf-head">
+          <h2 class="shelf-title shelf-title-social">${ICON_FLAME}<span>Trending on Social</span></h2>
+          <button class="shelf-see-all" data-see-all-cat="social" type="button">
+            <span>See all (<span class="telemetry-num">${socialState.filtered.length.toLocaleString()}</span>) &rarr;</span>
+          </button>
+        </div>
+        <div class="places-grid">
+          ${topSocial.map(renderSocialCardHtml).join("")}
+        </div>
+      </section>
+    ` : "";
+
     container.innerHTML = `
       <div class="shelves-stack">
+        ${socialShelfHtml}
         ${shelves.map((shelf) => {
           const topFour = shelf.items.slice(0, 4);
           topFour.forEach((p) => shownMap.set(p.id, p));
@@ -838,6 +1161,7 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
 
 function handleMapPinClick(placeId) {
   const place = lastFilteredPlaces.find((p) => p.id === placeId)
+    || getActiveCitySocialPlaces().find((p) => p.id === placeId)
     || getActiveCityPlaces().find((p) => p.id === placeId);
   if (!place) return;
 
@@ -848,7 +1172,7 @@ function handleMapPinClick(placeId) {
       appState.filters.category = place.category;
       appState.filters.subType = null;
     }
-    const idx = lastFilteredPlaces.filter((p) => p.category === place.category).findIndex((p) => p.id === place.id);
+    const idx = lastFilteredPlaces.findIndex((p) => p.id === place.id);
     if (idx >= appState.visibleLimit) appState.visibleLimit = idx + 12;
     renderPlacesAndFilters();
   }
@@ -864,6 +1188,8 @@ function resetAllFilters() {
   appState.filters.guideTier = null;
   appState.filters.source = null;
   appState.filters.includeHostels = false;
+  appState.filters.socialPlatform = null;
+  appState.filters.redditVerifiedOnly = false;
   appState.filters.query = "";
   appState.filters.mapBounds = null;
   mapMovedByUser = false;
@@ -1204,7 +1530,11 @@ function bindGlobalEvents() {
     renderPlacesAndFilters();
   });
   document.getElementById("sortSelect")?.addEventListener("change", (e) => {
-    appState.filters.sort = e.target.value;
+    if (appState.filters.category === "social") {
+      appState.filters.socialSort = e.target.value;
+    } else {
+      appState.filters.sort = e.target.value;
+    }
     renderPlacesAndFilters();
   });
 
@@ -1319,7 +1649,7 @@ async function boot() {
   });
 
   try {
-    await Promise.all([loadManifest(), loadCitiesIndex(), loadHostelsIndex()]);
+    await Promise.all([loadManifest(), loadCitiesIndex(), loadHostelsIndex(), loadSocialIndex()]);
     const initialRegion = appState.tripProfile?.region || "global";
     setActiveRegionUI(initialRegion);
 

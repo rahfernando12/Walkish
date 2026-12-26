@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "bangkok",
+    "name": "Bangkok",
+    "social_count": 28,
+    "top_buzz": 73
+  },
+  {
+    "slug": "lisbon",
+    "name": "Lisbon",
+    "social_count": 16,
+    "top_buzz": 87
+  },
+  {
+    "slug": "london",
+    "name": "London",
+    "social_count": 36,
+    "top_buzz": 60
+  },
+  {
+    "slug": "new-york",
+    "name": "New York",
+    "social_count": 24,
+    "top_buzz": 65
+  },
+  {
+    "slug": "paris",
+    "name": "Paris",
+    "social_count": 10,
+    "top_buzz": 63
+  },
+  {
+    "slug": "tokyo",
+    "name": "Tokyo",
+    "social_count": 31,
+    "top_buzz": 63
+  }
+]

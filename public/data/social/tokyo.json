@@ -1,0 +1,1222 @@
+[
+  {
+    "id": "tokyo-1-hotel-tokyo",
+    "matched_place_id": "svami-tokyo-1-hotel-tokyo",
+    "name": "1 Hotel Tokyo",
+    "city_slug": "tokyo",
+    "category": "stay",
+    "subtype": "boutique",
+    "neighborhood": "Tokyo",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 35.67029,
+    "lon": 139.73309,
+    "buzz_score": 63,
+    "creator_count": 2,
+    "total_views": 27932,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Boutique Collection spot trending on Instagram & TikTok: \"another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍tsujihan\"",
+    "guide_match": "Boutique Collection",
+    "score_breakdown": {
+      "creators": 18,
+      "views": 24,
+      "cross_platform": 15,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@andys.collectionss",
+        "metric_label": "177 likes",
+        "age": "6w ago",
+        "excerpt": "the most stunning hotel with amazing service!! we had a great time at the @1 Hotels & can’t wait to visit more of their locations",
+        "url": "https://www.tiktok.com/@andys.collectionss/video/7707459462327438623"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@gwynethyuma",
+        "metric_label": "27.9K views",
+        "age": "7w ago",
+        "excerpt": "another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍tsujihan",
+        "url": "https://www.instagram.com/reel/DflDvZ3ioVg/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-gyukatsu-motomura",
+    "matched_place_id": null,
+    "name": "Gyukatsu Motomura",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Shibuya",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 35.656978,
+    "lon": 139.704018,
+    "buzz_score": 61,
+    "creator_count": 2,
+    "total_views": 0,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram & TikTok — \"Top 3 Eats in Tokyo, Japan (pt. 4) 🇯🇵🍜 1. Famous carbonara udon -📍Menchirashi Udon in Harajuku/Omotesa…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 18,
+      "views": 24,
+      "cross_platform": 15,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@maya_hangai",
+        "metric_label": "4.3K likes",
+        "age": "3mo ago",
+        "excerpt": "Hidden Gyukatsu Motomura location in Shibuya 👀🥩 Save this location for your next Japan trip! 📍 Gyukatsu Motomura, Shibuya locatio…",
+        "url": "https://www.tiktok.com/@maya_hangai/video/7686505501974170881"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@yonaeats",
+        "metric_label": "8 comments",
+        "age": "4mo ago",
+        "excerpt": "Top 3 Eats in Tokyo, Japan (pt. 4) 🇯🇵🍜 1. Famous carbonara udon -📍Menchirashi Udon in Harajuku/Omotesando 2. Cook-Your-Own gyukat…",
+        "url": "https://www.instagram.com/reel/DcBRBeopa0e/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-teamlab-borderless",
+    "matched_place_id": null,
+    "name": "teamLab Borderless",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "subtype": "museum",
+    "neighborhood": "Azabudai Hills",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 35.662002,
+    "lon": 139.743418,
+    "buzz_score": 53,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Reddit — \"Back from Japan: January Favorites & Recommendations\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 19,
+      "cross_platform": 16,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "59 upvotes",
+        "age": "10mo ago",
+        "excerpt": "Back from Japan: January Favorites & Recommendations",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1rj1au0/back_from_japan_january_favorites_recommendations/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "80 upvotes",
+        "age": "3mo ago",
+        "excerpt": "I spent 1 month in Tokyo",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1wzc8a1/i_spent_1_month_in_tokyo/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "25 comments",
+        "age": "12mo ago",
+        "excerpt": "First-time Japan food trip (Tokyo → Osaka) – food-focused suggestions welcome 🍣🍜",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1qdfxj0/firsttime_japan_food_trip_tokyo_osaka_foodfocused/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-tokyo-skytree",
+    "matched_place_id": "wd-tokyo-tokyo-skytree",
+    "name": "Tokyo Skytree",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "subtype": "viewpoint",
+    "neighborhood": "Tokyo",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 35.710056,
+    "lon": 139.810722,
+    "buzz_score": 52,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Iconic Landmark spot trending on Reddit: \"First-time Japan food trip (Tokyo → Osaka) – food-focused suggestions welcome 🍣🍜\"",
+    "guide_match": "Iconic Landmark",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 16,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "80 upvotes",
+        "age": "3mo ago",
+        "excerpt": "I spent 1 month in Tokyo",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1wzc8a1/i_spent_1_month_in_tokyo/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "25 comments",
+        "age": "12mo ago",
+        "excerpt": "First-time Japan food trip (Tokyo → Osaka) – food-focused suggestions welcome 🍣🍜",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1qdfxj0/firsttime_japan_food_trip_tokyo_osaka_foodfocused/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-shibuya-crossing",
+    "matched_place_id": null,
+    "name": "Shibuya Crossing",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Tokyo",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 35.659423354037,
+    "lon": 139.7003912219,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 30470,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"Comment “Guide” for more info!🇯🇵 I’ve handpicked my favorite restaurants across the city — from sushi…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 24,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@asukunavi.tokyo_food",
+        "metric_label": "30.5K views",
+        "age": "3mo ago",
+        "excerpt": "Comment “Guide” for more info!🇯🇵 I’ve handpicked my favorite restaurants across the city — from sushi and ramen to Wagyu, yakitor…",
+        "url": "https://www.instagram.com/reel/Dd8sVmfpN0e/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-tsujihan",
+    "matched_place_id": null,
+    "name": "Tsujihan",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "sushi",
+    "neighborhood": "Nihonbashi",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 35.680759,
+    "lon": 139.771599,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 27932,
+    "platforms": [
+      "instagram"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on Instagram — \"another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍tsujihan\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 24,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@gwynethyuma",
+        "metric_label": "27.9K views",
+        "age": "7w ago",
+        "excerpt": "another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍tsujihan",
+        "url": "https://www.instagram.com/reel/DflDvZ3ioVg/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-bar-benfiddich",
+    "matched_place_id": null,
+    "name": "Bar Benfiddich",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "bar",
+    "neighborhood": "Shinjuku",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 35.689499,
+    "lon": 139.696595,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Reddit — \"For those that've been to Tokyo more than 5 times\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 21,
+      "cross_platform": 16,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravelTips",
+        "metric_label": "491 upvotes",
+        "age": "10mo ago",
+        "excerpt": "For those that've been to Tokyo more than 5 times...",
+        "url": "https://www.reddit.com/r/JapanTravelTips/comments/1r9ibcq/for_those_thatve_been_to_tokyo_more_than_5_times/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-meiji-jingu",
+    "matched_place_id": "wd-tokyo-meiji-jingu",
+    "name": "Meiji Jingū",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Tokyo",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 35.676111,
+    "lon": 139.699167,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Top Attraction spot trending on Reddit: \"2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)\"",
+    "guide_match": "Top Attraction",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 15,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "3 upvotes",
+        "age": "4w ago",
+        "excerpt": "2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1y7rn4h/2_weeks_in_tokyo_and_sapporo_itinerary_check_with/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-shinjuku-gyoen",
+    "matched_place_id": "wd-tokyo-shinjuku-gyoen",
+    "name": "Shinjuku Gyoen",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "subtype": "park",
+    "neighborhood": "Tokyo",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 35.687169,
+    "lon": 139.710644,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Frequently recommended across Reddit travel threads for standout quality.",
+    "guide_match": "Notable Sight",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 17,
+      "cross_platform": 16,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "80 upvotes",
+        "age": "3mo ago",
+        "excerpt": "I spent 1 month in Tokyo",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1wzc8a1/i_spent_1_month_in_tokyo/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-tamawarai",
+    "matched_place_id": "mich-tokyo-tamawarai",
+    "name": "Tamawarai",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "ramen",
+    "neighborhood": "Shibuya-ku",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 35.664462,
+    "lon": 139.70467,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Michelin Selected spot trending on Reddit: \"2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 15,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "3 upvotes",
+        "age": "4w ago",
+        "excerpt": "2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1y7rn4h/2_weeks_in_tokyo_and_sapporo_itinerary_check_with/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-tensuke",
+    "matched_place_id": "mich-tokyo-tensuke",
+    "name": "Tensuke",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Suginami-ku",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 35.705867,
+    "lon": 139.64872,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Bib Gourmand spot trending on Reddit: \"2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)\"",
+    "guide_match": "Bib Gourmand",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 15,
+      "cross_platform": 16,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "3 upvotes",
+        "age": "4w ago",
+        "excerpt": "2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1y7rn4h/2_weeks_in_tokyo_and_sapporo_itinerary_check_with/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-the-sg-club",
+    "matched_place_id": null,
+    "name": "The SG Club",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "bar",
+    "neighborhood": "Shibuya",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 35.664254,
+    "lon": 139.699239,
+    "buzz_score": 51,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Frequently recommended across Reddit travel threads for standout quality.",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 17,
+      "cross_platform": 16,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "80 upvotes",
+        "age": "3mo ago",
+        "excerpt": "I spent 1 month in Tokyo",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1wzc8a1/i_spent_1_month_in_tokyo/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-crony",
+    "matched_place_id": "mich-tokyo-crony",
+    "name": "Crony",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "fine_dining",
+    "neighborhood": "Minato-ku",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 35.655769,
+    "lon": 139.743334,
+    "buzz_score": 48,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "2 Michelin Stars spot trending on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "guide_match": "2 Michelin Stars",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 16,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/finedining",
+        "metric_label": "6 upvotes",
+        "age": "5mo ago",
+        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
+        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-depth-brianza",
+    "matched_place_id": "mich-tokyo-depth-brianza",
+    "name": "DepTH brianza",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Azabudai Hills Residence A",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 35.662017,
+    "lon": 139.74026,
+    "buzz_score": 48,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Michelin Selected spot trending on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 16,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/finedining",
+        "metric_label": "6 upvotes",
+        "age": "5mo ago",
+        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
+        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-florilege",
+    "matched_place_id": "mich-tokyo-florilege",
+    "name": "Florilège",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "fine_dining",
+    "neighborhood": "5-10-7 Toranomon",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 35.661598,
+    "lon": 139.743562,
+    "buzz_score": 48,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "2 Michelin Stars spot trending on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "guide_match": "2 Michelin Stars",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 16,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/finedining",
+        "metric_label": "6 upvotes",
+        "age": "5mo ago",
+        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
+        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-julia",
+    "matched_place_id": "mich-tokyo-julia",
+    "name": "JULIA",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "sushi",
+    "neighborhood": "Shibuya-ku",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 35.669816,
+    "lon": 139.714034,
+    "buzz_score": 48,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Michelin Selected spot trending on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 16,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/finedining",
+        "metric_label": "6 upvotes",
+        "age": "5mo ago",
+        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
+        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-l-effervescence",
+    "matched_place_id": "mich-tokyo-l-effervescence",
+    "name": "L'Effervescence",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "fine_dining",
+    "neighborhood": "Minato-ku",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 35.660299,
+    "lon": 139.719454,
+    "buzz_score": 48,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "3 Michelin Stars spot trending on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "guide_match": "3 Michelin Stars",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 16,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/finedining",
+        "metric_label": "6 upvotes",
+        "age": "5mo ago",
+        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
+        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-sazenka",
+    "matched_place_id": "mich-tokyo-sazenka",
+    "name": "Sazenka",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "Minato-ku",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 35.649578,
+    "lon": 139.728395,
+    "buzz_score": 48,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "3 Michelin Stars spot trending on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "guide_match": "3 Michelin Stars",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 16,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/finedining",
+        "metric_label": "6 upvotes",
+        "age": "5mo ago",
+        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
+        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-tsukiji-outer-market",
+    "matched_place_id": null,
+    "name": "Tsukiji Outer Market",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Tsukiji",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 35.665388,
+    "lon": 139.770473,
+    "buzz_score": 48,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Trending on Reddit — \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 16,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/finedining",
+        "metric_label": "6 upvotes",
+        "age": "5mo ago",
+        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
+        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-hakunei",
+    "matched_place_id": "mich-tokyo-hakunei",
+    "name": "hakunei",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "Minato-ku",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 35.657009,
+    "lon": 139.722224,
+    "buzz_score": 48,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "1 Michelin Star spot trending on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "guide_match": "1 Michelin Star",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 16,
+      "cross_platform": 16,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/finedining",
+        "metric_label": "6 upvotes",
+        "age": "5mo ago",
+        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
+        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-bongen-coffee",
+    "matched_place_id": null,
+    "name": "Bongen Coffee",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "Ginza",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": null,
+    "lon": null,
+    "buzz_score": 47,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on TikTok — \"Top3 matcha spot in Tokyo ranked by local 🍵🇯🇵 📍 Sabo Tokyo（Asakusabashi） A new matcha café where you c…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 20,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@walkwithshumpei",
+        "metric_label": "586 likes",
+        "age": "6w ago",
+        "excerpt": "Top3 matcha spot in Tokyo ranked by local 🍵🇯🇵 📍 Sabo Tokyo（Asakusabashi） A new matcha café where you can choose your matcha by re…",
+        "url": "https://www.tiktok.com/@walkwithshumpei/video/7706937654117453057"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-tokyo-disneyland",
+    "matched_place_id": "wd-tokyo-tokyo-disneyland",
+    "name": "Tokyo Disneyland",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "subtype": "park",
+    "neighborhood": "Tokyo",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 35.632778,
+    "lon": 139.880556,
+    "buzz_score": 46,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Reddit Verified",
+    "viral_hook": "Iconic Landmark spot trending on Reddit: \"First-time Japan food trip (Tokyo → Osaka) – food-focused suggestions welcome 🍣🍜\"",
+    "guide_match": "Iconic Landmark",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 16,
+      "cross_platform": 16,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "25 comments",
+        "age": "12mo ago",
+        "excerpt": "First-time Japan food trip (Tokyo → Osaka) – food-focused suggestions welcome 🍣🍜",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1qdfxj0/firsttime_japan_food_trip_tokyo_osaka_foodfocused/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-ginza-katsukami-ii",
+    "matched_place_id": "mich-tokyo-ginza-katsukami-ii",
+    "name": "GINZA KATSUKAMI II",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Kojun Bldg",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 35.670064,
+    "lon": 139.762822,
+    "buzz_score": 43,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"3 week Japan food report - Kyoto/Kanazawa/Tokyo/Osaka\"",
+    "guide_match": "Bib Gourmand",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 11,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "87 upvotes",
+        "age": "8mo ago",
+        "excerpt": "3 week Japan food report - Kyoto/Kanazawa/Tokyo/Osaka",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1t3b7nd/3_week_japan_food_report_kyotokanazawatokyoosaka/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-hikiniku-to-come",
+    "matched_place_id": null,
+    "name": "Hikiniku to Come",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Shibuya",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": null,
+    "lon": null,
+    "buzz_score": 43,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"3 week Japan food report - Kyoto/Kanazawa/Tokyo/Osaka\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 11,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "87 upvotes",
+        "age": "8mo ago",
+        "excerpt": "3 week Japan food report - Kyoto/Kanazawa/Tokyo/Osaka",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1t3b7nd/3_week_japan_food_report_kyotokanazawatokyoosaka/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-ichiran",
+    "matched_place_id": null,
+    "name": "Ichiran",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "ramen",
+    "neighborhood": "Shibuya",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 35.66096,
+    "lon": 139.6987,
+    "buzz_score": 43,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"3 week Japan food report - Kyoto/Kanazawa/Tokyo/Osaka\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 18,
+      "cross_platform": 11,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "87 upvotes",
+        "age": "8mo ago",
+        "excerpt": "3 week Japan food report - Kyoto/Kanazawa/Tokyo/Osaka",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1t3b7nd/3_week_japan_food_report_kyotokanazawatokyoosaka/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-a-bridge",
+    "matched_place_id": "ov-tokyo-a-bridge",
+    "name": "A-Bridge",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "subtype": "museum",
+    "neighborhood": "Tokyo",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 35.643318,
+    "lon": 139.670052,
+    "buzz_score": 42,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"Back from Japan: January Favorites & Recommendations\"",
+    "guide_match": "Curated Activity",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 17,
+      "cross_platform": 11,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "59 upvotes",
+        "age": "10mo ago",
+        "excerpt": "Back from Japan: January Favorites & Recommendations",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1rj1au0/back_from_japan_january_favorites_recommendations/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-age-3-ginza",
+    "matched_place_id": null,
+    "name": "Age.3 Ginza",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Ginza",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 35.672791,
+    "lon": 139.7713,
+    "buzz_score": 42,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on TikTok — \"my honest thoughts on these super viral matcha and bakery spots in tokyo!! 🇯🇵 • would revisit: Amam Da…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 15,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sunbeamcass",
+        "metric_label": "52 likes",
+        "age": "3mo ago",
+        "excerpt": "my honest thoughts on these super viral matcha and bakery spots in tokyo!! 🇯🇵 • would revisit: Amam Dacotan, Cloud Club Matcha, H…",
+        "url": "https://www.tiktok.com/@sunbeamcass/video/7690950300332477704"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-ghibli-museum",
+    "matched_place_id": "wd-tokyo-ghibli-museum",
+    "name": "Ghibli Museum",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "subtype": "museum",
+    "neighborhood": "Tokyo",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 35.696233,
+    "lon": 139.570431,
+    "buzz_score": 42,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"Back from Japan: January Favorites & Recommendations\"",
+    "guide_match": "Notable Sight",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 17,
+      "cross_platform": 11,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "59 upvotes",
+        "age": "10mo ago",
+        "excerpt": "Back from Japan: January Favorites & Recommendations",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1rj1au0/back_from_japan_january_favorites_recommendations/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-ichiu",
+    "matched_place_id": "mich-tokyo-ichiu",
+    "name": "Ichiu",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "sushi",
+    "neighborhood": "Chuo-ku",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 35.689085,
+    "lon": 139.77119,
+    "buzz_score": 42,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"Back from Japan: January Favorites & Recommendations\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 17,
+      "cross_platform": 11,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "59 upvotes",
+        "age": "10mo ago",
+        "excerpt": "Back from Japan: January Favorites & Recommendations",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1rj1au0/back_from_japan_january_favorites_recommendations/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-tokyo-tower",
+    "matched_place_id": "wd-tokyo-tokyo-tower",
+    "name": "Tokyo Tower",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "subtype": "viewpoint",
+    "neighborhood": "Tokyo",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 35.658611,
+    "lon": 139.745556,
+    "buzz_score": 42,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "sentiment_tag": "Mixed Reddit Hype",
+    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"Back from Japan: January Favorites & Recommendations\"",
+    "guide_match": "Iconic Landmark",
+    "score_breakdown": {
+      "creators": 12,
+      "views": 17,
+      "cross_platform": 11,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/JapanTravel",
+        "metric_label": "59 upvotes",
+        "age": "10mo ago",
+        "excerpt": "Back from Japan: January Favorites & Recommendations",
+        "url": "https://www.reddit.com/r/JapanTravel/comments/1rj1au0/back_from_japan_january_favorites_recommendations/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-truffle-bakery",
+    "matched_place_id": null,
+    "name": "Truffle Bakery",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Hiroo",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 35.65088,
+    "lon": 139.722465,
+    "buzz_score": 42,
+    "creator_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "sentiment_tag": "Rising on TikTok",
+    "viral_hook": "Trending on TikTok — \"my honest thoughts on these super viral matcha and bakery spots in tokyo!! 🇯🇵 • would revisit: Amam Da…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "creators": 12,
+      "views": 15,
+      "cross_platform": 9,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sunbeamcass",
+        "metric_label": "52 likes",
+        "age": "3mo ago",
+        "excerpt": "my honest thoughts on these super viral matcha and bakery spots in tokyo!! 🇯🇵 • would revisit: Amam Dacotan, Cloud Club Matcha, H…",
+        "url": "https://www.tiktok.com/@sunbeamcass/video/7690950300332477704"
+      }
+    ]
+  }
+]
