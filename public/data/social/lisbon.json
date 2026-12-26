@@ -11,20 +11,21 @@
     "price_label": "$",
     "lat": 38.69748,
     "lon": -9.20332,
-    "buzz_score": 87,
+    "buzz_score": 90,
+    "is_hot": true,
     "creator_count": 7,
+    "video_count": 8,
     "total_views": 0,
     "platforms": [
       "reddit",
       "tiktok"
     ],
-    "sentiment_tag": "Reddit Verified",
     "viral_hook": "Trending on Reddit & TikTok — \"First time in Lisbon — tips, cafés, or hidden gems\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 35,
-      "views": 22,
-      "cross_platform": 20,
+      "volume": 45,
+      "reach": 27,
+      "multi_platform": 8,
       "recency": 10
     },
     "top_mentions": [
@@ -55,6 +56,63 @@
     ]
   },
   {
+    "id": "lisbon-cervejaria-ramiro",
+    "matched_place_id": null,
+    "name": "Cervejaria Ramiro",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "sushi",
+    "neighborhood": "Intendente",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 38.720198,
+    "lon": -9.135706,
+    "buzz_score": 88,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 4,
+    "total_views": 127195,
+    "platforms": [
+      "instagram",
+      "reddit",
+      "tiktok"
+    ],
+    "viral_hook": "Trending on Instagram & Reddit & TikTok — \"Lisbon Food Guide 🇵🇹 Save this for your trip 📌 👉 Full food map in bio to plan where to eat (and what’s…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 35,
+      "multi_platform": 10,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hrhgeorgiana",
+        "metric_label": "74.1K likes",
+        "age": "6mo ago",
+        "excerpt": "REVIEWING PORTUGUESE OYSTERS IN LISBON First up is Oyster & Margarita. This charming little oyster bar has outdoor seating and a…",
+        "url": "https://www.tiktok.com/@hrhgeorgiana/video/7658184102373362966"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@foodietravellersguide",
+        "metric_label": "127.2K views",
+        "age": "9mo ago",
+        "excerpt": "Lisbon Food Guide 🇵🇹 Save this for your trip 📌 👉 Full food map in bio to plan where to eat (and what’s actually worth it). Avoid…",
+        "url": "https://www.instagram.com/reel/DWM2DonuSnW/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/TravelPortugal",
+        "metric_label": "13 upvotes",
+        "age": "7mo ago",
+        "excerpt": "10 places and experiences I personally recommend in Lisbon",
+        "url": "https://www.reddit.com/r/TravelPortugal/comments/1tlfs0r/10_places_and_experiences_i_personally_recommend/"
+      }
+    ]
+  },
+  {
     "id": "lisbon-manteigaria",
     "matched_place_id": null,
     "name": "Manteigaria",
@@ -66,21 +124,22 @@
     "price_label": "$",
     "lat": 38.70677,
     "lon": -9.14582,
-    "buzz_score": 77,
-    "creator_count": 5,
+    "buzz_score": 87,
+    "is_hot": true,
+    "creator_count": 6,
+    "video_count": 6,
     "total_views": 0,
     "platforms": [
       "instagram",
       "reddit",
       "tiktok"
     ],
-    "sentiment_tag": "Reddit Verified",
     "viral_hook": "Trending on Instagram & Reddit & TikTok — \"Everything I ate in Lisbon and you should too 🍒🍒 O Triangulo da Ribeira - steak, egg, cheese sandwich…\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 30,
-      "views": 23,
-      "cross_platform": 20,
+      "volume": 45,
+      "reach": 28,
+      "multi_platform": 10,
       "recency": 4
     },
     "top_mentions": [
@@ -111,57 +170,197 @@
     ]
   },
   {
-    "id": "lisbon-cervejaria-ramiro",
+    "id": "lisbon-cafe-a-brasileira",
     "matched_place_id": null,
-    "name": "Cervejaria Ramiro",
+    "name": "Café A Brasileira",
     "city_slug": "lisbon",
     "category": "dining",
-    "subtype": "sushi",
-    "neighborhood": "Intendente",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 38.720198,
-    "lon": -9.135706,
-    "buzz_score": 73,
-    "creator_count": 3,
-    "total_views": 127195,
+    "subtype": "cafe",
+    "neighborhood": "Chiado & Baixa",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.710668,
+    "lon": -9.142119,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 379,
+    "total_views": 0,
     "platforms": [
-      "instagram",
-      "reddit"
+      "instagram"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Trending on Instagram & Reddit — \"Lisbon Food Guide 🇵🇹 Save this for your trip 📌 👉 Full food map in bio to plan where to eat (and what’s…\"",
+    "viral_hook": "Popular social check-in hotspot around Chiado & Baixa.",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 23,
-      "views": 26,
-      "cross_platform": 20,
-      "recency": 4
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
     },
     "top_mentions": [
       {
         "platform": "instagram",
-        "handle": "@foodietravellersguide",
-        "metric_label": "127.2K views",
-        "age": "9mo ago",
-        "excerpt": "Lisbon Food Guide 🇵🇹 Save this for your trip 📌 👉 Full food map in bio to plan where to eat (and what’s actually worth it). Avoid…",
-        "url": "https://www.instagram.com/reel/DWM2DonuSnW/"
-      },
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Chiado & Baixa",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Chiado & Baixa (R. Garrett 120 122)",
+        "url": "https://www.instagram.com/explore/locations/100844988179778/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-jardim-do-principe-real",
+    "matched_place_id": null,
+    "name": "Jardim do Príncipe Real",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Príncipe Real",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.71663,
+    "lon": -9.148904,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 365,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/TravelPortugal",
-        "metric_label": "13 upvotes",
-        "age": "7mo ago",
-        "excerpt": "10 places and experiences I personally recommend in Lisbon",
-        "url": "https://www.reddit.com/r/TravelPortugal/comments/1tlfs0r/10_places_and_experiences_i_personally_recommend/"
-      },
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Príncipe Real",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Príncipe Real (Le Jardin, Praça do Príncipe Real 26)",
+        "url": "https://www.instagram.com/explore/locations/1106961246008826/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-pastel-de-belem",
+    "matched_place_id": null,
+    "name": "Pastel De Belém",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Belém",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.697529,
+    "lon": -9.20308,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 365,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/Lisbon",
-        "metric_label": "10 comments",
-        "age": "3mo ago",
-        "excerpt": "Recommended cervejarias",
-        "url": "https://www.reddit.com/r/Lisbon/comments/1wnzt2m/recommended_cervejarias/"
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Belém",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Belém",
+        "url": "https://www.instagram.com/explore/locations/338865279573917/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-statue-of-fernando-pessoa",
+    "matched_place_id": null,
+    "name": "Statue of Fernando Pessoa",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Chiado & Baixa",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.710624,
+    "lon": -9.142115,
+    "buzz_score": 81,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 351,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Chiado & Baixa.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Chiado & Baixa",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Chiado & Baixa (R. Garrett)",
+        "url": "https://www.instagram.com/explore/locations/201095703785469/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-praca-luis-de-camoes",
+    "matched_place_id": null,
+    "name": "Praça Luís de Camões",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Chiado & Baixa",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.710594,
+    "lon": -9.143426,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 295,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Chiado & Baixa.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Chiado & Baixa",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Chiado & Baixa (Largo Luís de Camões)",
+        "url": "https://www.instagram.com/explore/locations/487567231322095/"
       }
     ]
   },
@@ -177,20 +376,21 @@
     "price_label": "$",
     "lat": 38.710922,
     "lon": -9.140418,
-    "buzz_score": 63,
-    "creator_count": 2,
+    "buzz_score": 78,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
     "total_views": 127195,
     "platforms": [
       "instagram",
       "tiktok"
     ],
-    "sentiment_tag": "Rising on TikTok",
     "viral_hook": "Trending on Instagram & TikTok — \"Lisbon Food Guide 🇵🇹 Save this for your trip 📌 👉 Full food map in bio to plan where to eat (and what’s…\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 18,
-      "views": 26,
-      "cross_platform": 15,
+      "volume": 35,
+      "reach": 31,
+      "multi_platform": 8,
       "recency": 4
     },
     "top_mentions": [
@@ -209,6 +409,599 @@
         "age": "9mo ago",
         "excerpt": "Lisbon Food Guide 🇵🇹 Save this for your trip 📌 👉 Full food map in bio to plan where to eat (and what’s actually worth it). Avoid…",
         "url": "https://www.instagram.com/reel/DWM2DonuSnW/"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@asya_nicolee",
+        "metric_label": "118 likes",
+        "age": "5mo ago",
+        "excerpt": "I couldn’t leave Lisbon without coming back one more time. 🥹🇵🇹 Yes… this was my second trip to Castro, and it was just as good as…",
+        "url": "https://www.tiktok.com/@asya_nicolee/video/7669821660253523213"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-embaixada",
+    "matched_place_id": null,
+    "name": "Embaixada",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Príncipe Real",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.716855,
+    "lon": -9.14848,
+    "buzz_score": 78,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 281,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Príncipe Real",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Príncipe Real (Praça do Príncipe Real 26)",
+        "url": "https://www.instagram.com/explore/locations/165855286934293/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-jeronimos-monastery",
+    "matched_place_id": null,
+    "name": "Jerónimos Monastery",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Lisbon",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.697916,
+    "lon": -9.206582,
+    "buzz_score": 78,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 281,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Lisbon cafe.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Lisbon cafe",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Lisbon cafe",
+        "url": "https://www.instagram.com/explore/locations/106286499410207/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-mosteiro-dos-jeronimos-e-torre-de-belem",
+    "matched_place_id": null,
+    "name": "Mosteiro dos Jerónimos e Torre de Belém",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Belém",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.6975,
+    "lon": -9.206667,
+    "buzz_score": 78,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 281,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Belém",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Belém (Praça do Império)",
+        "url": "https://www.instagram.com/explore/locations/1481433432079558/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-lisbon-tropical-botanical-garden",
+    "matched_place_id": null,
+    "name": "Lisbon Tropical Botanical Garden",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "park",
+    "neighborhood": "Belém",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.698623,
+    "lon": -9.202667,
+    "buzz_score": 77,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 239,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Belém",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Belém (Travessa dos Ferreiros a Belém 41)",
+        "url": "https://www.instagram.com/explore/locations/114289181965022/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-gin-lovers-principe-real",
+    "matched_place_id": null,
+    "name": "Gin Lovers Principe Real",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Príncipe Real",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.716811,
+    "lon": -9.148504,
+    "buzz_score": 76,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 225,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Príncipe Real",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Príncipe Real (EmbaiXada, Praça do Príncipe Real 26)",
+        "url": "https://www.instagram.com/explore/locations/450124051856884/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-praca-do-principe-real-18-palace",
+    "matched_place_id": null,
+    "name": "Praça Do Príncipe Real 18 Palace",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Príncipe Real",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.71592,
+    "lon": -9.14964,
+    "buzz_score": 76,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 211,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Príncipe Real",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Príncipe Real (Praça do Príncipe Real 18)",
+        "url": "https://www.instagram.com/explore/locations/259556624671958/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-statue-of-antonio-ribeiro",
+    "matched_place_id": null,
+    "name": "Statue of António Ribeiro",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Chiado & Baixa",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.71051,
+    "lon": -9.142221,
+    "buzz_score": 76,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 211,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Chiado & Baixa.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Chiado & Baixa",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Chiado & Baixa (Largo do Chiado)",
+        "url": "https://www.instagram.com/explore/locations/439637230116686/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-reservatorio-da-patriarcal",
+    "matched_place_id": null,
+    "name": "Reservatório da Patriarcal",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Príncipe Real",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.716194,
+    "lon": -9.148736,
+    "buzz_score": 73,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 183,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 33,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Príncipe Real",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Príncipe Real (Praca Principe Real)",
+        "url": "https://www.instagram.com/explore/locations/269604026497516/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-frabrica-pastel-de-belem",
+    "matched_place_id": null,
+    "name": "Frabrica Pastel De Belem",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Belém",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.697494,
+    "lon": -9.203137,
+    "buzz_score": 73,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 33,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Belém",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Belém (Rua de Belém 84)",
+        "url": "https://www.instagram.com/explore/locations/367237586698557/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-principe-real-playground",
+    "matched_place_id": null,
+    "name": "Principe Real Playground",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Príncipe Real",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.716074,
+    "lon": -9.149224,
+    "buzz_score": 73,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 33,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Príncipe Real",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Príncipe Real (Praça do Príncipe Real)",
+        "url": "https://www.instagram.com/explore/locations/300431130796219/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-palacio-nacional-de-belem",
+    "matched_place_id": null,
+    "name": "Palácio Nacional de Belém",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Belém",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.697987,
+    "lon": -9.200599,
+    "buzz_score": 72,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 155,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 32,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Belém",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Belém (Praça Afonso de Albuquerque)",
+        "url": "https://www.instagram.com/explore/locations/112596655468020/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-basilica-of-our-lady-of-the-martyrs",
+    "matched_place_id": null,
+    "name": "Basilica of Our Lady of the Martyrs",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Chiado & Baixa",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.710031,
+    "lon": -9.141411,
+    "buzz_score": 69,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 113,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Chiado & Baixa.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Chiado & Baixa",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Chiado & Baixa (Rua Serpa Pinto 10)",
+        "url": "https://www.instagram.com/explore/locations/106874704302167/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-monument-to-the-discoveries",
+    "matched_place_id": null,
+    "name": "Monument to the Discoveries",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Belém",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.693601,
+    "lon": -9.20569,
+    "buzz_score": 69,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 113,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Belém",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Belém (Av. Brasília)",
+        "url": "https://www.instagram.com/explore/locations/1321121094584913/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-hotel-borges-chiado",
+    "matched_place_id": null,
+    "name": "Hotel Borges Chiado",
+    "city_slug": "lisbon",
+    "category": "stay",
+    "subtype": "boutique",
+    "neighborhood": "Chiado & Baixa",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 38.710692,
+    "lon": -9.141795,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 99,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Chiado & Baixa.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Chiado & Baixa",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Chiado & Baixa (R. Garrett 108)",
+        "url": "https://www.instagram.com/explore/locations/233615700006318/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-restaurante-pica-pau",
+    "matched_place_id": null,
+    "name": "Restaurante Pica-Pau",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Príncipe Real",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 38.717227,
+    "lon": -9.149769,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 99,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Príncipe Real",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Príncipe Real (R. da Escola Politécnica 27)",
+        "url": "https://www.instagram.com/explore/locations/103129119000986/"
       }
     ]
   },
@@ -224,19 +1017,20 @@
     "price_label": "$",
     "lat": 38.7026,
     "lon": -9.178662,
-    "buzz_score": 62,
+    "buzz_score": 68,
+    "is_hot": false,
     "creator_count": 3,
+    "video_count": 5,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
     "viral_hook": "Trending on Reddit — \"First time in Lisbon — tips, cafés, or hidden gems\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 23,
-      "views": 21,
-      "cross_platform": 16,
+      "volume": 38,
+      "reach": 25,
+      "multi_platform": 3,
       "recency": 2
     },
     "top_mentions": [
@@ -267,56 +1061,41 @@
     ]
   },
   {
-    "id": "lisbon-time-out-market-lisboa",
+    "id": "lisbon-livraria-sa-de-costa-editora",
     "matched_place_id": null,
-    "name": "Time Out Market Lisboa",
+    "name": "Livraria Sa De Costa Editora",
     "city_slug": "lisbon",
     "category": "sight",
-    "subtype": "market",
-    "neighborhood": "Cais do Sodré",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 38.707093,
-    "lon": -9.145897,
-    "buzz_score": 61,
-    "creator_count": 3,
+    "subtype": "landmark",
+    "neighborhood": "Chiado & Baixa",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.710735,
+    "lon": -9.141603,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
     "total_views": 0,
     "platforms": [
-      "reddit"
+      "instagram"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Trending on Reddit — \"20 things I would not recommend in Lisbon\"",
+    "viral_hook": "Popular social check-in hotspot around Chiado & Baixa.",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 23,
-      "views": 20,
-      "cross_platform": 16,
-      "recency": 2
+      "volume": 28,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
     },
     "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/LisbonPortugalTravel",
-        "metric_label": "135 upvotes",
-        "age": "8mo ago",
-        "excerpt": "20 things I personally would not recommend in Lisbon",
-        "url": "https://www.reddit.com/r/LisbonPortugalTravel/comments/1taxtft/20_things_i_personally_would_not_recommend_in/"
-      },
-      {
-        "platform": "reddit",
-        "handle": "r/TravelPortugal",
-        "metric_label": "48 upvotes",
-        "age": "8mo ago",
-        "excerpt": "20 things I would not recommend in Lisbon",
-        "url": "https://www.reddit.com/r/TravelPortugal/comments/1taxu08/20_things_i_would_not_recommend_in_lisbon/"
-      },
-      {
-        "platform": "reddit",
-        "handle": "r/VisitPortugalGuide",
-        "metric_label": "11 upvotes",
-        "age": "10mo ago",
-        "excerpt": "What’s one thing in Lisbon that tourists ALWAYS miss but shouldn’t?",
-        "url": "https://www.reddit.com/r/VisitPortugalGuide/comments/1rizl7x/whats_one_thing_in_lisbon_that_tourists_always/"
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Chiado & Baixa",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Chiado & Baixa (Rua Garrett 100)",
+        "url": "https://www.instagram.com/explore/locations/466878753398012/"
       }
     ]
   },
@@ -332,19 +1111,20 @@
     "price_label": "$",
     "lat": 38.711531,
     "lon": -9.135644,
-    "buzz_score": 59,
+    "buzz_score": 66,
+    "is_hot": false,
     "creator_count": 2,
+    "video_count": 4,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
     "viral_hook": "Trending on Reddit — \"20 things I would not recommend in Lisbon\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 18,
-      "views": 21,
-      "cross_platform": 16,
+      "volume": 34,
+      "reach": 25,
+      "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
@@ -375,48 +1155,252 @@
     ]
   },
   {
-    "id": "lisbon-lisboa",
-    "matched_place_id": null,
-    "name": "Lisboa",
+    "id": "lisbon-belcanto",
+    "matched_place_id": "mich-lisbon-belcanto",
+    "name": "Belcanto",
     "city_slug": "lisbon",
     "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Lisbon",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": -25.393478552558,
-    "lon": -57.546884247906,
-    "buzz_score": 53,
-    "creator_count": 2,
+    "subtype": "fine_dining",
+    "neighborhood": "1200-026",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 38.710089,
+    "lon": -9.14155,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 71,
     "total_views": 0,
     "platforms": [
       "instagram"
     ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Trending on Instagram — \"My personal take on where to have dinner in Lisbon ⭐️ Complete favorites: Ofício and Skizzo Restaurant…\"",
-    "guide_match": null,
+    "viral_hook": "2 Michelin Stars favorite ranking among top-tagged spots in Chiado & Baixa.",
+    "guide_match": "2 Michelin Stars",
     "score_breakdown": {
-      "creators": 18,
-      "views": 16,
-      "cross_platform": 9,
+      "volume": 27,
+      "reach": 25,
+      "multi_platform": 3,
       "recency": 10
     },
     "top_mentions": [
       {
         "platform": "instagram",
-        "handle": "@tugceuluurgun",
-        "metric_label": "16 comments",
-        "age": "5d ago",
-        "excerpt": "Camera eats first",
-        "url": "https://www.instagram.com/p/DhUBtUMjaeR/"
-      },
+        "handle": "Instagram Places",
+        "metric_label": "#23 in Chiado & Baixa",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Chiado & Baixa (Largo de São Carlos 10)",
+        "url": "https://www.instagram.com/explore/locations/218621798148999/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-tower-of-belem",
+    "matched_place_id": null,
+    "name": "Tower of Belém",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "viewpoint",
+    "neighborhood": "Belém",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 38.691678,
+    "lon": -9.215995,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 71,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
       {
         "platform": "instagram",
-        "handle": "@taste2tell.co",
-        "metric_label": "15 likes",
-        "age": "3mo ago",
-        "excerpt": "My personal take on where to have dinner in Lisbon ⭐️ Complete favorites: Ofício and Skizzo Restaurants: 1. @skizzolisboa 2. @pom…",
-        "url": "https://www.instagram.com/p/DdkdacKjKg1/"
+        "handle": "Instagram Places",
+        "metric_label": "#23 in Belém",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Belém",
+        "url": "https://www.instagram.com/explore/locations/261615823875561/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-embaixada-dos-emirados-estados-arabes",
+    "matched_place_id": null,
+    "name": "Embaixada dos Emirados Estados Árabes",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Príncipe Real",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.716144,
+    "lon": -9.149153,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 57,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#24 in Príncipe Real",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Príncipe Real (Praça do Príncipe Real 16)",
+        "url": "https://www.instagram.com/explore/locations/574812012977788/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-vasco-da-gama-garden",
+    "matched_place_id": null,
+    "name": "Vasco da Gama Garden",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "park",
+    "neighborhood": "Belém",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.696347,
+    "lon": -9.202795,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 57,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#24 in Belém",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Belém (Praça do Império)",
+        "url": "https://www.instagram.com/explore/locations/1406971412884952/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-time-out-market-lisboa",
+    "matched_place_id": null,
+    "name": "Time Out Market Lisboa",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Cais do Sodré",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 38.707093,
+    "lon": -9.145897,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "viral_hook": "Trending on Reddit — \"20 things I would not recommend in Lisbon\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/LisbonPortugalTravel",
+        "metric_label": "135 upvotes",
+        "age": "8mo ago",
+        "excerpt": "20 things I personally would not recommend in Lisbon",
+        "url": "https://www.reddit.com/r/LisbonPortugalTravel/comments/1taxtft/20_things_i_personally_would_not_recommend_in/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/TravelPortugal",
+        "metric_label": "48 upvotes",
+        "age": "8mo ago",
+        "excerpt": "20 things I would not recommend in Lisbon",
+        "url": "https://www.reddit.com/r/TravelPortugal/comments/1taxu08/20_things_i_would_not_recommend_in_lisbon/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/VisitPortugalGuide",
+        "metric_label": "11 upvotes",
+        "age": "10mo ago",
+        "excerpt": "What’s one thing in Lisbon that tourists ALWAYS miss but shouldn’t?",
+        "url": "https://www.reddit.com/r/VisitPortugalGuide/comments/1rizl7x/whats_one_thing_in_lisbon_that_tourists_always/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-miradouro-de-sao-pedro-de-alcantara",
+    "matched_place_id": null,
+    "name": "Miradouro de São Pedro de Alcântara",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "viewpoint",
+    "neighborhood": "Príncipe Real",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 38.715255,
+    "lon": -9.144179,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 43,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#25 in Príncipe Real",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Príncipe Real (R. de São Pedro de Alcântara)",
+        "url": "https://www.instagram.com/explore/locations/119793548610/"
       }
     ]
   },
@@ -432,19 +1416,20 @@
     "price_label": "$$",
     "lat": 38.712715,
     "lon": -9.135417,
-    "buzz_score": 52,
+    "buzz_score": 63,
+    "is_hot": false,
     "creator_count": 2,
+    "video_count": 2,
     "total_views": 3274,
     "platforms": [
       "instagram"
     ],
-    "sentiment_tag": "Rising on TikTok",
     "viral_hook": "Trending on Instagram — \"8 restaurants in Lisbon I can highly recommend 🥘🇵🇹 ✨ All my recommendations and favourite places in th…\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 18,
-      "views": 23,
-      "cross_platform": 9,
+      "volume": 30,
+      "reach": 28,
+      "multi_platform": 3,
       "recency": 2
     },
     "top_mentions": [
@@ -467,6 +1452,123 @@
     ]
   },
   {
+    "id": "lisbon-imperio-square",
+    "matched_place_id": null,
+    "name": "Império Square",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Belém",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.696486,
+    "lon": -9.207398,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 15,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#27 in Belém",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Belém (Rua Belem)",
+        "url": "https://www.instagram.com/explore/locations/501670203286925/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-jamie-oliver-italian",
+    "matched_place_id": null,
+    "name": "Jamie Oliver Italian",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Príncipe Real",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.716613,
+    "lon": -9.148083,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 15,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#30 in Príncipe Real",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Príncipe Real (Praça do Príncipe Real 28A)",
+        "url": "https://www.instagram.com/explore/locations/1951255751814432/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-palacio-da-pena-sintra-portugal",
+    "matched_place_id": null,
+    "name": "Palacio da Pena Sintra Portugal",
+    "city_slug": "lisbon",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Príncipe Real",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 38.714447,
+    "lon": -9.140058,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 15,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#29 in Príncipe Real",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Príncipe Real",
+        "url": "https://www.instagram.com/explore/locations/482271131801856/"
+      }
+    ]
+  },
+  {
     "id": "lisbon-prado",
     "matched_place_id": "mich-lisbon-prado",
     "name": "Prado",
@@ -478,19 +1580,20 @@
     "price_label": "$$",
     "lat": 38.710809,
     "lon": -9.135017,
-    "buzz_score": 49,
+    "buzz_score": 58,
+    "is_hot": false,
     "creator_count": 2,
+    "video_count": 2,
     "total_views": 3274,
     "platforms": [
       "instagram"
     ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Michelin Selected spot trending on Instagram: \"Lisbon 🇵🇹 13 places to eat and drink across the city, from old favourites to some very in-demand table…\"",
+    "viral_hook": "Michelin Selected pick trending on Instagram: \"Lisbon 🇵🇹 13 places to eat and drink across the city, from old favourites to some very in-demand table…\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
-      "creators": 18,
-      "views": 20,
-      "cross_platform": 9,
+      "volume": 30,
+      "reach": 23,
+      "multi_platform": 3,
       "recency": 2
     },
     "top_mentions": [
@@ -524,19 +1627,20 @@
     "price_label": "$$",
     "lat": 38.715688,
     "lon": -9.14664,
-    "buzz_score": 46,
+    "buzz_score": 54,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "tiktok"
     ],
-    "sentiment_tag": "Rising on TikTok",
     "viral_hook": "Trending on TikTok — \"Starting off Lisbon STRONG Tapisco is a must-try tapas spot in Lisbon!! We ordered the octopus salad…\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 12,
-      "views": 19,
-      "cross_platform": 9,
+      "volume": 22,
+      "reach": 23,
+      "multi_platform": 3,
       "recency": 6
     },
     "top_mentions": [
@@ -562,19 +1666,20 @@
     "price_label": "$",
     "lat": 38.712668,
     "lon": -9.138559,
-    "buzz_score": 45,
+    "buzz_score": 53,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "tiktok"
     ],
-    "sentiment_tag": "Rising on TikTok",
     "viral_hook": "Trending on TikTok — \"4 of the Best Pastéis de Nata in Lisbon (in my opinion!!) 🇵🇹🍮✨ If you’re visiting Lisbon, do not leave…\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 12,
-      "views": 20,
-      "cross_platform": 9,
+      "volume": 22,
+      "reach": 24,
+      "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
@@ -585,6 +1690,84 @@
         "age": "5mo ago",
         "excerpt": "4 of the Best Pastéis de Nata in Lisbon (in my opinion!!) 🇵🇹🍮✨ If you’re visiting Lisbon, do not leave without trying at least on…",
         "url": "https://www.tiktok.com/@mataharidharma/video/7665774421482671382"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-pomme-eatery",
+    "matched_place_id": null,
+    "name": "Pomme Eatery",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Lisbon",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 38.718821,
+    "lon": -9.151704,
+    "buzz_score": 50,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram — \"FROM 12 TO 00 Lunch begins with a few plates in the middle. Then comes another bottle, the room fills…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@pomme_eatery",
+        "metric_label": "142 likes",
+        "age": "4mo ago",
+        "excerpt": "FROM 12 TO 00 Lunch begins with a few plates in the middle. Then comes another bottle, the room fills up, and suddenly it’s dinne…",
+        "url": "https://www.instagram.com/p/DceH9W4iLUa/"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-oficio",
+    "matched_place_id": "mich-lisbon-oficio",
+    "name": "Ofício",
+    "city_slug": "lisbon",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "1200-301",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 38.712452,
+    "lon": -9.142621,
+    "buzz_score": 46,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Bib Gourmand pick trending on Instagram: \"My personal take on where to have dinner in Lisbon ⭐️ Complete favorites: Ofício and Skizzo Restaurant…\"",
+    "guide_match": "Bib Gourmand",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@taste2tell.co",
+        "metric_label": "15 likes",
+        "age": "3mo ago",
+        "excerpt": "My personal take on where to have dinner in Lisbon ⭐️ Complete favorites: Ofício and Skizzo Restaurants: 1. @skizzolisboa 2. @pom…",
+        "url": "https://www.instagram.com/p/DdkdacKjKg1/"
       }
     ]
   },
@@ -601,18 +1784,19 @@
     "lat": 38.716104,
     "lon": -9.134939,
     "buzz_score": 45,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
     "viral_hook": "Trending on Reddit — \"Visiting Lisbon? Here Are 5 Authentic Places to Eat\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 12,
-      "views": 15,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 18,
+      "multi_platform": 3,
       "recency": 2
     },
     "top_mentions": [
@@ -639,18 +1823,19 @@
     "lat": 38.697446,
     "lon": -9.19325,
     "buzz_score": 44,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Bib Gourmand spot trending on Reddit: \"10 places and experiences I personally recommend in Lisbon\"",
+    "viral_hook": "Bib Gourmand pick trending on Reddit: \"10 places and experiences I personally recommend in Lisbon\"",
     "guide_match": "Bib Gourmand",
     "score_breakdown": {
-      "creators": 12,
-      "views": 14,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 17,
+      "multi_platform": 3,
       "recency": 2
     },
     "top_mentions": [
@@ -661,82 +1846,6 @@
         "age": "7mo ago",
         "excerpt": "10 places and experiences I personally recommend in Lisbon",
         "url": "https://www.reddit.com/r/TravelPortugal/comments/1tlfs0r/10_places_and_experiences_i_personally_recommend/"
-      }
-    ]
-  },
-  {
-    "id": "lisbon-pomme-eatery",
-    "matched_place_id": null,
-    "name": "Pomme Eatery",
-    "city_slug": "lisbon",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Lisbon",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 38.71882085045,
-    "lon": -9.1517038345337,
-    "buzz_score": 43,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Trending on Instagram — \"FROM 12 TO 00 Lunch begins with a few plates in the middle. Then comes another bottle, the room fills…\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "creators": 12,
-      "views": 18,
-      "cross_platform": 9,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@pomme_eatery",
-        "metric_label": "142 likes",
-        "age": "4mo ago",
-        "excerpt": "FROM 12 TO 00 Lunch begins with a few plates in the middle. Then comes another bottle, the room fills up, and suddenly it’s dinne…",
-        "url": "https://www.instagram.com/p/DceH9W4iLUa/"
-      }
-    ]
-  },
-  {
-    "id": "lisbon-oficio",
-    "matched_place_id": "mich-lisbon-oficio",
-    "name": "Ofício",
-    "city_slug": "lisbon",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "1200-301",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 38.712452,
-    "lon": -9.142621,
-    "buzz_score": 39,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Bib Gourmand spot trending on Instagram: \"My personal take on where to have dinner in Lisbon ⭐️ Complete favorites: Ofício and Skizzo Restaurant…\"",
-    "guide_match": "Bib Gourmand",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 14,
-      "cross_platform": 9,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@taste2tell.co",
-        "metric_label": "15 likes",
-        "age": "3mo ago",
-        "excerpt": "My personal take on where to have dinner in Lisbon ⭐️ Complete favorites: Ofício and Skizzo Restaurants: 1. @skizzolisboa 2. @pom…",
-        "url": "https://www.instagram.com/p/DdkdacKjKg1/"
       }
     ]
   }

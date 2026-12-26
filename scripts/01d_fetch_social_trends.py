@@ -31,6 +31,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW_SOCIAL_DIR = ROOT / "data" / "raw" / "social"
+RAW_POIS_DIR = RAW_SOCIAL_DIR / "pois"
 LEDGER_PATH = RAW_SOCIAL_DIR / "spend_ledger.json"
 ENV_PATH = ROOT / ".env"
 
@@ -38,6 +39,117 @@ MONID_API_BASE = "https://api.monid.ai/v1"
 MAX_ENDPOINT_PRICE_USD = 0.015
 
 DEFAULT_CITIES = ["tokyo", "london", "new-york", "paris", "lisbon", "bangkok"]
+
+CITY_POI_QUERIES: dict[str, dict[str, Any]] = {
+    "tokyo": {
+        "ig_coord_hubs": [
+            ("Shibuya & Harajuku", 35.6595, 139.7004),
+            ("Shinjuku", 35.6909, 139.7003),
+            ("Ginza & Tsukiji", 35.6717, 139.7650),
+        ],
+        "tiktok_viral": [
+            "Tokyo viral cafe bakery",
+            "Tokyo viral ramen sushi restaurant",
+            "Tokyo best rooftop bar izakaya",
+            "Tokyo boutique hotel review",
+        ],
+        "ig_poi_kw": ["Tokyo cafe"],
+    },
+    "london": {
+        "ig_coord_hubs": [
+            ("Soho & Covent Garden", 51.5136, -0.1365),
+            ("Shoreditch", 51.5246, -0.0754),
+            ("Borough Market & Southwark", 51.5055, -0.0910),
+        ],
+        "tiktok_viral": [
+            "London viral bakery cafe",
+            "London viral restaurant food",
+            "London best bar pub rooftop",
+            "London boutique hotel review",
+        ],
+        "ig_poi_kw": ["London bakery"],
+    },
+    "new-york": {
+        "ig_coord_hubs": [
+            ("SoHo & West Village", 40.7282, -74.0005),
+            ("East Village & LES", 40.7243, -73.9875),
+            ("Williamsburg", 40.7145, -73.9565),
+        ],
+        "tiktok_viral": [
+            "NYC viral bakery bagel cafe",
+            "NYC viral restaurant pizza food",
+            "NYC best cocktail bar rooftop",
+            "New York boutique hotel review",
+        ],
+        "ig_poi_kw": ["New York cafe"],
+    },
+    "paris": {
+        "ig_coord_hubs": [
+            ("Le Marais", 48.8575, 2.3584),
+            ("Saint-Germain", 48.8539, 2.3333),
+            ("Pigalle & Montmartre", 48.8824, 2.3372),
+        ],
+        "tiktok_viral": [
+            "Paris viral bakery croissant cafe",
+            "Paris viral bistro restaurant food",
+            "Paris best wine bar rooftop",
+            "Paris boutique hotel review",
+        ],
+        "ig_poi_kw": ["Paris bakery"],
+    },
+    "lisbon": {
+        "ig_coord_hubs": [
+            ("Chiado & Baixa", 38.7107, -9.1422),
+            ("Príncipe Real", 38.7163, -9.1489),
+            ("Belém", 38.6976, -9.2032),
+        ],
+        "tiktok_viral": [
+            "Lisbon viral pastel de nata bakery cafe",
+            "Lisbon viral restaurant seafood food",
+            "Lisbon best rooftop bar viewpoint",
+            "Lisbon boutique hotel review",
+        ],
+        "ig_poi_kw": ["Lisbon cafe"],
+    },
+    "bangkok": {
+        "ig_coord_hubs": [
+            ("Banthat Thong & Siam", 13.7438, 100.5227),
+            ("Thonglor & Ekkamai", 13.7324, 100.5831),
+            ("Talat Noi & Yaowarat", 13.7393, 100.5117),
+        ],
+        "tiktok_viral": [
+            "Bangkok viral dessert cafe matcha",
+            "Bangkok viral street food restaurant",
+            "Bangkok best rooftop bar jazz",
+            "Bangkok boutique hotel review",
+        ],
+        "ig_poi_kw": ["Bangkok cafe"],
+    },
+}
+
+POI_ENDPOINT_SPECS = {
+    "ig_coord_poi": {
+        "provider": "everyinfra",
+        "endpoint": "/instagram/coordinate_locations",
+        "discover_query": "instagram coordinate locations nearby",
+        "expected_price": 0.001875,
+        "param_mode": "body",
+    },
+    "tiktok_viral": {
+        "provider": "unlimitedscrapers",
+        "endpoint": "/tiktok/search-keyword",
+        "discover_query": "tiktok search keyword posts videos",
+        "expected_price": 0.00027,
+        "param_mode": "query",
+    },
+    "ig_poi": {
+        "provider": "tikhub",
+        "endpoint": "/api/v1/instagram/v2/search_locations",
+        "discover_query": "instagram location place search",
+        "expected_price": 0.002,
+        "param_mode": "query",
+    },
+}
 
 CITY_PROFILES: dict[str, dict[str, Any]] = {
     "tokyo": {
@@ -375,15 +487,69 @@ def count_items_in_output(output: Any) -> int:
     if isinstance(output, list):
         return len(output)
     if isinstance(output, dict):
-        for k in ("data", "posts", "items", "videos", "results"):
+        for k in ("poi_list", "locations", "venues", "data", "posts", "items", "videos", "results"):
             v = output.get(k)
             if isinstance(v, list):
                 return len(v)
             if isinstance(v, dict):
-                for sub_k in ("posts", "items", "videos", "data", "children"):
-                    if isinstance(v.get(sub_k), list):
-                        return len(v[sub_k])
+                for sub_k in ("poi_list", "locations", "venues", "posts", "items", "videos", "data", "children"):
+                    sv = v.get(sub_k)
+                    if isinstance(sv, list):
+                        return len(sv)
+                    if isinstance(sv, dict):
+                        for ssk in ("poi_list", "locations", "items", "venues"):
+                            if isinstance(sv.get(ssk), list):
+                                return len(sv[ssk])
     return 0
+
+
+def build_poi_query_plan(cities: list[str]) -> list[dict[str, Any]]:
+    plan: list[dict[str, Any]] = []
+    for slug in cities:
+        prof = CITY_PROFILES.get(slug)
+        poi_cfg = CITY_POI_QUERIES.get(slug)
+        if not prof or not poi_cfg:
+            continue
+        for hub_name, lat, lon in poi_cfg.get("ig_coord_hubs", []):
+            plan.append({
+                "city_slug": slug,
+                "city_name": prof["name"],
+                "platform": "instagram",
+                "spec_key": "ig_coord_poi",
+                "label": f"IG Nearby POIs: {hub_name}",
+                "query": None,
+                "body": {"latitude": lat, "longitude": lon},
+                "is_poi": True,
+            })
+        for kw in poi_cfg.get("tiktok_viral", []):
+            plan.append({
+                "city_slug": slug,
+                "city_name": prof["name"],
+                "platform": "tiktok",
+                "spec_key": "tiktok_viral",
+                "label": f"TikTok Viral: {kw}",
+                "query": {
+                    "query": kw,
+                    "sort_by": "most-liked",
+                    "date_posted": "last-6-months",
+                    "count": 30,
+                    "fields": "clean",
+                },
+                "body": None,
+                "is_poi": False,
+            })
+        for kw in poi_cfg.get("ig_poi_kw", []):
+            plan.append({
+                "city_slug": slug,
+                "city_name": prof["name"],
+                "platform": "instagram",
+                "spec_key": "ig_poi",
+                "label": f"IG Location: {kw}",
+                "query": {"keyword": kw},
+                "body": None,
+                "is_poi": True,
+            })
+    return plan
 
 
 def build_query_plan(cities: list[str]) -> list[dict[str, Any]]:
@@ -465,10 +631,10 @@ def build_query_plan(cities: list[str]) -> list[dict[str, Any]]:
     return plan
 
 
-def inspect_and_verify_endpoints(client: MonidClient) -> dict[str, dict[str, Any]]:
+def inspect_and_verify_endpoints(client: MonidClient, specs_map: dict[str, dict[str, Any]]) -> dict[str, dict[str, Any]]:
     verified: dict[str, dict[str, Any]] = {}
     print("\n--- Free Monid Endpoint Discovery & Inspection ($0.00) ---")
-    for key, spec in ENDPOINT_SPECS.items():
+    for key, spec in specs_map.items():
         provider = spec["provider"]
         endpoint = spec["endpoint"]
         try:
@@ -502,7 +668,13 @@ def inspect_and_verify_endpoints(client: MonidClient) -> dict[str, dict[str, Any
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Fetch trending social posts via Monid.ai under a hard $0.50 cap.")
+    parser = argparse.ArgumentParser(description="Fetch trending social posts & POIs via Monid.ai under a hard spend cap.")
+    parser.add_argument(
+        "--mode",
+        choices=["trends", "expand-pois", "all"],
+        default="trends",
+        help="Ingestion mode: 'trends' (posts), 'expand-pois' (TikTok/IG venue POI search), or 'all'",
+    )
     parser.add_argument(
         "--cities",
         default=",".join(DEFAULT_CITIES),
@@ -512,7 +684,7 @@ def main() -> int:
         "--max-budget",
         type=float,
         default=0.50,
-        help="Hard cumulative spend cap in USD (default: 0.50)",
+        help="Hard spend cap in USD (for --mode expand-pois, caps incremental POI spend; default: 0.50)",
     )
     parser.add_argument(
         "--dry-run",
@@ -537,13 +709,23 @@ def main() -> int:
         return 2
 
     print(f"[Monid] Auth mode: {auth_desc}")
-    print(f"[Monid] Launch cities ({len(cities)}): {', '.join(cities)}")
+    print(f"[Monid] Mode: {args.mode} | Launch cities ({len(cities)}): {', '.join(cities)}")
     print(f"[Monid] Hard spend cap: ${args.max_budget:.2f} USD")
 
-    verified = inspect_and_verify_endpoints(client)
-    plan = build_query_plan(cities)
+    active_specs: dict[str, dict[str, Any]] = {}
+    if args.mode in ("trends", "all"):
+        active_specs.update(ENDPOINT_SPECS)
+    if args.mode in ("expand-pois", "all"):
+        active_specs.update(POI_ENDPOINT_SPECS)
+
+    verified = inspect_and_verify_endpoints(client, active_specs)
+    plan: list[dict[str, Any]] = []
+    if args.mode in ("trends", "all"):
+        plan.extend(build_query_plan(cities))
+    if args.mode in ("expand-pois", "all"):
+        plan.extend(build_poi_query_plan(cities))
+
     ledger = load_ledger()
-    ledger["max_budget_usd"] = args.max_budget
 
     cached_count = 0
     uncached_count = 0
@@ -553,7 +735,8 @@ def main() -> int:
         spec = verified[step["spec_key"]]
         payload_sig = {"provider": spec["provider"], "endpoint": spec["endpoint"], "query": step["query"], "body": step["body"]}
         qhash = query_hash(step["platform"], payload_sig)
-        cache_file = RAW_SOCIAL_DIR / step["city_slug"] / f"{step['platform']}_{qhash}.json"
+        base_dir = RAW_POIS_DIR if step.get("is_poi") else RAW_SOCIAL_DIR
+        cache_file = base_dir / step["city_slug"] / f"{step['platform']}_{qhash}.json"
         step["cache_file"] = cache_file
         step["qhash"] = qhash
         step["est_cost"] = spec["price_usd"]
@@ -564,16 +747,19 @@ def main() -> int:
             projected_new_cost += spec["price_usd"]
 
     already_spent = float(ledger.get("total_spent_usd") or 0.0)
+    is_incremental_cap = args.mode == "expand-pois"
+    cap_label = "incremental cap" if is_incremental_cap else "cumulative cap"
+
     print("\n--- Budget & Execution Plan ---")
     print(f"  Total planned queries : {len(plan)} ({len(cities)} cities x ~{len(plan)//max(1,len(cities))} calls)")
     print(f"  Already cached ($0)   : {cached_count}")
     print(f"  New live calls        : {uncached_count}")
     print(f"  Prior ledger spend    : ${already_spent:.5f} USD")
-    print(f"  Projected new spend   : ${projected_new_cost:.5f} USD")
-    print(f"  Projected total spend : ${(already_spent + projected_new_cost):.5f} USD / ${args.max_budget:.2f} cap")
+    print(f"  Projected new spend   : ${projected_new_cost:.5f} USD / ${args.max_budget:.2f} ({cap_label})")
+    print(f"  Projected grand total : ${(already_spent + projected_new_cost):.5f} USD")
 
-    if already_spent + projected_new_cost > args.max_budget:
-        print(f"  [WARNING] Projected total exceeds ${args.max_budget:.2f} cap — live runner will stop cleanly before cap.")
+    if (projected_new_cost if is_incremental_cap else already_spent + projected_new_cost) > args.max_budget:
+        print(f"  [WARNING] Projected spend exceeds ${args.max_budget:.2f} {cap_label} — live runner will stop cleanly before cap.")
 
     if args.dry_run:
         print("\n[DRY RUN] Zero paid calls executed ($0.00 spent). Plan is ready.")
@@ -585,7 +771,7 @@ def main() -> int:
     total_posts_collected = 0
     run_ids: list[str] = []
 
-    print("\n--- Running Live Capped Social Trends Pull ---")
+    print(f"\n--- Running Live Capped Pull ({args.mode}) ---")
     for idx, step in enumerate(plan, start=1):
         cache_file: Path = step["cache_file"]
         spec = verified[step["spec_key"]]
@@ -597,9 +783,9 @@ def main() -> int:
             print(f"  [{idx:02d}/{len(plan)}] CACHED  {step['city_slug']:9s} {step['platform']:9s} ({n_items:2d} items) | {step['label']}")
             continue
 
-        current_total = already_spent + session_spent
-        if current_total + spec["price_usd"] > args.max_budget:
-            print(f"\n[BUDGET CAP REACHED] Spent ${current_total:.5f} + next est ${spec['price_usd']:.5f} > ${args.max_budget:.2f}. Aborting safely!")
+        budget_used = session_spent if is_incremental_cap else (already_spent + session_spent)
+        if budget_used + spec["price_usd"] > args.max_budget:
+            print(f"\n[BUDGET CAP REACHED] Used ${budget_used:.5f} + next est ${spec['price_usd']:.5f} > ${args.max_budget:.2f}. Aborting safely!")
             break
 
         try:

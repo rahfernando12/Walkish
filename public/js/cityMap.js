@@ -16,7 +16,7 @@
 
 import * as maplibregl from "https://unpkg.com/maplibre-gl@6.23.1/dist/maplibre-gl.mjs";
 import { isShortlisted, escapeHtml, GUIDE_TIER_MAP } from "./state.js";
-import { MAP_ICON_FORK_KNIFE, MAP_ICON_LANDMARK, MAP_ICON_BED } from "./icons.js";
+import { MAP_ICON_FORK_KNIFE, MAP_ICON_LANDMARK, MAP_ICON_BED, ICON_FLAME } from "./icons.js";
 
 export const OPENFREEMAP_LIBERTY_STYLE = "https://tiles.openfreemap.org/styles/liberty";
 export const MAPLIBRE_VERSION = typeof maplibregl.getVersion === "function"
@@ -259,6 +259,44 @@ export class WalkishCityMap {
       }
     });
 
+    // Dedicated Social Buzz Cluster Layer (Dark Cartographic Ink +N badges — unmistakable from terracotta flame pins)
+    this.map.addLayer({
+      id: "places-social-clusters",
+      type: "circle",
+      source: PLACES_SOURCE_ID,
+      filter: ["has", "point_count"],
+      layout: { visibility: "none" },
+      paint: {
+        "circle-color": "#18221F",
+        "circle-opacity": 0.92,
+        "circle-radius": [
+          "step",
+          ["get", "point_count"],
+          14,
+          10, 17,
+          25, 20
+        ],
+        "circle-stroke-width": 2.5,
+        "circle-stroke-color": "rgba(255, 255, 255, 0.95)"
+      }
+    });
+
+    this.map.addLayer({
+      id: "places-social-cluster-count",
+      type: "symbol",
+      source: PLACES_SOURCE_ID,
+      filter: ["has", "point_count"],
+      layout: {
+        visibility: "none",
+        "text-field": ["concat", "+", ["get", "point_count_abbreviated"]],
+        "text-font": ["Noto Sans Bold"],
+        "text-size": 11
+      },
+      paint: {
+        "text-color": "#F9F8F6"
+      }
+    });
+
     // Hover Pulse Ring (visible even when a hovered card's pin is inside a cluster)
     this.map.addSource(PULSE_SOURCE_ID, {
       type: "geojson",
@@ -276,8 +314,8 @@ export class WalkishCityMap {
       }
     });
 
-    // Cluster Click -> Smooth Zoom into Neighborhood
-    this.map.on("click", "places-clusters", async (e) => {
+    // Cluster Click -> Smooth Zoom into Neighborhood (both regular & Social Buzz clusters)
+    const handleClusterClick = async (e) => {
       const feat = e.features?.[0];
       if (!feat) return;
       const clusterId = feat.properties.cluster_id;
@@ -288,7 +326,7 @@ export class WalkishCityMap {
         this.isProgrammaticMove = true;
         this.map.easeTo({
           center: feat.geometry.coordinates,
-          zoom: Math.min(16.2, expZoom + 0.5),
+          zoom: Math.min(16.2, Math.max(13.6, expZoom + 0.6)),
           duration: 450
         });
       } catch {
@@ -299,14 +337,17 @@ export class WalkishCityMap {
           duration: 450
         });
       }
-    });
+    };
 
-    this.map.on("mouseenter", "places-clusters", () => {
-      this.map.getCanvas().style.cursor = "pointer";
-    });
-    this.map.on("mouseleave", "places-clusters", () => {
-      this.map.getCanvas().style.cursor = "";
-    });
+    for (const clusterLayerId of ["places-clusters", "places-social-clusters"]) {
+      this.map.on("click", clusterLayerId, handleClusterClick);
+      this.map.on("mouseenter", clusterLayerId, () => {
+        this.map.getCanvas().style.cursor = "pointer";
+      });
+      this.map.on("mouseleave", clusterLayerId, () => {
+        this.map.getCanvas().style.cursor = "";
+      });
+    }
 
     // Clickable Anchor Dots (for culled nearby spots)
     this.map.on("mouseenter", "places-anchor-dots", (e) => {
@@ -436,7 +477,7 @@ export class WalkishCityMap {
 
   estimateMarkerBox(place, tier, isPriority) {
     if (this.activeCategory === "social") {
-      return { w: 32, h: 32 };
+      return { w: 46, h: 26 };
     }
     if (tier === 1 && !isPriority) return { w: 16, h: 16 };
     if (tier === 2) {
@@ -463,11 +504,11 @@ export class WalkishCityMap {
     const saved = isShortlisted(place.id);
     const activeOrHover = this.hoveredId === place.id || this.activeId === place.id;
 
-    // Dedicated Social Buzz numeric score pins (with terracotta halo for >= 85)
+    // Dedicated Sunset Terracotta [flame] Score pill pins for Social Buzz mode
     if (this.activeCategory === "social" && (place.buzz_score || place.social?.buzz_score)) {
       const score = Math.round(Number(place.social?.buzz_score ?? place.buzz_score ?? 0));
       el.className = `walkish-pin pin-buzz${score >= 85 ? " is-hot" : ""}`;
-      el.innerHTML = `<span class="telemetry-num">${score}</span>`;
+      el.innerHTML = `<span class="pin-buzz-flame">${ICON_FLAME}</span><span class="pin-buzz-score telemetry-num">${score}</span>${saved ? `<span class="pin-saved-dot" aria-hidden="true"></span>` : ""}`;
       if (showMicroLabel) {
         const lbl = document.createElement("span");
         lbl.className = "pin-micro-label";
@@ -547,16 +588,22 @@ export class WalkishCityMap {
     const bounds = this.map.getBounds();
     const isSocialMode = this.activeCategory === "social";
 
-    // In Social Buzz mode (10-40 viral spots), show Buzz Score pins directly instead of hiding them in pine clusters
+    // Switch cluster styling cleanly: Deep Pine for regular categories, dark Cartographic Ink +N for Social Buzz (< 13.2)
     for (const lid of ["places-clusters", "places-cluster-count"]) {
       if (this.map.getLayer(lid)) {
         this.map.setLayoutProperty(lid, "visibility", isSocialMode ? "none" : "visible");
       }
     }
+    for (const lid of ["places-social-clusters", "places-social-cluster-count"]) {
+      if (this.map.getLayer(lid)) {
+        this.map.setLayoutProperty(lid, "visibility", isSocialMode && zoom < 13.2 ? "visible" : "none");
+      }
+    }
 
-    // Collect unclustered feature IDs currently rendered by MapLibre (regular modes only)
+    // Collect unclustered feature IDs currently rendered by MapLibre
     let unclusteredIds = null;
-    if (!isSocialMode && zoom < 13.6 && this.map.getLayer("places-anchor-dots")) {
+    const clusterCutoff = isSocialMode ? 13.2 : 13.6;
+    if (zoom < clusterCutoff && this.map.getLayer("places-anchor-dots")) {
       const feats = this.map.queryRenderedFeatures({ layers: ["places-anchor-dots"] });
       unclusteredIds = new Set(feats.map((f) => f.properties?.id).filter(Boolean));
     }
@@ -585,6 +632,18 @@ export class WalkishCityMap {
       if (unclusteredIds && !unclusteredIds.has(p.id)) continue;
       seenIds.add(p.id);
       regularPlaces.push(p);
+    }
+
+    // In Social Buzz mode, always ensure top non-overlapping viral spots appear as terracotta flame pins even when clusters are active
+    if (isSocialMode && regularPlaces.length < 8) {
+      const topSocialPool = this.plottablePlaces
+        .filter((p) => !seenIds.has(p.id) && bounds.contains([Number(p.lon), Number(p.lat)]))
+        .sort((a, b) => Number(b.social?.buzz_score ?? b.buzz_score ?? 0) - Number(a.social?.buzz_score ?? a.buzz_score ?? 0))
+        .slice(0, 12);
+      for (const p of topSocialPool) {
+        seenIds.add(p.id);
+        regularPlaces.push(p);
+      }
     }
 
     regularPlaces.sort((a, b) => {
@@ -757,15 +816,27 @@ export class WalkishCityMap {
     }
 
     if (this.hoverPopup) {
-      const buzz = Number(p.social?.buzz_score ?? p.buzz_score ?? 0);
+      const s = p.social || {};
+      const buzz = Math.round(Number(s.buzz_score ?? p.buzz_score ?? 0));
+      const catLabel = p.category === "hotel" ? "Stay" : (p.category === "attraction" ? "Sight" : "Dining");
       const badgeText = this.activeCategory === "social" && buzz > 0
-        ? `${Math.round(buzz)} Buzz`
+        ? `${buzz} Buzz`
         : (p.category === "hotel" && Number(p.est_cost_usd) >= 40
             ? `~$${Math.round(p.est_cost_usd)}/nt`
             : (p.price_label || "$$"));
-      const subText = this.activeCategory === "social" && p.social?.sentiment_tag
-        ? `${p.social.sentiment_tag}${p.neighborhood ? ` · ${p.neighborhood}` : ""}`
-        : (p.cuisine_or_type || p.guide_label || "");
+
+      let subText = p.cuisine_or_type || p.guide_label || "";
+      if (this.activeCategory === "social" && buzz > 0) {
+        const vol = s.video_count >= 1000
+          ? `${(s.video_count / 1000).toFixed(1).replace(/\.0$/, "")}K videos`
+          : (s.video_count > 0
+              ? `${s.video_count} ${s.video_count === 1 ? "video" : "videos"}`
+              : (s.total_views >= 1000
+                  ? `${Math.round(s.total_views / 1000)}K views`
+                  : (s.creator_count ? `${s.creator_count} creators` : "")));
+        subText = [catLabel, vol, p.neighborhood].filter(Boolean).join(" · ");
+      }
+
       this.hoverPopup
         .setLngLat(coords)
         .setHTML(`

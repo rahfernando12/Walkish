@@ -179,7 +179,6 @@ export const appState = {
     source: null,
     includeHostels: false,
     socialPlatform: null,
-    redditVerifiedOnly: false,
     socialSort: "buzz",
     query: "",
     mapBounds: null,
@@ -476,14 +475,13 @@ export function computeSocialFilteredState(socialPlaces) {
         p.neighborhood,
         p.cuisine_or_type,
         p.social?.viral_hook,
-        p.social?.sentiment_tag,
+        p.social?.guide_match,
         ...(p.social?.platforms || [])
       ].join(" ").toLowerCase();
       if (!hay.includes(q)) return false;
     }
     if (ignoreDim !== "priceTiers" && activePrices.length > 0 && !activePrices.includes(Number(p.price_tier))) return false;
     if (ignoreDim !== "platform" && f.socialPlatform && !(p.social?.platforms || []).includes(f.socialPlatform)) return false;
-    if (ignoreDim !== "redditVerified" && f.redditVerifiedOnly && p.social?.sentiment_tag !== "Reddit Verified") return false;
     return true;
   };
 
@@ -512,23 +510,22 @@ export function computeSocialFilteredState(socialPlaces) {
     }
   }
 
-  const redditVerifiedCount = socialPlaces.filter(
-    (p) => baseMatches(p, "redditVerified") && p.social?.sentiment_tag === "Reddit Verified"
-  ).length;
-
   const filtered = socialPlaces.filter((p) => baseMatches(p, null));
   filtered.sort((a, b) => {
     const sa = a.social || {};
     const sb = b.social || {};
-    if (f.socialSort === "creators") return (sb.creator_count - sa.creator_count) || (sb.buzz_score - sa.buzz_score);
+    if (f.socialSort === "creators") {
+      const volA = (sa.video_count || 0) + (sa.creator_count || 0) * 5;
+      const volB = (sb.video_count || 0) + (sb.creator_count || 0) * 5;
+      return (volB - volA) || (sb.buzz_score - sa.buzz_score);
+    }
     if (f.socialSort === "views") return (sb.total_views - sa.total_views) || (sb.buzz_score - sa.buzz_score);
-    return (sb.buzz_score - sa.buzz_score) || (sb.creator_count - sa.creator_count) || a.name.localeCompare(b.name);
+    return (sb.buzz_score - sa.buzz_score) || ((sb.video_count || 0) - (sa.video_count || 0)) || a.name.localeCompare(b.name);
   });
 
   return {
     filtered,
     platformCounts,
-    redditVerifiedCount,
     priceOptions,
     totalSocial: socialPlaces.length
   };

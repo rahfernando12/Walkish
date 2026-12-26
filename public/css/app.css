@@ -1597,22 +1597,125 @@ body.has-city .topbar-search {
   border: 1.75px solid var(--ink-primary);
 }
 
-/* Social Buzz Score Circular Map Pins (Terracotta halo for >= 85) */
+/* Social Buzz Sunset Terracotta Flame Pills (Distinct from dark +N clusters) */
 .walkish-pin.pin-buzz {
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  background: var(--brand-pine);
+  height: 26px;
+  padding: 0 8px 0 6px;
+  border-radius: var(--radius-pill);
+  background: var(--brand-terracotta);
   color: #FFFFFF;
   border: 2px solid #FFFFFF;
+  gap: 3px;
+  font-family: var(--font-display);
   font-size: 11px;
   font-weight: 700;
-  box-shadow: 0 3px 10px rgba(24, 34, 31, 0.24);
+  box-shadow: 0 3px 10px rgba(232, 106, 51, 0.34);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.walkish-pin.pin-buzz .pin-buzz-flame {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.walkish-pin.pin-buzz .pin-buzz-flame svg {
+  width: 11px;
+  height: 11px;
+  stroke: #FFFFFF;
 }
 
 .walkish-pin.pin-buzz.is-hot {
+  box-shadow: 0 0 0 5px rgba(232, 106, 51, 0.25), 0 4px 14px rgba(232, 106, 51, 0.42);
+}
+
+.walkish-pin.pin-buzz.is-saved {
+  border-color: #FACC15 !important;
+  box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.35), 0 4px 12px rgba(232, 106, 51, 0.38);
+}
+
+.walkish-pin.pin-buzz .pin-saved-dot {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 2px solid var(--brand-pine);
+}
+
+.walkish-pin.pin-buzz.is-hovered,
+.walkish-pin.pin-buzz:hover {
+  transform: scale(1.12);
+  background: var(--brand-terracotta-hover) !important;
+  box-shadow: 0 0 0 5px rgba(232, 106, 51, 0.28), 0 8px 20px rgba(232, 106, 51, 0.45);
+}
+
+/* Micro Map Legend Pill (Bottom-Left of 2D Map in Social Buzz Mode) */
+.social-map-legend {
+  position: absolute;
+  left: 14px;
+  bottom: 34px;
+  z-index: 6;
+  display: none;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 11px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(24, 34, 31, 0.12);
+  box-shadow: var(--shadow-md);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.social-map-legend.visible { display: inline-flex; }
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.legend-buzz-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 1px 6px 1px 4px;
+  border-radius: var(--radius-pill);
   background: var(--brand-terracotta);
-  box-shadow: 0 0 0 4px rgba(232, 106, 51, 0.26), 0 4px 12px rgba(232, 106, 51, 0.35);
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.legend-cluster-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1px 6px;
+  border-radius: var(--radius-pill);
+  background: var(--ink-primary);
+  color: #F9F8F6;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.legend-sep { opacity: 0.4; }
+
+@media (max-width: 767px) {
+  .social-map-legend {
+    left: 10px;
+    bottom: 84px;
+    font-size: 10.5px;
+    padding: 5px 9px;
+  }
 }
 
 /* Street-level micro-label (>= 15.2) */
@@ -2194,11 +2297,6 @@ body.has-city .topbar-search {
 
 .shelf-title-social svg { color: var(--brand-terracotta); }
 
-.reddit-verified-chip {
-  border-color: rgba(30, 77, 64, 0.26);
-  color: var(--brand-pine);
-}
-
 .social-card {
   gap: 9px;
 }
@@ -2217,17 +2315,22 @@ body.has-city .topbar-search {
 
 .buzz-badge {
   flex-shrink: 0;
-  padding: 2px 7px;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 8px 2px 6px;
   border-radius: var(--radius-pill);
-  background: var(--brand-pine-soft);
-  color: var(--brand-pine);
+  background: var(--brand-terracotta-soft);
+  color: var(--brand-terracotta);
   font-size: 10.5px;
   font-weight: 700;
 }
 
+.buzz-badge svg { width: 10px; height: 10px; }
+
 .buzz-badge.hot {
-  background: var(--brand-terracotta-soft);
-  color: var(--brand-terracotta);
+  background: var(--brand-terracotta);
+  color: #FFFFFF;
 }
 
 .social-viral-hook {
@@ -2292,7 +2395,7 @@ body.has-city .topbar-search {
   margin-left: auto;
 }
 
-.sentiment-pill {
+.social-tag-pill {
   font-family: var(--font-display);
   font-size: 10.5px;
   font-weight: 600;
@@ -2301,19 +2404,19 @@ body.has-city .topbar-search {
   white-space: nowrap;
 }
 
-.sentiment-pill.verified {
+.social-tag-pill.guide-match {
   background: var(--brand-pine-soft);
   color: var(--brand-pine);
 }
 
-.sentiment-pill.rising {
-  background: var(--brand-terracotta-soft);
-  color: var(--brand-terracotta);
+.social-tag-pill.discovery {
+  background: var(--bg-subtle);
+  color: var(--ink-secondary);
 }
 
-.sentiment-pill.mixed {
-  background: #FEF5E7;
-  color: #9C5A0B;
+.social-tag-pill.hot {
+  background: var(--brand-terracotta-soft);
+  color: var(--brand-terracotta);
 }
 
 /* Detail Drawer Social Proof Section */

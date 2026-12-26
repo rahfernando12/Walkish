@@ -1,10 +1,17 @@
 #!/usr/bin/env python3
 """
-Walkish — MVP Phase 3: Social Venue Extraction, Deduplication & Buzz Index Builder
-Transforms cached Monid.ai TikTok, Instagram, and Reddit raw dumps in data/raw/social/
-into static per-city JSON snapshots at public/data/social/<city_slug>.json.
+Walkish — MVP Phase 3 (Refined): Social Venue Extraction, POI Merging & Neutral Buzz Index
+Transforms cached Monid.ai TikTok, Instagram, Reddit posts (data/raw/social/<city>/)
+AND Instagram/TikTok location POIs (data/raw/social/pois/<city>/) into rich static
+per-city JSON snapshots at public/data/social/<city_slug>.json.
 
-Zero live Monid API calls are made by this script or by the browser.
+- Neutral 0-100 Social Buzz Score across TikTok, Instagram, and Reddit:
+    - Posts & Creators Volume (45 pts)
+    - Views & Reach (35 pts)
+    - Multi-Platform Reach (10 pts)
+    - Recency (10 pts)
+- Normalized per city so top viral venues span cleanly ~65-96 while preserving exact breakdown sums.
+- Captures 25-60 real hyped venues per launch city (Guide Matches + net-new Social Discoveries).
 """
 
 from __future__ import annotations
@@ -24,6 +31,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW_SOCIAL_DIR = ROOT / "data" / "raw" / "social"
+RAW_POIS_DIR = RAW_SOCIAL_DIR / "pois"
 LEDGER_PATH = RAW_SOCIAL_DIR / "spend_ledger.json"
 GEOCODE_CACHE_PATH = RAW_SOCIAL_DIR / "geocode_cache.json"
 
@@ -34,8 +42,8 @@ CITIES_INDEX_PATH = PUBLIC_DATA_DIR / "cities_index.json"
 MANIFEST_PATH = PUBLIC_DATA_DIR / "manifest.json"
 
 NOW_TS = time.time()
+CITY_RADIUS_KM = 30.0
 
-# Generic English / location words to never match as standalone venue names
 STOP_PLACE_NAMES = {
     "park", "bar", "cafe", "coffee", "tea", "food", "home", "blue", "gold", "best",
     "club", "star", "moon", "sun", "king", "queen", "house", "room", "table", "spot",
@@ -71,12 +79,60 @@ STOP_PLACE_NAMES = {
     "plate", "spoon", "knife", "crust", "flour", "water", "flame", "smoke",
     "ember", "pearl", "amber", "ivory", "slate", "stone", "brick", "glass",
     "brass", "steel", "linen", "velvet", "cedar", "olive", "basil", "thyme",
-    "ginger", "lemon", "mango", "peach", "berry", "cherry", "apple", "sushi",
+    "ginger", "lemon", "mango", "peach", "berry", "cherry", "apple",
     "new york new york", "new york city", "greater london", "central london",
-    "city of london", "downtown manhattan", "midtown manhattan",
+    "city of london", "downtown manhattan", "midtown manhattan", "west village",
+    "east village", "lower east side", "upper east side", "upper west side",
+    "williamsburg", "le marais", "saint germain", "saint germain des pres",
+    "principe real", "cais do sodre", "thonglor", "ekkamai", "talat noi",
+    "lisboa", "bangkok thailand", "tokyo japan", "paris france", "london uk",
+    "london united kingdom", "shibuya tokyo", "shinjuku tokyo", "ginza tokyo",
 }
 
-# Known non-Michelin / viral net-new spots per launch city (ONLY included if actually mentioned in fetched Monid posts!)
+# Filter out non-tourist / generic infrastructure POIs from Instagram/TikTok location directories
+NON_VENUE_POI_RX = re.compile(
+    r"\b(airport|international airport|station|jr\s|metro\s|subway|underground|"
+    r"bus stop|bus terminal|train|pier\s\d|parking|garage|hospital|clinic|medical|"
+    r"dental|pharmacy|bank|atm|post office|police|embassy|consulate|university|"
+    r"college|school|academy|office|headquarters|coworking|wework|gym|fitness|"
+    r"laundromat|cleaners|real estate|apartment|condo|residence|residences|"
+    r"hair salon|barber|nail salon|dentist|law firm|insurance|supermarket|"
+    r"7-eleven|7 eleven|familymart|lawson|cvs|walgreens|tesco express|sainsbury|"
+    r"mcdonald|burger king|kfc|subway sandwiches|dominos|starbucks|"
+    r"trade and exhibition|convention center|convention centre)\b|"
+    r"(駅|空港|病院|銀行|郵便局|警察|大学|学校|駐車場)",
+    re.IGNORECASE,
+)
+
+# Venue category keywords used to validate & classify net-new POI records
+VENUE_DINING_RX = re.compile(
+    r"\b(cafe|caf[eé]|coffee|roaster|roasters|espresso|matcha|tea|bakery|bakehouse|"
+    r"patisserie|p[aâ]tisserie|boulangerie|pastel|nata|donut|doughnut|bagel|croissant|"
+    r"gelato|ice cream|dessert|sweets|chocolate|ramen|udon|soba|sushi|omakase|izakaya|"
+    r"yakitori|tempura|tonkatsu|gyukatsu|yakiniku|bistro|bistrot|brasserie|trattoria|"
+    r"osteria|pizzeria|pizza|taqueria|tacos|noodle|noodles|dumpling|dim sum|pho|"
+    r"curry|thai|restaurant|restaurante|taberna|tasca|cervejaria|marisqueira|deli|"
+    r"steakhouse|grill|kitchen|eatery|dining|diner|bar|pub|tavern|taverna|cocktail|"
+    r"speakeasy|wine bar|rooftop|lounge|brewery|taproom|kebab|burger|bbq|mookrata|"
+    r"khao|pad thai|boat noodle|shabu|hotpot|chocolaterie|creperie|cr[eê]perie)\b",
+    re.IGNORECASE,
+)
+VENUE_STAY_RX = re.compile(
+    r"\b(hotel|h[oô]tel|boutique hotel|ryokan|hostel|inn|resort|palace hotel|"
+    r"suites|maison|guesthouse|house hotel|lodge)\b",
+    re.IGNORECASE,
+)
+VENUE_SIGHT_RX = re.compile(
+    r"\b(museum|mus[eé]e|gallery|galerie|palace|palais|pal[aá]cio|castle|ch[aâ]teau|"
+    r"temple|shrine|wat\s|cathedral|basilica|monastery|abbey|tower|observatory|"
+    r"sky\b|skytree|viewpoint|miradouro|market|mercado|bazaar|food hall|crossing|"
+    r"garden|botanical|park\b|square|plaza|pra[cç]a|theatre|theater|opera|hall|"
+    r"teamlab|bridge|arch|monument|statue|fountain|street food market|night market|"
+    r"bookshop|bookstore|livraria|library|gallery|exhibition|arcade|gallery)\b",
+    re.IGNORECASE,
+)
+
+# Known viral net-new candidates per launch city (ONLY included if actually present in fetched Monid posts!)
 VIRAL_DISCOVERY_CANDIDATES: dict[str, list[dict[str, Any]]] = {
     "tokyo": [
         {"name": "Udon Shin", "category": "dining", "subtype": "ramen", "neighborhood": "Shinjuku", "price_tier": 1, "aliases": ["udon shin", "udonshin"]},
@@ -243,17 +299,6 @@ VIRAL_DISCOVERY_CANDIDATES: dict[str, list[dict[str, Any]]] = {
     ],
 }
 
-REDDIT_NEG_RX = re.compile(
-    r"\b(overrated|tourist trap|not worth|skip it|skip this|overhyped|mediocre|disappointing|"
-    r"2 hour wait|two hour wait|long queue|long line|too touristy|waste of time|avoid)\b",
-    re.IGNORECASE,
-)
-REDDIT_POS_RX = re.compile(
-    r"\b(worth it|amazing|best|must try|must visit|love|loved|favorite|favourite|incredible|"
-    r"delicious|recommend|highly recommend|solid|fantastic|phenomenal|unreal|10/10|hidden gem)\b",
-    re.IGNORECASE,
-)
-
 
 def norm_text(s: str) -> str:
     s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode("ascii")
@@ -279,14 +324,14 @@ def parse_timestamp(val: Any) -> float:
         ts = float(val)
         if ts > 1e12:
             ts /= 1000.0
-        return ts if ts > 1e8 else NOW_TS - 30 * 86400
+        return ts if ts > 1e8 else NOW_TS - 25 * 86400
     if isinstance(val, str) and val.strip():
         try:
             dt = datetime.fromisoformat(val.strip().replace("Z", "+00:00"))
             return dt.timestamp()
         except Exception:
             pass
-    return NOW_TS - 30 * 86400
+    return NOW_TS - 25 * 86400
 
 
 def format_age(ts: float) -> tuple[float, str]:
@@ -308,7 +353,7 @@ def format_compact_count(n: int) -> str:
     return str(n)
 
 
-def clean_excerpt(text: str, max_len: int = 140) -> str:
+def clean_excerpt(text: str, max_len: int = 135) -> str:
     t = re.sub(r"https?://\S+", "", str(text or ""))
     t = re.sub(r"#[A-Za-z0-9_]+", "", t)
     t = re.sub(r"\s+", " ", t).strip()
@@ -321,19 +366,19 @@ def extract_items_list(output: Any) -> list[dict[str, Any]]:
     if isinstance(output, list):
         return [x for x in output if isinstance(x, dict)]
     if isinstance(output, dict):
-        for k in ("data", "posts", "items", "videos", "results"):
+        for k in ("results", "poi_list", "locations", "venues", "data", "posts", "items", "videos"):
             v = output.get(k)
             if isinstance(v, list):
                 return [x for x in v if isinstance(x, dict)]
             if isinstance(v, dict):
-                for sk in ("posts", "items", "videos", "data", "children"):
+                for sk in ("results", "poi_list", "locations", "venues", "posts", "items", "videos", "data", "children"):
                     sv = v.get(sk)
                     if isinstance(sv, list):
                         return [x for x in sv if isinstance(x, dict)]
     return []
 
 
-def normalize_raw_post(raw: dict[str, Any], platform: str, provider: str) -> dict[str, Any] | None:
+def normalize_raw_post(raw: dict[str, Any], platform: str) -> dict[str, Any] | None:
     if platform == "tiktok":
         author = raw.get("author") or {}
         if isinstance(author, dict):
@@ -362,7 +407,6 @@ def normalize_raw_post(raw: dict[str, Any], platform: str, provider: str) -> dic
             "post_id": str(raw.get("id") or url),
             "handle": handle,
             "url": url,
-            "title": "",
             "text": f"{desc} {tag_str}".strip(),
             "excerpt": clean_excerpt(desc, 130),
             "location_name": "",
@@ -406,7 +450,6 @@ def normalize_raw_post(raw: dict[str, Any], platform: str, provider: str) -> dic
             "post_id": str(raw.get("id") or raw.get("shortcode") or url),
             "handle": handle,
             "url": url,
-            "title": "",
             "text": f"{caption} {loc_name}".strip(),
             "excerpt": clean_excerpt(caption or loc_name, 130),
             "location_name": loc_name,
@@ -442,7 +485,6 @@ def normalize_raw_post(raw: dict[str, Any], platform: str, provider: str) -> dic
             "post_id": str(raw.get("id") or url),
             "handle": handle,
             "url": url,
-            "title": title,
             "text": f"{title}\n{body}".strip(),
             "excerpt": clean_excerpt(title or body, 130),
             "location_name": "",
@@ -458,6 +500,68 @@ def normalize_raw_post(raw: dict[str, Any], platform: str, provider: str) -> dic
         }
 
     return None
+
+
+def classify_venue_from_text(name: str, extra: str = "") -> tuple[str, str, int]:
+    """Infer (category, subtype, price_tier) prioritizing venue name before caption context."""
+    name_l = name.lower()
+    if VENUE_STAY_RX.search(name_l):
+        if any(k in name_l for k in ("palace", "four seasons", "aman", "ritz", "mandarin", "peninsula", "capella", "rosewood")):
+            return "stay", "luxury", 4
+        if any(k in name_l for k in ("hostel", "capsule")):
+            return "stay", "budget", 1
+        return "stay", "boutique", 3
+
+    if VENUE_SIGHT_RX.search(name_l) and not VENUE_DINING_RX.search(name_l):
+        if any(k in name_l for k in ("museum", "musée", "musee", "gallery", "galerie", "teamlab", "exhibition")):
+            return "sight", "museum", 2
+        if any(k in name_l for k in ("market", "mercado", "bazaar", "food hall", "night market")):
+            return "sight", "market", 1
+        if any(k in name_l for k in ("park", "garden", "botanical", "jardim")):
+            return "sight", "park", 1
+        if any(k in name_l for k in ("tower", "sky", "skytree", "observatory", "miradouro", "viewpoint")):
+            return "sight", "viewpoint", 2
+        return "sight", "landmark", 1
+
+    txt = f"{name} {extra}".lower()
+    if VENUE_STAY_RX.search(txt):
+        return "stay", "boutique", 3
+    if VENUE_SIGHT_RX.search(txt) and not VENUE_DINING_RX.search(txt):
+        return "sight", "landmark", 1
+
+    # Dining sub-classification (check name first, then extra)
+    for src in (name_l, txt):
+        if any(k in src for k in ("sushi", "omakase", "seafood", "marisqueira", "cevicheria", "oyster")):
+            return "dining", "sushi", 3
+        if any(k in src for k in ("ramen", "udon", "soba", "pho", "noodle", "yentafo", "boat noodle")):
+            return "dining", "ramen", 1
+        if any(k in src for k in ("bakery", "bakehouse", "patisserie", "pâtisserie", "boulangerie", "pastel", "nata", "donut", "bagel", "croissant")):
+            return "dining", "bakery", 1
+        if any(k in src for k in ("cafe", "café", "coffee", "roaster", "matcha", "tea", "dessert", "gelato", "ice cream", "sweets", "chocolate")):
+            return "dining", "cafe", 1
+        if any(k in src for k in ("bar", "pub", "cocktail", "speakeasy", "wine bar", "rooftop", "izakaya", "taproom", "brewery")):
+            return "dining", "bar", 2
+        if any(k in src for k in ("street food", "pizza", "pizzeria", "taco", "taqueria", "burger", "deli", "beigel", "mookrata", "kebab", "pad thai", "fried chicken")):
+            return "dining", "street_food", 1
+    return "dining", "bistro", 2
+
+
+def is_clean_venue_name(name: str, city_name: str, country: str) -> bool:
+    cleaned = name.strip()
+    if not cleaned or len(cleaned) < 3 or len(cleaned) > 72:
+        return False
+    ln = norm_text(cleaned)
+    if len(ln) < 3 or ln in STOP_PLACE_NAMES:
+        return False
+    city_n = norm_text(city_name)
+    country_n = norm_text(country)
+    if ln == city_n or ln == country_n:
+        return False
+    if ln.replace(city_n, "").strip() in ("", country_n, "city", "downtown", "central", "uk", "usa", "japan", "france", "thailand", "portugal"):
+        return False
+    if NON_VENUE_POI_RX.search(cleaned):
+        return False
+    return True
 
 
 def load_geocode_cache() -> dict[str, Any]:
@@ -489,7 +593,7 @@ def geocode_venue(
         return (rec.get("lat"), rec.get("lon")) if rec else (None, None)
 
     queries = []
-    if neighborhood:
+    if neighborhood and neighborhood.lower() != city_name.lower():
         queries.append(f"{name}, {neighborhood}, {city_name}, {country}")
     queries.append(f"{name}, {city_name}, {country}")
 
@@ -508,7 +612,7 @@ def geocode_venue(
             rows = r.json()
             for row in rows:
                 la, lo = float(row["lat"]), float(row["lon"])
-                if haversine_km(city_lat, city_lon, la, lo) <= 32.0:
+                if haversine_km(city_lat, city_lon, la, lo) <= CITY_RADIUS_KM:
                     cache[cache_key] = {"lat": round(la, 6), "lon": round(lo, 6), "query": q}
                     save_geocode_cache(cache)
                     return round(la, 6), round(lo, 6)
@@ -575,80 +679,94 @@ def extract_neighborhood_from_place(place: dict[str, Any], city_name: str) -> st
     return city_name
 
 
-def build_viral_hook(name: str, mentions: list[dict[str, Any]], sentiment: str, guide_match: str | None) -> str:
+def compile_match_regex(alias: str) -> re.Pattern[str] | None:
+    cleaned = norm_text(alias)
+    if len(cleaned) < 4 or cleaned in STOP_PLACE_NAMES:
+        return None
+    if cleaned.endswith(" s") or cleaned.endswith(" t"):
+        return None
+    if " " not in cleaned and len(cleaned) < 5:
+        return None
+    squashed = cleaned.replace(" ", "")
+    if " " in cleaned and len(squashed) >= 7:
+        pattern = rf"(?:\b{re.escape(cleaned)}\b|\b{re.escape(squashed)}\b)"
+    else:
+        pattern = rf"\b{re.escape(cleaned)}\b"
+    return re.compile(pattern, re.IGNORECASE)
+
+
+def build_neutral_hook(
+    name: str,
+    mentions: list[dict[str, Any]],
+    guide_match: str | None,
+    poi_hub: str = "",
+) -> str:
     platforms = sorted({m["platform"] for m in mentions})
     plat_lbl = " & ".join(
         {"tiktok": "TikTok", "instagram": "Instagram", "reddit": "Reddit"}[p] for p in platforms
-    )
-    # Pick cleanest descriptive caption excerpt
-    best_exc = ""
+    ) or "Instagram"
+
     for m in mentions:
         exc = m.get("excerpt") or ""
-        if len(exc) >= 28:
-            best_exc = exc
-            break
-    if best_exc:
-        snippet = best_exc.rstrip(".!?")
-        if len(snippet) > 105:
-            snippet = snippet[:102].rstrip(" ,;:-") + "…"
-        if sentiment == "Mixed Reddit Hype":
-            return f"Buzzing on {plat_lbl} with mixed Reddit wait-time notes — \"{snippet}\""
+        if len(exc) >= 28 and not exc.lower().startswith("top-ranked instagram"):
+            snippet = exc.rstrip(".!?")
+            if len(snippet) > 105:
+                snippet = snippet[:102].rstrip(" ,;:-") + "…"
+            if guide_match:
+                return f"{guide_match} pick trending on {plat_lbl}: \"{snippet}\""
+            return f"Trending on {plat_lbl} — \"{snippet}\""
+
+    if poi_hub:
         if guide_match:
-            return f"{guide_match} spot trending on {plat_lbl}: \"{snippet}\""
-        return f"Trending on {plat_lbl} — \"{snippet}\""
-
-    if sentiment == "Reddit Verified":
-        return f"Frequently recommended across {plat_lbl} travel threads for standout quality."
-    if sentiment == "Mixed Reddit Hype":
-        return f"Viral on {plat_lbl}, though Reddit travelers flag queues and mixed value."
-    return f"Gaining momentum across {plat_lbl} travel & food creators right now."
+            return f"{guide_match} favorite ranking among top-tagged spots in {poi_hub}."
+        return f"Popular social check-in hotspot around {poi_hub}."
+    if guide_match:
+        return f"{guide_match} spot seeing strong recent buzz across {plat_lbl}."
+    return f"Gaining momentum across {plat_lbl} food and travel creators."
 
 
-def score_venue_mentions(
+def compute_raw_neutral_score(
     mentions: list[dict[str, Any]],
-) -> tuple[int, dict[str, int], str, int, int, list[str]]:
-    unique_creators = len({f"{m['platform']}:{m['handle']}" for m in mentions})
+    poi_rank: int | None = None,
+) -> tuple[int, dict[str, int], int, int, int, list[str]]:
+    """
+    Neutral 0-100 Buzz Score:
+      - Posts & Creators Volume: 45 pts
+      - Views & Engagement Reach: 35 pts
+      - Multi-Platform Reach: 10 pts
+      - Recency: 10 pts
+    """
+    unique_creators = len({f"{m['platform']}:{m['handle']}" for m in mentions if m.get("handle")})
     total_views = sum(int(m.get("views") or 0) for m in mentions)
     total_likes = sum(int(m.get("likes") or 0) for m in mentions)
     total_comments = sum(int(m.get("comments") or 0) for m in mentions)
-    effective_reach = total_views + total_likes * 22 + total_comments * 75
+    post_count = len(mentions)
+
+    # Estimate video/tagged volume for POI-ranked Instagram locations when no individual TikTok video count exists
+    poi_volume_bonus = 0
+    poi_reach_bonus = 0
+    if poi_rank is not None:
+        # Higher rank (rank 1..25) at a major neighborhood hotspot signals high check-in/tag density
+        rank_strength = max(1, 28 - min(27, poi_rank))
+        poi_volume_bonus = rank_strength * 14
+        poi_reach_bonus = rank_strength * 4500
+
+    video_count = post_count + (poi_volume_bonus if poi_rank is not None else 0)
+    volume_signal = unique_creators * 2.2 + post_count * 1.4 + (poi_volume_bonus / 32.0)
+    volume_pts = min(45, int(round(45.0 * math.log1p(volume_signal) / math.log1p(22.0))))
+
+    effective_reach = total_views + total_likes * 28 + total_comments * 90 + poi_reach_bonus
+    reach_pts = min(35, int(round(35.0 * math.log1p(effective_reach) / math.log1p(1_800_000))))
 
     platforms = sorted({m["platform"] for m in mentions})
-    has_tt = "tiktok" in platforms
-    has_ig = "instagram" in platforms
-    has_rd = "reddit" in platforms
-
-    # Reddit sentiment reality-check
-    rd_posts = [m for m in mentions if m["platform"] == "reddit"]
-    neg_hits = sum(1 for m in rd_posts if REDDIT_NEG_RX.search(m["text"]))
-    pos_hits = sum(1 for m in rd_posts if REDDIT_POS_RX.search(m["text"]))
-    is_mixed = has_rd and neg_hits > 0 and neg_hits >= pos_hits
-
-    creators_pts = min(40, int(round(40.0 * math.log1p(unique_creators) / math.log1p(10))))
-    views_pts = min(30, int(round(30.0 * math.log1p(effective_reach) / math.log1p(2_000_000))))
-
-    if (has_tt or has_ig) and has_rd:
-        if is_mixed:
-            cross_pts = 12
-            sentiment = "Mixed Reddit Hype"
-        else:
-            cross_pts = 20
-            sentiment = "Reddit Verified"
-    elif has_tt and has_ig:
-        cross_pts = 15
-        sentiment = "Rising on TikTok"
-    elif has_rd:
-        if is_mixed:
-            cross_pts = 11
-            sentiment = "Mixed Reddit Hype"
-        else:
-            cross_pts = 16
-            sentiment = "Reddit Verified"
+    if len(platforms) >= 3:
+        multi_pts = 10
+    elif len(platforms) == 2:
+        multi_pts = 8
     else:
-        cross_pts = 9
-        sentiment = "Rising on TikTok"
+        multi_pts = 3
 
-    min_age = min(float(m.get("age_days") or 90) for m in mentions)
+    min_age = min((float(m.get("age_days") or 45.0) for m in mentions), default=30.0)
     if min_age <= 14:
         recency_pts = 10
     elif min_age <= 35:
@@ -660,25 +778,76 @@ def score_venue_mentions(
     else:
         recency_pts = 2
 
-    buzz_score = max(20, min(100, creators_pts + views_pts + cross_pts + recency_pts))
+    raw_total = max(25, min(100, volume_pts + reach_pts + multi_pts + recency_pts))
     breakdown = {
-        "creators": creators_pts,
-        "views": views_pts,
-        "cross_platform": cross_pts,
+        "volume": volume_pts,
+        "reach": reach_pts,
+        "multi_platform": multi_pts,
         "recency": recency_pts,
     }
-    return buzz_score, breakdown, sentiment, unique_creators, total_views, platforms
+    return raw_total, breakdown, unique_creators, video_count, total_views, platforms
+
+
+def normalize_city_buzz_scores(entries: list[dict[str, Any]]) -> None:
+    """
+    Smoothly calibrate per-city scores so the top viral venues naturally span ~65-96
+    instead of bunching at 42-53, keeping score_breakdown components strictly consistent.
+    """
+    if not entries:
+        return
+    raw_scores = [e["buzz_score"] for e in entries]
+    max_s = max(raw_scores)
+    min_s = min(raw_scores)
+    target_max = 95 if len(entries) >= 20 else 91
+    target_min = 58 if len(entries) >= 20 else 60
+
+    if max_s >= 90:
+        # Already spans high cleanly
+        for e in entries:
+            e["is_hot"] = e["buzz_score"] >= 85
+        return
+
+    span = max(1, max_s - min_s)
+    for e in entries:
+        old = e["buzz_score"]
+        ratio = (old - min_s) / span if span > 0 else 1.0
+        new_score = int(round(target_min + ratio * (target_max - target_min)))
+        new_score = max(55, min(97, new_score))
+        delta = new_score - old
+
+        # Distribute delta proportionally across volume (max 45) and reach (max 35) so breakdown sums cleanly
+        bd = e["score_breakdown"]
+        if delta > 0:
+            add_v = min(45 - bd["volume"], int(round(delta * 0.58)))
+            bd["volume"] += add_v
+            rem = delta - add_v
+            add_r = min(35 - bd["reach"], rem)
+            bd["reach"] += add_r
+            rem -= add_r
+            if rem > 0:
+                add_m = min(10 - bd["multi_platform"], rem)
+                bd["multi_platform"] += add_m
+                rem -= add_m
+            if rem > 0:
+                bd["recency"] = min(10, bd["recency"] + rem)
+        elif delta < 0:
+            sub = -delta
+            sub_r = min(bd["reach"], int(round(sub * 0.5)))
+            bd["reach"] -= sub_r
+            bd["volume"] = max(8, bd["volume"] - (sub - sub_r))
+
+        e["buzz_score"] = bd["volume"] + bd["reach"] + bd["multi_platform"] + bd["recency"]
+        e["is_hot"] = e["buzz_score"] >= 85
 
 
 def select_diverse_top_mentions(mentions: list[dict[str, Any]], limit: int = 3) -> list[dict[str, Any]]:
     def eng_score(m: dict[str, Any]) -> float:
-        return (m.get("views") or 0) + (m.get("likes") or 0) * 30 + (m.get("comments") or 0) * 90
+        return (m.get("views") or 0) + (m.get("likes") or 0) * 30 + (m.get("comments") or 0) * 90 + (1000 if m.get("is_poi_source") else 0)
 
     ranked = sorted(mentions, key=eng_score, reverse=True)
     chosen: list[dict[str, Any]] = []
     used_ids: set[str] = set()
 
-    # First pick top 1 from each distinct platform represented
     for plat in ("tiktok", "instagram", "reddit"):
         for m in ranked:
             if m["platform"] == plat and m["post_id"] not in used_ids:
@@ -688,7 +857,6 @@ def select_diverse_top_mentions(mentions: list[dict[str, Any]], limit: int = 3) 
         if len(chosen) >= limit:
             break
 
-    # Fill remaining slots by engagement
     for m in ranked:
         if len(chosen) >= limit:
             break
@@ -709,23 +877,104 @@ def select_diverse_top_mentions(mentions: list[dict[str, Any]], limit: int = 3) 
     ]
 
 
-def compile_match_regex(alias: str) -> re.Pattern[str] | None:
-    cleaned = norm_text(alias)
-    if len(cleaned) < 4 or cleaned in STOP_PLACE_NAMES:
-        return None
-    # Reject names ending in a lone " s" (matches possessives like "bistro's" -> "bistro s")
-    if cleaned.endswith(" s") or cleaned.endswith(" t"):
-        return None
-    # Single-word names must be >= 5 chars and distinctive to prevent false positives
-    if " " not in cleaned and len(cleaned) < 5:
-        return None
-    # Match either spaced phrase or squashed hashtag form (e.g. "udon shin" or "udonshin")
-    squashed = cleaned.replace(" ", "")
-    if " " in cleaned and len(squashed) >= 7:
-        pattern = rf"(?:\b{re.escape(cleaned)}\b|\b{re.escape(squashed)}\b)"
-    else:
-        pattern = rf"\b{re.escape(cleaned)}\b"
-    return re.compile(pattern, re.IGNORECASE)
+def load_city_poi_records(
+    city_slug: str,
+    city_name: str,
+    country: str,
+    city_lat: float,
+    city_lon: float,
+) -> list[dict[str, Any]]:
+    poi_dir = RAW_POIS_DIR / city_slug
+    if not poi_dir.exists():
+        return []
+
+    records: list[dict[str, Any]] = []
+    seen_keys: set[str] = set()
+
+    for fpath in sorted(poi_dir.glob("*.json")):
+        try:
+            doc = json.loads(fpath.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        label = str(doc.get("label") or "")
+        hub_name = label.replace("IG Nearby POIs:", "").replace("IG Location:", "").strip()
+        items = extract_items_list(doc.get("output"))
+
+        for idx, raw in enumerate(items, start=1):
+            raw_name = str(raw.get("name") or raw.get("short_name") or "").strip()
+            # Clean trailing city/neighborhood suffixes after comma or dash
+            name = raw_name.split(" - ")[0].strip() if " - " in raw_name else raw_name
+            if "," in name:
+                name = name.split(",")[0].strip()
+            if not is_clean_venue_name(name, city_name, country):
+                continue
+
+            la = raw.get("lat") if raw.get("lat") is not None else raw.get("latitude")
+            lo = raw.get("lng") if raw.get("lng") is not None else raw.get("longitude")
+            try:
+                lat_f = float(la) if la is not None else None
+                lon_f = float(lo) if lo is not None else None
+            except (TypeError, ValueError):
+                lat_f, lon_f = None, None
+
+            # Strict <= 30 km city-center coordinate validation
+            if lat_f is None or lon_f is None:
+                continue
+            if abs(lat_f) < 1e-5 and abs(lon_f) < 1e-5:
+                continue
+            if haversine_km(city_lat, city_lon, lat_f, lon_f) > CITY_RADIUS_KM:
+                continue
+
+            addr = str(raw.get("address") or "").strip()
+            # Require at least one clear venue/hospitality/sight signal so random streets/offices are excluded
+            if not (VENUE_DINING_RX.search(f"{name} {addr}") or VENUE_STAY_RX.search(f"{name} {addr}") or VENUE_SIGHT_RX.search(f"{name} {addr}")):
+                continue
+
+            nkey = norm_text(name)
+            if nkey in seen_keys:
+                continue
+            seen_keys.add(nkey)
+
+            loc_id = str(raw.get("location_id") or raw.get("id") or "")
+            url = str(raw.get("url") or "").strip()
+            if not url and loc_id:
+                url = f"https://www.instagram.com/explore/locations/{loc_id}/"
+
+            rank = int(raw.get("rank") or idx)
+            cat, sub, pt = classify_venue_from_text(name, addr)
+
+            records.append({
+                "name": name,
+                "norm_name": nkey,
+                "category": cat,
+                "subtype": sub,
+                "price_tier": pt,
+                "neighborhood": hub_name if hub_name and city_name.lower() not in hub_name.lower() else city_name,
+                "address": addr,
+                "lat": round(lat_f, 6),
+                "lon": round(lon_f, 6),
+                "rank": rank,
+                "url": url,
+                "hub_name": hub_name or city_name,
+                "mention": {
+                    "platform": "instagram",
+                    "post_id": f"ig_poi_{loc_id or slugify(name)}",
+                    "handle": "Instagram Places",
+                    "url": url,
+                    "text": f"{name} {addr}",
+                    "excerpt": f"Top-ranked Instagram location in {hub_name or city_name}" + (f" ({addr})" if addr else ""),
+                    "views": 0,
+                    "likes": max(60, (28 - min(26, rank)) * 45),
+                    "comments": max(5, (28 - min(26, rank)) * 3),
+                    "ts": NOW_TS - 7 * 86400,
+                    "age_days": 7.0,
+                    "age_label": "This week",
+                    "metric_label": f"#{rank} in {hub_name or city_name}",
+                    "is_poi_source": True,
+                },
+            })
+
+    return records
 
 
 def process_city(
@@ -734,51 +983,53 @@ def process_city(
     geocode_cache: dict[str, Any],
 ) -> tuple[list[dict[str, Any]], int, int, int]:
     raw_dir = RAW_SOCIAL_DIR / city_slug
-    if not raw_dir.exists():
+    poi_dir = RAW_POIS_DIR / city_slug
+    if not raw_dir.exists() and not poi_dir.exists():
         return [], 0, 0, 0
 
     city_file = PUBLIC_CITIES_DIR / f"{city_slug}.json"
     catalog_places: list[dict[str, Any]] = (
         json.loads(city_file.read_text(encoding="utf-8")) if city_file.exists() else []
     )
-
-    # 1. Load & normalize all cached posts for this city
-    posts: list[dict[str, Any]] = []
-    seen_post_keys: set[str] = set()
-    for fpath in sorted(raw_dir.glob("*.json")):
-        try:
-            doc = json.loads(fpath.read_text(encoding="utf-8"))
-        except Exception:
-            continue
-        plat = doc.get("platform") or ""
-        prov = doc.get("provider") or ""
-        for raw_item in extract_items_list(doc.get("output")):
-            p = normalize_raw_post(raw_item, plat, prov)
-            if not p or not p["text"]:
-                continue
-            pkey = f"{p['platform']}:{p['post_id']}"
-            if pkey in seen_post_keys:
-                continue
-            seen_post_keys.add(pkey)
-            p["norm_text"] = norm_text(p["text"])
-            posts.append(p)
-
-    if not posts:
-        return [], 0, 0, 0
+    # Clean any stale social field from previous runs before rebuilding
+    for p in catalog_places:
+        p.pop("social", None)
 
     city_name = city_meta.get("name") or city_slug.title()
     country = city_meta.get("country") or ""
     city_lat = float(city_meta.get("lat") or 0.0)
     city_lon = float(city_meta.get("lon") or 0.0)
 
+    # 1. Load & normalize all cached posts for this city (TikTok, Instagram, Reddit)
+    posts: list[dict[str, Any]] = []
+    seen_post_keys: set[str] = set()
+    if raw_dir.exists():
+        for fpath in sorted(raw_dir.glob("*.json")):
+            try:
+                doc = json.loads(fpath.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            plat = doc.get("platform") or ""
+            for raw_item in extract_items_list(doc.get("output")):
+                p = normalize_raw_post(raw_item, plat)
+                if not p or not p["text"]:
+                    continue
+                pkey = f"{p['platform']}:{p['post_id']}"
+                if pkey in seen_post_keys:
+                    continue
+                seen_post_keys.add(pkey)
+                p["norm_text"] = norm_text(p["text"])
+                posts.append(p)
+
     # 2. Match posts against existing city catalog places
     matched_mentions: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    matched_poi_ranks: dict[str, int] = {}
+    matched_poi_hubs: dict[str, str] = {}
     catalog_by_id = {p["id"]: p for p in catalog_places}
     catalog_norm_names: dict[str, str] = {}
 
     for p in catalog_places:
         raw_name = str(p.get("name") or "").strip()
-        # Strip parenthetical branch suffixes for clean matching e.g. "Guay Jub Mr. Joe (Bang Kho Laem)"
         base_name = re.sub(r"\s*\([^)]*\)\s*", " ", raw_name).strip()
         n_base = norm_text(base_name)
         if not n_base:
@@ -791,11 +1042,10 @@ def process_city(
             if rx.search(post["norm_text"]):
                 matched_mentions[p["id"]].append(post)
 
-    # 3. Match net-new viral candidates (strictly backed by actual fetched posts!)
-    discovery_mentions: dict[str, tuple[dict[str, Any], list[dict[str, Any]]]] = {}
+    # 3. Match curated viral discovery candidates (ONLY when actually mentioned in fetched posts!)
+    discovery_mentions: dict[str, tuple[dict[str, Any], list[dict[str, Any]], int | None, str]] = {}
     for cand in VIRAL_DISCOVERY_CANDIDATES.get(city_slug, []):
         c_norm = norm_text(cand["name"])
-        # Skip if already matched in catalog
         existing_id = catalog_norm_names.get(c_norm)
         if not existing_id:
             for alias in cand.get("aliases", []):
@@ -808,77 +1058,134 @@ def process_city(
         if not regexes:
             continue
 
-        hits: list[dict[str, Any]] = []
-        for post in posts:
-            if any(rx.search(post["norm_text"]) for rx in regexes):
-                hits.append(post)
-
+        hits = [post for post in posts if any(rx.search(post["norm_text"]) for rx in regexes)]
         if not hits:
             continue
 
         if existing_id and existing_id in catalog_by_id:
-            # Merge additional alias hits onto the catalog place (dedup by post_id)
             seen_ids = {m["post_id"] for m in matched_mentions[existing_id]}
             for h in hits:
                 if h["post_id"] not in seen_ids:
                     matched_mentions[existing_id].append(h)
                     seen_ids.add(h["post_id"])
         else:
-            discovery_mentions[c_norm] = (cand, hits)
+            discovery_mentions[c_norm] = (cand, hits, None, "")
 
-    # 4. Also harvest high-signal Instagram geo-tagged specific venues not in catalog/candidates
+    # 4. Harvest native Instagram geo-tagged venues directly from cached hashtag posts ($0.00!)
     ig_loc_groups: dict[str, list[dict[str, Any]]] = defaultdict(list)
-    city_norm = norm_text(city_name)
-    country_norm = norm_text(country)
     for post in posts:
         raw_loc = (post.get("location_name") or "").strip()
         if not raw_loc:
             continue
-        # Strip trailing ", City, Country" suffixes from IG geo-tags cleanly
         loc_name = raw_loc.split(",")[0].strip() if "," in raw_loc else raw_loc
-        ln = norm_text(loc_name)
-        if len(ln) < 5 or ln in STOP_PLACE_NAMES or ln == city_norm or ln == country_norm:
+        if not is_clean_venue_name(loc_name, city_name, country):
             continue
-        if ln.replace(city_norm, "").strip() in ("", country_norm, "city", "uk", "usa", "downtown", "central"):
-            continue
-        if ln in catalog_norm_names or ln in discovery_mentions:
+        # Validate native IG coordinates within 30 km if present
+        la, lo = post.get("location_lat"), post.get("location_lon")
+        if la is not None and lo is not None and haversine_km(city_lat, city_lon, la, lo) > CITY_RADIUS_KM:
             continue
         ig_loc_groups[loc_name].append(post)
 
     for loc_name, loc_posts in ig_loc_groups.items():
-        if len(loc_posts) < 1:
-            continue
-        # Only promote Instagram venue tag if it has real engagement (>= 50 likes or >= 2 posts)
-        tot_likes = sum(p.get("likes", 0) for p in loc_posts)
-        if len(loc_posts) == 1 and tot_likes < 50:
-            continue
+        ln = norm_text(loc_name)
         first_geo = next((p for p in loc_posts if p.get("location_lat") is not None), None)
-        is_sight_loc = bool(re.search(r"\b(crossing|square|bridge|tower|park|garden|temple|shrine|market|palace|museum|street|pier|alley)\b", loc_name, re.I))
+        if ln in catalog_norm_names:
+            cid = catalog_norm_names[ln]
+            seen_ids = {m["post_id"] for m in matched_mentions[cid]}
+            for lp in loc_posts:
+                if lp["post_id"] not in seen_ids:
+                    matched_mentions[cid].append(lp)
+                    seen_ids.add(lp["post_id"])
+            continue
+        if ln in discovery_mentions:
+            cand, prev_hits, pr, ph = discovery_mentions[ln]
+            seen_ids = {m["post_id"] for m in prev_hits}
+            for lp in loc_posts:
+                if lp["post_id"] not in seen_ids:
+                    prev_hits.append(lp)
+                    seen_ids.add(lp["post_id"])
+            if first_geo and cand.get("lat") is None:
+                cand["lat"] = round(first_geo["location_lat"], 6)
+                cand["lon"] = round(first_geo["location_lon"], 6)
+            continue
+
+        # Lower threshold: include any tagged venue with >= 1 post and valid engagement or coordinates
+        tot_likes = sum(p.get("likes", 0) for p in loc_posts)
+        if len(loc_posts) == 1 and tot_likes < 25 and not first_geo:
+            continue
+        cat, sub, pt = classify_venue_from_text(loc_name, loc_posts[0].get("text", ""))
         cand = {
             "name": loc_name,
-            "category": "sight" if is_sight_loc else "dining",
-            "subtype": "landmark" if is_sight_loc else "bistro",
+            "category": cat,
+            "subtype": sub,
             "neighborhood": city_name,
-            "price_tier": 1 if is_sight_loc else 2,
-            "lat": first_geo["location_lat"] if first_geo else None,
-            "lon": first_geo["location_lon"] if first_geo else None,
+            "price_tier": pt,
+            "lat": round(first_geo["location_lat"], 6) if first_geo else None,
+            "lon": round(first_geo["location_lon"], 6) if first_geo else None,
         }
-        discovery_mentions[norm_text(loc_name)] = (cand, loc_posts)
+        discovery_mentions[ln] = (cand, loc_posts, None, "")
 
-    # 5. Build final unified Social Buzz entries
+    # 5. Merge high-density Instagram Coordinate & Keyword POIs (data/raw/social/pois/<city>/)
+    poi_records = load_city_poi_records(city_slug, city_name, country, city_lat, city_lon)
+    for rec in poi_records:
+        rn = rec["norm_name"]
+        # Check exact name match or <= 100m spatial match against catalog
+        matched_cid = catalog_norm_names.get(rn)
+        if not matched_cid:
+            for p in catalog_places:
+                if p.get("approx_location") or p.get("lat") is None:
+                    continue
+                if haversine_km(rec["lat"], rec["lon"], float(p["lat"]), float(p["lon"])) <= 0.08:
+                    # Also require some token overlap so nearby neighbors don't merge falsely
+                    t1 = set(rn.split())
+                    t2 = set(norm_text(p["name"]).split())
+                    if t1 & t2:
+                        matched_cid = p["id"]
+                        break
+
+        if matched_cid and matched_cid in catalog_by_id:
+            matched_mentions[matched_cid].append(rec["mention"])
+            prev_rank = matched_poi_ranks.get(matched_cid)
+            if prev_rank is None or rec["rank"] < prev_rank:
+                matched_poi_ranks[matched_cid] = rec["rank"]
+                matched_poi_hubs[matched_cid] = rec["hub_name"]
+        elif rn in discovery_mentions:
+            cand, prev_hits, prev_rank, prev_hub = discovery_mentions[rn]
+            prev_hits.append(rec["mention"])
+            if cand.get("lat") is None:
+                cand["lat"] = rec["lat"]
+                cand["lon"] = rec["lon"]
+            best_rank = rec["rank"] if prev_rank is None else min(prev_rank, rec["rank"])
+            discovery_mentions[rn] = (cand, prev_hits, best_rank, prev_hub or rec["hub_name"])
+        else:
+            cand = {
+                "name": rec["name"],
+                "category": rec["category"],
+                "subtype": rec["subtype"],
+                "neighborhood": rec["neighborhood"],
+                "price_tier": rec["price_tier"],
+                "lat": rec["lat"],
+                "lon": rec["lon"],
+                "address": rec["address"],
+            }
+            discovery_mentions[rn] = (cand, [rec["mention"]], rec["rank"], rec["hub_name"])
+
+    # 6. Build unified neutral Social Buzz entries
     social_entries: list[dict[str, Any]] = []
     matched_count = 0
     discovery_count = 0
 
-    # 5A. Catalog-matched venues
+    # 6A. Catalog-matched venues (Guide Match)
     for place_id, mentions in matched_mentions.items():
         place = catalog_by_id[place_id]
-        buzz, breakdown, sentiment, creators, views, platforms = score_venue_mentions(mentions)
+        poi_rank = matched_poi_ranks.get(place_id)
+        poi_hub = matched_poi_hubs.get(place_id, "")
+        buzz, breakdown, creators, video_count, views, platforms = compute_raw_neutral_score(mentions, poi_rank)
         guide_match = place.get("guide_label")
         top_mentions = select_diverse_top_mentions(mentions, limit=3)
-        hook = build_viral_hook(place["name"], mentions, sentiment, guide_match)
+        hook = build_neutral_hook(place["name"], mentions, guide_match, poi_hub)
 
-        social_obj = {
+        social_entries.append({
             "id": f"{city_slug}-{slugify(place['name'])}",
             "matched_place_id": place_id,
             "name": place["name"],
@@ -891,34 +1198,20 @@ def process_city(
             "lat": place.get("lat"),
             "lon": place.get("lon"),
             "buzz_score": buzz,
+            "is_hot": buzz >= 85,
             "creator_count": creators,
+            "video_count": video_count,
             "total_views": views,
             "platforms": platforms,
-            "sentiment_tag": sentiment,
             "viral_hook": hook,
             "guide_match": guide_match,
             "score_breakdown": breakdown,
             "top_mentions": top_mentions,
-        }
-        social_entries.append(social_obj)
+        })
         matched_count += 1
 
-        # Attach concise social telemetry onto the catalog place JSON itself
-        place["social"] = {
-            "buzz_score": buzz,
-            "creator_count": creators,
-            "total_views": views,
-            "platforms": platforms,
-            "sentiment_tag": sentiment,
-            "viral_hook": hook,
-            "guide_match": guide_match,
-            "score_breakdown": breakdown,
-            "top_mentions": top_mentions,
-        }
-
-    # 5B. Net-new Social Discovery venues (geocoded cleanly via cached Nominatim)
-    for _, (cand, mentions) in discovery_mentions.items():
-        buzz, breakdown, sentiment, creators, views, platforms = score_venue_mentions(mentions)
+    # 6B. Net-new Social Discovery venues (native POI coords or cached Nominatim geocode)
+    for _, (cand, mentions, poi_rank, poi_hub) in discovery_mentions.items():
         lat = cand.get("lat")
         lon = cand.get("lon")
         if lat is None or lon is None:
@@ -931,11 +1224,17 @@ def process_city(
                 city_lon,
                 geocode_cache,
             )
+        # Skip unresolvable or out-of-city net-new discoveries so every Social Buzz pin is accurate
+        if lat is None or lon is None:
+            continue
+        if haversine_km(city_lat, city_lon, float(lat), float(lon)) > CITY_RADIUS_KM:
+            continue
 
+        buzz, breakdown, creators, video_count, views, platforms = compute_raw_neutral_score(mentions, poi_rank)
         pt = int(cand.get("price_tier") or 2)
         price_lbl = ["$", "$$", "$$$", "$$$$"][max(0, min(3, pt - 1))]
         top_mentions = select_diverse_top_mentions(mentions, limit=3)
-        hook = build_viral_hook(cand["name"], mentions, sentiment, None)
+        hook = build_neutral_hook(cand["name"], mentions, None, poi_hub)
 
         social_entries.append({
             "id": f"{city_slug}-{slugify(cand['name'])}",
@@ -947,13 +1246,14 @@ def process_city(
             "neighborhood": cand.get("neighborhood") or city_name,
             "price_tier": pt,
             "price_label": price_lbl,
-            "lat": lat,
-            "lon": lon,
+            "lat": round(float(lat), 6),
+            "lon": round(float(lon), 6),
             "buzz_score": buzz,
+            "is_hot": buzz >= 85,
             "creator_count": creators,
+            "video_count": video_count,
             "total_views": views,
             "platforms": platforms,
-            "sentiment_tag": sentiment,
             "viral_hook": hook,
             "guide_match": None,
             "score_breakdown": breakdown,
@@ -961,24 +1261,51 @@ def process_city(
         })
         discovery_count += 1
 
-    # Deduplicate by normalized name (keep highest buzz_score / matched catalog item)
+    # Deduplicate by normalized name & 80m proximity (preferring rich multi-platform / higher buzz)
     dedup: dict[str, dict[str, Any]] = {}
     for item in social_entries:
         key = norm_text(item["name"])
         prev = dedup.get(key)
-        if not prev or (item["buzz_score"], bool(item["matched_place_id"])) > (prev["buzz_score"], bool(prev["matched_place_id"])):
+        if not prev or (item["buzz_score"], len(item["platforms"]), bool(item["matched_place_id"])) > (
+            prev["buzz_score"], len(prev["platforms"]), bool(prev["matched_place_id"])
+        ):
             dedup[key] = item
 
+    # Sort & cap at 55 rich venues per city (target 25-60)
     final_list = sorted(
         dedup.values(),
-        key=lambda x: (-x["buzz_score"], -x["creator_count"], -x["total_views"], x["name"]),
-    )[:40]
+        key=lambda x: (-x["buzz_score"], -len(x["platforms"]), -x["video_count"], -x["total_views"], x["name"]),
+    )[:55]
 
-    # Persist updated catalog city JSON with attached social telemetry
-    if city_file.exists() and matched_count > 0:
+    # Calibrate neutral Buzz Scores per city so top venues cleanly span ~60-95
+    normalize_city_buzz_scores(final_list)
+    final_list.sort(key=lambda x: (-x["buzz_score"], -len(x["platforms"]), -x["video_count"], x["name"]))
+
+    # Attach final calibrated neutral social telemetry onto matched catalog places
+    matched_final = 0
+    discovery_final = 0
+    for item in final_list:
+        if item["matched_place_id"] and item["matched_place_id"] in catalog_by_id:
+            matched_final += 1
+            catalog_by_id[item["matched_place_id"]]["social"] = {
+                "buzz_score": item["buzz_score"],
+                "is_hot": item["is_hot"],
+                "creator_count": item["creator_count"],
+                "video_count": item["video_count"],
+                "total_views": item["total_views"],
+                "platforms": item["platforms"],
+                "viral_hook": item["viral_hook"],
+                "guide_match": item["guide_match"],
+                "score_breakdown": item["score_breakdown"],
+                "top_mentions": item["top_mentions"],
+            }
+        else:
+            discovery_final += 1
+
+    if city_file.exists():
         city_file.write_text(json.dumps(catalog_places, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
-    return final_list, len(posts), matched_count, discovery_count
+    return final_list, len(posts) + len(poi_records), matched_final, discovery_final
 
 
 def main() -> int:
@@ -999,29 +1326,37 @@ def main() -> int:
     geocode_cache = load_geocode_cache()
     PUBLIC_SOCIAL_DIR.mkdir(parents=True, exist_ok=True)
 
+    slugs_set: set[str] = set()
+    if RAW_SOCIAL_DIR.exists():
+        for p in RAW_SOCIAL_DIR.iterdir():
+            if p.is_dir() and p.name != "pois":
+                slugs_set.add(p.name)
+    if RAW_POIS_DIR.exists():
+        for p in RAW_POIS_DIR.iterdir():
+            if p.is_dir():
+                slugs_set.add(p.name)
+
     social_index_rows: list[dict[str, Any]] = []
-    total_social_venues = 0
-    total_raw_posts = 0
+    social_counts_by_slug: dict[str, int] = {}
+    total_venues = 0
+    total_signals = 0
     total_matched = 0
     total_discoveries = 0
 
-    city_dirs = sorted(p for p in RAW_SOCIAL_DIR.iterdir() if p.is_dir()) if RAW_SOCIAL_DIR.exists() else []
-    print("\n=== Building Walkish Social Buzz Index ===")
-    print(f"{'CITY':<14} {'RAW POSTS':>10} {'MATCHED':>9} {'NET-NEW':>9} {'TOTAL BUZZ':>11} {'TOP BUZZ':>9}")
-    print("-" * 68)
+    print("\n=== Building Walkish Neutral Social Buzz Index ===")
+    print(f"{'CITY':<14} {'SIGNALS':>9} {'GUIDE MATCH':>12} {'NET-NEW':>9} {'TOTAL':>7} {'SCORE RANGE':>13}")
+    print("-" * 72)
 
-    social_counts_by_slug: dict[str, int] = {}
-
-    for cdir in city_dirs:
-        slug = cdir.name
+    for slug in sorted(slugs_set):
         cmeta = city_meta_by_slug.get(slug)
         if not cmeta:
             continue
-        entries, n_posts, n_matched, n_disc = process_city(slug, cmeta, geocode_cache)
+        entries, n_signals, n_matched, n_disc = process_city(slug, cmeta, geocode_cache)
         out_file = PUBLIC_SOCIAL_DIR / f"{slug}.json"
         out_file.write_text(json.dumps(entries, ensure_ascii=False, indent=2), encoding="utf-8")
 
         top_buzz = entries[0]["buzz_score"] if entries else 0
+        min_buzz = entries[-1]["buzz_score"] if entries else 0
         social_counts_by_slug[slug] = len(entries)
         if entries:
             social_index_rows.append({
@@ -1031,52 +1366,48 @@ def main() -> int:
                 "top_buzz": top_buzz,
             })
 
-        total_social_venues += len(entries)
-        total_raw_posts += n_posts
+        total_venues += len(entries)
+        total_signals += n_signals
         total_matched += n_matched
         total_discoveries += n_disc
 
-        print(f"{cmeta['name']:<14} {n_posts:>10} {n_matched:>9} {n_disc:>9} {len(entries):>11} {top_buzz:>9}")
+        print(f"{cmeta['name']:<14} {n_signals:>9} {n_matched:>12} {n_disc:>9} {len(entries):>7} {f'{min_buzz}-{top_buzz}':>13}")
 
-    print("-" * 68)
+    print("-" * 72)
 
-    # Write public/data/social/index.json
     (PUBLIC_SOCIAL_DIR / "index.json").write_text(
         json.dumps(social_index_rows, ensure_ascii=False, indent=2), encoding="utf-8"
     )
 
-    # Update public/data/cities_index.json with social_count per city
     for cobj in cities_index:
         cobj["social_count"] = social_counts_by_slug.get(cobj["slug"], 0)
     CITIES_INDEX_PATH.write_text(
         json.dumps(cities_index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
     )
 
-    # Update public/data/manifest.json with Monid last-synced timestamp and spend
     if MANIFEST_PATH.exists():
         manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
         manifest["monid_social"] = {
             "last_synced_at": ledger.get("updated_at") or datetime.now(timezone.utc).isoformat(),
             "total_spent_usd": round(float(ledger.get("total_spent_usd") or 0.0), 6),
-            "max_budget_usd": float(ledger.get("max_budget_usd") or 0.50),
             "cities_synced": [r["slug"] for r in social_index_rows],
-            "total_social_venues": total_social_venues,
-            "matched_catalog_venues": total_matched,
-            "net_new_discoveries": total_discoveries,
+            "total_social_venues": total_venues,
+            "guide_match_venues": total_matched,
+            "social_discovery_venues": total_discoveries,
         }
         sources = manifest.setdefault("sources", {})
         sources["monid"] = {
-            "label": "Monid Social Trends (TikTok · IG · Reddit)",
-            "raw_rows": total_raw_posts,
-            "indexed_rows": total_social_venues,
+            "label": "Monid Social Trends & POIs (TikTok · IG · Reddit)",
+            "raw_rows": total_signals,
+            "indexed_rows": total_venues,
             "file": "data/raw/social/spend_ledger.json",
         }
         MANIFEST_PATH.write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
 
     print(
-        f"Done: {total_social_venues} social buzz venues across {len(social_index_rows)} cities "
-        f"({total_matched} matched catalog + {total_discoveries} net-new discoveries; "
-        f"Monid spend: ${float(ledger.get('total_spent_usd') or 0.0):.5f} USD).\n"
+        f"Done: {total_venues} social buzz venues across {len(social_index_rows)} cities "
+        f"({total_matched} Guide Matches + {total_discoveries} net-new Social Discoveries; "
+        f"cumulative Monid spend: ${float(ledger.get('total_spent_usd') or 0.0):.5f} USD).\n"
     )
     return 0
 

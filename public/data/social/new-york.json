@@ -1,5 +1,434 @@
 [
   {
+    "id": "new-york-new-york-botanical-garden",
+    "matched_place_id": "wd-new-york-new-york-botanical-garden",
+    "name": "New York Botanical Garden",
+    "city_slug": "new-york",
+    "category": "sight",
+    "subtype": "park",
+    "neighborhood": "New York",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.863611,
+    "lon": -73.878333,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 1,
+    "video_count": 365,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Notable Sight favorite ranking among top-tagged spots in New York cafe.",
+    "guide_match": "Notable Sight",
+    "score_breakdown": {
+      "volume": 45,
+      "reach": 35,
+      "multi_platform": 5,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in New York cafe",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in New York cafe (2900 Southern Blvd.)",
+        "url": "https://www.instagram.com/explore/locations/14800539662/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-oslo-coffee-roasters",
+    "matched_place_id": null,
+    "name": "Oslo Coffee Roasters",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "Williamsburg",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.714753,
+    "lon": -73.95661,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 1,
+    "video_count": 323,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Williamsburg.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 45,
+      "reach": 35,
+      "multi_platform": 4,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Williamsburg",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Williamsburg (133 Roebling St)",
+        "url": "https://www.instagram.com/explore/locations/323299887471/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-washington-square-arch",
+    "matched_place_id": null,
+    "name": "Washington Square Arch",
+    "city_slug": "new-york",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "SoHo & West Village",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.731254,
+    "lon": -73.997062,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 1,
+    "video_count": 323,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around SoHo & West Village.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 45,
+      "reach": 35,
+      "multi_platform": 4,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in SoHo & West Village",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in SoHo & West Village (Washington Square N)",
+        "url": "https://www.instagram.com/explore/locations/108472159177508/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-aziza-cafe-and-lounge",
+    "matched_place_id": null,
+    "name": "Aziza Cafe and Lounge",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "East Village & LES",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.724462,
+    "lon": -73.987929,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 1,
+    "video_count": 295,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around East Village & LES.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 45,
+      "reach": 35,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in East Village & LES",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in East Village & LES (45 1st Ave)",
+        "url": "https://www.instagram.com/explore/locations/444107998934997/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-domino-park",
+    "matched_place_id": null,
+    "name": "Domino Park",
+    "city_slug": "new-york",
+    "category": "sight",
+    "subtype": "park",
+    "neighborhood": "Williamsburg",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.71488,
+    "lon": -73.967851,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 1,
+    "video_count": 267,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Williamsburg.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 45,
+      "reach": 33,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Williamsburg",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Williamsburg (15 River St)",
+        "url": "https://www.instagram.com/explore/locations/362265747618060/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-waldorf-astoria-new-york",
+    "matched_place_id": "svami-new-york-waldorf-astoria-new-york",
+    "name": "Waldorf Astoria New York",
+    "city_slug": "new-york",
+    "category": "stay",
+    "subtype": "luxury",
+    "neighborhood": "New York",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 40.74087,
+    "lon": -73.9888,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 1,
+    "video_count": 267,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Luxury Guide favorite ranking among top-tagged spots in New York cafe.",
+    "guide_match": "Luxury Guide",
+    "score_breakdown": {
+      "volume": 45,
+      "reach": 33,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in New York cafe",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in New York cafe (301 Park Ave)",
+        "url": "https://www.instagram.com/explore/locations/77525084517/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-mercury-lounge",
+    "matched_place_id": null,
+    "name": "Mercury Lounge",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "East Village & LES",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 40.72214,
+    "lon": -73.986772,
+    "buzz_score": 89,
+    "is_hot": true,
+    "creator_count": 1,
+    "video_count": 225,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around East Village & LES.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 33,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in East Village & LES",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in East Village & LES (217 E Houston St)",
+        "url": "https://www.instagram.com/explore/locations/88178147425/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-new-york-hall-of-science",
+    "matched_place_id": null,
+    "name": "New York Hall of Science",
+    "city_slug": "new-york",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "New York",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.74733,
+    "lon": -73.851884,
+    "buzz_score": 89,
+    "is_hot": true,
+    "creator_count": 1,
+    "video_count": 225,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around New York cafe.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 33,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in New York cafe",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in New York cafe (47-01 111th St)",
+        "url": "https://www.instagram.com/explore/locations/47380953774/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-rockwood-music-hall",
+    "matched_place_id": null,
+    "name": "Rockwood Music Hall",
+    "city_slug": "new-york",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "East Village & LES",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.722041,
+    "lon": -73.988306,
+    "buzz_score": 88,
+    "is_hot": true,
+    "creator_count": 1,
+    "video_count": 197,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around East Village & LES.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in East Village & LES",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in East Village & LES (196 Allen St)",
+        "url": "https://www.instagram.com/explore/locations/114144721949466/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-museum-of-ice-cream",
+    "matched_place_id": null,
+    "name": "Museum of Ice Cream",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "SoHo & West Village",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.723751,
+    "lon": -73.997778,
+    "buzz_score": 86,
+    "is_hot": true,
+    "creator_count": 1,
+    "video_count": 183,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around SoHo & West Village.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in SoHo & West Village",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in SoHo & West Village (558 Broadway)",
+        "url": "https://www.instagram.com/explore/locations/101422618015563/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-321-ice-cream-shop",
+    "matched_place_id": null,
+    "name": "321 Ice Cream Shop",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "Williamsburg",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.712986,
+    "lon": -73.957698,
+    "buzz_score": 84,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 141,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Williamsburg.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 32,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Williamsburg",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Williamsburg (288 Grand St)",
+        "url": "https://www.instagram.com/explore/locations/1572788306300408/"
+      }
+    ]
+  },
+  {
     "id": "new-york-l-industrie-pizzeria",
     "matched_place_id": null,
     "name": "L'Industrie Pizzeria",
@@ -11,20 +440,21 @@
     "price_label": "$",
     "lat": 40.711576,
     "lon": -73.957803,
-    "buzz_score": 65,
+    "buzz_score": 83,
+    "is_hot": false,
     "creator_count": 2,
+    "video_count": 2,
     "total_views": 0,
     "platforms": [
       "reddit",
       "tiktok"
     ],
-    "sentiment_tag": "Reddit Verified",
     "viral_hook": "Trending on Reddit & TikTok — \"Heading to NYC and don't want to leave with regrets\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 18,
-      "views": 23,
-      "cross_platform": 20,
+      "volume": 38,
+      "reach": 33,
+      "multi_platform": 8,
       "recency": 4
     },
     "top_mentions": [
@@ -47,132 +477,127 @@
     ]
   },
   {
-    "id": "new-york-tatiana",
-    "matched_place_id": "mich-new-york-tatiana",
-    "name": "Tatiana",
+    "id": "new-york-the-one-boutique-hotel",
+    "matched_place_id": "stay-overture-new-york-the-one-boutique-hotel",
+    "name": "The One Boutique Hotel",
     "city_slug": "new-york",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "NY",
+    "category": "stay",
+    "subtype": "boutique",
+    "neighborhood": "New York",
     "price_tier": 3,
     "price_label": "$$$",
-    "lat": 40.771536,
-    "lon": -73.984095,
-    "buzz_score": 61,
+    "lat": 40.763606,
+    "lon": -73.82846,
+    "buzz_score": 83,
+    "is_hot": false,
     "creator_count": 2,
+    "video_count": 2,
     "total_views": 0,
     "platforms": [
-      "reddit"
+      "tiktok"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"Best high end NYC restaurant to go to treat yourself to\"",
-    "guide_match": "Michelin Selected",
+    "viral_hook": "Boutique Collection pick trending on TikTok: \"The One Boutique Hotel offers a stylish and comfortable stay with modern rooms, a convenient location…\"",
+    "guide_match": "Boutique Collection",
     "score_breakdown": {
-      "creators": 18,
-      "views": 21,
-      "cross_platform": 16,
+      "volume": 38,
+      "reach": 35,
+      "multi_platform": 4,
       "recency": 6
     },
     "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/FoodNYC",
-        "metric_label": "106 upvotes",
+        "platform": "tiktok",
+        "handle": "@chinadollcat16",
+        "metric_label": "9K likes",
         "age": "3mo ago",
-        "excerpt": "Best high end NYC restaurant to go to treat yourself to?",
-        "url": "https://www.reddit.com/r/FoodNYC/comments/1x2vki2/best_high_end_nyc_restaurant_to_go_to_treat/"
+        "excerpt": "The One Boutique Hotel offers a stylish and comfortable stay with modern rooms, a convenient location, and a relaxed boutique atm…",
+        "url": "https://www.tiktok.com/@chinadollcat16/video/7691157959073598751"
       },
       {
-        "platform": "reddit",
-        "handle": "r/finedining",
-        "metric_label": "45 upvotes",
-        "age": "3mo ago",
-        "excerpt": "Best high end NYC restaurant to go to treat yourself to?",
-        "url": "https://www.reddit.com/r/finedining/comments/1x2vl2e/best_high_end_nyc_restaurant_to_go_to_treat/"
+        "platform": "tiktok",
+        "handle": "@ljsong",
+        "metric_label": "3.5K likes",
+        "age": "2mo ago",
+        "excerpt": "Save this Flushing hotel for your next NYC trip 🏨👇 ✨ Large, spacious suites 📍 Heart of Downtown Flushing 🚇 Close to the subway 🍜…",
+        "url": "https://www.tiktok.com/@ljsong/video/7696258543011384606"
       }
     ]
   },
   {
-    "id": "new-york-cho-dang-gol",
-    "matched_place_id": "mich-new-york-cho-dang-gol",
-    "name": "Cho Dang Gol",
+    "id": "new-york-falucka-lounge",
+    "matched_place_id": null,
+    "name": "Falucka Lounge",
     "city_slug": "new-york",
     "category": "dining",
-    "subtype": "bar",
-    "neighborhood": "NY",
+    "subtype": "bistro",
+    "neighborhood": "SoHo & West Village",
     "price_tier": 2,
     "price_label": "$$",
-    "lat": 40.7502,
-    "lon": -73.98616,
-    "buzz_score": 60,
+    "lat": 40.728516,
+    "lon": -74.000257,
+    "buzz_score": 82,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 113,
     "total_views": 0,
     "platforms": [
-      "reddit"
+      "instagram"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Bib Gourmand spot trending on Reddit: \"My favorite spots after staying in NYC for four months\"",
-    "guide_match": "Bib Gourmand",
+    "viral_hook": "Popular social check-in hotspot around SoHo & West Village.",
+    "guide_match": null,
     "score_breakdown": {
-      "creators": 12,
-      "views": 22,
-      "cross_platform": 16,
+      "volume": 38,
+      "reach": 31,
+      "multi_platform": 3,
       "recency": 10
     },
     "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/FoodNYC",
-        "metric_label": "1.1K upvotes",
-        "age": "5d ago",
-        "excerpt": "My favorite spots after staying in NYC for four months",
-        "url": "https://www.reddit.com/r/FoodNYC/comments/1yqnuhh/my_favorite_spots_after_staying_in_nyc_for_four/"
-      },
-      {
-        "platform": "reddit",
-        "handle": "r/FoodNYC",
-        "metric_label": "8 upvotes",
-        "age": "8mo ago",
-        "excerpt": "Heading to NYC and don't want to leave with regrets",
-        "url": "https://www.reddit.com/r/FoodNYC/comments/1t5sr85/heading_to_nyc_and_dont_want_to_leave_with_regrets/"
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in SoHo & West Village",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in SoHo & West Village (162 Bleecker St)",
+        "url": "https://www.instagram.com/explore/locations/161976317221599/"
       }
     ]
   },
   {
-    "id": "new-york-le-bernardin",
-    "matched_place_id": "mich-new-york-le-bernardin",
-    "name": "Le Bernardin",
+    "id": "new-york-scarr-s-pizza",
+    "matched_place_id": null,
+    "name": "Scarr's Pizza",
     "city_slug": "new-york",
     "category": "dining",
-    "subtype": "sushi",
-    "neighborhood": "NY",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 40.761432,
-    "lon": -73.981684,
-    "buzz_score": 58,
+    "subtype": "street_food",
+    "neighborhood": "Lower East Side",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.71574,
+    "lon": -73.991569,
+    "buzz_score": 82,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
-      "reddit"
+      "tiktok"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "3 Michelin Stars spot trending on Reddit: \"The clear number one overall best restaurant in NYC\"",
-    "guide_match": "3 Michelin Stars",
+    "viral_hook": "Gaining momentum across TikTok food and travel creators.",
+    "guide_match": null,
     "score_breakdown": {
-      "creators": 12,
-      "views": 22,
-      "cross_platform": 16,
-      "recency": 8
+      "volume": 30,
+      "reach": 35,
+      "multi_platform": 7,
+      "recency": 10
     },
     "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/FoodNYC",
-        "metric_label": "1.1K upvotes",
-        "age": "3w ago",
-        "excerpt": "The clear number one overall best restaurant in NYC",
-        "url": "https://www.reddit.com/r/FoodNYC/comments/1yfjmqb/the_clear_number_one_overall_best_restaurant_in/"
+        "platform": "tiktok",
+        "handle": "@bytobyi",
+        "metric_label": "36.8K likes",
+        "age": "6d ago",
+        "excerpt": "Scarrs Pizza Review NYC 🍕",
+        "url": "https://www.tiktok.com/@bytobyi/video/7721392469933444366"
       }
     ]
   },
@@ -188,19 +613,20 @@
     "price_label": "$",
     "lat": 40.728076,
     "lon": -73.990747,
-    "buzz_score": 57,
+    "buzz_score": 81,
+    "is_hot": false,
     "creator_count": 2,
+    "video_count": 2,
     "total_views": 0,
     "platforms": [
       "tiktok"
     ],
-    "sentiment_tag": "Rising on TikTok",
     "viral_hook": "Trending on TikTok — \"The top 5 rated bakeries in Manhattan, as ranked by Beli members. Let us know what you think should ha…\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 18,
-      "views": 26,
-      "cross_platform": 9,
+      "volume": 38,
+      "reach": 35,
+      "multi_platform": 4,
       "recency": 4
     },
     "top_mentions": [
@@ -223,30 +649,148 @@
     ]
   },
   {
-    "id": "new-york-jean-georges",
-    "matched_place_id": "mich-new-york-jean-georges",
-    "name": "Jean-Georges",
+    "id": "new-york-hard-rock-cafe-new-york",
+    "matched_place_id": null,
+    "name": "Hard Rock Cafe New York",
     "city_slug": "new-york",
     "category": "dining",
     "subtype": "cafe",
-    "neighborhood": "1 Central Park West",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 40.76907,
-    "lon": -73.98155,
-    "buzz_score": 55,
+    "neighborhood": "New York",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.757034,
+    "lon": -73.986581,
+    "buzz_score": 80,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 85,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around New York cafe.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 31,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in New York cafe",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in New York cafe (1501 Broadway)",
+        "url": "https://www.instagram.com/explore/locations/174518571125/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-new-museum",
+    "matched_place_id": "wd-new-york-new-museum",
+    "name": "New Museum",
+    "city_slug": "new-york",
+    "category": "sight",
+    "subtype": "museum",
+    "neighborhood": "New York",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.722361,
+    "lon": -73.992917,
+    "buzz_score": 78,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 57,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Notable Sight favorite ranking among top-tagged spots in East Village & LES.",
+    "guide_match": "Notable Sight",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 30,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#24 in East Village & LES",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in East Village & LES (235 Bowery)",
+        "url": "https://www.instagram.com/explore/locations/12810599610/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-new-york-public-library-research",
+    "matched_place_id": null,
+    "name": "New York Public Library Research",
+    "city_slug": "new-york",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "New York",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.753108,
+    "lon": -73.982124,
+    "buzz_score": 78,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 57,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around New York cafe.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 30,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#24 in New York cafe",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in New York cafe (476 5th Ave)",
+        "url": "https://www.instagram.com/explore/locations/270213383006384/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-cho-dang-gol",
+    "matched_place_id": "mich-new-york-cho-dang-gol",
+    "name": "Cho Dang Gol",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "bar",
+    "neighborhood": "NY",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 40.7502,
+    "lon": -73.98616,
+    "buzz_score": 78,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 2,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Mixed Reddit Hype",
-    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"My favorite spots after staying in NYC for four months\"",
-    "guide_match": "2 Michelin Stars",
+    "viral_hook": "Bib Gourmand pick trending on Reddit: \"My favorite spots after staying in NYC for four months\"",
+    "guide_match": "Bib Gourmand",
     "score_breakdown": {
-      "creators": 12,
-      "views": 22,
-      "cross_platform": 11,
+      "volume": 34,
+      "reach": 31,
+      "multi_platform": 3,
       "recency": 10
     },
     "top_mentions": [
@@ -257,6 +801,14 @@
         "age": "5d ago",
         "excerpt": "My favorite spots after staying in NYC for four months",
         "url": "https://www.reddit.com/r/FoodNYC/comments/1yqnuhh/my_favorite_spots_after_staying_in_nyc_for_four/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/FoodNYC",
+        "metric_label": "8 upvotes",
+        "age": "8mo ago",
+        "excerpt": "Heading to NYC and don't want to leave with regrets",
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1t5sr85/heading_to_nyc_and_dont_want_to_leave_with_regrets/"
       }
     ]
   },
@@ -272,19 +824,20 @@
     "price_label": "$$$$",
     "lat": 40.74835,
     "lon": -73.987997,
-    "buzz_score": 55,
+    "buzz_score": 78,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "tiktok"
     ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "1 Michelin Star spot trending on TikTok: \"Hidden Michelin Star Food in NYC Subway Noksu- 49 West 32nd Street New York, NY . . \"",
+    "viral_hook": "1 Michelin Star pick trending on TikTok: \"Hidden Michelin Star Food in NYC Subway Noksu- 49 West 32nd Street New York, NY . . \"",
     "guide_match": "1 Michelin Star",
     "score_breakdown": {
-      "creators": 12,
-      "views": 28,
-      "cross_platform": 9,
+      "volume": 30,
+      "reach": 35,
+      "multi_platform": 7,
       "recency": 6
     },
     "top_mentions": [
@@ -295,6 +848,170 @@
         "age": "3mo ago",
         "excerpt": "Hidden Michelin Star Food in NYC Subway Noksu- 49 West 32nd Street New York, NY . . .",
         "url": "https://www.tiktok.com/@herebebarr/video/7692088820098960654"
+      }
+    ]
+  },
+  {
+    "id": "new-york-tatiana",
+    "matched_place_id": "mich-new-york-tatiana",
+    "name": "Tatiana",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "NY",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 40.771536,
+    "lon": -73.984095,
+    "buzz_score": 76,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 2,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "viral_hook": "Michelin Selected pick trending on Reddit: \"Best high end NYC restaurant to go to treat yourself to\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 30,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/FoodNYC",
+        "metric_label": "106 upvotes",
+        "age": "3mo ago",
+        "excerpt": "Best high end NYC restaurant to go to treat yourself to?",
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1x2vki2/best_high_end_nyc_restaurant_to_go_to_treat/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/finedining",
+        "metric_label": "45 upvotes",
+        "age": "3mo ago",
+        "excerpt": "Best high end NYC restaurant to go to treat yourself to?",
+        "url": "https://www.reddit.com/r/finedining/comments/1x2vl2e/best_high_end_nyc_restaurant_to_go_to_treat/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-graciela",
+    "matched_place_id": "mich-new-york-graciela",
+    "name": "Graciela",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "NY",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 40.73702,
+    "lon": -74.00155,
+    "buzz_score": 76,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Michelin Selected pick trending on TikTok: \"The top 10 rated new NYC restaurants of 2026, based on 80 million ratings this year on Beli. Let us kn…\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 35,
+      "multi_platform": 4,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@beli_eats",
+        "metric_label": "10K likes",
+        "age": "3w ago",
+        "excerpt": "The top 10 rated new NYC restaurants of 2026, based on 80 million ratings this year on Beli. Let us know what you think should ha…",
+        "url": "https://www.tiktok.com/@beli_eats/video/7715236515500035342"
+      }
+    ]
+  },
+  {
+    "id": "new-york-mccarren-park",
+    "matched_place_id": null,
+    "name": "McCarren Park",
+    "city_slug": "new-york",
+    "category": "sight",
+    "subtype": "park",
+    "neighborhood": "Williamsburg",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.719794,
+    "lon": -73.951265,
+    "buzz_score": 75,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 43,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Williamsburg.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 33,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#25 in Williamsburg",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Williamsburg (769 Lorimer St)",
+        "url": "https://www.instagram.com/explore/locations/117838238266527/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-jean-georges",
+    "matched_place_id": "mich-new-york-jean-georges",
+    "name": "Jean-Georges",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "1 Central Park West",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 40.76907,
+    "lon": -73.98155,
+    "buzz_score": 73,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "viral_hook": "2 Michelin Stars pick trending on Reddit: \"My favorite spots after staying in NYC for four months\"",
+    "guide_match": "2 Michelin Stars",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 31,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/FoodNYC",
+        "metric_label": "1.1K upvotes",
+        "age": "5d ago",
+        "excerpt": "My favorite spots after staying in NYC for four months",
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1yqnuhh/my_favorite_spots_after_staying_in_nyc_for_four/"
       }
     ]
   },
@@ -310,19 +1027,20 @@
     "price_label": "$$$$",
     "lat": 40.76106,
     "lon": -73.97628,
-    "buzz_score": 55,
+    "buzz_score": 73,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Mixed Reddit Hype",
-    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"My favorite spots after staying in NYC for four months\"",
+    "viral_hook": "2 Michelin Stars pick trending on Reddit: \"My favorite spots after staying in NYC for four months\"",
     "guide_match": "2 Michelin Stars",
     "score_breakdown": {
-      "creators": 12,
-      "views": 22,
-      "cross_platform": 11,
+      "volume": 29,
+      "reach": 31,
+      "multi_platform": 3,
       "recency": 10
     },
     "top_mentions": [
@@ -348,19 +1066,20 @@
     "price_label": "$",
     "lat": 40.735556,
     "lon": -73.990556,
-    "buzz_score": 55,
+    "buzz_score": 73,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Mixed Reddit Hype",
-    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"My favorite spots after staying in NYC for four months\"",
+    "viral_hook": "Top Attraction pick trending on Reddit: \"My favorite spots after staying in NYC for four months\"",
     "guide_match": "Top Attraction",
     "score_breakdown": {
-      "creators": 12,
-      "views": 22,
-      "cross_platform": 11,
+      "volume": 29,
+      "reach": 31,
+      "multi_platform": 3,
       "recency": 10
     },
     "top_mentions": [
@@ -375,268 +1094,275 @@
     ]
   },
   {
-    "id": "new-york-cafe-sabarsky",
-    "matched_place_id": "mich-new-york-cafe-sabarsky",
-    "name": "Café Sabarsky",
+    "id": "new-york-tompkins-square-park",
+    "matched_place_id": "wd-new-york-tompkins-square-park",
+    "name": "Tompkins Square Park",
     "city_slug": "new-york",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "NY",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 40.78131,
-    "lon": -73.96028,
-    "buzz_score": 54,
+    "category": "sight",
+    "subtype": "park",
+    "neighborhood": "New York",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.726111,
+    "lon": -73.981389,
+    "buzz_score": 72,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 29,
     "total_views": 0,
     "platforms": [
-      "reddit"
+      "instagram"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"My ultimate vice that will one day bankrupt me - Work/Cafe/Restaurant/Bars in New York City. I've orga…\"",
-    "guide_match": "Michelin Selected",
+    "viral_hook": "Notable Sight favorite ranking among top-tagged spots in East Village & LES.",
+    "guide_match": "Notable Sight",
     "score_breakdown": {
-      "creators": 12,
-      "views": 20,
-      "cross_platform": 16,
-      "recency": 6
+      "volume": 31,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
     },
     "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/FoodNYC",
-        "metric_label": "436 upvotes",
-        "age": "6w ago",
-        "excerpt": "My ultimate vice that will one day bankrupt me - Work/Cafe/Restaurant/Bars in New York City. I've organized a list based on my ow…",
-        "url": "https://www.reddit.com/r/FoodNYC/comments/1xx07lc/my_ultimate_vice_that_will_one_day_bankrupt_me/"
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#26 in East Village & LES",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in East Village & LES (E 10th St)",
+        "url": "https://www.instagram.com/explore/locations/104070779629095/"
       }
     ]
   },
   {
-    "id": "new-york-graciela",
-    "matched_place_id": "mich-new-york-graciela",
-    "name": "Graciela",
+    "id": "new-york-le-bernardin",
+    "matched_place_id": "mich-new-york-le-bernardin",
+    "name": "Le Bernardin",
     "city_slug": "new-york",
     "category": "dining",
-    "subtype": "cafe",
+    "subtype": "sushi",
     "neighborhood": "NY",
     "price_tier": 4,
     "price_label": "$$$$",
-    "lat": 40.73702,
-    "lon": -74.00155,
-    "buzz_score": 54,
+    "lat": 40.761432,
+    "lon": -73.981684,
+    "buzz_score": 72,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
-      "tiktok"
+      "reddit"
     ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Michelin Selected spot trending on TikTok: \"The top 10 rated new NYC restaurants of 2026, based on 80 million ratings this year on Beli. Let us kn…\"",
-    "guide_match": "Michelin Selected",
+    "viral_hook": "3 Michelin Stars pick trending on Reddit: \"The clear number one overall best restaurant in NYC\"",
+    "guide_match": "3 Michelin Stars",
     "score_breakdown": {
-      "creators": 12,
-      "views": 25,
-      "cross_platform": 9,
+      "volume": 29,
+      "reach": 32,
+      "multi_platform": 3,
       "recency": 8
     },
     "top_mentions": [
       {
-        "platform": "tiktok",
-        "handle": "@beli_eats",
-        "metric_label": "10K likes",
+        "platform": "reddit",
+        "handle": "r/FoodNYC",
+        "metric_label": "1.1K upvotes",
         "age": "3w ago",
-        "excerpt": "The top 10 rated new NYC restaurants of 2026, based on 80 million ratings this year on Beli. Let us know what you think should ha…",
-        "url": "https://www.tiktok.com/@beli_eats/video/7715236515500035342"
+        "excerpt": "The clear number one overall best restaurant in NYC",
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1yfjmqb/the_clear_number_one_overall_best_restaurant_in/"
       }
     ]
   },
   {
-    "id": "new-york-minetta-tavern",
-    "matched_place_id": "mich-new-york-minetta-tavern",
-    "name": "Minetta Tavern",
+    "id": "new-york-times-square",
+    "matched_place_id": "wd-new-york-times-square",
+    "name": "Times Square",
+    "city_slug": "new-york",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "New York",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.7575,
+    "lon": -73.985833,
+    "buzz_score": 72,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Iconic Landmark pick trending on TikTok: \"Save this charming NYC hotel for your next trip 🗽✨ 🏨 Boutique hotel with classic NYC charm 🥐 Complimen…\"",
+    "guide_match": "Iconic Landmark",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 34,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@kevin.ling80",
+        "metric_label": "5.3K likes",
+        "age": "2mo ago",
+        "excerpt": "Save this charming NYC hotel for your next trip 🗽✨ 🏨 Boutique hotel with classic NYC charm 🥐 Complimentary continental breakfast…",
+        "url": "https://www.tiktok.com/@kevin.ling80/video/7701181119277911327"
+      }
+    ]
+  },
+  {
+    "id": "new-york-bowery-palace",
+    "matched_place_id": "ov-new-york-bowery-palace",
+    "name": "Bowery Palace",
+    "city_slug": "new-york",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "New York",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.72576,
+    "lon": -73.991844,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 15,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Curated Activity favorite ranking among top-tagged spots in East Village & LES.",
+    "guide_match": "Curated Activity",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#28 in East Village & LES",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in East Village & LES (335 Bowery)",
+        "url": "https://www.instagram.com/explore/locations/62922649006/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-new-hyde-park",
+    "matched_place_id": null,
+    "name": "New Hyde Park",
+    "city_slug": "new-york",
+    "category": "sight",
+    "subtype": "park",
+    "neighborhood": "New York",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.735,
+    "lon": -73.6883,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 15,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around New York cafe.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#29 in New York cafe",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in New York cafe",
+        "url": "https://www.instagram.com/explore/locations/107813872585618/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-tomo21-sushi",
+    "matched_place_id": null,
+    "name": "Tomo21 Sushi",
     "city_slug": "new-york",
     "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "NY",
+    "subtype": "sushi",
+    "neighborhood": "SoHo & West Village",
     "price_tier": 3,
     "price_label": "$$$",
-    "lat": 40.729992,
-    "lon": -74.000535,
-    "buzz_score": 54,
+    "lat": 40.727691,
+    "lon": -74.00021,
+    "buzz_score": 70,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 15,
     "total_views": 0,
     "platforms": [
-      "reddit"
+      "instagram"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"My ultimate vice that will one day bankrupt me - Work/Cafe/Restaurant/Bars in New York City. I've orga…\"",
-    "guide_match": "Michelin Selected",
+    "viral_hook": "Popular social check-in hotspot around SoHo & West Village.",
+    "guide_match": null,
     "score_breakdown": {
-      "creators": 12,
-      "views": 20,
-      "cross_platform": 16,
-      "recency": 6
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
     },
     "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/FoodNYC",
-        "metric_label": "436 upvotes",
-        "age": "6w ago",
-        "excerpt": "My ultimate vice that will one day bankrupt me - Work/Cafe/Restaurant/Bars in New York City. I've organized a list based on my ow…",
-        "url": "https://www.reddit.com/r/FoodNYC/comments/1xx07lc/my_ultimate_vice_that_will_one_day_bankrupt_me/"
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#28 in SoHo & West Village",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in SoHo & West Village (172 Thompson St)",
+        "url": "https://www.instagram.com/explore/locations/113985981966179/"
       }
     ]
   },
   {
-    "id": "new-york-russ-daughters-cafe",
-    "matched_place_id": "mich-new-york-russ-daughters-cafe",
-    "name": "Russ & Daughters Cafe",
+    "id": "new-york-washington-square-park",
+    "matched_place_id": null,
+    "name": "Washington Square Park",
     "city_slug": "new-york",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "NY",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 40.719531,
-    "lon": -73.989548,
-    "buzz_score": 54,
+    "category": "sight",
+    "subtype": "park",
+    "neighborhood": "SoHo & West Village",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.73089,
+    "lon": -73.997333,
+    "buzz_score": 70,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 15,
     "total_views": 0,
     "platforms": [
-      "reddit"
+      "instagram"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Bib Gourmand spot trending on Reddit: \"My ultimate vice that will one day bankrupt me - Work/Cafe/Restaurant/Bars in New York City. I've orga…\"",
-    "guide_match": "Bib Gourmand",
+    "viral_hook": "Popular social check-in hotspot around SoHo & West Village.",
+    "guide_match": null,
     "score_breakdown": {
-      "creators": 12,
-      "views": 20,
-      "cross_platform": 16,
-      "recency": 6
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
     },
     "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/FoodNYC",
-        "metric_label": "436 upvotes",
-        "age": "6w ago",
-        "excerpt": "My ultimate vice that will one day bankrupt me - Work/Cafe/Restaurant/Bars in New York City. I've organized a list based on my ow…",
-        "url": "https://www.reddit.com/r/FoodNYC/comments/1xx07lc/my_ultimate_vice_that_will_one_day_bankrupt_me/"
-      }
-    ]
-  },
-  {
-    "id": "new-york-daniel",
-    "matched_place_id": "mich-new-york-daniel",
-    "name": "Daniel",
-    "city_slug": "new-york",
-    "category": "dining",
-    "subtype": "fine_dining",
-    "neighborhood": "NY",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 40.766752,
-    "lon": -73.967504,
-    "buzz_score": 53,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "1 Michelin Star spot trending on Reddit: \"Best high end NYC restaurant to go to treat yourself to\"",
-    "guide_match": "1 Michelin Star",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 19,
-      "cross_platform": 16,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/finedining",
-        "metric_label": "45 upvotes",
-        "age": "3mo ago",
-        "excerpt": "Best high end NYC restaurant to go to treat yourself to?",
-        "url": "https://www.reddit.com/r/finedining/comments/1x2vl2e/best_high_end_nyc_restaurant_to_go_to_treat/"
-      }
-    ]
-  },
-  {
-    "id": "new-york-claud",
-    "matched_place_id": "mich-new-york-claud",
-    "name": "Claud",
-    "city_slug": "new-york",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "NY",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 40.730784,
-    "lon": -73.98942,
-    "buzz_score": 48,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"Heading to NYC and don't want to leave with regrets\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 18,
-      "cross_platform": 16,
-      "recency": 2
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/FoodNYC",
-        "metric_label": "8 upvotes",
-        "age": "8mo ago",
-        "excerpt": "Heading to NYC and don't want to leave with regrets",
-        "url": "https://www.reddit.com/r/FoodNYC/comments/1t5sr85/heading_to_nyc_and_dont_want_to_leave_with_regrets/"
-      }
-    ]
-  },
-  {
-    "id": "new-york-soothr",
-    "matched_place_id": "mich-new-york-soothr",
-    "name": "Soothr",
-    "city_slug": "new-york",
-    "category": "dining",
-    "subtype": "ramen",
-    "neighborhood": "NY",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 40.732406,
-    "lon": -73.987438,
-    "buzz_score": 48,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"Heading to NYC and don't want to leave with regrets\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 18,
-      "cross_platform": 16,
-      "recency": 2
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/FoodNYC",
-        "metric_label": "8 upvotes",
-        "age": "8mo ago",
-        "excerpt": "Heading to NYC and don't want to leave with regrets",
-        "url": "https://www.reddit.com/r/FoodNYC/comments/1t5sr85/heading_to_nyc_and_dont_want_to_leave_with_regrets/"
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#30 in SoHo & West Village",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in SoHo & West Village (29 MacDougal St)",
+        "url": "https://www.instagram.com/explore/locations/1449409778682953/"
       }
     ]
   },
@@ -652,19 +1378,20 @@
     "price_label": "$$$$",
     "lat": 40.735271,
     "lon": -74.000495,
-    "buzz_score": 47,
+    "buzz_score": 67,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 14648,
     "platforms": [
       "instagram"
     ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Michelin Selected spot trending on Instagram: \"We ❤️ NYC and all the food! -\"",
+    "viral_hook": "Michelin Selected pick trending on Instagram: \"We ❤️ NYC and all the food! -\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
-      "creators": 12,
-      "views": 22,
-      "cross_platform": 9,
+      "volume": 29,
+      "reach": 31,
+      "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
@@ -690,19 +1417,20 @@
     "price_label": "$",
     "lat": 40.728835,
     "lon": -73.984827,
-    "buzz_score": 47,
+    "buzz_score": 67,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 14648,
     "platforms": [
       "instagram"
     ],
-    "sentiment_tag": "Rising on TikTok",
     "viral_hook": "Trending on Instagram — \"We ❤️ NYC and all the food! -\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 12,
-      "views": 22,
-      "cross_platform": 9,
+      "volume": 29,
+      "reach": 31,
+      "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
@@ -717,78 +1445,197 @@
     ]
   },
   {
-    "id": "new-york-kabawa",
-    "matched_place_id": "mich-new-york-kabawa",
-    "name": "Kabawa",
+    "id": "new-york-cafe-sabarsky",
+    "matched_place_id": "mich-new-york-cafe-sabarsky",
+    "name": "Café Sabarsky",
     "city_slug": "new-york",
     "category": "dining",
-    "subtype": "bistro",
+    "subtype": "cafe",
     "neighborhood": "NY",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 40.725057,
-    "lon": -73.99158,
-    "buzz_score": 45,
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 40.78131,
+    "lon": -73.96028,
+    "buzz_score": 67,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Mixed Reddit Hype",
-    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"Is Kabawa fairly overrated as a restaurant recently\"",
+    "viral_hook": "Michelin Selected pick trending on Reddit: \"My ultimate vice that will one day bankrupt me - Work/Cafe/Restaurant/Bars in New York City. I've orga…\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
-      "creators": 12,
-      "views": 16,
-      "cross_platform": 11,
+      "volume": 29,
+      "reach": 29,
+      "multi_platform": 3,
       "recency": 6
     },
     "top_mentions": [
       {
         "platform": "reddit",
         "handle": "r/FoodNYC",
-        "metric_label": "25 comments",
+        "metric_label": "436 upvotes",
         "age": "6w ago",
-        "excerpt": "Is Kabawa fairly overrated as a restaurant recently?",
-        "url": "https://www.reddit.com/r/FoodNYC/comments/1xz8ife/is_kabawa_fairly_overrated_as_a_restaurant/"
+        "excerpt": "My ultimate vice that will one day bankrupt me - Work/Cafe/Restaurant/Bars in New York City. I've organized a list based on my ow…",
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1xx07lc/my_ultimate_vice_that_will_one_day_bankrupt_me/"
       }
     ]
   },
   {
-    "id": "new-york-cote-korean-steakhouse",
-    "matched_place_id": null,
-    "name": "Cote Korean Steakhouse",
+    "id": "new-york-minetta-tavern",
+    "matched_place_id": "mich-new-york-minetta-tavern",
+    "name": "Minetta Tavern",
     "city_slug": "new-york",
     "category": "dining",
-    "subtype": "fine_dining",
-    "neighborhood": "Flatiron",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": null,
-    "lon": null,
-    "buzz_score": 44,
+    "subtype": "cafe",
+    "neighborhood": "NY",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 40.729992,
+    "lon": -74.000535,
+    "buzz_score": 67,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "viral_hook": "Michelin Selected pick trending on Reddit: \"My ultimate vice that will one day bankrupt me - Work/Cafe/Restaurant/Bars in New York City. I've orga…\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/FoodNYC",
+        "metric_label": "436 upvotes",
+        "age": "6w ago",
+        "excerpt": "My ultimate vice that will one day bankrupt me - Work/Cafe/Restaurant/Bars in New York City. I've organized a list based on my ow…",
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1xx07lc/my_ultimate_vice_that_will_one_day_bankrupt_me/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-russ-daughters-cafe",
+    "matched_place_id": "mich-new-york-russ-daughters-cafe",
+    "name": "Russ & Daughters Cafe",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "NY",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 40.719531,
+    "lon": -73.989548,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "viral_hook": "Bib Gourmand pick trending on Reddit: \"My ultimate vice that will one day bankrupt me - Work/Cafe/Restaurant/Bars in New York City. I've orga…\"",
+    "guide_match": "Bib Gourmand",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/FoodNYC",
+        "metric_label": "436 upvotes",
+        "age": "6w ago",
+        "excerpt": "My ultimate vice that will one day bankrupt me - Work/Cafe/Restaurant/Bars in New York City. I've organized a list based on my ow…",
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1xx07lc/my_ultimate_vice_that_will_one_day_bankrupt_me/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-the-manner",
+    "matched_place_id": "svami-new-york-the-manner",
+    "name": "The Manner",
+    "city_slug": "new-york",
+    "category": "stay",
+    "subtype": "luxury",
+    "neighborhood": "New York",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 40.74087,
+    "lon": -73.9888,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "tiktok"
     ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Trending on TikTok — \"✨ BOUJEE SUSIE’S TOP 5 NEW YORK RESTAURANTS 1. THE GRILL 🥩 Old-school Manhattan glamour. Huge dining r…\"",
-    "guide_match": null,
+    "viral_hook": "Luxury Guide pick trending on TikTok: \"♥️The Manner is a stylish boutique hotel in the heart of SoHo, known for its distinctive design, priva…\"",
+    "guide_match": "Luxury Guide",
     "score_breakdown": {
-      "creators": 12,
-      "views": 19,
-      "cross_platform": 9,
+      "volume": 29,
+      "reach": 31,
+      "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
       {
         "platform": "tiktok",
-        "handle": "@boujeesusietravels",
-        "metric_label": "481 likes",
-        "age": "4mo ago",
-        "excerpt": "✨ BOUJEE SUSIE’S TOP 5 NEW YORK RESTAURANTS 1. THE GRILL 🥩 Old-school Manhattan glamour. Huge dining room, iconic interiors and s…",
-        "url": "https://www.tiktok.com/@boujeesusietravels/video/7675649943339552022"
+        "handle": "@travelask.world",
+        "metric_label": "1.7K likes",
+        "age": "3mo ago",
+        "excerpt": "♥️The Manner is a stylish boutique hotel in the heart of SoHo, known for its distinctive design, private spaces, and its own dini…",
+        "url": "https://www.tiktok.com/@travelask.world/video/7686435882471279879"
+      }
+    ]
+  },
+  {
+    "id": "new-york-daniel",
+    "matched_place_id": "mich-new-york-daniel",
+    "name": "Daniel",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "fine_dining",
+    "neighborhood": "NY",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 40.766752,
+    "lon": -73.967504,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "viral_hook": "1 Michelin Star pick trending on Reddit: \"Best high end NYC restaurant to go to treat yourself to\"",
+    "guide_match": "1 Michelin Star",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/finedining",
+        "metric_label": "45 upvotes",
+        "age": "3mo ago",
+        "excerpt": "Best high end NYC restaurant to go to treat yourself to?",
+        "url": "https://www.reddit.com/r/finedining/comments/1x2vl2e/best_high_end_nyc_restaurant_to_go_to_treat/"
       }
     ]
   },
@@ -804,19 +1651,20 @@
     "price_label": "$$$$",
     "lat": 40.719162,
     "lon": -74.00001,
-    "buzz_score": 44,
+    "buzz_score": 64,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "tiktok"
     ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "1 Michelin Star spot trending on TikTok: \"✨ BOUJEE SUSIE’S TOP 5 NEW YORK RESTAURANTS 1. THE GRILL 🥩 Old-school Manhattan glamour. Huge dining r…\"",
+    "viral_hook": "1 Michelin Star pick trending on TikTok: \"✨ BOUJEE SUSIE’S TOP 5 NEW YORK RESTAURANTS 1. THE GRILL 🥩 Old-school Manhattan glamour. Huge dining r…\"",
     "guide_match": "1 Michelin Star",
     "score_breakdown": {
-      "creators": 12,
-      "views": 19,
-      "cross_platform": 9,
+      "volume": 29,
+      "reach": 28,
+      "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
@@ -842,19 +1690,20 @@
     "price_label": "$$$$",
     "lat": 40.708102,
     "lon": -74.008772,
-    "buzz_score": 44,
+    "buzz_score": 64,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "tiktok"
     ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Michelin Selected spot trending on TikTok: \"✨ BOUJEE SUSIE’S TOP 5 NEW YORK RESTAURANTS 1. THE GRILL 🥩 Old-school Manhattan glamour. Huge dining r…\"",
+    "viral_hook": "Michelin Selected pick trending on TikTok: \"✨ BOUJEE SUSIE’S TOP 5 NEW YORK RESTAURANTS 1. THE GRILL 🥩 Old-school Manhattan glamour. Huge dining r…\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
-      "creators": 12,
-      "views": 19,
-      "cross_platform": 9,
+      "volume": 29,
+      "reach": 28,
+      "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
@@ -880,19 +1729,20 @@
     "price_label": "$$$$",
     "lat": 40.758146,
     "lon": -73.972262,
-    "buzz_score": 44,
+    "buzz_score": 64,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "tiktok"
     ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Michelin Selected spot trending on TikTok: \"✨ BOUJEE SUSIE’S TOP 5 NEW YORK RESTAURANTS 1. THE GRILL 🥩 Old-school Manhattan glamour. Huge dining r…\"",
+    "viral_hook": "Michelin Selected pick trending on TikTok: \"✨ BOUJEE SUSIE’S TOP 5 NEW YORK RESTAURANTS 1. THE GRILL 🥩 Old-school Manhattan glamour. Huge dining r…\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
-      "creators": 12,
-      "views": 19,
-      "cross_platform": 9,
+      "volume": 29,
+      "reach": 28,
+      "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
@@ -903,6 +1753,45 @@
         "age": "4mo ago",
         "excerpt": "✨ BOUJEE SUSIE’S TOP 5 NEW YORK RESTAURANTS 1. THE GRILL 🥩 Old-school Manhattan glamour. Huge dining room, iconic interiors and s…",
         "url": "https://www.tiktok.com/@boujeesusietravels/video/7675649943339552022"
+      }
+    ]
+  },
+  {
+    "id": "new-york-kabawa",
+    "matched_place_id": "mich-new-york-kabawa",
+    "name": "Kabawa",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "NY",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 40.725057,
+    "lon": -73.99158,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "viral_hook": "Michelin Selected pick trending on Reddit: \"Is Kabawa fairly overrated as a restaurant recently\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/FoodNYC",
+        "metric_label": "25 comments",
+        "age": "6w ago",
+        "excerpt": "Is Kabawa fairly overrated as a restaurant recently?",
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1xz8ife/is_kabawa_fairly_overrated_as_a_restaurant/"
       }
     ]
   },
@@ -918,19 +1807,20 @@
     "price_label": "$",
     "lat": 40.730567,
     "lon": -74.002092,
-    "buzz_score": 42,
+    "buzz_score": 61,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "instagram"
     ],
-    "sentiment_tag": "Rising on TikTok",
     "viral_hook": "Trending on Instagram — \"These NYC food spots need to be on your list >>> Joe’s Pizza was a WINNER for me! Even though it is hy…\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 12,
-      "views": 17,
-      "cross_platform": 9,
+      "volume": 29,
+      "reach": 25,
+      "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
@@ -941,6 +1831,162 @@
         "age": "5mo ago",
         "excerpt": "These NYC food spots need to be on your list >>> Joe’s Pizza was a WINNER for me! Even though it is hyped on socials & is a spot…",
         "url": "https://www.instagram.com/p/DbnOc8fjG75/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-cafeteria-restaurant",
+    "matched_place_id": null,
+    "name": "Cafeteria Restaurant",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "New York",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.74051,
+    "lon": -73.99804,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 120,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Gaining momentum across Instagram food and travel creators.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@cafeterianyc",
+        "metric_label": "120 views",
+        "age": "3w ago",
+        "excerpt": "It's a total vibe.",
+        "url": "https://www.instagram.com/reel/DgiB5MHBi1W/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-claud",
+    "matched_place_id": "mich-new-york-claud",
+    "name": "Claud",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "NY",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 40.730784,
+    "lon": -73.98942,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "viral_hook": "Michelin Selected pick trending on Reddit: \"Heading to NYC and don't want to leave with regrets\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/FoodNYC",
+        "metric_label": "8 upvotes",
+        "age": "8mo ago",
+        "excerpt": "Heading to NYC and don't want to leave with regrets",
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1t5sr85/heading_to_nyc_and_dont_want_to_leave_with_regrets/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-soothr",
+    "matched_place_id": "mich-new-york-soothr",
+    "name": "Soothr",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "ramen",
+    "neighborhood": "NY",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 40.732406,
+    "lon": -73.987438,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "reddit"
+    ],
+    "viral_hook": "Michelin Selected pick trending on Reddit: \"Heading to NYC and don't want to leave with regrets\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "reddit",
+        "handle": "r/FoodNYC",
+        "metric_label": "8 upvotes",
+        "age": "8mo ago",
+        "excerpt": "Heading to NYC and don't want to leave with regrets",
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1t5sr85/heading_to_nyc_and_dont_want_to_leave_with_regrets/"
+      }
+    ]
+  },
+  {
+    "id": "new-york-five-acres-nyc",
+    "matched_place_id": null,
+    "name": "Five Acres NYC",
+    "city_slug": "new-york",
+    "category": "dining",
+    "subtype": "street_food",
+    "neighborhood": "New York",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 40.75928,
+    "lon": -73.979671,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram — \"elevated camp food right in the heart of NYC! I'm at camp @5acres_nyc eating their wagyu corn dog, bur…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@jeremyjacobowitz",
+        "metric_label": "12 comments",
+        "age": "3mo ago",
+        "excerpt": "elevated camp food right in the heart of NYC! I'm at camp @5acres_nyc eating their wagyu corn dog, burger, tots, and more",
+        "url": "https://www.instagram.com/reel/DdcEcPwJHRC/"
       }
     ]
   }

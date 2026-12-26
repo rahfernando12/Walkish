@@ -1,5 +1,615 @@
 [
   {
+    "id": "london-borough-market",
+    "matched_place_id": null,
+    "name": "Borough Market",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.505676,
+    "lon": -0.0911,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 2,
+    "video_count": 353,
+    "total_views": 0,
+    "platforms": [
+      "instagram",
+      "reddit"
+    ],
+    "viral_hook": "Trending on Instagram & Reddit — \"First Time Travelling to London - Overwhelmed by options\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 29,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark",
+        "url": "https://www.instagram.com/explore/locations/322912337786720/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "48 upvotes",
+        "age": "3mo ago",
+        "excerpt": "London Food! Help me cut this list!",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
+      },
+      {
+        "platform": "reddit",
+        "handle": "r/LondonFood",
+        "metric_label": "2 upvotes",
+        "age": "11mo ago",
+        "excerpt": "First Time Travelling to London - Overwhelmed by options!",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1qql5tv/first_time_travelling_to_london_overwhelmed_by/"
+      }
+    ]
+  },
+  {
+    "id": "london-borough-road-gallery",
+    "matched_place_id": null,
+    "name": "Borough Road Gallery",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "museum",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.505485,
+    "lon": -0.090737,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 379,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (8 Southwark Street)",
+        "url": "https://www.instagram.com/explore/locations/146210155448494/"
+      }
+    ]
+  },
+  {
+    "id": "london-borough-market-kitchen",
+    "matched_place_id": null,
+    "name": "Borough Market Kitchen",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.506099,
+    "lon": -0.090657,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 365,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (Winchester Walk)",
+        "url": "https://www.instagram.com/explore/locations/126162914911117/"
+      }
+    ]
+  },
+  {
+    "id": "london-milk-honey-bar",
+    "matched_place_id": null,
+    "name": "Milk & Honey (bar)",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bar",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.513691,
+    "lon": -0.136468,
+    "buzz_score": 81,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 323,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Soho & Covent Garden.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Soho & Covent Garden (61 Poland Street)",
+        "url": "https://www.instagram.com/explore/locations/147977628567387/"
+      }
+    ]
+  },
+  {
+    "id": "london-monmouth-coffee-company",
+    "matched_place_id": null,
+    "name": "Monmouth Coffee Company",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.505539,
+    "lon": -0.091384,
+    "buzz_score": 81,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 323,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (2 Park St)",
+        "url": "https://www.instagram.com/explore/locations/441561982558162/"
+      }
+    ]
+  },
+  {
+    "id": "london-restaurant-takeaway-staff",
+    "matched_place_id": null,
+    "name": "Restaurant & Takeaway Staff",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "London",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.420294,
+    "lon": -0.296553,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 309,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around London restaurant.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in London restaurant",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in London restaurant",
+        "url": "https://www.instagram.com/explore/locations/112775538066041/"
+      }
+    ]
+  },
+  {
+    "id": "london-london-eye",
+    "matched_place_id": "wd-london-london-eye",
+    "name": "London Eye",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "London",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.503333,
+    "lon": -0.119722,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 226,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Iconic Landmark pick trending on Instagram: \"From street food to chic dining, options are endless in London 😋 Which one would you choose ? 👇\"",
+    "guide_match": "Iconic Landmark",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in London bakery",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in London bakery (Riverside Building, County Hall, Westminster Bridge Rd, County Hall, Westminster Bridge Rd)",
+        "url": "https://www.instagram.com/explore/locations/51878489215/"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@atelierdekinza",
+        "metric_label": "2 comments",
+        "age": "7w ago",
+        "excerpt": "From street food to chic dining, options are endless in London 😋 Which one would you choose ? 👇",
+        "url": "https://www.instagram.com/p/DfjzKxwjpoW/"
+      }
+    ]
+  },
+  {
+    "id": "london-roast",
+    "matched_place_id": null,
+    "name": "Roast",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.50563,
+    "lon": -0.091222,
+    "buzz_score": 78,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 267,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (The Floral Hall, Stoney St)",
+        "url": "https://www.instagram.com/explore/locations/543150642393724/"
+      }
+    ]
+  },
+  {
+    "id": "london-sea-life-london-aquariumtm",
+    "matched_place_id": null,
+    "name": "SEA LIFE London Aquarium™",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "London",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.501603,
+    "lon": -0.119404,
+    "buzz_score": 78,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 267,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around London bakery.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in London bakery",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in London bakery (Riverside Building  County Hall, Westminster Bridge Road)",
+        "url": "https://www.instagram.com/explore/locations/127759097240561/"
+      }
+    ]
+  },
+  {
+    "id": "london-bistrot-walluc",
+    "matched_place_id": null,
+    "name": "Bistrot Walluc",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.524343,
+    "lon": -0.075248,
+    "buzz_score": 77,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 253,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Shoreditch.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Shoreditch",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Shoreditch (40 Redchurch St)",
+        "url": "https://www.instagram.com/explore/locations/104393088046950/"
+      }
+    ]
+  },
+  {
+    "id": "london-national-portrait-gallery",
+    "matched_place_id": "wd-london-national-portrait-gallery",
+    "name": "National Portrait Gallery",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "museum",
+    "neighborhood": "London",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.509444,
+    "lon": -0.128056,
+    "buzz_score": 77,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 253,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top Attraction favorite ranking among top-tagged spots in London bakery.",
+    "guide_match": "Top Attraction",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in London bakery",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in London bakery (Trafalgar Square)",
+        "url": "https://www.instagram.com/explore/locations/83395535556/"
+      }
+    ]
+  },
+  {
+    "id": "london-boundary-rooftop",
+    "matched_place_id": null,
+    "name": "Boundary Rooftop",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bar",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.524385,
+    "lon": -0.076327,
+    "buzz_score": 77,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 239,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Shoreditch.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Shoreditch",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Shoreditch (2-4 Boundary Street)",
+        "url": "https://www.instagram.com/explore/locations/142865945724034/"
+      }
+    ]
+  },
+  {
+    "id": "london-furness-fish-market",
+    "matched_place_id": null,
+    "name": "Furness fish market",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.50559,
+    "lon": -0.090438,
+    "buzz_score": 77,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 239,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (Borough Market, 8 Southwark St)",
+        "url": "https://www.instagram.com/explore/locations/102117616241835/"
+      }
+    ]
+  },
+  {
+    "id": "london-bourough-market-london",
+    "matched_place_id": null,
+    "name": "Bourough Market London",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.505503,
+    "lon": -0.090425,
+    "buzz_score": 76,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 225,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (8 Southwark Street)",
+        "url": "https://www.instagram.com/explore/locations/477362395712512/"
+      }
+    ]
+  },
+  {
+    "id": "london-london-bridge",
+    "matched_place_id": null,
+    "name": "London Bridge",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.508088,
+    "lon": -0.087673,
+    "buzz_score": 76,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 211,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (King William St)",
+        "url": "https://www.instagram.com/explore/locations/1081444665061027/"
+      }
+    ]
+  },
+  {
     "id": "london-buns-from-home",
     "matched_place_id": null,
     "name": "Buns From Home",
@@ -11,20 +621,21 @@
     "price_label": "$",
     "lat": 51.516147,
     "lon": -0.204471,
-    "buzz_score": 60,
+    "buzz_score": 73,
+    "is_hot": false,
     "creator_count": 2,
+    "video_count": 2,
     "total_views": 0,
     "platforms": [
       "reddit",
       "tiktok"
     ],
-    "sentiment_tag": "Mixed Reddit Hype",
-    "viral_hook": "Buzzing on Reddit & TikTok with mixed Reddit wait-time notes — \"London Food! Help me cut this list\"",
+    "viral_hook": "Trending on Reddit & TikTok — \"London Food! Help me cut this list\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 18,
-      "views": 24,
-      "cross_platform": 12,
+      "volume": 30,
+      "reach": 29,
+      "multi_platform": 8,
       "recency": 6
     },
     "top_mentions": [
@@ -47,6 +658,318 @@
     ]
   },
   {
+    "id": "london-london-zoo",
+    "matched_place_id": "wd-london-london-zoo",
+    "name": "London Zoo",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "London",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.535556,
+    "lon": -0.155833,
+    "buzz_score": 73,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 183,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top Attraction favorite ranking among top-tagged spots in London bakery.",
+    "guide_match": "Top Attraction",
+    "score_breakdown": {
+      "volume": 33,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in London bakery",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in London bakery (Outer Circle, Regent's Park, London NW1 4RY)",
+        "url": "https://www.instagram.com/explore/locations/143443692358764/"
+      }
+    ]
+  },
+  {
+    "id": "london-borough-market-london",
+    "matched_place_id": null,
+    "name": "Borough Market London",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.505368,
+    "lon": -0.090815,
+    "buzz_score": 71,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 141,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark",
+        "url": "https://www.instagram.com/explore/locations/379136185439921/"
+      }
+    ]
+  },
+  {
+    "id": "london-the-ivy-soho-brasserie",
+    "matched_place_id": null,
+    "name": "The Ivy Soho Brasserie",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.513742,
+    "lon": -0.135758,
+    "buzz_score": 69,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 113,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Soho & Covent Garden.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Soho & Covent Garden (26-28 Broadwick St)",
+        "url": "https://www.instagram.com/explore/locations/122943751642544/"
+      }
+    ]
+  },
+  {
+    "id": "london-the-market-porter",
+    "matched_place_id": null,
+    "name": "The Market Porter",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.505245,
+    "lon": -0.09113,
+    "buzz_score": 69,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 113,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (9 Stoney St)",
+        "url": "https://www.instagram.com/explore/locations/127281513991013/"
+      }
+    ]
+  },
+  {
+    "id": "london-the-ginger-pig",
+    "matched_place_id": null,
+    "name": "The Ginger Pig",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.505569,
+    "lon": -0.091233,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 99,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (Borough Market, Borough High St)",
+        "url": "https://www.instagram.com/explore/locations/218470611518571/"
+      }
+    ]
+  },
+  {
+    "id": "london-savours-london-restaurant-cafe",
+    "matched_place_id": null,
+    "name": "Savours London Restaurant&cafe",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "cafe",
+    "neighborhood": "London",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.41718,
+    "lon": -0.15202,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around London restaurant.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in London restaurant",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in London restaurant (192 Streatham Rd, Mitcham)",
+        "url": "https://www.instagram.com/explore/locations/628065760390329/"
+      }
+    ]
+  },
+  {
+    "id": "london-behind",
+    "matched_place_id": "mich-london-behind",
+    "name": "Behind",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "sushi",
+    "neighborhood": "London Fields",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 51.539231,
+    "lon": -0.057557,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "1 Michelin Star pick trending on TikTok: \"Canary Wharf’s newest restaurant / bar - Alto 19 🐆 You will find this on the 19th floor of the Locke L…\"",
+    "guide_match": "1 Michelin Star",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 34,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@duodine",
+        "metric_label": "36.9K likes",
+        "age": "4w ago",
+        "excerpt": "Canary Wharf’s newest restaurant / bar - Alto 19 🐆 You will find this on the 19th floor of the Locke London and open until 10pm!…",
+        "url": "https://www.tiktok.com/@duodine/video/7712928101474258198"
+      }
+    ]
+  },
+  {
+    "id": "london-kricket",
+    "matched_place_id": "mich-london-kricket",
+    "name": "Kricket",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Soho",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.510769,
+    "lon": -0.135363,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Bib Gourmand pick trending on TikTok: \"Canary Wharf’s newest restaurant / bar - Alto 19 🐆 You will find this on the 19th floor of the Locke L…\"",
+    "guide_match": "Bib Gourmand",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 34,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@duodine",
+        "metric_label": "36.9K likes",
+        "age": "4w ago",
+        "excerpt": "Canary Wharf’s newest restaurant / bar - Alto 19 🐆 You will find this on the 19th floor of the Locke London and open until 10pm!…",
+        "url": "https://www.tiktok.com/@duodine/video/7712928101474258198"
+      }
+    ]
+  },
+  {
     "id": "london-the-wolseley",
     "matched_place_id": "mich-london-the-wolseley",
     "name": "The Wolseley",
@@ -58,19 +981,20 @@
     "price_label": "$$$",
     "lat": 51.50746,
     "lon": -0.141024,
-    "buzz_score": 57,
+    "buzz_score": 66,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "tiktok"
     ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Michelin Selected spot trending on TikTok: \"Taste over gimmicks, always. Here are my top five London spots for hot chocolate purists. Featuring: P…\"",
+    "viral_hook": "Michelin Selected pick trending on TikTok: \"Taste over gimmicks, always. Here are my top five London spots for hot chocolate purists. Featuring: P…\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
-      "creators": 12,
-      "views": 30,
-      "cross_platform": 9,
+      "volume": 22,
+      "reach": 35,
+      "multi_platform": 3,
       "recency": 6
     },
     "top_mentions": [
@@ -81,6 +1005,630 @@
         "age": "7w ago",
         "excerpt": "Taste over gimmicks, always. Here are my top five London spots for hot chocolate purists. Featuring: Pierre Marcolini William Cur…",
         "url": "https://www.tiktok.com/@sibearita/video/7705881521621748995"
+      }
+    ]
+  },
+  {
+    "id": "london-imperial-war-museum-london",
+    "matched_place_id": null,
+    "name": "Imperial War Museum London",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "museum",
+    "neighborhood": "London",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.495964,
+    "lon": -0.108643,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 71,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around London bakery.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#23 in London bakery",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in London bakery (Lambeth Road)",
+        "url": "https://www.instagram.com/explore/locations/97951440478/"
+      }
+    ]
+  },
+  {
+    "id": "london-tacos-padre",
+    "matched_place_id": null,
+    "name": "Tacos Padre",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "street_food",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.506163,
+    "lon": -0.090755,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 57,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#24 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (The Borough Market Kitchen Padre, Winchester Walk, Jubilee)",
+        "url": "https://www.instagram.com/explore/locations/101725161333199/"
+      }
+    ]
+  },
+  {
+    "id": "london-charing-cross",
+    "matched_place_id": "wd-london-charing-cross",
+    "name": "Charing Cross",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "London",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.5073,
+    "lon": -0.12755,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Top Attraction pick trending on TikTok: \"ad This is Secretly Affordable London, cheap eats around the city where you’d least expect them! This…\"",
+    "guide_match": "Top Attraction",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 35,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@exploringlondon.uk",
+        "metric_label": "58K likes",
+        "age": "4mo ago",
+        "excerpt": "ad This is Secretly Affordable London, cheap eats around the city where you’d least expect them! This is funkynoodlelondon in Soh…",
+        "url": "https://www.tiktok.com/@exploringlondon.uk/video/7677134961245195552"
+      }
+    ]
+  },
+  {
+    "id": "london-london-borough-market",
+    "matched_place_id": null,
+    "name": "London Borough Market",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.505591,
+    "lon": -0.089926,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 43,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#25 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark",
+        "url": "https://www.instagram.com/explore/locations/410556805708106/"
+      }
+    ]
+  },
+  {
+    "id": "london-six-senses-london",
+    "matched_place_id": "svami-london-six-senses-london",
+    "name": "Six Senses London",
+    "city_slug": "london",
+    "category": "stay",
+    "subtype": "luxury",
+    "neighborhood": "London",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 51.50958,
+    "lon": -0.13454,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Luxury Guide pick trending on TikTok: \"one of london’s most beautiful coffee spots ☕️ tucked inside @sixsenseslondon, this café is such a hid…\"",
+    "guide_match": "Luxury Guide",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@whereis.tal",
+        "metric_label": "2.3K likes",
+        "age": "2d ago",
+        "excerpt": "one of london’s most beautiful coffee spots ☕️ tucked inside @sixsenseslondon, this café is such a hidden gem in bayswater. the s…",
+        "url": "https://www.tiktok.com/@whereis.tal/video/7722945463988571410"
+      }
+    ]
+  },
+  {
+    "id": "london-battersea-park",
+    "matched_place_id": "wd-london-battersea-park",
+    "name": "Battersea Park",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "park",
+    "neighborhood": "London",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.4793,
+    "lon": -0.1573,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Notable Sight pick trending on TikTok: \"london’s newest spot for seriously good pastries + coffee 🥐☕️ this cute café recently opened in batter…\"",
+    "guide_match": "Notable Sight",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@whereis.tal",
+        "metric_label": "1.8K likes",
+        "age": "3d ago",
+        "excerpt": "london’s newest spot for seriously good pastries + coffee 🥐☕️ this cute café recently opened in battersea and is sooo good for a…",
+        "url": "https://www.tiktok.com/@whereis.tal/video/7722425753274486034"
+      }
+    ]
+  },
+  {
+    "id": "london-the-connaught",
+    "matched_place_id": "pearl-london-the-connaught",
+    "name": "The Connaught",
+    "city_slug": "london",
+    "category": "stay",
+    "subtype": "luxury",
+    "neighborhood": "London",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 51.50958,
+    "lon": -0.13454,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "3 Michelin Keys pick trending on TikTok: \"The prettiest and yummiest London patisserie 🤍 📍Nicolas Rouzaud at The Connaught (Invite)\"",
+    "guide_match": "3 Michelin Keys",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 30,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@liza_kayyy",
+        "metric_label": "6.4K likes",
+        "age": "2mo ago",
+        "excerpt": "The prettiest and yummiest London patisserie 🤍 📍Nicolas Rouzaud at The Connaught (Invite)",
+        "url": "https://www.tiktok.com/@liza_kayyy/video/7698063093942799648"
+      }
+    ]
+  },
+  {
+    "id": "london-bread-ahead",
+    "matched_place_id": null,
+    "name": "Bread ahead",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.505951,
+    "lon": -0.090378,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 29,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#26 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (Borough Market, 8 Bedale Street)",
+        "url": "https://www.instagram.com/explore/locations/1555931127992691/"
+      }
+    ]
+  },
+  {
+    "id": "london-layla-bakery",
+    "matched_place_id": null,
+    "name": "Layla Bakery",
+    "city_slug": "london",
+    "category": "dining",
+    "subtype": "bakery",
+    "neighborhood": "Portobello",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.521698,
+    "lon": -0.210542,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok — \"📍Best Bakeries in LONDON Pastries are my friends, I LOVE them!! I do think the bakery scene and queue…\"",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@martinisandmunch",
+        "metric_label": "4.7K likes",
+        "age": "3mo ago",
+        "excerpt": "📍Best Bakeries in LONDON Pastries are my friends, I LOVE them!! I do think the bakery scene and queue is getting out of control i…",
+        "url": "https://www.tiktok.com/@martinisandmunch/video/7693984750167395606"
+      }
+    ]
+  },
+  {
+    "id": "london-arabica-borough-market",
+    "matched_place_id": null,
+    "name": "Arabica Borough Market",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "market",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.505759,
+    "lon": -0.09127,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 15,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#29 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (3 Rochester Walk)",
+        "url": "https://www.instagram.com/explore/locations/101238761282380/"
+      }
+    ]
+  },
+  {
+    "id": "london-gelateria-3-bis",
+    "matched_place_id": null,
+    "name": "Gelateria 3 Bis",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.505448,
+    "lon": -0.091504,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 15,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#27 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (4 Park Street)",
+        "url": "https://www.instagram.com/explore/locations/121139718026466/"
+      }
+    ]
+  },
+  {
+    "id": "london-millennium-bridge",
+    "matched_place_id": null,
+    "name": "Millennium Bridge",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.509529,
+    "lon": -0.098543,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 15,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#28 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (Thames Embankment)",
+        "url": "https://www.instagram.com/explore/locations/102174279029740/"
+      }
+    ]
+  },
+  {
+    "id": "london-old-st-paul-s-cathedral",
+    "matched_place_id": "wd-london-old-st-paul-s-cathedral",
+    "name": "Old St Paul's Cathedral",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "London",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.5136,
+    "lon": -0.098333,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 15,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top Attraction favorite ranking among top-tagged spots in London bakery.",
+    "guide_match": "Top Attraction",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#29 in London bakery",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in London bakery (st paul's churchyard)",
+        "url": "https://www.instagram.com/explore/locations/78127040067/"
+      }
+    ]
+  },
+  {
+    "id": "london-southwark-cathedral",
+    "matched_place_id": null,
+    "name": "Southwark Cathedral",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "landmark",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "lat": 51.506108,
+    "lon": -0.089599,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 15,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around Borough Market & Southwark.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#30 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (London Brg)",
+        "url": "https://www.instagram.com/explore/locations/62954914465/"
+      }
+    ]
+  },
+  {
+    "id": "london-tower-bridge",
+    "matched_place_id": null,
+    "name": "Tower Bridge",
+    "city_slug": "london",
+    "category": "sight",
+    "subtype": "viewpoint",
+    "neighborhood": "London",
+    "price_tier": 2,
+    "price_label": "$$",
+    "lat": 51.505503,
+    "lon": -0.075374,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 15,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Popular social check-in hotspot around London bakery.",
+    "guide_match": null,
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#30 in London bakery",
+        "age": "This week",
+        "excerpt": "Top-ranked Instagram location in London bakery (Tower Bridge Road)",
+        "url": "https://www.instagram.com/explore/locations/185921861457603/"
+      }
+    ]
+  },
+  {
+    "id": "london-the-langham-london",
+    "matched_place_id": "pearl-london-the-langham-london",
+    "name": "The Langham, London",
+    "city_slug": "london",
+    "category": "stay",
+    "subtype": "luxury",
+    "neighborhood": "London",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "lat": 51.50958,
+    "lon": -0.13454,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "2 Michelin Keys pick trending on TikTok: \"Italian coastal flavors in the heart of London 🍋🍝✨ 📍Sale e Pepe Mare, The Langham, London, England [ S…\"",
+    "guide_match": "2 Michelin Keys",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@luxurynsider",
+        "metric_label": "2.7K likes",
+        "age": "6mo ago",
+        "excerpt": "Italian coastal flavors in the heart of London 🍋🍝✨ 📍Sale e Pepe Mare, The Langham, London, England [ Sale e Pepe Mare, The Langha…",
+        "url": "https://www.tiktok.com/@luxurynsider/video/7661354439780928801"
       }
     ]
   },
@@ -96,19 +1644,20 @@
     "price_label": "$$$$",
     "lat": 51.511207,
     "lon": -0.139931,
-    "buzz_score": 54,
+    "buzz_score": 55,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "1 Michelin Star spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "viral_hook": "1 Michelin Star pick trending on Reddit: \"London most upvoted restaurants on a map\"",
     "guide_match": "1 Michelin Star",
     "score_breakdown": {
-      "creators": 12,
-      "views": 18,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 22,
+      "multi_platform": 3,
       "recency": 8
     },
     "top_mentions": [
@@ -134,19 +1683,20 @@
     "price_label": "$$",
     "lat": 51.513031,
     "lon": -0.130729,
-    "buzz_score": 54,
+    "buzz_score": 55,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Bib Gourmand spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "viral_hook": "Bib Gourmand pick trending on Reddit: \"London most upvoted restaurants on a map\"",
     "guide_match": "Bib Gourmand",
     "score_breakdown": {
-      "creators": 12,
-      "views": 18,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 22,
+      "multi_platform": 3,
       "recency": 8
     },
     "top_mentions": [
@@ -172,19 +1722,20 @@
     "price_label": "$$",
     "lat": 51.511651,
     "lon": -0.133937,
-    "buzz_score": 54,
+    "buzz_score": 55,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "viral_hook": "Michelin Selected pick trending on Reddit: \"London most upvoted restaurants on a map\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
-      "creators": 12,
-      "views": 18,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 22,
+      "multi_platform": 3,
       "recency": 8
     },
     "top_mentions": [
@@ -210,19 +1761,20 @@
     "price_label": "$$$",
     "lat": 51.512686,
     "lon": -0.091956,
-    "buzz_score": 54,
+    "buzz_score": 55,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "viral_hook": "Michelin Selected pick trending on Reddit: \"London most upvoted restaurants on a map\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
-      "creators": 12,
-      "views": 18,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 22,
+      "multi_platform": 3,
       "recency": 8
     },
     "top_mentions": [
@@ -248,19 +1800,20 @@
     "price_label": "$$",
     "lat": 51.519858,
     "lon": -0.102447,
-    "buzz_score": 54,
+    "buzz_score": 55,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Bib Gourmand spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "viral_hook": "Bib Gourmand pick trending on Reddit: \"London most upvoted restaurants on a map\"",
     "guide_match": "Bib Gourmand",
     "score_breakdown": {
-      "creators": 12,
-      "views": 18,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 22,
+      "multi_platform": 3,
       "recency": 8
     },
     "top_mentions": [
@@ -286,19 +1839,20 @@
     "price_label": "$$",
     "lat": 51.517936,
     "lon": -0.07421,
-    "buzz_score": 54,
+    "buzz_score": 55,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "viral_hook": "Michelin Selected pick trending on Reddit: \"London most upvoted restaurants on a map\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
-      "creators": 12,
-      "views": 18,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 22,
+      "multi_platform": 3,
       "recency": 8
     },
     "top_mentions": [
@@ -309,44 +1863,6 @@
         "age": "5w ago",
         "excerpt": "London most upvoted restaurants on a map",
         "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
-      }
-    ]
-  },
-  {
-    "id": "london-charing-cross",
-    "matched_place_id": "wd-london-charing-cross",
-    "name": "Charing Cross",
-    "city_slug": "london",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "London",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.5073,
-    "lon": -0.12755,
-    "buzz_score": 54,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Top Attraction spot trending on TikTok: \"ad This is Secretly Affordable London, cheap eats around the city where you’d least expect them! This…\"",
-    "guide_match": "Top Attraction",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 29,
-      "cross_platform": 9,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@exploringlondon.uk",
-        "metric_label": "58K likes",
-        "age": "4mo ago",
-        "excerpt": "ad This is Secretly Affordable London, cheap eats around the city where you’d least expect them! This is funkynoodlelondon in Soh…",
-        "url": "https://www.tiktok.com/@exploringlondon.uk/video/7677134961245195552"
       }
     ]
   },
@@ -362,19 +1878,20 @@
     "price_label": "$$",
     "lat": 51.512427,
     "lon": -0.126856,
-    "buzz_score": 54,
+    "buzz_score": 55,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
     "viral_hook": "Trending on Reddit — \"London most upvoted restaurants on a map\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 12,
-      "views": 18,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 22,
+      "multi_platform": 3,
       "recency": 8
     },
     "top_mentions": [
@@ -400,19 +1917,20 @@
     "price_label": "$$$",
     "lat": 51.509407,
     "lon": -0.132808,
-    "buzz_score": 54,
+    "buzz_score": 55,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"My London experience, helped by this sub\"",
+    "viral_hook": "Michelin Selected pick trending on Reddit: \"My London experience, helped by this sub\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
-      "creators": 12,
-      "views": 22,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 26,
+      "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
@@ -438,19 +1956,20 @@
     "price_label": "$",
     "lat": 51.505121,
     "lon": -0.08986,
-    "buzz_score": 54,
+    "buzz_score": 55,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Bib Gourmand spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "viral_hook": "Bib Gourmand pick trending on Reddit: \"London most upvoted restaurants on a map\"",
     "guide_match": "Bib Gourmand",
     "score_breakdown": {
-      "creators": 12,
-      "views": 18,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 22,
+      "multi_platform": 3,
       "recency": 8
     },
     "top_mentions": [
@@ -476,19 +1995,20 @@
     "price_label": "$$",
     "lat": 51.540915,
     "lon": -0.113693,
-    "buzz_score": 54,
+    "buzz_score": 55,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "viral_hook": "Michelin Selected pick trending on Reddit: \"London most upvoted restaurants on a map\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
-      "creators": 12,
-      "views": 18,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 22,
+      "multi_platform": 3,
       "recency": 8
     },
     "top_mentions": [
@@ -514,19 +2034,20 @@
     "price_label": "$$",
     "lat": 51.546241,
     "lon": -0.10179,
-    "buzz_score": 54,
+    "buzz_score": 55,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "viral_hook": "Michelin Selected pick trending on Reddit: \"London most upvoted restaurants on a map\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
-      "creators": 12,
-      "views": 18,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 22,
+      "multi_platform": 3,
       "recency": 8
     },
     "top_mentions": [
@@ -552,19 +2073,20 @@
     "price_label": "$$",
     "lat": 51.52404,
     "lon": -0.080472,
-    "buzz_score": 54,
+    "buzz_score": 55,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Bib Gourmand spot trending on Reddit: \"London most upvoted restaurants on a map\"",
+    "viral_hook": "Bib Gourmand pick trending on Reddit: \"London most upvoted restaurants on a map\"",
     "guide_match": "Bib Gourmand",
     "score_breakdown": {
-      "creators": 12,
-      "views": 18,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 22,
+      "multi_platform": 3,
       "recency": 8
     },
     "top_mentions": [
@@ -575,82 +2097,6 @@
         "age": "5w ago",
         "excerpt": "London most upvoted restaurants on a map",
         "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
-      }
-    ]
-  },
-  {
-    "id": "london-battersea-park",
-    "matched_place_id": "wd-london-battersea-park",
-    "name": "Battersea Park",
-    "city_slug": "london",
-    "category": "sight",
-    "subtype": "park",
-    "neighborhood": "London",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.4793,
-    "lon": -0.1573,
-    "buzz_score": 53,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Notable Sight spot trending on TikTok: \"london’s newest spot for seriously good pastries + coffee 🥐☕️ this cute café recently opened in batter…\"",
-    "guide_match": "Notable Sight",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 22,
-      "cross_platform": 9,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@whereis.tal",
-        "metric_label": "1.8K likes",
-        "age": "3d ago",
-        "excerpt": "london’s newest spot for seriously good pastries + coffee 🥐☕️ this cute café recently opened in battersea and is sooo good for a…",
-        "url": "https://www.tiktok.com/@whereis.tal/video/7722425753274486034"
-      }
-    ]
-  },
-  {
-    "id": "london-six-senses-london",
-    "matched_place_id": "svami-london-six-senses-london",
-    "name": "Six Senses London",
-    "city_slug": "london",
-    "category": "stay",
-    "subtype": "luxury",
-    "neighborhood": "London",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 51.50958,
-    "lon": -0.13454,
-    "buzz_score": 53,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Luxury Guide spot trending on TikTok: \"one of london’s most beautiful coffee spots ☕️ tucked inside @sixsenseslondon, this café is such a hid…\"",
-    "guide_match": "Luxury Guide",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 22,
-      "cross_platform": 9,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@whereis.tal",
-        "metric_label": "2.3K likes",
-        "age": "2d ago",
-        "excerpt": "one of london’s most beautiful coffee spots ☕️ tucked inside @sixsenseslondon, this café is such a hidden gem in bayswater. the s…",
-        "url": "https://www.tiktok.com/@whereis.tal/video/7722945463988571410"
       }
     ]
   },
@@ -666,19 +2112,20 @@
     "price_label": "$",
     "lat": 51.473515,
     "lon": -0.081122,
-    "buzz_score": 53,
+    "buzz_score": 54,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Reddit Verified",
     "viral_hook": "Trending on Reddit — \"The Ultimate London Bakery List: Recommended by Londoners\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 12,
-      "views": 21,
-      "cross_platform": 16,
+      "volume": 22,
+      "reach": 25,
+      "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
@@ -689,280 +2136,6 @@
         "age": "3mo ago",
         "excerpt": "The Ultimate London Bakery List: Recommended by Londoners",
         "url": "https://www.reddit.com/r/LondonFood/comments/1wnbpoo/the_ultimate_london_bakery_list_recommended_by/"
-      }
-    ]
-  },
-  {
-    "id": "london-rambutan",
-    "matched_place_id": "mich-london-rambutan",
-    "name": "Rambutan",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Borough Market",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.505552,
-    "lon": -0.091451,
-    "buzz_score": 52,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"Best hidden gem you’ve discovered in London\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 22,
-      "cross_platform": 16,
-      "recency": 2
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "495 upvotes",
-        "age": "12mo ago",
-        "excerpt": "Best hidden gem you’ve discovered in London?",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1pxph3e/best_hidden_gem_youve_discovered_in_london/"
-      }
-    ]
-  },
-  {
-    "id": "london-angelina",
-    "matched_place_id": "mich-london-angelina",
-    "name": "Angelina",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Dalston",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 51.546152,
-    "lon": -0.071286,
-    "buzz_score": 51,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"Banging London Restaurant Recommendations\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 19,
-      "cross_platform": 16,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "302 upvotes",
-        "age": "4mo ago",
-        "excerpt": "Banging London Restaurant Recommendations",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1vpsgp3/banging_london_restaurant_recommendations/"
-      }
-    ]
-  },
-  {
-    "id": "london-fonda",
-    "matched_place_id": "mich-london-fonda",
-    "name": "Fonda",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Mayfair",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 51.511229,
-    "lon": -0.13961,
-    "buzz_score": 51,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"Banging London Restaurant Recommendations\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 19,
-      "cross_platform": 16,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "302 upvotes",
-        "age": "4mo ago",
-        "excerpt": "Banging London Restaurant Recommendations",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1vpsgp3/banging_london_restaurant_recommendations/"
-      }
-    ]
-  },
-  {
-    "id": "london-layla-bakery",
-    "matched_place_id": null,
-    "name": "Layla Bakery",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bakery",
-    "neighborhood": "Portobello",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.521698,
-    "lon": -0.210542,
-    "buzz_score": 51,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Trending on TikTok — \"📍Best Bakeries in LONDON Pastries are my friends, I LOVE them!! I do think the bakery scene and queue…\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "creators": 12,
-      "views": 24,
-      "cross_platform": 9,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@martinisandmunch",
-        "metric_label": "4.7K likes",
-        "age": "3mo ago",
-        "excerpt": "📍Best Bakeries in LONDON Pastries are my friends, I LOVE them!! I do think the bakery scene and queue is getting out of control i…",
-        "url": "https://www.tiktok.com/@martinisandmunch/video/7693984750167395606"
-      }
-    ]
-  },
-  {
-    "id": "london-osteria-angelina",
-    "matched_place_id": "mich-london-osteria-angelina",
-    "name": "Osteria Angelina",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "E1 6SH",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.521883,
-    "lon": -0.077435,
-    "buzz_score": 51,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "sentiment_tag": "Reddit Verified",
-    "viral_hook": "Michelin Selected spot trending on Reddit: \"Banging London Restaurant Recommendations\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 19,
-      "cross_platform": 16,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "302 upvotes",
-        "age": "4mo ago",
-        "excerpt": "Banging London Restaurant Recommendations",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1vpsgp3/banging_london_restaurant_recommendations/"
-      }
-    ]
-  },
-  {
-    "id": "london-borough-market",
-    "matched_place_id": null,
-    "name": "Borough Market",
-    "city_slug": "london",
-    "category": "sight",
-    "subtype": "market",
-    "neighborhood": "Southwark",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.505581,
-    "lon": -0.090198,
-    "buzz_score": 48,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "sentiment_tag": "Mixed Reddit Hype",
-    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"First Time Travelling to London - Overwhelmed by options\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "creators": 12,
-      "views": 21,
-      "cross_platform": 11,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "48 upvotes",
-        "age": "3mo ago",
-        "excerpt": "London Food! Help me cut this list!",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
-      },
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "2 upvotes",
-        "age": "11mo ago",
-        "excerpt": "First Time Travelling to London - Overwhelmed by options!",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1qql5tv/first_time_travelling_to_london_overwhelmed_by/"
-      }
-    ]
-  },
-  {
-    "id": "london-the-langham-london",
-    "matched_place_id": "pearl-london-the-langham-london",
-    "name": "The Langham, London",
-    "city_slug": "london",
-    "category": "stay",
-    "subtype": "luxury",
-    "neighborhood": "London",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 51.50958,
-    "lon": -0.13454,
-    "buzz_score": 48,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "2 Michelin Keys spot trending on TikTok: \"Italian coastal flavors in the heart of London 🍋🍝✨ 📍Sale e Pepe Mare, The Langham, London, England [ S…\"",
-    "guide_match": "2 Michelin Keys",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 23,
-      "cross_platform": 9,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@luxurynsider",
-        "metric_label": "2.7K likes",
-        "age": "6mo ago",
-        "excerpt": "Italian coastal flavors in the heart of London 🍋🍝✨ 📍Sale e Pepe Mare, The Langham, London, England [ Sale e Pepe Mare, The Langha…",
-        "url": "https://www.tiktok.com/@luxurynsider/video/7661354439780928801"
       }
     ]
   },
@@ -978,19 +2151,20 @@
     "price_label": "$",
     "lat": 51.512993,
     "lon": -0.126142,
-    "buzz_score": 47,
+    "buzz_score": 53,
+    "is_hot": false,
     "creator_count": 1,
+    "video_count": 1,
     "total_views": 0,
     "platforms": [
       "reddit"
     ],
-    "sentiment_tag": "Mixed Reddit Hype",
-    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"London Food! Help me cut this list\"",
+    "viral_hook": "Trending on Reddit — \"London Food! Help me cut this list\"",
     "guide_match": null,
     "score_breakdown": {
-      "creators": 12,
-      "views": 20,
-      "cross_platform": 11,
+      "volume": 22,
+      "reach": 24,
+      "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
@@ -1001,386 +2175,6 @@
         "age": "3mo ago",
         "excerpt": "London Food! Help me cut this list!",
         "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
-      }
-    ]
-  },
-  {
-    "id": "london-hawksmoor",
-    "matched_place_id": "mich-london-hawksmoor",
-    "name": "Hawksmoor",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Spitalfields",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 51.521439,
-    "lon": -0.075865,
-    "buzz_score": 47,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "sentiment_tag": "Mixed Reddit Hype",
-    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"London Food! Help me cut this list\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 20,
-      "cross_platform": 11,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "48 upvotes",
-        "age": "3mo ago",
-        "excerpt": "London Food! Help me cut this list!",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
-      }
-    ]
-  },
-  {
-    "id": "london-humble-crumble",
-    "matched_place_id": null,
-    "name": "Humble Crumble",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "dessert",
-    "neighborhood": "Borough Market",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.513834,
-    "lon": -0.125532,
-    "buzz_score": 47,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "sentiment_tag": "Mixed Reddit Hype",
-    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"London Food! Help me cut this list\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "creators": 12,
-      "views": 20,
-      "cross_platform": 11,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "48 upvotes",
-        "age": "3mo ago",
-        "excerpt": "London Food! Help me cut this list!",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
-      }
-    ]
-  },
-  {
-    "id": "london-jolene",
-    "matched_place_id": "mich-london-jolene",
-    "name": "Jolene",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bakery",
-    "neighborhood": "Islington",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.551129,
-    "lon": -0.084572,
-    "buzz_score": 47,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "sentiment_tag": "Mixed Reddit Hype",
-    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"London Food! Help me cut this list\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 20,
-      "cross_platform": 11,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "48 upvotes",
-        "age": "3mo ago",
-        "excerpt": "London Food! Help me cut this list!",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
-      }
-    ]
-  },
-  {
-    "id": "london-pophams-bakery",
-    "matched_place_id": null,
-    "name": "Pophams Bakery",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bakery",
-    "neighborhood": "Islington",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.543558,
-    "lon": -0.057637,
-    "buzz_score": 47,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "sentiment_tag": "Mixed Reddit Hype",
-    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"London Food! Help me cut this list\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "creators": 12,
-      "views": 20,
-      "cross_platform": 11,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "48 upvotes",
-        "age": "3mo ago",
-        "excerpt": "London Food! Help me cut this list!",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
-      }
-    ]
-  },
-  {
-    "id": "london-carbone-london",
-    "matched_place_id": "mich-london-carbone-london",
-    "name": "CARBONE London",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Mayfair",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 51.51162,
-    "lon": -0.15315,
-    "buzz_score": 44,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Michelin Selected spot trending on Instagram: \"Inside one of London’s most talked-about restaurants Tableside Caesar salad Caesar alla ZZ: A must ord…\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 17,
-      "cross_platform": 9,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@digitaldiarylondon",
-        "metric_label": "41 comments",
-        "age": "2mo ago",
-        "excerpt": "Inside one of London’s most talked-about restaurants Tableside Caesar salad Caesar alla ZZ: A must order! A few plates for the ta…",
-        "url": "https://www.instagram.com/p/DeeZ66SDXQv/"
-      }
-    ]
-  },
-  {
-    "id": "london-blacklock",
-    "matched_place_id": null,
-    "name": "Blacklock",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Soho",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.511773,
-    "lon": -0.134641,
-    "buzz_score": 42,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "sentiment_tag": "Mixed Reddit Hype",
-    "viral_hook": "Buzzing on Reddit with mixed Reddit wait-time notes — \"First Time Travelling to London - Overwhelmed by options\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "creators": 12,
-      "views": 17,
-      "cross_platform": 11,
-      "recency": 2
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "2 upvotes",
-        "age": "11mo ago",
-        "excerpt": "First Time Travelling to London - Overwhelmed by options!",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1qql5tv/first_time_travelling_to_london_overwhelmed_by/"
-      }
-    ]
-  },
-  {
-    "id": "london-legado",
-    "matched_place_id": "mich-london-legado",
-    "name": "Legado",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bar",
-    "neighborhood": "E1 6HU",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 51.524417,
-    "lon": -0.078376,
-    "buzz_score": 42,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "1 Michelin Star spot trending on Instagram: \"6 London food spots actually worth the hype ✨ 📍 @chunk_provisions 📍 @legado_ldn 📍 @dumboparis 📍 @taver…\"",
-    "guide_match": "1 Michelin Star",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 19,
-      "cross_platform": 9,
-      "recency": 2
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@eatinguplondon",
-        "metric_label": "359 likes",
-        "age": "8mo ago",
-        "excerpt": "6 London food spots actually worth the hype ✨ 📍 @chunk_provisions 📍 @legado_ldn 📍 @dumboparis 📍 @tavernaermou 📍 @farha.london 📍 @…",
-        "url": "https://www.instagram.com/p/DYMTaBcDEZX/"
-      }
-    ]
-  },
-  {
-    "id": "london-the-landmark-london",
-    "matched_place_id": "svami-london-the-landmark-london",
-    "name": "The Landmark London",
-    "city_slug": "london",
-    "category": "stay",
-    "subtype": "luxury",
-    "neighborhood": "London",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 51.50958,
-    "lon": -0.13454,
-    "buzz_score": 40,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Luxury Guide spot trending on TikTok: \"This is probably one of the most magnificent restaurants in London, hidden inside one of the city's mo…\"",
-    "guide_match": "Luxury Guide",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 15,
-      "cross_platform": 9,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@igorfain",
-        "metric_label": "70 likes",
-        "age": "5mo ago",
-        "excerpt": "This is probably one of the most magnificent restaurants in London, hidden inside one of the city's most luxurious five-star hote…",
-        "url": "https://www.tiktok.com/@igorfain/video/7663087159120907542"
-      }
-    ]
-  },
-  {
-    "id": "london-london-eye",
-    "matched_place_id": "wd-london-london-eye",
-    "name": "London Eye",
-    "city_slug": "london",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "London",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.503333,
-    "lon": -0.119722,
-    "buzz_score": 37,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Iconic Landmark spot trending on Instagram: \"From street food to chic dining, options are endless in London 😋 Which one would you choose ? 👇\"",
-    "guide_match": "Iconic Landmark",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 10,
-      "cross_platform": 9,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@atelierdekinza",
-        "metric_label": "2 comments",
-        "age": "7w ago",
-        "excerpt": "From street food to chic dining, options are endless in London 😋 Which one would you choose ? 👇",
-        "url": "https://www.instagram.com/p/DfjzKxwjpoW/"
-      }
-    ]
-  },
-  {
-    "id": "london-restaurant-story",
-    "matched_place_id": "mich-london-restaurant-story",
-    "name": "Restaurant Story",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "fine_dining",
-    "neighborhood": "Southwark",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 51.502809,
-    "lon": -0.077787,
-    "buzz_score": 25,
-    "creator_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "sentiment_tag": "Rising on TikTok",
-    "viral_hook": "Gaining momentum across Instagram travel & food creators right now.",
-    "guide_match": "2 Michelin Stars",
-    "score_breakdown": {
-      "creators": 12,
-      "views": 0,
-      "cross_platform": 9,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@rest_story",
-        "metric_label": "0 comments",
-        "age": "4mo ago",
-        "excerpt": "Food chain.",
-        "url": "https://www.instagram.com/p/DcRW2qyjCJn/"
       }
     ]
   }

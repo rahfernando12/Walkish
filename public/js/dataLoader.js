@@ -116,12 +116,13 @@ export function normalizeSocialItem(item, cityMeta = null) {
   const socialMeta = {
     buzz_score: Number(item.buzz_score || 0),
     creator_count: Number(item.creator_count || 0),
+    video_count: Number(item.video_count || 0),
     total_views: Number(item.total_views || 0),
     platforms: Array.isArray(item.platforms) ? item.platforms : [],
-    sentiment_tag: item.sentiment_tag || "Rising on TikTok",
     viral_hook: item.viral_hook || "",
     guide_match: item.guide_match || null,
-    score_breakdown: item.score_breakdown || { creators: 0, views: 0, cross_platform: 0, recency: 0 },
+    is_hot: Boolean(item.is_hot || Number(item.buzz_score || 0) >= 85),
+    score_breakdown: item.score_breakdown || { volume: 0, reach: 0, multi_platform: 0, recency: 0 },
     top_mentions: Array.isArray(item.top_mentions) ? item.top_mentions : []
   };
 
