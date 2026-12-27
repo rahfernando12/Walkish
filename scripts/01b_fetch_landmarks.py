@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Step 2: Open-Source Landmark & Activity Enrichment Pipeline for AtlasLab.
+Step 2: Open-Source Landmark & Activity Enrichment Pipeline for Walkish.
 
 Fetches two high-signal open datasets into data/raw/landmarks/ with local disk caching:
   - Source A: Wikidata SPARQL (25 km radius) + Wikimedia REST Pageviews API (12-month views)
@@ -51,7 +51,7 @@ CITIES_INDEX_CANDIDATES = [
 ]
 
 WIKIDATA_SPARQL_URL = "https://query.wikidata.org/sparql"
-WIKIMEDIA_USER_AGENT = "AtlasLabETL/1.0 (https://github.com/rahfernando12/AtlasLab; local-dev)"
+WIKIMEDIA_USER_AGENT = "WalkishETL/1.0 (https://github.com/rahfernando12/Walkish; local-dev)"
 
 PREFERRED_OVERTURE_RELEASE = "2026-12-16.0"
 OVERTURE_S3_LIST_URL = "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/?list-type=2&prefix=release/&delimiter=/"
@@ -206,7 +206,7 @@ logging.basicConfig(
     format="%(asctime)s [%(levelname)s] %(message)s",
     datefmt="%H:%M:%S",
 )
-log = logging.getLogger("atlaslab.landmarks")
+log = logging.getLogger("walkish.landmarks")
 
 
 def make_session() -> requests.Session:
@@ -835,7 +835,7 @@ def run_overture_enrichment(
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Enrich AtlasLab cities with Wikidata landmarks + Wikimedia Pageviews and Overture Maps activities."
+        description="Enrich Walkish cities with Wikidata landmarks + Wikimedia Pageviews and Overture Maps activities."
     )
     parser.add_argument(
         "--top-n",

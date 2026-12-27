@@ -28,7 +28,7 @@
   --brand-terracotta-hover: #CF5824;
   --brand-terracotta-soft: #FDF0EA;
 
-  /* Compatibility aliases for Itinerary Studio & PDF Dossier */
+  /* Compatibility aliases for Walklist & PDF Board */
   --brand-primary: var(--brand-pine);
   --brand-primary-hover: var(--brand-pine-hover);
   --brand-primary-soft: var(--brand-pine-soft);

@@ -171,7 +171,7 @@ export class WalkishOnboarding {
     return `
       <div class="onboarding-step-head">
         <h2 class="onboarding-title">How long is the trip?</h2>
-        <p class="onboarding-sub">Sets your Itinerary Studio day count so planning starts ready.</p>
+        <p class="onboarding-sub">Sets your Walklist day count so planning starts ready.</p>
       </div>
       <div class="ob-grid-2">
         ${DURATION_OPTIONS.map((dur) => `

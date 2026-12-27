@@ -2,7 +2,7 @@
 """
 Phase 3: Normalization, 35 km Spatial City Clustering & Volume-Based Popular Hubs Ranking.
 
-Merges all raw datasets in data/raw/ into the unified AtlasLab place schema,
+Merges all raw datasets in data/raw/ into the unified Walkish place schema,
 outputs:
   - data/processed/manifest.json
   - data/processed/cities_index.json
@@ -45,7 +45,7 @@ logging.basicConfig(
     format="%(asctime)s [%(levelname)s] %(message)s",
     datefmt="%H:%M:%S",
 )
-log = logging.getLogger("atlaslab.etl")
+log = logging.getLogger("walkish.etl")
 
 COUNTRY_ALIASES = {
     "usa": "united states",
@@ -553,7 +553,7 @@ def deduplicate_city_stays(places: list[dict[str, Any]]) -> tuple[list[dict[str,
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Build AtlasLab city index and chunked JSONs.")
+    parser = argparse.ArgumentParser(description="Build Walkish city index and chunked JSONs.")
     parser.add_argument(
         "--include-hostels",
         action="store_true",

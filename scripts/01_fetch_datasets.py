@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Phase 2: Automated Dataset Ingestion for AtlasLab.
+Phase 2: Automated Dataset Ingestion for Walkish.
 Downloads real open datasets into data/raw/ with retries, clear logging,
 graceful fallbacks, and an optional --limit-test flag for fast local testing.
 """
@@ -50,7 +50,7 @@ logging.basicConfig(
     format="%(asctime)s [%(levelname)s] %(message)s",
     datefmt="%H:%M:%S",
 )
-log = logging.getLogger("atlaslab.fetch")
+log = logging.getLogger("walkish.fetch")
 
 
 def make_session() -> requests.Session:
@@ -66,7 +66,7 @@ def make_session() -> requests.Session:
     session.mount("https://", adapter)
     session.headers.update(
         {
-            "User-Agent": "AtlasLab-DatasetFetcher/1.0 (+https://github.com/atlaslab)",
+            "User-Agent": "Walkish-DatasetFetcher/1.0 (+https://github.com/rahfernando12/Walkish)",
             "Accept": "*/*",
         }
     )
@@ -552,7 +552,7 @@ def print_summary_table(results: list[dict[str, Any]]) -> None:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Fetch raw open datasets for AtlasLab.")
+    parser = argparse.ArgumentParser(description="Fetch raw open datasets for Walkish.")
     parser.add_argument(
         "--limit-test",
         action="store_true",
@@ -574,7 +574,7 @@ def main() -> int:
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     session = make_session()
 
-    log.info("Starting AtlasLab dataset ingestion (limit_test=%s)...", args.limit_test)
+    log.info("Starting Walkish dataset ingestion (limit_test=%s)...", args.limit_test)
     results: list[dict[str, Any]] = []
     results.append(fetch_michelin(session, args.limit_test))
     results.append(fetch_svami(session, args.limit_test))

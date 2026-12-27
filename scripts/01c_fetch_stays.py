@@ -56,7 +56,7 @@ CITIES_INDEX_CANDIDATES = [
     ROOT_DIR / "data" / "processed" / "cities_index.json",
 ]
 
-USER_AGENT = "AtlasLabETL/1.1 (https://github.com/rahfernando12/AtlasLab; local-dev)"
+USER_AGENT = "WalkishETL/1.1 (https://github.com/rahfernando12/Walkish; local-dev)"
 PREFERRED_OVERTURE_RELEASE = "2026-12-16.0"
 OVERTURE_S3_LIST_URL = (
     "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/?list-type=2&prefix=release/&delimiter=/"
@@ -136,7 +136,7 @@ logging.basicConfig(
     format="%(asctime)s [%(levelname)s] %(message)s",
     datefmt="%H:%M:%S",
 )
-log = logging.getLogger("atlaslab.stays")
+log = logging.getLogger("walkish.stays")
 
 
 def make_session() -> requests.Session:
@@ -949,7 +949,7 @@ def run_nuitee_enrichment(
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Fetch boutique hotels, budget gems, and staged hostels for AtlasLab."
+        description="Fetch boutique hotels, budget gems, and staged hostels for Walkish."
     )
     parser.add_argument("--top-n", type=int, default=30, help="Top N cities by volume_score (default: 30).")
     parser.add_argument("--all-cities", action="store_true", help="Enrich all cities.")
