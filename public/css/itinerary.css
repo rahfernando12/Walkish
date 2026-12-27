@@ -85,6 +85,39 @@
   flex-wrap: wrap;
 }
 
+.export-menu-danger strong {
+  color: var(--brand-terracotta);
+}
+
+.export-menu-danger:hover {
+  background: var(--brand-terracotta-soft) !important;
+}
+
+@media (max-width: 767px) {
+  .studio-header {
+    padding: 14px 14px;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .trip-title-input {
+    font-size: 21px;
+  }
+  .studio-actions {
+    width: 100%;
+    gap: 6px;
+  }
+  .studio-actions .btn {
+    padding: 0 11px;
+    font-size: 12px;
+  }
+  .studio-metric-box {
+    padding: 8px 10px;
+  }
+  .studio-metric-val {
+    font-size: 14px;
+  }
+}
+
 .btn-subtle-clear {
   background: transparent;
   border-color: var(--border-soft);

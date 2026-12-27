@@ -99,8 +99,9 @@ NON_VENUE_POI_RX = re.compile(
     r"hair salon|barber|nail salon|dentist|law firm|insurance|supermarket|"
     r"7-eleven|7 eleven|familymart|lawson|cvs|walgreens|tesco express|sainsbury|"
     r"mcdonald|burger king|kfc|subway sandwiches|dominos|starbucks|"
+    r"smoking area|smoking room|smoking zone|designated smoking|restroom|public toilet|coin locker|baggage storage|"
     r"trade and exhibition|convention center|convention centre)\b|"
-    r"(駅|空港|病院|銀行|郵便局|警察|大学|学校|駐車場)",
+    r"(駅|空港|病院|銀行|郵便局|警察|大学|学校|駐車場|喫煙所)",
     re.IGNORECASE,
 )
 
@@ -695,6 +696,14 @@ def compile_match_regex(alias: str) -> re.Pattern[str] | None:
     return re.compile(pattern, re.IGNORECASE)
 
 
+SPAM_HOOK_RX = re.compile(
+    r"(comment\s+[\"\'\u201c\u201d]?guide|comment\s+below|dm\s+me|link\s+in\s+bio|"
+    r"follow\s+@|save\s+this\s+for|part\s+\d+\s*\||top\s+\d+\s+|30\s+places\s+to\s+eat|"
+    r"check\s+out\s+my|swipe\s+for|drop\s+a\s+comment|tag\s+someone)",
+    re.IGNORECASE,
+)
+
+
 def build_neutral_hook(
     name: str,
     mentions: list[dict[str, Any]],
@@ -707,22 +716,31 @@ def build_neutral_hook(
     ) or "Instagram"
 
     for m in mentions:
-        exc = m.get("excerpt") or ""
-        if len(exc) >= 28 and not exc.lower().startswith("top-ranked instagram"):
-            snippet = exc.rstrip(".!?")
-            if len(snippet) > 105:
-                snippet = snippet[:102].rstrip(" ,;:-") + "…"
-            if guide_match:
-                return f"{guide_match} pick trending on {plat_lbl}: \"{snippet}\""
-            return f"Trending on {plat_lbl} — \"{snippet}\""
+        exc = (m.get("excerpt") or "").strip()
+        if len(exc) < 28 or exc.lower().startswith("top-ranked instagram"):
+            continue
+        if SPAM_HOOK_RX.search(exc):
+            continue
+        # Strip noisy leading/trailing emoji clusters and hashtags
+        cleaned = re.sub(r"#\w+", "", exc)
+        cleaned = re.sub(r"\s+", " ", cleaned).strip(" .,;:-—–|•")
+        if len(cleaned) < 24:
+            continue
+        snippet = cleaned.rstrip(".!?")
+        if len(snippet) > 96:
+            snippet = snippet[:93].rstrip(" ,;:-") + "…"
+        if guide_match:
+            return f"{guide_match} favorite on {plat_lbl}: \"{snippet}\""
+        return f"Noted on {plat_lbl}: \"{snippet}\""
 
     if poi_hub:
+        clean_hub = re.sub(r"\b(tokyo|london|paris|lisbon|bangkok|new york)\s+(cafe|bakery)\b", "local cafes & bakeries", poi_hub, flags=re.I)
         if guide_match:
-            return f"{guide_match} favorite ranking among top-tagged spots in {poi_hub}."
-        return f"Popular social check-in hotspot around {poi_hub}."
+            return f"{guide_match} favorite among top-tagged spots in {clean_hub}."
+        return f"High social check-in activity around {clean_hub}."
     if guide_match:
-        return f"{guide_match} spot seeing strong recent buzz across {plat_lbl}."
-    return f"Gaining momentum across {plat_lbl} food and travel creators."
+        return f"{guide_match} spot seeing strong recent mentions on {plat_lbl}."
+    return f"Active recent mentions across {plat_lbl}."
 
 
 def compute_raw_neutral_score(

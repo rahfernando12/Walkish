@@ -20,7 +20,7 @@
       "reddit",
       "tiktok"
     ],
-    "viral_hook": "Trending on Reddit & TikTok — \"First time in Lisbon — tips, cafés, or hidden gems\"",
+    "viral_hook": "Noted on Reddit & TikTok: \"First time in Lisbon — tips, cafés, or hidden gems\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 45,
@@ -33,7 +33,7 @@
         "platform": "tiktok",
         "handle": "@jessesaah",
         "metric_label": "641 likes",
-        "age": "12d ago",
+        "age": "13d ago",
         "excerpt": "Apparently here you can find the best Pasteis de Nata in the world!",
         "url": "https://www.tiktok.com/@jessesaah/video/7719160035858812182"
       },
@@ -77,7 +77,7 @@
       "reddit",
       "tiktok"
     ],
-    "viral_hook": "Trending on Instagram & Reddit & TikTok — \"Lisbon Food Guide 🇵🇹 Save this for your trip 📌 👉 Full food map in bio to plan where to eat (and what’s…\"",
+    "viral_hook": "Noted on Instagram & Reddit & TikTok: \"10 places and experiences I personally recommend in Lisbon\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 39,
@@ -134,7 +134,7 @@
       "reddit",
       "tiktok"
     ],
-    "viral_hook": "Trending on Instagram & Reddit & TikTok — \"Everything I ate in Lisbon and you should too 🍒🍒 O Triangulo da Ribeira - steak, egg, cheese sandwich…\"",
+    "viral_hook": "Noted on Instagram & Reddit & TikTok: \"Everything I ate in Lisbon and you should too 🍒🍒 O Triangulo da Ribeira - steak, egg, cheese…\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 45,
@@ -189,7 +189,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Chiado & Baixa.",
+    "viral_hook": "High social check-in activity around Chiado & Baixa.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 40,
@@ -228,7 +228,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "viral_hook": "High social check-in activity around Príncipe Real.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 40,
@@ -267,7 +267,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "viral_hook": "High social check-in activity around Belém.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 40,
@@ -306,7 +306,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Chiado & Baixa.",
+    "viral_hook": "High social check-in activity around Chiado & Baixa.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 39,
@@ -345,7 +345,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Chiado & Baixa.",
+    "viral_hook": "High social check-in activity around Chiado & Baixa.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 38,
@@ -385,7 +385,7 @@
       "instagram",
       "tiktok"
     ],
-    "viral_hook": "Trending on Instagram & TikTok — \"Lisbon Food Guide 🇵🇹 Save this for your trip 📌 👉 Full food map in bio to plan where to eat (and what’s…\"",
+    "viral_hook": "Noted on Instagram & TikTok: \"4 of the Best Pastéis de Nata in Lisbon (in my opinion!!) 🇵🇹🍮✨ If you’re visiting Lisbon, do…\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 35,
@@ -440,7 +440,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "viral_hook": "High social check-in activity around Príncipe Real.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 37,
@@ -479,7 +479,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Lisbon cafe.",
+    "viral_hook": "High social check-in activity around local cafes & bakeries.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 37,
@@ -518,7 +518,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "viral_hook": "High social check-in activity around Belém.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 37,
@@ -557,7 +557,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "viral_hook": "High social check-in activity around Belém.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 36,
@@ -596,7 +596,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "viral_hook": "High social check-in activity around Príncipe Real.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 35,
@@ -635,7 +635,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "viral_hook": "High social check-in activity around Príncipe Real.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 35,
@@ -674,7 +674,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Chiado & Baixa.",
+    "viral_hook": "High social check-in activity around Chiado & Baixa.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 35,
@@ -713,7 +713,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "viral_hook": "High social check-in activity around Príncipe Real.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 33,
@@ -752,7 +752,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "viral_hook": "High social check-in activity around Belém.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 33,
@@ -791,7 +791,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "viral_hook": "High social check-in activity around Príncipe Real.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 33,
@@ -830,7 +830,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "viral_hook": "High social check-in activity around Belém.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 32,
@@ -869,7 +869,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Chiado & Baixa.",
+    "viral_hook": "High social check-in activity around Chiado & Baixa.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 30,
@@ -908,7 +908,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "viral_hook": "High social check-in activity around Belém.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 30,
@@ -947,7 +947,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Chiado & Baixa.",
+    "viral_hook": "High social check-in activity around Chiado & Baixa.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 29,
@@ -986,7 +986,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "viral_hook": "High social check-in activity around Príncipe Real.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 29,
@@ -1025,7 +1025,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Trending on Reddit — \"First time in Lisbon — tips, cafés, or hidden gems\"",
+    "viral_hook": "Noted on Reddit: \"First time in Lisbon — tips, cafés, or hidden gems\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 38,
@@ -1080,7 +1080,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Chiado & Baixa.",
+    "viral_hook": "High social check-in activity around Chiado & Baixa.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 28,
@@ -1119,7 +1119,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Trending on Reddit — \"20 things I would not recommend in Lisbon\"",
+    "viral_hook": "Noted on Reddit: \"20 things I would not recommend in Lisbon\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 34,
@@ -1174,7 +1174,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "2 Michelin Stars favorite ranking among top-tagged spots in Chiado & Baixa.",
+    "viral_hook": "2 Michelin Stars favorite among top-tagged spots in Chiado & Baixa.",
     "guide_match": "2 Michelin Stars",
     "score_breakdown": {
       "volume": 27,
@@ -1213,7 +1213,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "viral_hook": "High social check-in activity around Belém.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 27,
@@ -1252,7 +1252,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "viral_hook": "High social check-in activity around Príncipe Real.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 27,
@@ -1291,7 +1291,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "viral_hook": "High social check-in activity around Belém.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 27,
@@ -1330,7 +1330,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Trending on Reddit — \"20 things I would not recommend in Lisbon\"",
+    "viral_hook": "Noted on Reddit: \"20 things I would not recommend in Lisbon\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 35,
@@ -1385,7 +1385,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "viral_hook": "High social check-in activity around Príncipe Real.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 26,
@@ -1424,7 +1424,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Trending on Instagram — \"8 restaurants in Lisbon I can highly recommend 🥘🇵🇹 ✨ All my recommendations and favourite places in th…\"",
+    "viral_hook": "Noted on Instagram: \"8 restaurants in Lisbon I can highly recommend 🥘🇵🇹 ✨ All my recommendations and favourite pla…\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 30,
@@ -1471,7 +1471,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Belém.",
+    "viral_hook": "High social check-in activity around Belém.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 23,
@@ -1510,7 +1510,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "viral_hook": "High social check-in activity around Príncipe Real.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 23,
@@ -1549,7 +1549,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Príncipe Real.",
+    "viral_hook": "High social check-in activity around Príncipe Real.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 23,
@@ -1588,7 +1588,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Michelin Selected pick trending on Instagram: \"Lisbon 🇵🇹 13 places to eat and drink across the city, from old favourites to some very in-demand table…\"",
+    "viral_hook": "Michelin Selected favorite on Instagram: \"A couple of the restaurants I visited in Lisbon that I would recommend. I didn’t pre-book any…\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
       "volume": 30,
@@ -1635,7 +1635,7 @@
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Trending on TikTok — \"Starting off Lisbon STRONG Tapisco is a must-try tapas spot in Lisbon!! We ordered the octopus salad…\"",
+    "viral_hook": "Noted on TikTok: \"Starting off Lisbon STRONG Tapisco is a must-try tapas spot in Lisbon!! We ordered the octopu…\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 22,
@@ -1674,7 +1674,7 @@
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Trending on TikTok — \"4 of the Best Pastéis de Nata in Lisbon (in my opinion!!) 🇵🇹🍮✨ If you’re visiting Lisbon, do not leave…\"",
+    "viral_hook": "Noted on TikTok: \"4 of the Best Pastéis de Nata in Lisbon (in my opinion!!) 🇵🇹🍮✨ If you’re visiting Lisbon, do…\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 22,
@@ -1713,7 +1713,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Trending on Instagram — \"FROM 12 TO 00 Lunch begins with a few plates in the middle. Then comes another bottle, the room fills…\"",
+    "viral_hook": "Noted on Instagram: \"FROM 12 TO 00 Lunch begins with a few plates in the middle. Then comes another bottle, the ro…\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 22,
@@ -1752,7 +1752,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Bib Gourmand pick trending on Instagram: \"My personal take on where to have dinner in Lisbon ⭐️ Complete favorites: Ofício and Skizzo Restaurant…\"",
+    "viral_hook": "Bib Gourmand favorite on Instagram: \"My personal take on where to have dinner in Lisbon ⭐️ Complete favorites: Ofício and Skizzo R…\"",
     "guide_match": "Bib Gourmand",
     "score_breakdown": {
       "volume": 22,
@@ -1791,7 +1791,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Trending on Reddit — \"Visiting Lisbon? Here Are 5 Authentic Places to Eat\"",
+    "viral_hook": "Noted on Reddit: \"Visiting Lisbon? Here Are 5 Authentic Places to Eat\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 22,
@@ -1830,7 +1830,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Bib Gourmand pick trending on Reddit: \"10 places and experiences I personally recommend in Lisbon\"",
+    "viral_hook": "Bib Gourmand favorite on Reddit: \"10 places and experiences I personally recommend in Lisbon\"",
     "guide_match": "Bib Gourmand",
     "score_breakdown": {
       "volume": 22,

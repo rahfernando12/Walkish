@@ -20,7 +20,7 @@
       "instagram",
       "reddit"
     ],
-    "viral_hook": "Iconic Landmark pick trending on Instagram & Reddit: \"Back from Japan: January Favorites & Recommendations\"",
+    "viral_hook": "Iconic Landmark favorite on Instagram & Reddit: \"Back from Japan: January Favorites & Recommendations\"",
     "guide_match": "Iconic Landmark",
     "score_breakdown": {
       "volume": 45,
@@ -67,7 +67,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Trending on Instagram — \"Comment “Guide” for more info!🇯🇵 I’ve handpicked my favorite restaurants across the city — from sushi…\"",
+    "viral_hook": "High social check-in activity around Shibuya & Harajuku.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 45,
@@ -114,7 +114,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Shibuya & Harajuku.",
+    "viral_hook": "High social check-in activity around Shibuya & Harajuku.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 44,
@@ -153,7 +153,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Tokyo cafe.",
+    "viral_hook": "High social check-in activity around local cafes & bakeries.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 43,
@@ -192,7 +192,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Shibuya & Harajuku.",
+    "viral_hook": "High social check-in activity around Shibuya & Harajuku.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 40,
@@ -231,7 +231,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Ginza & Tsukiji.",
+    "viral_hook": "High social check-in activity around Ginza & Tsukiji.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 39,
@@ -247,45 +247,6 @@
         "age": "This week",
         "excerpt": "Top-ranked Instagram location in Ginza & Tsukiji (銀座4丁目4-5)",
         "url": "https://www.instagram.com/explore/locations/100922415753029/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-smoking-area-at-shibuya-crossing",
-    "matched_place_id": null,
-    "name": "Smoking area at Shibuya Crossing",
-    "city_slug": "tokyo",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "Shibuya & Harajuku",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 35.659455,
-    "lon": 139.700116,
-    "buzz_score": 83,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 211,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Popular social check-in hotspot around Shibuya & Harajuku.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 39,
-      "reach": 31,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#13 in Shibuya & Harajuku",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Shibuya & Harajuku (Shibuya, 2 Chome−3−24 渋谷駅)",
-        "url": "https://www.instagram.com/explore/locations/232436753970280/"
       }
     ]
   },
@@ -310,7 +271,7 @@
       "reddit",
       "tiktok"
     ],
-    "viral_hook": "Iconic Landmark pick trending on Reddit & TikTok: \"First-time Japan food trip (Tokyo → Osaka) – food-focused suggestions welcome 🍣🍜\"",
+    "viral_hook": "Iconic Landmark favorite on Reddit & TikTok: \"First-time Japan food trip (Tokyo → Osaka) – food-focused suggestions welcome 🍣🍜\"",
     "guide_match": "Iconic Landmark",
     "score_breakdown": {
       "volume": 36,
@@ -365,7 +326,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Ginza & Tsukiji.",
+    "viral_hook": "High social check-in activity around Ginza & Tsukiji.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 38,
@@ -405,7 +366,7 @@
       "instagram",
       "tiktok"
     ],
-    "viral_hook": "Boutique Collection pick trending on Instagram & TikTok: \"another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍tsujihan\"",
+    "viral_hook": "Boutique Collection favorite on Instagram & TikTok: \"another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍ts…\"",
     "guide_match": "Boutique Collection",
     "score_breakdown": {
       "volume": 35,
@@ -453,7 +414,7 @@
       "reddit",
       "tiktok"
     ],
-    "viral_hook": "Iconic Landmark pick trending on Reddit & TikTok: \"First-time Japan food trip (Tokyo → Osaka) – food-focused suggestions welcome 🍣🍜\"",
+    "viral_hook": "Iconic Landmark favorite on Reddit & TikTok: \"First-time Japan food trip (Tokyo → Osaka) – food-focused suggestions welcome 🍣🍜\"",
     "guide_match": "Iconic Landmark",
     "score_breakdown": {
       "volume": 35,
@@ -501,7 +462,7 @@
       "instagram",
       "tiktok"
     ],
-    "viral_hook": "Trending on Instagram & TikTok — \"Top 3 Eats in Tokyo, Japan (pt. 4) 🇯🇵🍜 1. Famous carbonara udon -📍Menchirashi Udon in Harajuku/Omotesa…\"",
+    "viral_hook": "Noted on Instagram & TikTok: \"Hidden Gyukatsu Motomura location in Shibuya 👀🥩 Save this location for your next Japan trip!…\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 35,
@@ -522,7 +483,7 @@
         "platform": "instagram",
         "handle": "@yonaeats",
         "metric_label": "8 comments",
-        "age": "4mo ago",
+        "age": "5mo ago",
         "excerpt": "Top 3 Eats in Tokyo, Japan (pt. 4) 🇯🇵🍜 1. Famous carbonara udon -📍Menchirashi Udon in Harajuku/Omotesando 2. Cook-Your-Own gyukat…",
         "url": "https://www.instagram.com/reel/DcBRBeopa0e/"
       }
@@ -548,7 +509,7 @@
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Trending on TikTok — \"Bakery crawl in📍Tokyo using my airalo data esim to hit all the best spots | AD 1. Morethan, Shinjuku (…\"",
+    "viral_hook": "Noted on TikTok: \"Bakery crawl in📍Tokyo using my airalo data esim to hit all the best spots | AD 1. Morethan, S…\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 35,
@@ -596,7 +557,7 @@
       "reddit",
       "tiktok"
     ],
-    "viral_hook": "Curated Activity pick trending on Reddit & TikTok: \"Back from Japan: January Favorites & Recommendations\"",
+    "viral_hook": "Curated Activity favorite on Reddit & TikTok: \"Back from Japan: January Favorites & Recommendations\"",
     "guide_match": "Curated Activity",
     "score_breakdown": {
       "volume": 35,
@@ -643,7 +604,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Tokyo cafe.",
+    "viral_hook": "High social check-in activity around local cafes & bakeries.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 34,
@@ -682,7 +643,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Shibuya & Harajuku.",
+    "viral_hook": "High social check-in activity around Shibuya & Harajuku.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 33,
@@ -721,7 +682,7 @@
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Trending on TikTok — \"Bakery crawl in📍Tokyo using my airalo data esim to hit all the best spots | AD 1. Morethan, Shinjuku (…\"",
+    "viral_hook": "Noted on TikTok: \"Bakery crawl in📍Tokyo using my airalo data esim to hit all the best spots | AD 1. Morethan, S…\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 35,
@@ -768,7 +729,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Tokyo cafe.",
+    "viral_hook": "High social check-in activity around local cafes & bakeries.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 32,
@@ -807,7 +768,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Shibuya & Harajuku.",
+    "viral_hook": "High social check-in activity around Shibuya & Harajuku.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 32,
@@ -846,7 +807,7 @@
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "1 Michelin Star pick trending on TikTok: \"SAVE this video to help support local businesses in Japan 🇯🇵 @kylesgoodfinds was actually the first vi…\"",
+    "viral_hook": "1 Michelin Star favorite on TikTok: \"SAVE this video to help support local businesses in Japan 🇯🇵 @kylesgoodfinds was actually the…\"",
     "guide_match": "1 Michelin Star",
     "score_breakdown": {
       "volume": 27,
@@ -885,7 +846,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Ginza & Tsukiji.",
+    "viral_hook": "High social check-in activity around Ginza & Tsukiji.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 31,
@@ -924,7 +885,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Shinjuku.",
+    "viral_hook": "High social check-in activity around Shinjuku.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 31,
@@ -963,7 +924,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Trending on Reddit — \"Back from Japan: January Favorites & Recommendations\"",
+    "viral_hook": "Noted on Reddit: \"Back from Japan: January Favorites & Recommendations\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 34,
@@ -1018,7 +979,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Michelin Selected favorite ranking among top-tagged spots in Ginza & Tsukiji.",
+    "viral_hook": "Michelin Selected favorite among top-tagged spots in Ginza & Tsukiji.",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
       "volume": 29,
@@ -1057,7 +1018,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Shibuya & Harajuku.",
+    "viral_hook": "High social check-in activity around Shibuya & Harajuku.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 29,
@@ -1096,7 +1057,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Trending on Instagram — \"another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍tsujihan\"",
+    "viral_hook": "Noted on Instagram: \"another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍ts…\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 27,
@@ -1135,7 +1096,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Ginza & Tsukiji.",
+    "viral_hook": "High social check-in activity around Ginza & Tsukiji.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 28,
@@ -1174,7 +1135,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Tokyo cafe.",
+    "viral_hook": "High social check-in activity around local cafes & bakeries.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 28,
@@ -1213,7 +1174,7 @@
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Luxury Guide pick trending on TikTok: \"Japanese quiet luxury done really well 👌🏻 info & key takeaways ⬇️ from my stay at 📍Conrad Tokyo -I sta…\"",
+    "viral_hook": "Luxury Guide favorite on TikTok: \"Japanese quiet luxury done really well 👌🏻 info & key takeaways ⬇️ from my stay at 📍Conrad Tok…\"",
     "guide_match": "Luxury Guide",
     "score_breakdown": {
       "volume": 28,
@@ -1252,7 +1213,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Trending on Reddit — \"For those that've been to Tokyo more than 5 times\"",
+    "viral_hook": "Noted on Reddit: \"For those that've been to Tokyo more than 5 times\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 28,
@@ -1291,7 +1252,7 @@
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Michelin Selected pick trending on TikTok: \"A restaurant you need to book for your trip to Tokyo… Hidden behind an unmarked concrete wall, Sowado…\"",
+    "viral_hook": "Michelin Selected favorite on TikTok: \"A restaurant you need to book for your trip to Tokyo… Hidden behind an unmarked concrete wall…\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
       "volume": 28,
@@ -1330,7 +1291,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Top Attraction pick trending on Reddit: \"2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)\"",
+    "viral_hook": "Top Attraction favorite on Reddit: \"2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)\"",
     "guide_match": "Top Attraction",
     "score_breakdown": {
       "volume": 28,
@@ -1369,7 +1330,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Notable Sight spot seeing strong recent buzz across Reddit.",
+    "viral_hook": "Notable Sight spot seeing strong recent mentions on Reddit.",
     "guide_match": "Notable Sight",
     "score_breakdown": {
       "volume": 28,
@@ -1408,7 +1369,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Michelin Selected pick trending on Reddit: \"2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)\"",
+    "viral_hook": "Michelin Selected favorite on Reddit: \"2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
       "volume": 28,
@@ -1447,7 +1408,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Bib Gourmand pick trending on Reddit: \"2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)\"",
+    "viral_hook": "Bib Gourmand favorite on Reddit: \"2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)\"",
     "guide_match": "Bib Gourmand",
     "score_breakdown": {
       "volume": 28,
@@ -1486,7 +1447,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Gaining momentum across Reddit food and travel creators.",
+    "viral_hook": "Active recent mentions across Reddit.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 28,
@@ -1525,7 +1486,7 @@
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Trending on TikTok — \"my honest thoughts on these super viral matcha and bakery spots in tokyo!! 🇯🇵 • would revisit: Amam Da…\"",
+    "viral_hook": "Noted on TikTok: \"my honest thoughts on these super viral matcha and bakery spots in tokyo!! 🇯🇵 • would revisit…\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 28,
@@ -1564,7 +1525,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "2 Michelin Stars pick trending on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "viral_hook": "2 Michelin Stars favorite on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
     "guide_match": "2 Michelin Stars",
     "score_breakdown": {
       "volume": 28,
@@ -1603,7 +1564,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Michelin Selected pick trending on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "viral_hook": "Michelin Selected favorite on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
       "volume": 28,
@@ -1642,7 +1603,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "2 Michelin Stars pick trending on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "viral_hook": "2 Michelin Stars favorite on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
     "guide_match": "2 Michelin Stars",
     "score_breakdown": {
       "volume": 28,
@@ -1681,7 +1642,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Bib Gourmand pick trending on Reddit: \"3 week Japan food report - Kyoto/Kanazawa/Tokyo/Osaka\"",
+    "viral_hook": "Bib Gourmand favorite on Reddit: \"3 week Japan food report - Kyoto/Kanazawa/Tokyo/Osaka\"",
     "guide_match": "Bib Gourmand",
     "score_breakdown": {
       "volume": 28,
@@ -1720,7 +1681,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Notable Sight pick trending on Reddit: \"Back from Japan: January Favorites & Recommendations\"",
+    "viral_hook": "Notable Sight favorite on Reddit: \"Back from Japan: January Favorites & Recommendations\"",
     "guide_match": "Notable Sight",
     "score_breakdown": {
       "volume": 28,
@@ -1759,7 +1720,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Trending on Reddit — \"3 week Japan food report - Kyoto/Kanazawa/Tokyo/Osaka\"",
+    "viral_hook": "Noted on Reddit: \"3 week Japan food report - Kyoto/Kanazawa/Tokyo/Osaka\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 28,
@@ -1798,7 +1759,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Michelin Selected pick trending on Reddit: \"Back from Japan: January Favorites & Recommendations\"",
+    "viral_hook": "Michelin Selected favorite on Reddit: \"Back from Japan: January Favorites & Recommendations\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
       "volume": 28,
@@ -1837,7 +1798,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Michelin Selected pick trending on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "viral_hook": "Michelin Selected favorite on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
       "volume": 28,
@@ -1876,7 +1837,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "3 Michelin Stars pick trending on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "viral_hook": "3 Michelin Stars favorite on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
     "guide_match": "3 Michelin Stars",
     "score_breakdown": {
       "volume": 28,
@@ -1915,7 +1876,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "3 Michelin Stars pick trending on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "viral_hook": "3 Michelin Stars favorite on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
     "guide_match": "3 Michelin Stars",
     "score_breakdown": {
       "volume": 28,
@@ -1954,7 +1915,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Trending on Reddit — \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "viral_hook": "Noted on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 28,
@@ -1993,7 +1954,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "1 Michelin Star pick trending on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
+    "viral_hook": "1 Michelin Star favorite on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
     "guide_match": "1 Michelin Star",
     "score_breakdown": {
       "volume": 28,

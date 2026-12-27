@@ -832,7 +832,7 @@ function renderDayMapPreview() {
     toggleBtn.setAttribute("aria-expanded", String(dayMapVisible));
     toggleBtn.classList.toggle("btn-primary", dayMapVisible);
     const span = toggleBtn.querySelector("span");
-    if (span) span.textContent = dayMapVisible ? "Hide Day Map" : "Show Day Map";
+    if (span) span.textContent = dayMapVisible ? "Hide Map" : "Day Map";
   }
   if (!dayMapVisible) return;
 
@@ -1149,41 +1149,46 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
   const scheduledCount = (itin.days || []).reduce((n, d) => n + (d.itemIds?.length || 0), 0);
   const isWalklistEmpty = !isReadOnly && stays.length === 0 && scheduledCount === 0 && unassignedIds.length === 0;
 
-  // Hide/show owner-only actions in Read-Only mode
+  // Hide/show actions cleanly for Read-Only and Empty states
   const setVis = (id, show) => {
     const el = document.getElementById(id);
     if (el) el.style.display = show ? "" : "none";
   };
   setVis("openCustomStopBtn", !isReadOnly);
-  setVis("autoArrangeBtn", !isReadOnly);
+  setVis("toggleDayMapBtn", !isWalklistEmpty);
   setVis("shareTripBtn", !isReadOnly && !isWalklistEmpty);
   setVis("exportMapsBtn", !isWalklistEmpty);
+  setVis("previewPdfBtn", !isWalklistEmpty);
+  setVis("autoArrangeBtn", !isReadOnly && !isWalklistEmpty);
 
   if (clearBtn) {
     clearBtn.disabled = isReadOnly || isWalklistEmpty;
-    clearBtn.style.display = (!isReadOnly && !isWalklistEmpty) ? "inline-flex" : "none";
+    clearBtn.style.display = (!isReadOnly && !isWalklistEmpty) ? "" : "none";
   }
 
-  // 1. Top 4 Telemetry Metrics (Accurate Multi-Night Stay Math)
+  // 1. Top 4 Telemetry Metrics (Hidden cleanly when Walklist is empty so zero-value cards never clutter the empty state)
   const b = computeWalklistBudget();
-  metricsEl.innerHTML = `
-    <div class="studio-metric-box">
-      <div class="studio-metric-lbl">Trip Length</div>
-      <div class="studio-metric-val telemetry-num">${b.tripDays} Days &middot; ${b.stayNightsSum} Nights</div>
-    </div>
-    <div class="studio-metric-box">
-      <div class="studio-metric-lbl">Stays Total</div>
-      <div class="studio-metric-val telemetry-num">$${b.staysTotal.toLocaleString()}</div>
-    </div>
-    <div class="studio-metric-box">
-      <div class="studio-metric-lbl">Dining &amp; Sights</div>
-      <div class="studio-metric-val telemetry-num">$${b.activitiesTotal.toLocaleString()}</div>
-    </div>
-    <div class="studio-metric-box highlight">
-      <div class="studio-metric-lbl">Est. Trip Total</div>
-      <div class="studio-metric-val telemetry-num">$${b.tripTotal.toLocaleString()} <span class="metric-per-day">&middot; ~$${b.perDay.toLocaleString()}/day</span></div>
-    </div>
-  `;
+  if (metricsEl) {
+    metricsEl.style.display = isWalklistEmpty ? "none" : "";
+    metricsEl.innerHTML = isWalklistEmpty ? "" : `
+      <div class="studio-metric-box">
+        <div class="studio-metric-lbl">Trip Length</div>
+        <div class="studio-metric-val telemetry-num">${b.tripDays} Days &middot; ${b.stayNightsSum} Nights</div>
+      </div>
+      <div class="studio-metric-box">
+        <div class="studio-metric-lbl">Stays Total</div>
+        <div class="studio-metric-val telemetry-num">$${b.staysTotal.toLocaleString()}</div>
+      </div>
+      <div class="studio-metric-box">
+        <div class="studio-metric-lbl">Dining &amp; Sights</div>
+        <div class="studio-metric-val telemetry-num">$${b.activitiesTotal.toLocaleString()}</div>
+      </div>
+      <div class="studio-metric-box highlight">
+        <div class="studio-metric-lbl">Est. Trip Total</div>
+        <div class="studio-metric-val telemetry-num">$${b.tripTotal.toLocaleString()} <span class="metric-per-day">&middot; ~$${b.perDay.toLocaleString()}/day</span></div>
+      </div>
+    `;
+  }
 
   // Calm Walklist Empty State when 0 stays, 0 scheduled stops, and 0 unassigned items
   if (isWalklistEmpty) {
@@ -1199,7 +1204,7 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
       toggleBtn.setAttribute("aria-expanded", "false");
       toggleBtn.classList.remove("btn-primary");
       const span = toggleBtn.querySelector("span");
-      if (span) span.textContent = "Show Day Map";
+      if (span) span.textContent = "Day Map";
     }
     return;
   }
@@ -1216,7 +1221,7 @@ export function renderItineraryStudio({ onOpenPdf, onShortlistChange, onReturnTo
       <div class="stays-anchor-head">
         <div class="stays-anchor-title-group">
           <h2 class="stays-anchor-title">Where You're Staying</h2>
-          <span class="stays-anchor-sub telemetry-num">${stays.length ? `${stays.length} ${stays.length === 1 ? "stay" : "stays"} · ${b.stayNightsSum} total nights · $${b.staysTotal.toLocaleString()}` : "Pin your hotel or hostel here to auto-calculate multi-night totals"}</span>
+          <span class="stays-anchor-sub ${stays.length ? "telemetry-num" : ""}">${stays.length ? `${stays.length} ${stays.length === 1 ? "stay" : "stays"} · ${b.stayNightsSum} total nights · $${b.staysTotal.toLocaleString()}` : "Pin your hotel or hostel here to calculate multi-night totals."}</span>
         </div>
         ${!isReadOnly ? `<button id="addCustomStayBtn" class="btn btn-sm" type="button">+ Custom Stay</button>` : ""}
       </div>
@@ -1744,7 +1749,11 @@ export function bindItineraryToolbar({ onOpenPdf, onShortlistChange, onReturnToG
     persistItinerary();
   });
 
-  document.getElementById("clearWalklistBtn")?.addEventListener("click", openClearWalklistModal);
+  document.getElementById("clearWalklistBtn")?.addEventListener("click", () => {
+    document.getElementById("exportMapsMenu")?.classList.remove("open");
+    document.getElementById("exportMapsBtn")?.setAttribute("aria-expanded", "false");
+    openClearWalklistModal();
+  });
   document.getElementById("confirmClearWalklistBtn")?.addEventListener("click", () => {
     const checkEl = document.getElementById("clearReturnGlobeCheck");
     const shouldReturn = Boolean(checkEl?.checked);
@@ -1769,6 +1778,8 @@ export function bindItineraryToolbar({ onOpenPdf, onShortlistChange, onReturnToG
   });
 
   document.getElementById("autoArrangeBtn")?.addEventListener("click", () => {
+    document.getElementById("exportMapsMenu")?.classList.remove("open");
+    document.getElementById("exportMapsBtn")?.setAttribute("aria-expanded", "false");
     autoArrangeItinerary();
     renderItineraryStudio(lastCallbacks);
   });

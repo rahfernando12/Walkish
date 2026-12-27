@@ -77,8 +77,8 @@
     },
     "monid": {
       "label": "Monid Social Trends & POIs (TikTok · IG · Reddit)",
-      "raw_rows": 727,
-      "indexed_rows": 272,
+      "raw_rows": 726,
+      "indexed_rows": 271,
       "file": "data/raw/social/spend_ledger.json"
     }
   },
@@ -93,8 +93,8 @@
       "paris",
       "tokyo"
     ],
-    "total_social_venues": 272,
+    "total_social_venues": 271,
     "guide_match_venues": 96,
-    "social_discovery_venues": 176
+    "social_discovery_venues": 175
   }
 }

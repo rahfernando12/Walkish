@@ -102,8 +102,8 @@
           </svg>
         </button>
 
-        <button id="mobileExportQuickBtn" class="btn btn-sm btn-primary mobile-only" type="button">
-          <span>Dossier</span>
+        <button id="mobileExportQuickBtn" class="btn btn-sm btn-primary mobile-only" type="button" style="display:none;">
+          <span>Export</span>
         </button>
       </div>
     </div>
@@ -117,13 +117,9 @@
       <canvas id="globeCanvas" aria-label="Interactive 3D world globe"></canvas>
       <div id="globeTooltip" class="globe-tooltip" role="tooltip"></div>
 
-      <!-- Floating Top-Center Brand Tagline + Search Overlay + Region Jump Pills -->
+      <!-- Floating Top-Center Tagline + Search Overlay + Region Jump Pills -->
       <div class="globe-hero-overlay">
-        <div class="hero-brand-pill">
-          <img src="assets/walkish-logo.png" alt="Walkish" class="hero-brand-logo">
-          <span class="hero-brand-sep" aria-hidden="true"></span>
-          <span class="hero-brand-tagline">Map every city worth walking.</span>
-        </div>
+        <p class="hero-kicker">Map every city worth walking.</p>
 
         <div class="city-search-wrap" data-search-scope="hero">
           <div class="hero-search-capsule">
@@ -190,7 +186,7 @@
           <!-- Calm Editorial City Header -->
           <div class="city-header-row">
             <div>
-              <span id="cityKicker" class="city-kicker">Curated Guide</span>
+              <span id="cityKicker" class="city-kicker">City Guide</span>
               <div class="city-title-line">
                 <h1 id="cityTitle" class="city-title">City</h1>
                 <span id="cityCoords" class="city-coords">&mdash;</span>
@@ -234,7 +230,7 @@
                 </div>
 
                 <div id="hostelsOptRow" class="hostels-opt-row" style="display:none;">
-                  <span class="popover-section-title" style="margin:0;">Curated Hostels</span>
+                  <span class="popover-section-title" style="margin:0;">Hostels</span>
                   <button id="includeHostelsChip" class="hostels-opt-chip" type="button" aria-pressed="false">
                     Include Hostels
                   </button>
@@ -411,44 +407,47 @@
       <div class="studio-header">
         <div class="studio-header-top">
           <div class="trip-meta-inputs">
-            <span class="city-kicker">Walklist</span>
             <input id="tripTitleInput" class="trip-title-input" type="text" value="Your Trip, On Foot" aria-label="Trip title">
             <div class="trip-dates-row">
-              <label style="font-size:12px;color:var(--ink-muted);">
+              <label style="font-size:12px;color:var(--ink-secondary);">
                 Start <input id="tripStartInput" class="trip-date-input" type="date">
               </label>
-              <label style="font-size:12px;color:var(--ink-muted);">
+              <label style="font-size:12px;color:var(--ink-secondary);">
                 End <input id="tripEndInput" class="trip-date-input" type="date">
               </label>
             </div>
           </div>
           <div class="studio-actions">
-            <button id="clearWalklistBtn" class="btn btn-sm btn-subtle-clear" type="button" style="display:none;" disabled>
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/>
-              </svg>
-              <span>Clear Walklist</span>
-            </button>
             <button id="openCustomStopBtn" class="btn btn-sm" type="button">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-              <span>Custom Stop</span>
+              <span>Add Stop</span>
             </button>
             <button id="toggleDayMapBtn" class="btn btn-sm" type="button" aria-expanded="false">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/>
               </svg>
-              <span>Show Day Map</span>
+              <span>Day Map</span>
             </button>
-            <button id="autoArrangeBtn" class="btn btn-sm" type="button">Auto-Arrange</button>
+            <button id="shareTripBtn" class="btn btn-sm" type="button">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+              </svg>
+              <span>Share</span>
+            </button>
 
             <div class="export-maps-wrap">
               <button id="exportMapsBtn" class="btn btn-sm" type="button" aria-expanded="false" aria-haspopup="menu">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                <span>More</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"/>
                 </svg>
-                <span>Export Maps</span>
               </button>
               <div id="exportMapsMenu" class="export-maps-menu" role="menu">
+                <button id="autoArrangeBtn" class="export-menu-item" type="button" role="menuitem">
+                  <strong>Auto-Arrange Stops</strong>
+                  <span>Group stops by neighborhood and meal pacing</span>
+                </button>
                 <button id="downloadKmlBtn" class="export-menu-item" type="button" role="menuitem">
                   <strong>Download Google Maps KML (.kml)</strong>
                   <span>Import into Google My Maps, Apple Maps or Organic Maps</span>
@@ -457,19 +456,15 @@
                   <strong>Open Active Day in Google Maps</strong>
                   <span>Multi-stop walking directions from your Stay Anchor</span>
                 </button>
+                <button id="clearWalklistBtn" class="export-menu-item export-menu-danger" type="button" role="menuitem" disabled>
+                  <strong>Clear Walklist</strong>
+                  <span>Remove all saved stops, stays, and custom notes</span>
+                </button>
               </div>
             </div>
 
-            <button id="shareTripBtn" class="btn btn-sm" type="button">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
-                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
-              </svg>
-              <span>Share Trip</span>
-            </button>
-
             <button id="previewPdfBtn" class="btn btn-sm btn-primary" type="button">
-              <span>Preview &amp; Export PDF</span>
+              <span>Export PDF</span>
             </button>
           </div>
         </div>
@@ -484,8 +479,8 @@
             <circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
           </svg>
         </div>
-        <h2 class="walklist-empty-title">Your Walklist is empty &mdash; explore a city to start building your next trip</h2>
-        <p class="walklist-empty-desc">Save stays, dining picks, and sights from any city, or add a personal stop to begin.</p>
+        <h2 class="walklist-empty-title">Your Walklist is empty</h2>
+        <p class="walklist-empty-desc">Save stays, dining picks, and sights from any city, or add a personal stop to start planning your walk.</p>
         <div class="walklist-empty-actions">
           <button id="emptyExploreGlobeBtn" class="btn btn-primary" type="button">Explore the 3D Globe</button>
           <button id="emptyAddCustomBtn" class="btn" type="button">+ Add Custom Stop</button>

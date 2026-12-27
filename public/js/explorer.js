@@ -152,6 +152,7 @@ function updateShortlistBadges() {
   const count = appState.shortlist.length;
   const desktopBadge = document.getElementById("desktopShortlistBadge");
   const mobileBadge = document.getElementById("mobileShortlistBadge");
+  const mobileExportBtn = document.getElementById("mobileExportQuickBtn");
   const dockWrap = document.getElementById("shortlistDockWrap");
   const dockCount = document.getElementById("shortlistDockCount");
 
@@ -162,6 +163,9 @@ function updateShortlistBadges() {
   if (mobileBadge) {
     mobileBadge.textContent = String(count);
     mobileBadge.style.display = count > 0 ? "inline-flex" : "none";
+  }
+  if (mobileExportBtn) {
+    mobileExportBtn.style.display = count > 0 ? "" : "none";
   }
   if (dockWrap && dockCount) {
     dockCount.textContent = String(count);
@@ -414,16 +418,14 @@ function getPlatformLabel(platform) {
 }
 
 function renderNeutralSocialBadges(place, social) {
-  const badges = [];
-  if (Number(social?.buzz_score || 0) >= 85) {
-    badges.push(`<span class="social-tag-pill hot">Hot This Week</span>`);
-  }
+  // Keep each card to 1 crisp provenance/signal badge so badges never stack into pill soup
   if (social?.guide_match) {
-    badges.push(`<span class="social-tag-pill guide-match">${escapeHtml(social.guide_match)}</span>`);
-  } else if (!place.matched_place_id) {
-    badges.push(`<span class="social-tag-pill discovery">Social Discovery</span>`);
+    return `<span class="social-tag-pill guide-match">${escapeHtml(social.guide_match)}</span>`;
   }
-  return badges.join("");
+  if (Number(social?.buzz_score || 0) >= 88) {
+    return `<span class="social-tag-pill hot">Hot This Week</span>`;
+  }
+  return "";
 }
 
 function renderDrawerSocialProofHtml(place, social) {
@@ -570,7 +572,7 @@ function openDetailDrawer(place) {
           </div>
         ` : ""}
         <div class="drawer-meta-row">
-          <span class="drawer-meta-lbl">Curated Collection</span>
+          <span class="drawer-meta-lbl">Sources</span>
           <span class="drawer-meta-val">${escapeHtml(sources.join(" · "))}</span>
         </div>
       </div>
@@ -581,7 +583,7 @@ function openDetailDrawer(place) {
         <svg width="16" height="16" viewBox="0 0 24 24" fill="${saved ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
         </svg>
-        <span>${saved ? "Saved in Shortlist" : "Save to Shortlist"}</span>
+        <span>${saved ? "Saved in Walklist" : "Save to Walklist"}</span>
       </button>
       <div class="drawer-secondary-actions" style="${place.url ? "" : "grid-template-columns:1fr;"}">
         <a class="btn btn-sm" href="${mapsUrl}" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
@@ -603,7 +605,7 @@ function openDetailDrawer(place) {
     updateShortlistBadges();
     renderPlacesAndFilters();
     openDetailDrawer(place);
-    showToast(added ? `Saved "${place.name}" to Shortlist` : `Removed "${place.name}" from Shortlist`);
+    showToast(added ? `Saved "${place.name}" to Walklist` : `Removed "${place.name}" from Walklist`);
   });
 }
 
@@ -648,7 +650,7 @@ function renderSocialCardHtml(p) {
           class="heart-btn ${shortlisted ? "active" : ""}"
           data-shortlist-id="${escapeHtml(p.id)}"
           type="button"
-          aria-label="${shortlisted ? "Remove from shortlist" : "Save to shortlist"}"
+          aria-label="${shortlisted ? "Remove from Walklist" : "Save to Walklist"}"
           aria-pressed="${shortlisted}">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="${shortlisted ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
@@ -689,7 +691,7 @@ function renderPlaceCardHtml(p) {
           class="heart-btn ${shortlisted ? "active" : ""}"
           data-shortlist-id="${escapeHtml(p.id)}"
           type="button"
-          aria-label="${shortlisted ? "Remove from shortlist" : "Save to shortlist"}"
+          aria-label="${shortlisted ? "Remove from Walklist" : "Save to Walklist"}"
           aria-pressed="${shortlisted}">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="${shortlisted ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
@@ -713,7 +715,7 @@ function bindCardEvents(container, placeById) {
       const added = toggleShortlist(place);
       updateShortlistBadges();
       renderPlacesAndFilters();
-      showToast(added ? `Saved "${place.name}" to Shortlist` : `Removed "${place.name}" from Shortlist`);
+      showToast(added ? `Saved "${place.name}" to Walklist` : `Removed "${place.name}" from Walklist`);
     });
   });
 
@@ -1097,7 +1099,7 @@ function renderPlacesAndFilters({ fitMap = false } = {}) {
     ].filter((s) => s.items.length > 0);
 
     document.getElementById("resultsCount").innerHTML = `
-      Curated overview &middot; <strong>${filtered.length.toLocaleString()}</strong> picks in ${escapeHtml(cityMeta?.name || "City")}
+      <strong>${filtered.length.toLocaleString()}</strong> places in ${escapeHtml(cityMeta?.name || "City")}
     `;
 
     const shownMap = new Map();
@@ -1716,13 +1718,14 @@ async function boot() {
 
     const openedShared = await tryOpenSharedHash();
 
-    // First-time visitors see the frictionless 3-step overlay over the slowly rotating 3D globe (bypassed for shared links)
+    // Start directly inside the live 3D globe (no blocking first-visit quiz modal; Trip Vibe stays 1-click away in the top bar)
     if (!openedShared) {
-      if (!appState.onboarded) {
-        globe.setAmbientSpin(true);
-        onboarding.open(null);
-      } else if (appState.tripProfile?.region && appState.tripProfile.region !== "global") {
+      if (appState.tripProfile?.region && appState.tripProfile.region !== "global") {
         setTimeout(() => globe && globe.focusRegion(appState.tripProfile.region), 260);
+      } else {
+        globe.setAmbientSpin(true);
+        const stopSpin = () => globe && globe.setAmbientSpin(false);
+        document.getElementById("globeCanvas")?.addEventListener("pointerdown", stopSpin, { once: true });
       }
     }
   } catch (err) {

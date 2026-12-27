@@ -29,19 +29,28 @@
 .onboarding-card {
   width: 100%;
   max-width: 560px;
-  max-height: calc(100vh - 36px);
+  max-height: calc(100vh - 28px);
   overflow-y: auto;
-  background: rgba(249, 248, 246, 0.94);
+  background: rgba(249, 248, 246, 0.96);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   border: 1px solid rgba(255, 255, 255, 0.72);
-  border-radius: 24px;
+  border-radius: 22px;
   box-shadow: 0 24px 64px rgba(14, 36, 31, 0.34);
-  padding: 22px 26px 24px;
+  padding: 20px 24px 22px;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 14px;
   animation: obCardRise 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (max-width: 420px) {
+  .onboarding-backdrop { padding: 10px; }
+  .onboarding-card { padding: 14px 14px 16px; gap: 10px; border-radius: 18px; }
+  .onboarding-title { font-size: 19px; }
+  .onboarding-sub { font-size: 12.5px; }
+  .ob-option-card { padding: 10px 11px; gap: 3px; border-radius: 13px; }
+  .ob-card-icon { width: 28px; height: 28px; border-radius: 8px; }
 }
 
 @keyframes obCardRise {

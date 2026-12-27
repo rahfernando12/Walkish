@@ -21,7 +21,7 @@
       "reddit",
       "tiktok"
     ],
-    "viral_hook": "Iconic Landmark pick trending on Instagram & Reddit & TikTok: \"The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next trip to t…\"",
+    "viral_hook": "Iconic Landmark favorite on Instagram & Reddit & TikTok: \"The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next…\"",
     "guide_match": "Iconic Landmark",
     "score_breakdown": {
       "volume": 45,
@@ -76,7 +76,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Saint-Germain.",
+    "viral_hook": "High social check-in activity around Saint-Germain.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 45,
@@ -115,7 +115,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Saint-Germain.",
+    "viral_hook": "High social check-in activity around Saint-Germain.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 45,
@@ -154,7 +154,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Le Marais.",
+    "viral_hook": "High social check-in activity around Le Marais.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 45,
@@ -185,7 +185,7 @@
     "price_label": "$",
     "lat": 48.857409,
     "lon": 2.35778,
-    "buzz_score": 89,
+    "buzz_score": 90,
     "is_hot": true,
     "creator_count": 1,
     "video_count": 225,
@@ -193,11 +193,11 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Le Marais.",
+    "viral_hook": "High social check-in activity around Le Marais.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 43,
-      "reach": 33,
+      "reach": 34,
       "multi_platform": 3,
       "recency": 10
     },
@@ -232,7 +232,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Le Marais.",
+    "viral_hook": "High social check-in activity around Le Marais.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 42,
@@ -263,7 +263,7 @@
     "price_label": "$",
     "lat": 48.853889,
     "lon": 2.334444,
-    "buzz_score": 87,
+    "buzz_score": 88,
     "is_hot": true,
     "creator_count": 1,
     "video_count": 169,
@@ -271,10 +271,10 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Saint-Germain.",
+    "viral_hook": "High social check-in activity around Saint-Germain.",
     "guide_match": null,
     "score_breakdown": {
-      "volume": 41,
+      "volume": 42,
       "reach": 33,
       "multi_platform": 3,
       "recency": 10
@@ -310,7 +310,7 @@
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Michelin Selected pick trending on TikTok: \"Flying to Paris just to try these cookie croissants.. 🤤🍪🥐🇫🇷 📍 Maison Louvard\"",
+    "viral_hook": "Michelin Selected favorite on TikTok: \"Flying to Paris just to try these cookie croissants.. 🤤🍪🥐🇫🇷 📍 Maison Louvard\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
       "volume": 39,
@@ -357,7 +357,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Saint-Germain.",
+    "viral_hook": "High social check-in activity around Saint-Germain.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 39,
@@ -397,7 +397,7 @@
       "reddit",
       "tiktok"
     ],
-    "viral_hook": "Michelin Selected pick trending on Reddit & TikTok: \"If there’s just one place in Paris you need to try a steak with pepper sauce it’s Bistrot Paul Bert. I…\"",
+    "viral_hook": "Michelin Selected favorite on Reddit & TikTok: \"If there’s just one place in Paris you need to try a steak with pepper sauce it’s Bistrot Pau…\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
       "volume": 39,
@@ -436,7 +436,7 @@
     "price_label": "$$",
     "lat": 48.854643,
     "lon": 2.332772,
-    "buzz_score": 82,
+    "buzz_score": 83,
     "is_hot": false,
     "creator_count": 2,
     "video_count": 2,
@@ -445,10 +445,10 @@
       "instagram",
       "reddit"
     ],
-    "viral_hook": "Trending on Instagram & Reddit — \"We’re not just a pretty face. We’re serving up some seriously good food too 💖✨🤌🏼 • • •\"",
+    "viral_hook": "Noted on Instagram & Reddit: \"We’re not just a pretty face. We’re serving up some seriously good food too 💖✨🤌🏼\"",
     "guide_match": null,
     "score_breakdown": {
-      "volume": 39,
+      "volume": 40,
       "reach": 27,
       "multi_platform": 8,
       "recency": 8
@@ -493,7 +493,7 @@
       "reddit",
       "tiktok"
     ],
-    "viral_hook": "Trending on Reddit & TikTok — \"BEST BAKERY IN PARIS, MAMICHE 📍🥐\"",
+    "viral_hook": "Noted on Reddit & TikTok: \"BEST BAKERY IN PARIS, MAMICHE 📍🥐\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 40,
@@ -540,7 +540,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Pigalle & Montmartre.",
+    "viral_hook": "High social check-in activity around Pigalle & Montmartre.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 37,
@@ -571,7 +571,7 @@
     "price_label": "$$",
     "lat": 48.853786,
     "lon": 2.332468,
-    "buzz_score": 80,
+    "buzz_score": 81,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 43,
@@ -579,11 +579,11 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Saint-Germain.",
+    "viral_hook": "High social check-in activity around Saint-Germain.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 36,
-      "reach": 31,
+      "reach": 32,
       "multi_platform": 3,
       "recency": 10
     },
@@ -610,7 +610,7 @@
     "price_label": "$",
     "lat": 48.85783,
     "lon": 2.358029,
-    "buzz_score": 78,
+    "buzz_score": 79,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 29,
@@ -618,10 +618,10 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Le Marais.",
+    "viral_hook": "High social check-in activity around Le Marais.",
     "guide_match": null,
     "score_breakdown": {
-      "volume": 34,
+      "volume": 35,
       "reach": 31,
       "multi_platform": 3,
       "recency": 10
@@ -649,7 +649,7 @@
     "price_label": "$",
     "lat": 48.854001,
     "lon": 2.333175,
-    "buzz_score": 77,
+    "buzz_score": 78,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 15,
@@ -657,10 +657,10 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Saint-Germain.",
+    "viral_hook": "High social check-in activity around Saint-Germain.",
     "guide_match": null,
     "score_breakdown": {
-      "volume": 34,
+      "volume": 35,
       "reach": 30,
       "multi_platform": 3,
       "recency": 10
@@ -688,7 +688,7 @@
     "price_label": "$",
     "lat": 48.858195,
     "lon": 2.358578,
-    "buzz_score": 77,
+    "buzz_score": 78,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 15,
@@ -696,10 +696,10 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Le Marais.",
+    "viral_hook": "High social check-in activity around Le Marais.",
     "guide_match": null,
     "score_breakdown": {
-      "volume": 34,
+      "volume": 35,
       "reach": 30,
       "multi_platform": 3,
       "recency": 10
@@ -727,7 +727,7 @@
     "price_label": "$",
     "lat": 48.858203,
     "lon": 2.358474,
-    "buzz_score": 77,
+    "buzz_score": 78,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 15,
@@ -735,10 +735,10 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Le Marais.",
+    "viral_hook": "High social check-in activity around Le Marais.",
     "guide_match": null,
     "score_breakdown": {
-      "volume": 34,
+      "volume": 35,
       "reach": 30,
       "multi_platform": 3,
       "recency": 10
@@ -766,7 +766,7 @@
     "price_label": "$",
     "lat": 48.857576,
     "lon": 2.357498,
-    "buzz_score": 77,
+    "buzz_score": 78,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 15,
@@ -774,10 +774,10 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Popular social check-in hotspot around Le Marais.",
+    "viral_hook": "High social check-in activity around Le Marais.",
     "guide_match": null,
     "score_breakdown": {
-      "volume": 34,
+      "volume": 35,
       "reach": 30,
       "multi_platform": 3,
       "recency": 10
@@ -805,7 +805,7 @@
     "price_label": "$",
     "lat": 48.871247,
     "lon": 2.362904,
-    "buzz_score": 77,
+    "buzz_score": 78,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
@@ -813,10 +813,10 @@
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Trending on TikTok — \"My favorite pistachio pastry in Paris and my favorite spot to enjoy it away from crowds! One of my fav…\"",
+    "viral_hook": "Noted on TikTok: \"My favorite pistachio pastry in Paris and my favorite spot to enjoy it away from crowds! One…\"",
     "guide_match": null,
     "score_breakdown": {
-      "volume": 33,
+      "volume": 34,
       "reach": 35,
       "multi_platform": 5,
       "recency": 4
@@ -844,7 +844,7 @@
     "price_label": "$$$$",
     "lat": 48.868371,
     "lon": 2.301504,
-    "buzz_score": 75,
+    "buzz_score": 76,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
@@ -852,10 +852,10 @@
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Michelin Selected pick trending on TikTok: \"⚲ Il Ristorante – Niko Romito, Bvlgari Hotel Paris\"",
+    "viral_hook": "Michelin Selected favorite on TikTok: \"⚲ Il Ristorante – Niko Romito, Bvlgari Hotel Paris\"",
     "guide_match": "Michelin Selected",
     "score_breakdown": {
-      "volume": 33,
+      "volume": 34,
       "reach": 33,
       "multi_platform": 3,
       "recency": 6
@@ -891,7 +891,7 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Trending on Reddit — \"I’ve tried the bakery « utopie » (Paris 11th district), best bakery I have ever tried in my life\"",
+    "viral_hook": "Noted on Reddit: \"I’ve tried the bakery « utopie » (Paris 11th district), best bakery I have ever tried in my life\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 34,
@@ -904,7 +904,7 @@
         "platform": "reddit",
         "handle": "r/Not_a_pigeon",
         "metric_label": "112 upvotes",
-        "age": "6w ago",
+        "age": "7w ago",
         "excerpt": "I’ve tried the bakery « utopie » (Paris 11th district), best bakery I have ever tried in my life",
         "url": "https://www.reddit.com/r/Not_a_pigeon/comments/1xtoem8/ive_tried_the_bakery_utopie_paris_11th_district/"
       }
@@ -922,7 +922,7 @@
     "price_label": "$",
     "lat": 48.8626,
     "lon": 2.33805,
-    "buzz_score": 72,
+    "buzz_score": 73,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
@@ -930,10 +930,10 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Trending on Instagram — \"We’re not just a pretty face. We’re serving up some seriously good food too 💖✨🤌🏼 • • •\"",
+    "viral_hook": "Noted on Instagram: \"We’re not just a pretty face. We’re serving up some seriously good food too 💖✨🤌🏼\"",
     "guide_match": null,
     "score_breakdown": {
-      "volume": 34,
+      "volume": 35,
       "reach": 27,
       "multi_platform": 3,
       "recency": 8
@@ -946,6 +946,45 @@
         "age": "3w ago",
         "excerpt": "We’re not just a pretty face. We’re serving up some seriously good food too 💖✨🤌🏼 • • •",
         "url": "https://www.instagram.com/reel/Dgib84hIvdX/"
+      }
+    ]
+  },
+  {
+    "id": "paris-occasion",
+    "matched_place_id": "mich-paris-occasion",
+    "name": "occasion.",
+    "city_slug": "paris",
+    "category": "dining",
+    "subtype": "bistro",
+    "neighborhood": "Paris",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "lat": 48.871253,
+    "lon": 2.369702,
+    "buzz_score": 72,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Michelin Selected favorite on Instagram: \"The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next…\"",
+    "guide_match": "Michelin Selected",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@theasia.collective",
+        "metric_label": "27 comments",
+        "age": "3mo ago",
+        "excerpt": "The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next trip to the city of love Think soari…",
+        "url": "https://www.instagram.com/p/Dd6ATOAkcoO/"
       }
     ]
   },
@@ -969,7 +1008,7 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Trending on Instagram — \"✨🇫🇷 WHERE TO EAT IN PARIS 🇫🇷 A little Paris food guide!! Croissants, buttery baguettes, steak tartare…\"",
+    "viral_hook": "Noted on Instagram: \"✨🇫🇷 WHERE TO EAT IN PARIS 🇫🇷 A little Paris food guide!! Croissants, buttery baguettes, steak…\"",
     "guide_match": null,
     "score_breakdown": {
       "volume": 35,
@@ -982,48 +1021,9 @@
         "platform": "instagram",
         "handle": "@kenzingaround",
         "metric_label": "19 comments",
-        "age": "5w ago",
+        "age": "6w ago",
         "excerpt": "✨🇫🇷 WHERE TO EAT IN PARIS 🇫🇷 A little Paris food guide!! Croissants, buttery baguettes, steak tartare and chocolate mousse… basic…",
         "url": "https://www.instagram.com/p/Df46_5Tgnqj/"
-      }
-    ]
-  },
-  {
-    "id": "paris-occasion",
-    "matched_place_id": "mich-paris-occasion",
-    "name": "occasion.",
-    "city_slug": "paris",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Paris",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 48.871253,
-    "lon": 2.369702,
-    "buzz_score": 71,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Michelin Selected pick trending on Instagram: \"The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next trip to t…\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 34,
-      "reach": 28,
-      "multi_platform": 3,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@theasia.collective",
-        "metric_label": "27 comments",
-        "age": "3mo ago",
-        "excerpt": "The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next trip to the city of love Think soari…",
-        "url": "https://www.instagram.com/p/Dd6ATOAkcoO/"
       }
     ]
   },
@@ -1039,7 +1039,7 @@
     "price_label": "$$",
     "lat": 48.867957,
     "lon": 2.333196,
-    "buzz_score": 69,
+    "buzz_score": 70,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
@@ -1047,11 +1047,11 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Gaining momentum across Reddit food and travel creators.",
+    "viral_hook": "Active recent mentions across Reddit.",
     "guide_match": null,
     "score_breakdown": {
       "volume": 35,
-      "reach": 27,
+      "reach": 28,
       "multi_platform": 3,
       "recency": 4
     },
@@ -1078,7 +1078,7 @@
     "price_label": "$",
     "lat": 48.871944,
     "lon": 2.331667,
-    "buzz_score": 69,
+    "buzz_score": 70,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
@@ -1086,11 +1086,11 @@
     "platforms": [
       "reddit"
     ],
-    "viral_hook": "Top Attraction spot seeing strong recent buzz across Reddit.",
+    "viral_hook": "Top Attraction spot seeing strong recent mentions on Reddit.",
     "guide_match": "Top Attraction",
     "score_breakdown": {
       "volume": 35,
-      "reach": 27,
+      "reach": 28,
       "multi_platform": 3,
       "recency": 4
     },
@@ -1125,13 +1125,13 @@
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Trending on Instagram — \"From discreet lunch spots to the best late-night tables, these are five of the best restaurants to try…\"",
+    "viral_hook": "Noted on Instagram: \"From discreet lunch spots to the best late-night tables, these are five of the best restauran…\"",
     "guide_match": null,
     "score_breakdown": {
-      "volume": 38,
-      "reach": 11,
+      "volume": 39,
+      "reach": 12,
       "multi_platform": 3,
-      "recency": 6
+      "recency": 4
     },
     "top_mentions": [
       {
