@@ -1,0 +1,1571 @@
+[
+  {
+    "id": "taipei-taipei-city-government",
+    "matched_place_id": null,
+    "name": "Taipei City Government",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Xinyi & Raohe",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.03749,
+    "lon": 121.56376,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 404287,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Xinyi & Raohe.",
+    "score_breakdown": {
+      "volume": 45,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@dilahaya_",
+        "metric_label": "18.1K views",
+        "age": "6mo ago",
+        "excerpt": "Tell me this isn't the cutest bread store in Taipei🥖 You have to reserve a table if you want to dine in and taste their famous Fr…",
+        "url": "https://www.tiktok.com/@dilahaya_/video/7659117945552932117"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Condé Nast Traveler",
+        "metric_label": "264.4K views",
+        "age": "3mo ago",
+        "excerpt": "A Pro Chef’s Favorite Places to Eat in Taipei | Where the Chefs Eat | Condé Nast Traveler",
+        "url": "https://www.youtube.com/watch?v=YwJxasLG3gU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Xinyi & Raohe",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Xinyi & Raohe (<0.1mi · 市府路1號)",
+        "url": "https://www.instagram.com/explore/locations/119039328253034/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-mosaic-art-studio",
+    "matched_place_id": null,
+    "name": "Mosaic Art Studio",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Da'an & Yongkang",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.033569,
+    "lon": 121.529805,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 395347,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Da'an & Yongkang.",
+    "score_breakdown": {
+      "volume": 44,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@halalformosa",
+        "metric_label": "18.9K views",
+        "age": "4mo ago",
+        "excerpt": "Viral Nougat Crackers in Taipei L'Attelier Lotus 📍 Yongkang Park, Taipei L’Attiler Lotus Nougat Crackers, the crispy, caramelized…",
+        "url": "https://www.tiktok.com/@halalformosa/video/7677136039122586900"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Another Chui Show",
+        "metric_label": "263K views",
+        "age": "4mo ago",
+        "excerpt": "50 Must Try Taiwanese Street Food in Taiwan 2026 (Full Episode)",
+        "url": "https://www.youtube.com/watch?v=llkC4UsZB_Y"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Da'an & Yongkang",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Da'an & Yongkang (<0.1mi · 大安區信義路二段186號4樓)",
+        "url": "https://www.instagram.com/explore/locations/104966378590807/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-discovery-center-of-taipei",
+    "matched_place_id": null,
+    "name": "Discovery Center of Taipei",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Xinyi & Raohe",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.037563,
+    "lon": 121.563942,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 285182,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Xinyi & Raohe.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@dilahaya_",
+        "metric_label": "18.1K views",
+        "age": "6mo ago",
+        "excerpt": "Tell me this isn't the cutest bread store in Taipei🥖 You have to reserve a table if you want to dine in and taste their famous Fr…",
+        "url": "https://www.tiktok.com/@dilahaya_/video/7659117945552932117"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Happy Trails",
+        "metric_label": "170.4K views",
+        "age": "1y ago",
+        "excerpt": "Taiwan Michelin Guide 2025 | Street Food | Restaurant",
+        "url": "https://www.youtube.com/watch?v=4ovFSdcJ-4Q"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Xinyi & Raohe",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Xinyi & Raohe (<0.1mi · 信義區市府路1號)",
+        "url": "https://www.instagram.com/explore/locations/103267271595903/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-fanatic-hair-design",
+    "matched_place_id": null,
+    "name": "Fanatic hair design",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Zhongshan & Dihua",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.053543,
+    "lon": 121.520748,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 111,
+    "total_views": 420673,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Zhongshan & Dihua.",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 35,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@nom_life",
+        "metric_label": "355.8K views",
+        "age": "4w ago",
+        "excerpt": "my favorite part of social media 🥹 felt like coming home to family we hadn’t seen in 3 years — the sweetest cafe owners in Taipei…",
+        "url": "https://www.tiktok.com/@nom_life/video/7714353805688638751"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Locavore Eats",
+        "metric_label": "18.7K views",
+        "age": "4w ago",
+        "excerpt": "TAIPEI FOOD GUIDE | 40 Must-Eat Taiwanese Spots (With Prices!)",
+        "url": "https://www.youtube.com/watch?v=_5BVniw7x98"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Zhongshan & Dihua",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Zhongshan & Dihua (<0.1mi · 台北市中山北路二段20巷26號二樓)",
+        "url": "https://www.instagram.com/explore/locations/386433691416828/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-kao-chi",
+    "matched_place_id": null,
+    "name": "高記(Kao-Chi)—上海點心",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Da'an & Yongkang",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.033378,
+    "lon": 121.530015,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 195,
+    "total_views": 271989,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Da'an & Yongkang.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sipnseek.byfel",
+        "metric_label": "120.8K views",
+        "age": "3mo ago",
+        "excerpt": "Exploring Yongkang District in Taipei, one of the city’s most famous neighborhoods, a little mix of traditional and modern lifest…",
+        "url": "https://www.tiktok.com/@sipnseek.byfel/video/7696899553408191752"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TaiwanPlus and Taiwan Food & Travel",
+        "metric_label": "75.6K views",
+        "age": "4w ago",
+        "excerpt": "Things To Do in Taipei: The ONLY Guide You’ll Ever Need!",
+        "url": "https://www.youtube.com/watch?v=sGLG-TLjLhA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Da'an & Yongkang",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Da'an & Yongkang (<0.1mi · 台北市永康街1号)",
+        "url": "https://www.instagram.com/explore/locations/289749084375394/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-ac-training-studio",
+    "matched_place_id": null,
+    "name": "AC Training Studio",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Da'an & Yongkang",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.033588,
+    "lon": 121.529827,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 270795,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Da'an & Yongkang.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@halalformosa",
+        "metric_label": "18.9K views",
+        "age": "4mo ago",
+        "excerpt": "Viral Nougat Crackers in Taipei L'Attelier Lotus 📍 Yongkang Park, Taipei L’Attiler Lotus Nougat Crackers, the crispy, caramelized…",
+        "url": "https://www.tiktok.com/@halalformosa/video/7677136039122586900"
+      },
+      {
+        "platform": "youtube",
+        "handle": "more meimei",
+        "metric_label": "159.5K views",
+        "age": "8mo ago",
+        "excerpt": "what i ate in 3 days in taipei! 🇹🇼 taiwan food tour (street food, night market, boba, beef noodles)",
+        "url": "https://www.youtube.com/watch?v=PGP8myjt1D8"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Da'an & Yongkang",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Da'an & Yongkang (<0.1mi · 台北市大安區信義路二段186號6樓)",
+        "url": "https://www.instagram.com/explore/locations/107226068822019/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-bravo",
+    "matched_place_id": null,
+    "name": "熊讚Bravo",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Xinyi & Raohe",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.037567,
+    "lon": 121.563978,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 262710,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Xinyi & Raohe.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@dilahaya_",
+        "metric_label": "18.1K views",
+        "age": "6mo ago",
+        "excerpt": "Tell me this isn't the cutest bread store in Taipei🥖 You have to reserve a table if you want to dine in and taste their famous Fr…",
+        "url": "https://www.tiktok.com/@dilahaya_/video/7659117945552932117"
+      },
+      {
+        "platform": "youtube",
+        "handle": "CupofTJ",
+        "metric_label": "156.4K views",
+        "age": "1y ago",
+        "excerpt": "WHAT TO EAT IN TAIPEI! Taiwan Food Tour 2025 (beef noodles, night market, desserts & more!)",
+        "url": "https://www.youtube.com/watch?v=Np94o1Qalag"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Xinyi & Raohe",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Xinyi & Raohe (<0.1mi · 台北市信義區市府路1號)",
+        "url": "https://www.instagram.com/explore/locations/464296050439694/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-charles-keith",
+    "matched_place_id": null,
+    "name": "CHARLES & KEITH",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Zhongshan & Dihua",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.052732,
+    "lon": 121.520617,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 171,
+    "total_views": 219762,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Zhongshan & Dihua.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@postcardsfromayana",
+        "metric_label": "100.7K views",
+        "age": "6w ago",
+        "excerpt": "I’m obsessed with all the cute coffee shops and tea houses in Taipei 🥹🤎☕️ This hidden tea house in Zhongshan is my favorite!!! if…",
+        "url": "https://www.tiktok.com/@postcardsfromayana/video/7708282787261992206"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Otaku In Tokyo",
+        "metric_label": "51.8K views",
+        "age": "4w ago",
+        "excerpt": "Taiwan Vlog 🇹🇼 spirited away town, best vegan eats, cute cafes, exploring taipei!",
+        "url": "https://www.youtube.com/watch?v=yLe92AZ_KN0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Zhongshan & Dihua",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Zhongshan & Dihua (<0.1mi · 1F, No. 21, Nanjing West Road, Zhongshan District, Taipei City 10491, Taiwan)",
+        "url": "https://www.instagram.com/explore/locations/103630351901056/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-bake-cheese-tart",
+    "matched_place_id": null,
+    "name": "Bake Cheese Tart",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Zhongshan & Dihua",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.05272,
+    "lon": 121.520751,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 207,
+    "total_views": 205147,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Zhongshan & Dihua.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sipnseek.byfel",
+        "metric_label": "43.3K views",
+        "age": "5mo ago",
+        "excerpt": "Found another hidden gem in Taipei!✨ This unique cafe feels like a trip back to your childhood, where you can play classic retro…",
+        "url": "https://www.tiktok.com/@sipnseek.byfel/video/7665339189658963218"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Qingchill Travels",
+        "metric_label": "82.1K views",
+        "age": "4w ago",
+        "excerpt": "Taipei, Taiwan | Hidden Cafes, Street Food and City Life",
+        "url": "https://www.youtube.com/watch?v=X4ZbFdEgncM"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Zhongshan & Dihua",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Zhongshan & Dihua (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/453848038133238/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-a-fabules-day",
+    "matched_place_id": null,
+    "name": "A Fabules Day",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Da'an & Yongkang",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.033961,
+    "lon": 121.529173,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 135,
+    "total_views": 224595,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Da'an & Yongkang.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sipnseek.byfel",
+        "metric_label": "120.8K views",
+        "age": "3mo ago",
+        "excerpt": "Exploring Yongkang District in Taipei, one of the city’s most famous neighborhoods, a little mix of traditional and modern lifest…",
+        "url": "https://www.tiktok.com/@sipnseek.byfel/video/7696899553408191752"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Stefanus",
+        "metric_label": "49.2K views",
+        "age": "4w ago",
+        "excerpt": "summer in taipei | 3-day guide to coffee, shopping and taiwanese food",
+        "url": "https://www.youtube.com/watch?v=9r5p6d_nOcs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Da'an & Yongkang",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Da'an & Yongkang (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/348106832536912/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-melange-cafe",
+    "matched_place_id": null,
+    "name": "Melange Cafe",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Zhongshan & Dihua",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 25.053171,
+    "lon": 121.52092,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 123,
+    "total_views": 250029,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Zhongshan & Dihua.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sipnseek.byfel",
+        "metric_label": "43.3K views",
+        "age": "5mo ago",
+        "excerpt": "Found another hidden gem in Taipei!✨ This unique cafe feels like a trip back to your childhood, where you can play classic retro…",
+        "url": "https://www.tiktok.com/@sipnseek.byfel/video/7665339189658963218"
+      },
+      {
+        "platform": "youtube",
+        "handle": "CupofTJ",
+        "metric_label": "156.4K views",
+        "age": "1y ago",
+        "excerpt": "WHAT TO EAT IN TAIPEI! Taiwan Food Tour 2025 (beef noodles, night market, desserts & more!)",
+        "url": "https://www.youtube.com/watch?v=Np94o1Qalag"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Zhongshan & Dihua",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Zhongshan & Dihua (<0.1mi · 台北市中山北路二段１６巷２３號)",
+        "url": "https://www.instagram.com/explore/locations/190537134311778/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-din-tai-fung",
+    "matched_place_id": "mich-taipei-din-tai-fung-xinyi-road",
+    "name": "Din Tai Fung",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "ramen",
+    "neighborhood": "Da'an",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.03381,
+    "lon": 121.5322,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 4,
+    "video_count": 4,
+    "total_views": 500320,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"🥟 Top foods to eat in Taipei Taiwan - and where to go! We spent 17 days eating our way throug…\"",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@kyliesgallery",
+        "metric_label": "132K views",
+        "age": "3mo ago",
+        "excerpt": "🥭 Mochi Buah Viral di Taipei 🇹🇼 lembut, isian melimpah, ga terlalu manis 🤤💗✨ #taiwanindonesia🇹🇼🇮🇩 #taiwanlife #taiwanfood #taipei…",
+        "url": "https://www.tiktok.com/@kyliesgallery/video/7688334223618592020"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Kean Travel",
+        "metric_label": "358.8K views",
+        "age": "4w ago",
+        "excerpt": "2 days of food in taipei | cute desserts, local favorites, best cafes | taiwan vlog 🍰",
+        "url": "https://www.youtube.com/watch?v=lyWYIN7Khrg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@atasteofkoko",
+        "metric_label": "9K views",
+        "age": "11mo ago",
+        "excerpt": "🥟 Top foods to eat in Taipei Taiwan - and where to go! We spent 17 days eating our way through Taipei - and the food was just INC…",
+        "url": "https://www.instagram.com/reel/DUuOaf-DoIN/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-wang-s-broth",
+    "matched_place_id": "mich-taipei-wang-s-broth",
+    "name": "Wang's Broth",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Stall 153",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 25.03921,
+    "lon": 121.49846,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 4,
+    "video_count": 4,
+    "total_views": 1050981,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"7 Must-Try Restaurants in Taipei 🇹🇼🍜 Saving this list for your next Taipei trip is a must 👇 📍…\"",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sipnseek.byfel",
+        "metric_label": "120.8K views",
+        "age": "3mo ago",
+        "excerpt": "Exploring Yongkang District in Taipei, one of the city’s most famous neighborhoods, a little mix of traditional and modern lifest…",
+        "url": "https://www.tiktok.com/@sipnseek.byfel/video/7696899553408191752"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Bon Appétit",
+        "metric_label": "896.9K views",
+        "age": "1y ago",
+        "excerpt": "Chefs Try the Top 7 Foods at Taiwan’s Busiest Night Market | Street Eats | Bon Appétit",
+        "url": "https://www.youtube.com/watch?v=qpz31pHf_uI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@jenny.sugiharto",
+        "metric_label": "24.3K views",
+        "age": "9mo ago",
+        "excerpt": "7 Must-Try Restaurants in Taipei 🇹🇼🍜 Saving this list for your next Taipei trip is a must 👇 📍Fuhong Beef Noodles (富宏牛肉麵) – Ximend…",
+        "url": "https://www.instagram.com/reel/DWTz2_5iWkh/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-rose-mary",
+    "matched_place_id": null,
+    "name": "Rose Mary螺絲瑪麗",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Zhongshan & Dihua",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.052732,
+    "lon": 121.520128,
+    "buzz_score": 86,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 75,
+    "total_views": 86662,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Zhongshan & Dihua.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@postcardsfromayana",
+        "metric_label": "44.9K views",
+        "age": "2mo ago",
+        "excerpt": "GUYS this place is worth the hype!!! Some spots are viral for a reason, and this is 1000% one of them 🍜🥢🇹🇼!!! The noodles are coo…",
+        "url": "https://www.tiktok.com/@postcardsfromayana/video/7707870371374042382"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Joel Arboleda",
+        "metric_label": "8.2K views",
+        "age": "2w ago",
+        "excerpt": "XIMENDING TAIWAN | What to Explore, Where to Shop & The Best Food Spot I Found!",
+        "url": "https://www.youtube.com/watch?v=a2wsQIpNagQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Zhongshan & Dihua",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Zhongshan & Dihua (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/1004170319599465/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-din-tai-fung-xinyi-road",
+    "matched_place_id": "mich-taipei-din-tai-fung-xinyi-road",
+    "name": "Din Tai Fung (Xinyi Road)",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Section 2",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.03381,
+    "lon": 121.5322,
+    "buzz_score": 84,
+    "is_hot": false,
+    "creator_count": 4,
+    "video_count": 4,
+    "total_views": 1004601,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"🥟 Top foods to eat in Taipei Taiwan - and where to go! We spent 17 days eating our way throug…\"",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hereis_jess",
+        "metric_label": "34.5K views",
+        "age": "5mo ago",
+        "excerpt": "Waking up early and lining up for this was SO worth it! 🤤 Everything was delicious, but my absolute favorite was the radish pastr…",
+        "url": "https://www.tiktok.com/@hereis_jess/video/7672026663537986836"
+      },
+      {
+        "platform": "youtube",
+        "handle": "MICHELIN Guide",
+        "metric_label": "960.6K views",
+        "age": "7mo ago",
+        "excerpt": "Taipei & Beyond: Hidden Eats",
+        "url": "https://www.youtube.com/watch?v=UfVeUkOHVgc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@atasteofkoko",
+        "metric_label": "9K views",
+        "age": "11mo ago",
+        "excerpt": "🥟 Top foods to eat in Taipei Taiwan - and where to go! We spent 17 days eating our way through Taipei - and the food was just INC…",
+        "url": "https://www.instagram.com/reel/DUuOaf-DoIN/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-toasteria-cafe",
+    "matched_place_id": null,
+    "name": "TOASTERiA CAFE",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Da'an & Yongkang",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 25.0336,
+    "lon": 121.5297,
+    "buzz_score": 84,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 75,
+    "total_views": 104333,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Da'an & Yongkang.",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@halalformosa",
+        "metric_label": "18.9K views",
+        "age": "4mo ago",
+        "excerpt": "Viral Nougat Crackers in Taipei L'Attelier Lotus 📍 Yongkang Park, Taipei L’Attiler Lotus Nougat Crackers, the crispy, caramelized…",
+        "url": "https://www.tiktok.com/@halalformosa/video/7677136039122586900"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Otaku In Tokyo",
+        "metric_label": "51.8K views",
+        "age": "4w ago",
+        "excerpt": "Taiwan Vlog 🇹🇼 spirited away town, best vegan eats, cute cafes, exploring taipei!",
+        "url": "https://www.youtube.com/watch?v=yLe92AZ_KN0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Da'an & Yongkang",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Da'an & Yongkang",
+        "url": "https://www.instagram.com/explore/locations/306129392782107/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-fuhang-soy-milk",
+    "matched_place_id": null,
+    "name": "Fuhang Soy Milk",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Zhongzheng",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 25.044206,
+    "lon": 121.524774,
+    "buzz_score": 83,
+    "is_hot": false,
+    "creator_count": 4,
+    "video_count": 4,
+    "total_views": 93194,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"🥟 Top foods to eat in Taipei Taiwan - and where to go! We spent 17 days eating our way throug…\"",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hereis_jess",
+        "metric_label": "34.5K views",
+        "age": "5mo ago",
+        "excerpt": "Waking up early and lining up for this was SO worth it! 🤤 Everything was delicious, but my absolute favorite was the radish pastr…",
+        "url": "https://www.tiktok.com/@hereis_jess/video/7672026663537986836"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Stefanus",
+        "metric_label": "49.2K views",
+        "age": "4w ago",
+        "excerpt": "summer in taipei | 3-day guide to coffee, shopping and taiwanese food",
+        "url": "https://www.youtube.com/watch?v=9r5p6d_nOcs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@atasteofkoko",
+        "metric_label": "9K views",
+        "age": "11mo ago",
+        "excerpt": "🥟 Top foods to eat in Taipei Taiwan - and where to go! We spent 17 days eating our way through Taipei - and the food was just INC…",
+        "url": "https://www.instagram.com/reel/DUuOaf-DoIN/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-formosa-vintage-museum",
+    "matched_place_id": null,
+    "name": "Formosa Vintage Museum",
+    "city_slug": "taipei",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "Da'an & Yongkang",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 25.033807,
+    "lon": 121.529745,
+    "buzz_score": 83,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 63,
+    "total_views": 52508,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Da'an & Yongkang.",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@halalformosa",
+        "metric_label": "18.9K views",
+        "age": "4mo ago",
+        "excerpt": "Viral Nougat Crackers in Taipei L'Attelier Lotus 📍 Yongkang Park, Taipei L’Attiler Lotus Nougat Crackers, the crispy, caramelized…",
+        "url": "https://www.tiktok.com/@halalformosa/video/7677136039122586900"
+      },
+      {
+        "platform": "youtube",
+        "handle": "The Sierra's",
+        "metric_label": "4.2K views",
+        "age": "1y ago",
+        "excerpt": "WHAT TO EAT IN TAIPEI 2026: 🇹🇼Best Street Food at Shilin Night Market, Taiwan Guide | The Sierra’s",
+        "url": "https://www.youtube.com/watch?v=ljN4HsNfivI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#23 in Da'an & Yongkang",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Da'an & Yongkang (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/124314310939475/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-shilin-night-market",
+    "matched_place_id": null,
+    "name": "Shilin Night Market",
+    "city_slug": "taipei",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "market",
+    "neighborhood": "Shilin",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 25.088389,
+    "lon": 121.524299,
+    "buzz_score": 73,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 63334,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"📍David and Alpaca Cafe Located at the Yangmingshan Area in Shilin District, this alpaca cafe…\"",
+    "score_breakdown": {
+      "volume": 32,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@gemdizon.travels",
+        "metric_label": "50.2K views",
+        "age": "6mo ago",
+        "excerpt": "📍David and Alpaca Cafe Located at the Yangmingshan Area in Shilin District, this alpaca cafe should be added to your Taipei itine…",
+        "url": "https://www.tiktok.com/@gemdizon.travels/video/7660877711874837778"
+      },
+      {
+        "platform": "youtube",
+        "handle": "The Sierra's",
+        "metric_label": "4.2K views",
+        "age": "1y ago",
+        "excerpt": "WHAT TO EAT IN TAIPEI 2026: 🇹🇼Best Street Food at Shilin Night Market, Taiwan Guide | The Sierra’s",
+        "url": "https://www.youtube.com/watch?v=ljN4HsNfivI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@atasteofkoko",
+        "metric_label": "9K views",
+        "age": "11mo ago",
+        "excerpt": "🥟 Top foods to eat in Taipei Taiwan - and where to go! We spent 17 days eating our way through Taipei - and the food was just INC…",
+        "url": "https://www.instagram.com/reel/DUuOaf-DoIN/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-aranzi-cafe",
+    "matched_place_id": null,
+    "name": "ARANZI CAFE'",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Zhongshan & Dihua",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 25.052419,
+    "lon": 121.520571,
+    "buzz_score": 73,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 50,
+    "total_views": 48587,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Zhongshan & Dihua.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 25,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Michelle Lin",
+        "metric_label": "23.4K views",
+        "age": "4w ago",
+        "excerpt": "cafe & shop hopping in taipei | taiwan series",
+        "url": "https://www.youtube.com/watch?v=7kE2ZvZUNng"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#24 in Zhongshan & Dihua",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Zhongshan & Dihua (<0.1mi · 中山區南京西路14號, Taipei, Taiwan)",
+        "url": "https://www.instagram.com/explore/locations/124528314344615/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-yabi-kitchen",
+    "matched_place_id": null,
+    "name": "YABI KITCHEN",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Zhongshan & Dihua",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.052456,
+    "lon": 121.520672,
+    "buzz_score": 73,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 62,
+    "total_views": 36256,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Zhongshan & Dihua.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 25,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "linyi",
+        "metric_label": "6.9K views",
+        "age": "4w ago",
+        "excerpt": "back in taipei 🇹🇼 cafes, good food, slow days & reflections ☕️",
+        "url": "https://www.youtube.com/watch?v=tye3j9M9t-w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#23 in Zhongshan & Dihua",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Zhongshan & Dihua (<0.1mi · 台北市中山區南京西路14號2F)",
+        "url": "https://www.instagram.com/explore/locations/104615865036945/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-taipei-101",
+    "matched_place_id": null,
+    "name": "Taipei 101",
+    "city_slug": "taipei",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Xinyi",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 25.033835,
+    "lon": 121.564499,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 2,
+    "total_views": 67112,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"Taipei Travel Guide 2027 | 25 Best Things to Do in Taiwan's Capital\"",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 24,
+      "multi_platform": 8,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@wildflour26",
+        "metric_label": "523 views",
+        "age": "6mo ago",
+        "excerpt": "One of the best spot to view Taipei 101. Rooftop bar with a perfect view near Taipei 101. #exploretaiwan #travelgoals #taichung_t…",
+        "url": "https://www.tiktok.com/@wildflour26/video/7660523424044961031"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Island Hopper TV",
+        "metric_label": "66.6K views",
+        "age": "4w ago",
+        "excerpt": "Taipei Travel Guide 2027 | 25 Best Things to Do in Taiwan's Capital",
+        "url": "https://www.youtube.com/watch?v=j9TxfM2Mngc"
+      }
+    ]
+  },
+  {
+    "id": "taipei-le-meridien-taipei",
+    "matched_place_id": "stay-overture-taipei-le-meridien-taipei",
+    "name": "Le Méridien Taipei 台北寒舍艾美酒店",
+    "city_slug": "taipei",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Taipei",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 210,
+    "lat": 25.038118,
+    "lon": 121.568232,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 791058,
+    "platforms": [
+      "youtube"
+    ],
+    "viral_hook": "High creator activity and recent mentions on YouTube.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Sam and Victor",
+        "metric_label": "791.1K views",
+        "age": "4w ago",
+        "excerpt": "4 days in taipei",
+        "url": "https://www.youtube.com/watch?v=CyEoXiiZZgc"
+      }
+    ]
+  },
+  {
+    "id": "taipei-yongkang-district",
+    "matched_place_id": null,
+    "name": "Yongkang District",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Taipei",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.031323,
+    "lon": 121.527819,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 120789,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Exploring Yongkang District in Taipei, one of the city’s most famous neighborhoods, a little…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sipnseek.byfel",
+        "metric_label": "120.8K views",
+        "age": "3mo ago",
+        "excerpt": "Exploring Yongkang District in Taipei, one of the city’s most famous neighborhoods, a little mix of traditional and modern lifest…",
+        "url": "https://www.tiktok.com/@sipnseek.byfel/video/7696899553408191752"
+      }
+    ]
+  },
+  {
+    "id": "taipei-sakimoto-bakery",
+    "matched_place_id": null,
+    "name": "SAKImoto Bakery",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Zhongshan & Dihua",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 25.052694,
+    "lon": 121.520672,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 12600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Zhongshan & Dihua.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#27 in Zhongshan & Dihua",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Zhongshan & Dihua (<0.1mi · 104台北市中山區南京西路15號1樓)",
+        "url": "https://www.instagram.com/explore/locations/101923835399480/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-galerie-bistro",
+    "matched_place_id": null,
+    "name": "Galerie Bistro",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Zhongshan & Dihua",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.053351,
+    "lon": 121.520202,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Zhongshan & Dihua.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#28 in Zhongshan & Dihua",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Zhongshan & Dihua (<0.1mi · 南京西路25巷2號)",
+        "url": "https://www.instagram.com/explore/locations/160730387452/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-next-door-cafe",
+    "matched_place_id": null,
+    "name": "NEXT DOOR CAFE",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Da'an & Yongkang",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 25.033301,
+    "lon": 121.529338,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Da'an & Yongkang.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#28 in Da'an & Yongkang",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Da'an & Yongkang (<0.1mi · 大安區永康街2巷9號)",
+        "url": "https://www.instagram.com/explore/locations/406039366170970/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-chicken-rice",
+    "matched_place_id": null,
+    "name": "Chicken Rice",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "ramen",
+    "neighborhood": "Taipei",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 25.060397,
+    "lon": 121.534253,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 24344,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"7 Must-Try Restaurants in Taipei 🇹🇼🍜 Saving this list for your next Taipei trip is a must 👇 📍…\"",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@jenny.sugiharto",
+        "metric_label": "24.3K views",
+        "age": "9mo ago",
+        "excerpt": "7 Must-Try Restaurants in Taipei 🇹🇼🍜 Saving this list for your next Taipei trip is a must 👇 📍Fuhong Beef Noodles (富宏牛肉麵) – Ximend…",
+        "url": "https://www.instagram.com/reel/DWTz2_5iWkh/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-fuhong-beef-noodles",
+    "matched_place_id": null,
+    "name": "Fuhong Beef Noodles",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "ramen",
+    "neighborhood": "Taipei",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 25.04759,
+    "lon": 121.507708,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 24344,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"7 Must-Try Restaurants in Taipei 🇹🇼🍜 Saving this list for your next Taipei trip is a must 👇 📍…\"",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@jenny.sugiharto",
+        "metric_label": "24.3K views",
+        "age": "9mo ago",
+        "excerpt": "7 Must-Try Restaurants in Taipei 🇹🇼🍜 Saving this list for your next Taipei trip is a must 👇 📍Fuhong Beef Noodles (富宏牛肉麵) – Ximend…",
+        "url": "https://www.instagram.com/reel/DWTz2_5iWkh/"
+      }
+    ]
+  },
+  {
+    "id": "taipei-lao-shan-dong-homemade-noodles",
+    "matched_place_id": "mich-taipei-lao-shan-dong-homemade-noodles",
+    "name": "Lao Shan Dong Homemade Noodles",
+    "city_slug": "taipei",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "ramen",
+    "neighborhood": "B1",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 25.043586,
+    "lon": 121.505953,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 24344,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"7 Must-Try Restaurants in Taipei 🇹🇼🍜 Saving this list for your next Taipei trip is a must 👇 📍…\"",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@jenny.sugiharto",
+        "metric_label": "24.3K views",
+        "age": "9mo ago",
+        "excerpt": "7 Must-Try Restaurants in Taipei 🇹🇼🍜 Saving this list for your next Taipei trip is a must 👇 📍Fuhong Beef Noodles (富宏牛肉麵) – Ximend…",
+        "url": "https://www.instagram.com/reel/DWTz2_5iWkh/"
+      }
+    ]
+  }
+]

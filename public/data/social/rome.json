@@ -1,0 +1,2491 @@
+[
+  {
+    "id": "rome-trevi-fountain",
+    "matched_place_id": null,
+    "name": "Trevi Fountain",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Trevi",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.900978,
+    "lon": 12.483285,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 12,
+    "video_count": 61,
+    "total_views": 8965095,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"The 25 BEST things to do in Rome, Italy (with prices!!) ✨🇮🇹 Explore Rome, one of the most bea…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "3M views",
+        "age": "6mo ago",
+        "excerpt": "The 25 BEST things to do in Rome, Italy (with prices!!) ✨🇮🇹 Explore Rome, one of the most beautiful cities in the world, known fo…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7658623328025939222"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Condé Nast Traveler",
+        "metric_label": "1.1M views",
+        "age": "4w ago",
+        "excerpt": "You’re Doing Rome Wrong If You Miss These 7 Things | Condé Nast Traveler",
+        "url": "https://www.youtube.com/watch?v=wYKk_sf1X8w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@foodietravellersguide",
+        "metric_label": "120.9K views",
+        "age": "5mo ago",
+        "excerpt": "Where to eat in Rome 🇮🇹 Save these 7 food spots for your trip 📌 Rome can be one of the best places in Italy to eat IF you know wh…",
+        "url": "https://www.instagram.com/reel/DcHDt64tfHz/"
+      }
+    ]
+  },
+  {
+    "id": "rome-colosseum",
+    "matched_place_id": null,
+    "name": "Colosseum",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Monti",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.890217,
+    "lon": 12.492233,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 7,
+    "video_count": 283,
+    "total_views": 4508413,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"The 25 BEST things to do in Rome, Italy (with prices!!) ✨🇮🇹 Explore Rome, one of the most bea…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "3M views",
+        "age": "6mo ago",
+        "excerpt": "The 25 BEST things to do in Rome, Italy (with prices!!) ✨🇮🇹 Explore Rome, one of the most beautiful cities in the world, known fo…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7658623328025939222"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Condé Nast Traveler",
+        "metric_label": "1.1M views",
+        "age": "4w ago",
+        "excerpt": "You’re Doing Rome Wrong If You Miss These 7 Things | Condé Nast Traveler",
+        "url": "https://www.youtube.com/watch?v=wYKk_sf1X8w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (0.3mi)",
+        "url": "https://www.instagram.com/explore/locations/511524575666338/"
+      }
+    ]
+  },
+  {
+    "id": "rome-piazza-navona",
+    "matched_place_id": null,
+    "name": "Piazza Navona",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro Storico & Pantheon",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.899162,
+    "lon": 12.473074,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 304,
+    "total_views": 3875948,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"The 25 BEST things to do in Rome, Italy (with prices!!) ✨🇮🇹 Explore Rome, one of the most bea…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "3M views",
+        "age": "6mo ago",
+        "excerpt": "The 25 BEST things to do in Rome, Italy (with prices!!) ✨🇮🇹 Explore Rome, one of the most beautiful cities in the world, known fo…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7658623328025939222"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Crown Tours",
+        "metric_label": "11.2K views",
+        "age": "4mo ago",
+        "excerpt": "4K Rome Food Tour: The best food spots near the Pantheon!",
+        "url": "https://www.youtube.com/watch?v=IcLUPooLHjk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Centro Storico & Pantheon",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro Storico & Pantheon (0.2mi · Piazza Navona)",
+        "url": "https://www.instagram.com/explore/locations/1512371822311948/"
+      }
+    ]
+  },
+  {
+    "id": "rome-tonnarello",
+    "matched_place_id": null,
+    "name": "Tonnarello",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Trastevere",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.888798,
+    "lon": 12.470802,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 304,
+    "total_views": 3544944,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"EVERYTHING WE ATE IN ROME 🍝 📍tonnarello 📍tazza d’oro 📍borghiciana 📍two sizes 📍dar bruttone ri…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "3M views",
+        "age": "6mo ago",
+        "excerpt": "The 25 BEST things to do in Rome, Italy (with prices!!) ✨🇮🇹 Explore Rome, one of the most beautiful cities in the world, known fo…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7658623328025939222"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rozier Roma",
+        "metric_label": "56.2K views",
+        "age": "1y ago",
+        "excerpt": "Hidden Secrets of Rome's Trastevere Neighborhood. What To Do, See And Eat Across The Tiber!",
+        "url": "https://www.youtube.com/watch?v=Fv8POUYLkOs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@erinscozykitchen",
+        "metric_label": "411.8K views",
+        "age": "2mo ago",
+        "excerpt": "EVERYTHING WE ATE IN ROME 🍝 📍tonnarello 📍tazza d’oro 📍borghiciana 📍two sizes 📍dar bruttone rione monti 📍trapizzino 📍bistrot mr. c…",
+        "url": "https://www.instagram.com/reel/DfnYfCvhuoS/"
+      }
+    ]
+  },
+  {
+    "id": "rome-pantheon-roma",
+    "matched_place_id": null,
+    "name": "Pantheon Roma",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro Storico & Pantheon",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.898632,
+    "lon": 12.476867,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 5,
+    "video_count": 330,
+    "total_views": 3370751,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"The 25 BEST things to do in Rome, Italy (with prices!!) ✨🇮🇹 Explore Rome, one of the most bea…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "3M views",
+        "age": "6mo ago",
+        "excerpt": "The 25 BEST things to do in Rome, Italy (with prices!!) ✨🇮🇹 Explore Rome, one of the most beautiful cities in the world, known fo…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7658623328025939222"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Crown Tours",
+        "metric_label": "11.2K views",
+        "age": "4mo ago",
+        "excerpt": "4K Rome Food Tour: The best food spots near the Pantheon!",
+        "url": "https://www.youtube.com/watch?v=IcLUPooLHjk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@foodietravellersguide",
+        "metric_label": "167.2K views",
+        "age": "8mo ago",
+        "excerpt": "Where locals eat in Rome 🇮🇹🍝 Save this for your Rome food list 📌 If you want proper Roman food, these are 4 traditional Roman res…",
+        "url": "https://www.instagram.com/reel/DXzjWfXu6_v/"
+      }
+    ]
+  },
+  {
+    "id": "rome-santa-maria-in-trastevere",
+    "matched_place_id": null,
+    "name": "Santa Maria in Trastevere",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Trastevere",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.88938,
+    "lon": 12.47048,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 329,
+    "total_views": 1149346,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Trastevere.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "787.8K views",
+        "age": "5mo ago",
+        "excerpt": "16 FREE things to do in Rome 🇮🇹✨ (save this for your trip! 📍) Rome doesn't have to be expensive! From iconic landmarks to hidden…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7666449920227921174"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Crown Tours",
+        "metric_label": "17.1K views",
+        "age": "4w ago",
+        "excerpt": "Is This the Best Street Food in Rome? | Trastevere Food Guide",
+        "url": "https://www.youtube.com/watch?v=ZmF-sat6dag"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Trastevere",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Trastevere (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/100856116912928/"
+      }
+    ]
+  },
+  {
+    "id": "rome-rione-monti",
+    "matched_place_id": null,
+    "name": "Rione Monti",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Monti",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.894962,
+    "lon": 12.490618,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 316,
+    "total_views": 636819,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"EVERYTHING WE ATE IN ROME 🍝 📍tonnarello 📍tazza d’oro 📍borghiciana 📍two sizes 📍dar bruttone ri…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mary.roma_",
+        "metric_label": "7.1K views",
+        "age": "6mo ago",
+        "excerpt": "Mary ti aspetta! 📍Piazza della Madonna dei Monti 📅 Tutti i giorni • 8:30–23:30 🥐 Solo take away #montiroma #bakery #ciboroma #rom…",
+        "url": "https://www.tiktok.com/@mary.roma_/video/7659013775885880608"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Messinger Guides",
+        "metric_label": "100.3K views",
+        "age": "4w ago",
+        "excerpt": "I Was a Professional Food Guide in Rome. Eat Here.",
+        "url": "https://www.youtube.com/watch?v=LrYzrXPt_yA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@erinscozykitchen",
+        "metric_label": "411.8K views",
+        "age": "2mo ago",
+        "excerpt": "EVERYTHING WE ATE IN ROME 🍝 📍tonnarello 📍tazza d’oro 📍borghiciana 📍two sizes 📍dar bruttone rione monti 📍trapizzino 📍bistrot mr. c…",
+        "url": "https://www.instagram.com/reel/DfnYfCvhuoS/"
+      }
+    ]
+  },
+  {
+    "id": "rome-panteon-de-agripa",
+    "matched_place_id": null,
+    "name": "Panteon De Agripa",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centro Storico & Pantheon",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.898546,
+    "lon": 12.4768,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 3079704,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Centro Storico & Pantheon.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "3M views",
+        "age": "6mo ago",
+        "excerpt": "The 25 BEST things to do in Rome, Italy (with prices!!) ✨🇮🇹 Explore Rome, one of the most beautiful cities in the world, known fo…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7658623328025939222"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Crown Tours",
+        "metric_label": "11.2K views",
+        "age": "4mo ago",
+        "excerpt": "4K Rome Food Tour: The best food spots near the Pantheon!",
+        "url": "https://www.youtube.com/watch?v=IcLUPooLHjk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Centro Storico & Pantheon",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro Storico & Pantheon (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/629927050710240/"
+      }
+    ]
+  },
+  {
+    "id": "rome-italia",
+    "matched_place_id": null,
+    "name": "Italia",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro Storico & Pantheon",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.89615,
+    "lon": 12.48205,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 5725924,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Cosas Virales de 📍Roma, Italia Caffe Teichner o algo así, creo que ya de nada sirve ponerlo b…\"",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@soyelarturito",
+        "metric_label": "5.6M views",
+        "age": "3mo ago",
+        "excerpt": "Cosas Virales de 📍Roma, Italia Caffe Teichner o algo así, creo que ya de nada sirve ponerlo bien, es lo que aveces me caga de los…",
+        "url": "https://www.tiktok.com/@soyelarturito/video/7687650892090182920"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Crown Tours",
+        "metric_label": "11.2K views",
+        "age": "4mo ago",
+        "excerpt": "4K Rome Food Tour: The best food spots near the Pantheon!",
+        "url": "https://www.youtube.com/watch?v=IcLUPooLHjk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Centro Storico & Pantheon",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro Storico & Pantheon (0.3mi · Piazza Venezia)",
+        "url": "https://www.instagram.com/explore/locations/527573500933065/"
+      }
+    ]
+  },
+  {
+    "id": "rome-roman-forum",
+    "matched_place_id": null,
+    "name": "Roman Forum",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Monti",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.8922,
+    "lon": 12.4852,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 3139833,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"The 25 BEST things to do in Rome, Italy (with prices!!) ✨🇮🇹 Explore Rome, one of the most bea…\"",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "3M views",
+        "age": "6mo ago",
+        "excerpt": "The 25 BEST things to do in Rome, Italy (with prices!!) ✨🇮🇹 Explore Rome, one of the most beautiful cities in the world, known fo…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7658623328025939222"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Top 5 Eateries",
+        "metric_label": "79.7K views",
+        "age": "4w ago",
+        "excerpt": "4 Days in Rome, Italy | Traditional Roman Dishes, Must-See + Tips!!",
+        "url": "https://www.youtube.com/watch?v=EazPh6DA_2s"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (0.3mi)",
+        "url": "https://www.instagram.com/explore/locations/104079766293904/"
+      }
+    ]
+  },
+  {
+    "id": "rome-il-tonnarello-trastevere",
+    "matched_place_id": null,
+    "name": "Il Tonnarello Trastevere",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Trastevere",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.889816,
+    "lon": 12.469352,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 3112135,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Trastevere.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "3M views",
+        "age": "6mo ago",
+        "excerpt": "The 25 BEST things to do in Rome, Italy (with prices!!) ✨🇮🇹 Explore Rome, one of the most beautiful cities in the world, known fo…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7658623328025939222"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rozier Roma",
+        "metric_label": "56.2K views",
+        "age": "1y ago",
+        "excerpt": "Hidden Secrets of Rome's Trastevere Neighborhood. What To Do, See And Eat Across The Tiber!",
+        "url": "https://www.youtube.com/watch?v=Fv8POUYLkOs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Trastevere",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Trastevere (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/637657953313881/"
+      }
+    ]
+  },
+  {
+    "id": "rome-collosseo",
+    "matched_place_id": null,
+    "name": "Collosseo",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Monti",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.893671,
+    "lon": 12.489572,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 292,
+    "total_views": 300610,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Monti.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mary.roma_",
+        "metric_label": "7.1K views",
+        "age": "6mo ago",
+        "excerpt": "Mary ti aspetta! 📍Piazza della Madonna dei Monti 📅 Tutti i giorni • 8:30–23:30 🥐 Solo take away #montiroma #bakery #ciboroma #rom…",
+        "url": "https://www.tiktok.com/@mary.roma_/video/7659013775885880608"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Messinger Guides",
+        "metric_label": "100.3K views",
+        "age": "4w ago",
+        "excerpt": "I Was a Professional Food Guide in Rome. Eat Here.",
+        "url": "https://www.youtube.com/watch?v=LrYzrXPt_yA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/242919645793901/"
+      }
+    ]
+  },
+  {
+    "id": "rome-vatican-tips",
+    "matched_place_id": null,
+    "name": "Vatican Tips",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centro Storico & Pantheon",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.899951,
+    "lon": 12.47751,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 183,
+    "total_views": 3037301,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Rome Vlog & Travel Guide | Best Local Food, Vatican Tips, Vintage Shopping & Hidden Gems🇮🇹\"",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "3M views",
+        "age": "6mo ago",
+        "excerpt": "The 25 BEST things to do in Rome, Italy (with prices!!) ✨🇮🇹 Explore Rome, one of the most beautiful cities in the world, known fo…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7658623328025939222"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Caroline Anne",
+        "metric_label": "2.4K views",
+        "age": "4w ago",
+        "excerpt": "Rome Vlog & Travel Guide | Best Local Food, Vatican Tips, Vintage Shopping & Hidden Gems🇮🇹",
+        "url": "https://www.youtube.com/watch?v=kja4IgIgmVQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Centro Storico & Pantheon",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro Storico & Pantheon (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/143313882360186/"
+      }
+    ]
+  },
+  {
+    "id": "rome-san-callisto",
+    "matched_place_id": null,
+    "name": "San Callisto",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Trastevere",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.889027,
+    "lon": 12.470607,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 76,
+    "total_views": 886058,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Trastevere.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "787.8K views",
+        "age": "5mo ago",
+        "excerpt": "16 FREE things to do in Rome 🇮🇹✨ (save this for your trip! 📍) Rome doesn't have to be expensive! From iconic landmarks to hidden…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7666449920227921174"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rozier Roma",
+        "metric_label": "56.2K views",
+        "age": "1y ago",
+        "excerpt": "Hidden Secrets of Rome's Trastevere Neighborhood. What To Do, See And Eat Across The Tiber!",
+        "url": "https://www.youtube.com/watch?v=Fv8POUYLkOs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Trastevere",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Trastevere (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/106965769341188/"
+      }
+    ]
+  },
+  {
+    "id": "rome-piazza-della-rotonda",
+    "matched_place_id": null,
+    "name": "Piazza della Rotonda",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro Storico & Pantheon",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.89928,
+    "lon": 12.476818,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 135046,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Centro Storico & Pantheon.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sammi_iam",
+        "metric_label": "23.1K views",
+        "age": "5mo ago",
+        "excerpt": "This is a must for your trip to Rome! I’ve been to countless rooftops in Rome in the past 9+ years living and working here — but…",
+        "url": "https://www.tiktok.com/@sammi_iam/video/7671313198791806240"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Crown Tours",
+        "metric_label": "11.2K views",
+        "age": "4mo ago",
+        "excerpt": "4K Rome Food Tour: The best food spots near the Pantheon!",
+        "url": "https://www.youtube.com/watch?v=IcLUPooLHjk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Centro Storico & Pantheon",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro Storico & Pantheon (<0.1mi · Pza Della Rotonda 6)",
+        "url": "https://www.instagram.com/explore/locations/1013216672071925/"
+      }
+    ]
+  },
+  {
+    "id": "rome-piazza-madonna-dei-monti",
+    "matched_place_id": null,
+    "name": "Piazza Madonna Dei Monti",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Monti",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.89483,
+    "lon": 12.491003,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 122052,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Monti.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mary.roma_",
+        "metric_label": "7.1K views",
+        "age": "6mo ago",
+        "excerpt": "Mary ti aspetta! 📍Piazza della Madonna dei Monti 📅 Tutti i giorni • 8:30–23:30 🥐 Solo take away #montiroma #bakery #ciboroma #rom…",
+        "url": "https://www.tiktok.com/@mary.roma_/video/7659013775885880608"
+      },
+      {
+        "platform": "youtube",
+        "handle": "The Slow Life Diaries",
+        "metric_label": "1.6K views",
+        "age": "4w ago",
+        "excerpt": "Rome Trastevere Slow Walking Tour | Cafes, Local Shops, hidden spots",
+        "url": "https://www.youtube.com/watch?v=iAvHTEijR6g"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (<0.1mi · Piazza Madonna Dei Monti)",
+        "url": "https://www.instagram.com/explore/locations/130119803704981/"
+      }
+    ]
+  },
+  {
+    "id": "rome-coloseum",
+    "matched_place_id": null,
+    "name": "Coloseum",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Monti",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.905387,
+    "lon": 12.491345,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 207,
+    "total_views": 199004,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Monti.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mary.roma_",
+        "metric_label": "7.1K views",
+        "age": "6mo ago",
+        "excerpt": "Mary ti aspetta! 📍Piazza della Madonna dei Monti 📅 Tutti i giorni • 8:30–23:30 🥐 Solo take away #montiroma #bakery #ciboroma #rom…",
+        "url": "https://www.tiktok.com/@mary.roma_/video/7659013775885880608"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Davidsbeenhere",
+        "metric_label": "112.1K views",
+        "age": "4w ago",
+        "excerpt": "Ultimate Rome Food Tour!! Beyond the Tourist Traps!!",
+        "url": "https://www.youtube.com/watch?v=xgMIbQLktdw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (0.7mi · Piazza del Colosseo, Roma)",
+        "url": "https://www.instagram.com/explore/locations/147543012011783/"
+      }
+    ]
+  },
+  {
+    "id": "rome-roman-forum-and-palatine-hill",
+    "matched_place_id": null,
+    "name": "Roman Forum and Palatine Hill",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Monti",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.892094,
+    "lon": 12.486432,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 137740,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Monti.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mary.roma_",
+        "metric_label": "7.1K views",
+        "age": "6mo ago",
+        "excerpt": "Mary ti aspetta! 📍Piazza della Madonna dei Monti 📅 Tutti i giorni • 8:30–23:30 🥐 Solo take away #montiroma #bakery #ciboroma #rom…",
+        "url": "https://www.tiktok.com/@mary.roma_/video/7659013775885880608"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Our Big Italian Adventure",
+        "metric_label": "42.5K views",
+        "age": "4w ago",
+        "excerpt": "Ten Must-Try Street Foods in Rome | 2026",
+        "url": "https://www.youtube.com/watch?v=xfnbnc8JnFc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (0.3mi · Fiumicino, Italy)",
+        "url": "https://www.instagram.com/explore/locations/1677815455623851/"
+      }
+    ]
+  },
+  {
+    "id": "rome-colloseum",
+    "matched_place_id": null,
+    "name": "Colloseum",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Monti",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.89002,
+    "lon": 12.49415,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 195,
+    "total_views": 103698,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Monti.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mary.roma_",
+        "metric_label": "7.1K views",
+        "age": "6mo ago",
+        "excerpt": "Mary ti aspetta! 📍Piazza della Madonna dei Monti 📅 Tutti i giorni • 8:30–23:30 🥐 Solo take away #montiroma #bakery #ciboroma #rom…",
+        "url": "https://www.tiktok.com/@mary.roma_/video/7659013775885880608"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Destination Well Known",
+        "metric_label": "21K views",
+        "age": "4w ago",
+        "excerpt": "The 26 Best Things To Do In Rome (By A Travel Guide) 🇮🇹",
+        "url": "https://www.youtube.com/watch?v=LFf0h0qNymc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (0.4mi · Rome, Italy)",
+        "url": "https://www.instagram.com/explore/locations/345431805504698/"
+      }
+    ]
+  },
+  {
+    "id": "rome-la-canonica",
+    "matched_place_id": null,
+    "name": "La Canonica",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Trastevere",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.889849,
+    "lon": 12.469707,
+    "buzz_score": 81,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 182,
+    "total_views": 151112,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Trastevere.",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 28,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Top 5 Eateries",
+        "metric_label": "79.7K views",
+        "age": "4w ago",
+        "excerpt": "4 Days in Rome, Italy | Traditional Roman Dishes, Must-See + Tips!!",
+        "url": "https://www.youtube.com/watch?v=EazPh6DA_2s"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Trastevere",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Trastevere (<0.1mi · Vicolo del piede 13 A)",
+        "url": "https://www.instagram.com/explore/locations/358994591102766/"
+      }
+    ]
+  },
+  {
+    "id": "rome-piazza-della-minerva",
+    "matched_place_id": null,
+    "name": "Piazza Della Minerva",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro Storico & Pantheon",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.89773,
+    "lon": 12.477584,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 170,
+    "total_views": 78383,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Centro Storico & Pantheon.",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 27,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Crown Tours",
+        "metric_label": "11.2K views",
+        "age": "4mo ago",
+        "excerpt": "4K Rome Food Tour: The best food spots near the Pantheon!",
+        "url": "https://www.youtube.com/watch?v=IcLUPooLHjk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Centro Storico & Pantheon",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro Storico & Pantheon (<0.1mi · Piazza della Minerva)",
+        "url": "https://www.instagram.com/explore/locations/104934541335833/"
+      }
+    ]
+  },
+  {
+    "id": "rome-vatican-city",
+    "matched_place_id": "unesco-rome-vatican-city",
+    "name": "Vatican City",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Italy",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.90216,
+    "lon": 12.45736,
+    "buzz_score": 75,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 2,
+    "total_views": 1873618,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"You’re Doing Rome Wrong If You Miss These 7 Things | Condé Nast Traveler\"",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 32,
+      "multi_platform": 8,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "787.8K views",
+        "age": "5mo ago",
+        "excerpt": "16 FREE things to do in Rome 🇮🇹✨ (save this for your trip! 📍) Rome doesn't have to be expensive! From iconic landmarks to hidden…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7666449920227921174"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Condé Nast Traveler",
+        "metric_label": "1.1M views",
+        "age": "4w ago",
+        "excerpt": "You’re Doing Rome Wrong If You Miss These 7 Things | Condé Nast Traveler",
+        "url": "https://www.youtube.com/watch?v=wYKk_sf1X8w"
+      }
+    ]
+  },
+  {
+    "id": "rome-basilique-sainte-marie-du-trastevere",
+    "matched_place_id": null,
+    "name": "Basilique Sainte-Marie-du-Trastevere",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Trastevere",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.889444,
+    "lon": 12.469722,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Trastevere.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Trastevere",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Trastevere (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/1600124990273655/"
+      }
+    ]
+  },
+  {
+    "id": "rome-forno-da-milvio",
+    "matched_place_id": null,
+    "name": "Forno Da Milvio",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Monti",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.895219,
+    "lon": 12.490511,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Monti.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (<0.1mi · Via dei Serpenti 7)",
+        "url": "https://www.instagram.com/explore/locations/107421287624065/"
+      }
+    ]
+  },
+  {
+    "id": "rome-tevere-river-roma-italy",
+    "matched_place_id": null,
+    "name": "Tevere River Roma Italy",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Trastevere",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.887622,
+    "lon": 12.469944,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Trastevere.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Trastevere",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Trastevere (0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/156609127814934/"
+      }
+    ]
+  },
+  {
+    "id": "rome-panteao",
+    "matched_place_id": null,
+    "name": "Panteão",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centro Storico & Pantheon",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.898561,
+    "lon": 12.47685,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro Storico & Pantheon.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Centro Storico & Pantheon",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro Storico & Pantheon (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/103990246303199/"
+      }
+    ]
+  },
+  {
+    "id": "rome-piazza-trilussa",
+    "matched_place_id": null,
+    "name": "Piazza Trilussa",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Trastevere",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.891889,
+    "lon": 12.470052,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Trastevere.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Trastevere",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Trastevere (0.2mi · Piazza Trilussa)",
+        "url": "https://www.instagram.com/explore/locations/66983345357/"
+      }
+    ]
+  },
+  {
+    "id": "rome-via-dei-serpenti-roma",
+    "matched_place_id": null,
+    "name": "Via Dei Serpenti Roma",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Monti",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.895348,
+    "lon": 12.490604,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Monti.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (<0.1mi · Via dei Serpenti)",
+        "url": "https://www.instagram.com/explore/locations/194079590727902/"
+      }
+    ]
+  },
+  {
+    "id": "rome-collesium-roma-italy",
+    "matched_place_id": null,
+    "name": "Collesium Roma ITALY",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Monti",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.890252,
+    "lon": 12.493083,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Monti.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (0.4mi · Colosseum, Rome, Italy)",
+        "url": "https://www.instagram.com/explore/locations/134999949968102/"
+      }
+    ]
+  },
+  {
+    "id": "rome-roma-pantheon",
+    "matched_place_id": null,
+    "name": "Roma Pantheon",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centro Storico & Pantheon",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.89854,
+    "lon": 12.476832,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro Storico & Pantheon.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Centro Storico & Pantheon",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro Storico & Pantheon (<0.1mi · Via Guido De Ruggiero, Rome, Italy)",
+        "url": "https://www.instagram.com/explore/locations/131530707053808/"
+      }
+    ]
+  },
+  {
+    "id": "rome-roma-trastevere",
+    "matched_place_id": null,
+    "name": "Roma Trastevere",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Trastevere",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.889859,
+    "lon": 12.472366,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Trastevere.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Trastevere",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Trastevere (0.2mi · Vicolo Di Santa Rufina, Roma)",
+        "url": "https://www.instagram.com/explore/locations/469356643144662/"
+      }
+    ]
+  },
+  {
+    "id": "rome-lungotevere",
+    "matched_place_id": null,
+    "name": "Lungotevere",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Trastevere",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.89017,
+    "lon": 12.475628,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Trastevere.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Trastevere",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Trastevere (0.3mi)",
+        "url": "https://www.instagram.com/explore/locations/144810945571198/"
+      }
+    ]
+  },
+  {
+    "id": "rome-rione-monti-roma",
+    "matched_place_id": null,
+    "name": "Rione Monti Roma",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Monti",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.894855,
+    "lon": 12.492975,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Monti.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (0.1mi · Rione Monti)",
+        "url": "https://www.instagram.com/explore/locations/403552429796767/"
+      }
+    ]
+  },
+  {
+    "id": "rome-st-peters-basilica",
+    "matched_place_id": null,
+    "name": "St Peters Basilica",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro Storico & Pantheon",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.900795,
+    "lon": 12.472471,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro Storico & Pantheon.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Centro Storico & Pantheon",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro Storico & Pantheon (0.3mi · Piazza San Pietro, Roma (Rome, Italy))",
+        "url": "https://www.instagram.com/explore/locations/124328687662666/"
+      }
+    ]
+  },
+  {
+    "id": "rome-colosseo-di-roma",
+    "matched_place_id": null,
+    "name": "Colosseo di Roma",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Monti",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.890192,
+    "lon": 12.492245,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Monti.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (0.3mi · Piazza del Colosseo, 1)",
+        "url": "https://www.instagram.com/explore/locations/536639299807681/"
+      }
+    ]
+  },
+  {
+    "id": "rome-senato-della-repubblica",
+    "matched_place_id": null,
+    "name": "Senato della Repubblica",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro Storico & Pantheon",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.89918,
+    "lon": 12.47401,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro Storico & Pantheon.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Centro Storico & Pantheon",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro Storico & Pantheon (0.2mi · Piazza Madama, 11)",
+        "url": "https://www.instagram.com/explore/locations/113924618617865/"
+      }
+    ]
+  },
+  {
+    "id": "rome-basilica-di-santa-maria-sopra-minerva",
+    "matched_place_id": null,
+    "name": "Basilica di Santa Maria sopra Minerva",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro Storico & Pantheon",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.897951,
+    "lon": 12.477851,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro Storico & Pantheon.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Centro Storico & Pantheon",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro Storico & Pantheon (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/105503438440746/"
+      }
+    ]
+  },
+  {
+    "id": "rome-temakinho",
+    "matched_place_id": null,
+    "name": "Temakinho",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Monti",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.895501,
+    "lon": 12.49043,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Monti.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (<0.1mi · Via dei Serpenti 16)",
+        "url": "https://www.instagram.com/explore/locations/382734871852822/"
+      }
+    ]
+  },
+  {
+    "id": "rome-trastevere-trattoria-da-tonnarello",
+    "matched_place_id": null,
+    "name": "Trastevere Trattoria Da Tonnarello",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Trastevere",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.889821,
+    "lon": 12.469367,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Trastevere.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Trastevere",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Trastevere (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/172234223529695/"
+      }
+    ]
+  },
+  {
+    "id": "rome-museo-di-roma-in-trastevere",
+    "matched_place_id": null,
+    "name": "Museo di Roma in Trastevere",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "Trastevere",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 41.89001,
+    "lon": 12.46899,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Trastevere.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Trastevere",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Trastevere (<0.1mi · Piazza S. Egidio, 1/b)",
+        "url": "https://www.instagram.com/explore/locations/79216380778/"
+      }
+    ]
+  },
+  {
+    "id": "rome-new-irooms-forum-colosseum",
+    "matched_place_id": null,
+    "name": "New iRooms Forum & Colosseum",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Monti",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.894908,
+    "lon": 12.490022,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Monti.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (<0.1mi · via baccina, 45)",
+        "url": "https://www.instagram.com/explore/locations/305950606184504/"
+      }
+    ]
+  },
+  {
+    "id": "rome-castello-di-sant-angelo",
+    "matched_place_id": null,
+    "name": "Castello Di Sant Angelo",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centro Storico & Pantheon",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.897191,
+    "lon": 12.468509,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro Storico & Pantheon.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Centro Storico & Pantheon",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro Storico & Pantheon (0.4mi · Rome, Italy)",
+        "url": "https://www.instagram.com/explore/locations/399041893475628/"
+      }
+    ]
+  },
+  {
+    "id": "rome-palatino",
+    "matched_place_id": null,
+    "name": "Palatino",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Monti",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.888645,
+    "lon": 12.487487,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Monti.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (0.5mi · Rome, Italy)",
+        "url": "https://www.instagram.com/explore/locations/105572482808661/"
+      }
+    ]
+  },
+  {
+    "id": "rome-colesseo-roma",
+    "matched_place_id": null,
+    "name": "Colesseo Roma",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Monti",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.896099,
+    "lon": 12.490709,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 37,
+    "total_views": 21000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Monti.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#25 in Monti",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Monti (<0.1mi · Piazza del Colosseo, Roma (Rome, Italy))",
+        "url": "https://www.instagram.com/explore/locations/401673753210121/"
+      }
+    ]
+  },
+  {
+    "id": "rome-all-antico-vinaio",
+    "matched_place_id": null,
+    "name": "All’Antico Vinaio",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Rome",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 41.899941,
+    "lon": 12.476391,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 325485,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Only eating VIRAL Food for 24 hrs in Rome! 🇮🇹 • I spent 24 hours eating only at the most vira…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@slavinjoshua",
+        "metric_label": "325.5K views",
+        "age": "4mo ago",
+        "excerpt": "Only eating VIRAL Food for 24 hrs in Rome! 🇮🇹 • I spent 24 hours eating only at the most viral spots all around Rome, Italy! Wher…",
+        "url": "https://www.tiktok.com/@slavinjoshua/video/7683543036873182478"
+      }
+    ]
+  },
+  {
+    "id": "rome-osteria-da-fortunata",
+    "matched_place_id": null,
+    "name": "Osteria da Fortunata",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Rome",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 41.896105,
+    "lon": 12.471701,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 325485,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Only eating VIRAL Food for 24 hrs in Rome! 🇮🇹 • I spent 24 hours eating only at the most vira…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@slavinjoshua",
+        "metric_label": "325.5K views",
+        "age": "4mo ago",
+        "excerpt": "Only eating VIRAL Food for 24 hrs in Rome! 🇮🇹 • I spent 24 hours eating only at the most viral spots all around Rome, Italy! Wher…",
+        "url": "https://www.tiktok.com/@slavinjoshua/video/7683543036873182478"
+      }
+    ]
+  },
+  {
+    "id": "rome-two-sizes",
+    "matched_place_id": null,
+    "name": "Two Sizes",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Rome",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 41.898006,
+    "lon": 12.471523,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 325485,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Only eating VIRAL Food for 24 hrs in Rome! 🇮🇹 • I spent 24 hours eating only at the most vira…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@slavinjoshua",
+        "metric_label": "325.5K views",
+        "age": "4mo ago",
+        "excerpt": "Only eating VIRAL Food for 24 hrs in Rome! 🇮🇹 • I spent 24 hours eating only at the most viral spots all around Rome, Italy! Wher…",
+        "url": "https://www.tiktok.com/@slavinjoshua/video/7683543036873182478"
+      }
+    ]
+  },
+  {
+    "id": "rome-nannarella",
+    "matched_place_id": null,
+    "name": "Nannarella",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Trastevere",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.888918,
+    "lon": 12.470694,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 25,
+    "total_views": 16800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Trastevere.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#26 in Trastevere",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Trastevere (<0.1mi · Piazza San Calisto 7/A-8)",
+        "url": "https://www.instagram.com/explore/locations/548526645541348/"
+      }
+    ]
+  },
+  {
+    "id": "rome-forno",
+    "matched_place_id": null,
+    "name": "Forno",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Rome",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 41.893938,
+    "lon": 12.489959,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 182959,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Must try bakery in Rome near the trevi fountain 📍Forno\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@melissacamoroso",
+        "metric_label": "183K views",
+        "age": "4mo ago",
+        "excerpt": "Must try bakery in Rome near the trevi fountain #bakery #rome #forno #musttry #WhereToEat 📍Forno",
+        "url": "https://www.tiktok.com/@melissacamoroso/video/7681597173443595542"
+      }
+    ]
+  },
+  {
+    "id": "rome-ombre-rosse-trastevere",
+    "matched_place_id": null,
+    "name": "Ombre Rosse Trastevere",
+    "city_slug": "rome",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Trastevere",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.88988,
+    "lon": 12.469046,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 12600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Trastevere.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#27 in Trastevere",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Trastevere (<0.1mi · Piazza di Sant’Egidio, 12-13)",
+        "url": "https://www.instagram.com/explore/locations/1220170818044277/"
+      }
+    ]
+  },
+  {
+    "id": "rome-luciano-cucina-italiana",
+    "matched_place_id": "mich-rome-luciano-cucina-italiana",
+    "name": "Luciano Cucina Italiana",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Italy",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.896214,
+    "lon": 12.472929,
+    "buzz_score": 50,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 120859,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"Where to eat in Rome 🇮🇹 Save these 7 food spots for your trip 📌 Rome can be one of the best p…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@foodietravellersguide",
+        "metric_label": "120.9K views",
+        "age": "5mo ago",
+        "excerpt": "Where to eat in Rome 🇮🇹 Save these 7 food spots for your trip 📌 Rome can be one of the best places in Italy to eat IF you know wh…",
+        "url": "https://www.instagram.com/reel/DcHDt64tfHz/"
+      }
+    ]
+  },
+  {
+    "id": "rome-via-amerigo-vespucci",
+    "matched_place_id": null,
+    "name": "Via Amerigo Vespucci",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Rome",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.881337,
+    "lon": 12.474967,
+    "buzz_score": 49,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 167184,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "High creator activity and recent mentions on Instagram.",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@foodietravellersguide",
+        "metric_label": "167.2K views",
+        "age": "8mo ago",
+        "excerpt": "Where locals eat in Rome 🇮🇹🍝 Save this for your Rome food list 📌 If you want proper Roman food, these are 4 traditional Roman res…",
+        "url": "https://www.instagram.com/reel/DXzjWfXu6_v/"
+      }
+    ]
+  },
+  {
+    "id": "rome-roscioli",
+    "matched_place_id": "mich-rome-roscioli",
+    "name": "Roscioli",
+    "city_slug": "rome",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Italy",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.894249,
+    "lon": 12.474233,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 3143,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Antico Forno Roscioli is one of my favorite places to eat in the world. Marco Roscioli opened…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 16,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@aris.goldberg",
+        "metric_label": "3.1K views",
+        "age": "2mo ago",
+        "excerpt": "Antico Forno Roscioli is one of my favorite places to eat in the world. Marco Roscioli opened this bakery on Via dei Chiavari in…",
+        "url": "https://www.tiktok.com/@aris.goldberg/video/7697280557239127309"
+      }
+    ]
+  }
+]

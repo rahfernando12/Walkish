@@ -15,10 +15,12 @@
  */
 
 import * as maplibregl from "https://unpkg.com/maplibre-gl@6.23.1/dist/maplibre-gl.mjs";
-import { isShortlisted, escapeHtml, GUIDE_TIER_MAP } from "./state.js";
+import { isShortlisted, escapeHtml, GUIDE_TIER_MAP, getBuzzTier } from "./state.js";
 import { MAP_ICON_FORK_KNIFE, MAP_ICON_LANDMARK, MAP_ICON_BED, ICON_FLAME } from "./icons.js";
 
-export const OPENFREEMAP_LIBERTY_STYLE = "https://tiles.openfreemap.org/styles/liberty";
+export const CARTO_POSITRON_STYLE = "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json";
+export const OPENFREEMAP_POSITRON_STYLE = "https://tiles.openfreemap.org/styles/positron";
+export const OPENFREEMAP_LIBERTY_STYLE = CARTO_POSITRON_STYLE;
 export const MAPLIBRE_VERSION = typeof maplibregl.getVersion === "function"
   ? maplibregl.getVersion()
   : "6.23.1";
@@ -93,6 +95,7 @@ function buildPlacesGeoJSON(places) {
         id: p.id,
         category: p.category,
         shortlisted: isShortlisted(p.id) ? 1 : 0,
+        buzz_score: Math.round(Number(p.social?.buzz_score ?? p.buzz_score ?? 0)),
         rank: placeRankScore(p)
       }
     }))
@@ -145,7 +148,7 @@ export class WalkishCityMap {
     this.map.addControl(
       new maplibregl.AttributionControl({
         compact: false,
-        customAttribution: "© OpenFreeMap · © OpenMapTiles · © OpenStreetMap contributors"
+        customAttribution: "© CARTO · © OpenStreetMap contributors"
       }),
       "bottom-right"
     );
@@ -201,37 +204,49 @@ export class WalkishCityMap {
       type: "geojson",
       data: buildPlacesGeoJSON(this.plottablePlaces),
       cluster: true,
-      clusterMaxZoom: 13.5,
+      clusterMaxZoom: 14,
       clusterRadius: 48
     });
 
-    // Subtle clickable 7px anchor dots for unclustered places (shows density under culled DOM pins)
+    // Subtle clickable 7px anchor dots for unclustered places (4-tier thermal heat colors under culled DOM pins)
     this.map.addLayer({
       id: "places-anchor-dots",
       type: "circle",
       source: PLACES_SOURCE_ID,
       filter: ["!", ["has", "point_count"]],
       paint: {
-        "circle-radius": 3.5,
+        "circle-radius": 4,
         "circle-color": [
-          "case",
-          ["==", ["get", "shortlisted"], 1], "#E86A33",
-          "#18221F"
+          "step",
+          ["get", "buzz_score"],
+          "#3B82F6",
+          50, "#FACC15",
+          70, "#F97316",
+          90, "#EF4444"
         ],
-        "circle-opacity": 0.72,
-        "circle-stroke-width": 1.5,
-        "circle-stroke-color": "#FFFFFF"
+        "circle-opacity": 0.88,
+        "circle-stroke-width": [
+          "case",
+          ["==", ["get", "shortlisted"], 1], 2.2,
+          1.5
+        ],
+        "circle-stroke-color": [
+          "case",
+          ["==", ["get", "shortlisted"], 1], "#111827",
+          "#FFFFFF"
+        ]
       }
     });
 
-    // Deep Pine WebGL Cluster Bubbles (16px <10, 20px 10-35, 24px 35+)
+    // Legacy regular cluster layer (kept hidden in Social Buzz MVP)
     this.map.addLayer({
       id: "places-clusters",
       type: "circle",
       source: PLACES_SOURCE_ID,
       filter: ["has", "point_count"],
+      layout: { visibility: "none" },
       paint: {
-        "circle-color": "#1E4D40",
+        "circle-color": "#111827",
         "circle-radius": [
           "step",
           ["get", "point_count"],
@@ -250,8 +265,9 @@ export class WalkishCityMap {
       source: PLACES_SOURCE_ID,
       filter: ["has", "point_count"],
       layout: {
+        visibility: "none",
         "text-field": ["get", "point_count_abbreviated"],
-        "text-font": ["Noto Sans Bold"],
+        "text-font": ["Open Sans Bold"],
         "text-size": 12
       },
       paint: {
@@ -259,25 +275,25 @@ export class WalkishCityMap {
       }
     });
 
-    // Dedicated Social Buzz Cluster Layer (Dark Cartographic Ink +N badges — unmistakable from terracotta flame pins)
+    // Distinct Charcoal (#111827) +N Cluster Pills (unmistakable from Coral-Rose #FF385C [flame] Buzz pins)
     this.map.addLayer({
       id: "places-social-clusters",
       type: "circle",
       source: PLACES_SOURCE_ID,
       filter: ["has", "point_count"],
-      layout: { visibility: "none" },
+      layout: { visibility: "visible" },
       paint: {
-        "circle-color": "#18221F",
-        "circle-opacity": 0.92,
+        "circle-color": "#111827",
+        "circle-opacity": 0.94,
         "circle-radius": [
           "step",
           ["get", "point_count"],
-          14,
-          10, 17,
-          25, 20
+          15,
+          10, 18,
+          25, 21
         ],
         "circle-stroke-width": 2.5,
-        "circle-stroke-color": "rgba(255, 255, 255, 0.95)"
+        "circle-stroke-color": "#FFFFFF"
       }
     });
 
@@ -287,17 +303,17 @@ export class WalkishCityMap {
       source: PLACES_SOURCE_ID,
       filter: ["has", "point_count"],
       layout: {
-        visibility: "none",
+        visibility: "visible",
         "text-field": ["concat", "+", ["get", "point_count_abbreviated"]],
-        "text-font": ["Noto Sans Bold"],
-        "text-size": 11
+        "text-font": ["Open Sans Bold"],
+        "text-size": 11.5
       },
       paint: {
-        "text-color": "#F9F8F6"
+        "text-color": "#FFFFFF"
       }
     });
 
-    // Hover Pulse Ring (visible even when a hovered card's pin is inside a cluster)
+    // Hover Pulse Ring in Coral-Rose (visible even when a hovered card's pin is inside a cluster)
     this.map.addSource(PULSE_SOURCE_ID, {
       type: "geojson",
       data: { type: "FeatureCollection", features: [] }
@@ -308,9 +324,9 @@ export class WalkishCityMap {
       source: PULSE_SOURCE_ID,
       paint: {
         "circle-radius": 22,
-        "circle-color": "rgba(232, 106, 51, 0.24)",
+        "circle-color": "rgba(255, 56, 92, 0.22)",
         "circle-stroke-width": 2.5,
-        "circle-stroke-color": "#E86A33"
+        "circle-stroke-color": "#FF385C"
       }
     });
 
@@ -504,11 +520,13 @@ export class WalkishCityMap {
     const saved = isShortlisted(place.id);
     const activeOrHover = this.hoveredId === place.id || this.activeId === place.id;
 
-    // Dedicated Sunset Terracotta [flame] Score pill pins for Social Buzz mode
+    // 4-Tier Thermal Color-Coded Social Buzz [flame] Score pill pins
     if (this.activeCategory === "social" && (place.buzz_score || place.social?.buzz_score)) {
       const score = Math.round(Number(place.social?.buzz_score ?? place.buzz_score ?? 0));
-      el.className = `walkish-pin pin-buzz${score >= 85 ? " is-hot" : ""}`;
-      el.innerHTML = `<span class="pin-buzz-flame">${ICON_FLAME}</span><span class="pin-buzz-score telemetry-num">${score}</span>${saved ? `<span class="pin-saved-dot" aria-hidden="true"></span>` : ""}`;
+      const buzzTier = getBuzzTier(score);
+      el.className = `walkish-pin pin-buzz ${buzzTier.className}${buzzTier.id === "hot" ? " is-hot" : ""}`;
+      el.dataset.buzzTier = buzzTier.id;
+      el.innerHTML = `<span class="pin-buzz-flame">${ICON_FLAME}</span><span class="pin-buzz-score telemetry-num">${score}</span>${saved ? `<span class="pin-saved-heart" aria-hidden="true"><svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>` : ""}`;
       if (showMicroLabel) {
         const lbl = document.createElement("span");
         lbl.className = "pin-micro-label";
@@ -724,9 +742,23 @@ export class WalkishCityMap {
 
     for (const { place, showLabel } of selected) {
       const existing = this.markersById.get(place.id);
+      const savedNow = isShortlisted(place.id);
       if (existing) {
-        existing.el.classList.toggle("is-saved", isShortlisted(place.id));
+        const wasSaved = existing.el.classList.contains("is-saved");
+        existing.el.classList.toggle("is-saved", savedNow);
         existing.el.classList.toggle("is-hovered", this.hoveredId === place.id || this.activeId === place.id);
+        if (this.activeCategory === "social" && wasSaved !== savedNow) {
+          const oldHeart = existing.el.querySelector(".pin-saved-heart");
+          if (savedNow && !oldHeart) {
+            const h = document.createElement("span");
+            h.className = "pin-saved-heart";
+            h.setAttribute("aria-hidden", "true");
+            h.innerHTML = `<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`;
+            existing.el.appendChild(h);
+          } else if (!savedNow && oldHeart) {
+            oldHeart.remove();
+          }
+        }
       } else {
         const el = this.buildMarkerElement(place, tier, showLabel);
         const marker = new maplibregl.Marker({ element: el, anchor: "center" })
@@ -837,12 +869,17 @@ export class WalkishCityMap {
         subText = [catLabel, vol, p.neighborhood].filter(Boolean).join(" · ");
       }
 
+      const buzzTier = buzz > 0 ? getBuzzTier(buzz) : null;
+      const badgeHtml = this.activeCategory === "social" && buzz > 0
+        ? `<span class="buzz-badge telemetry-num ${buzzTier.className}">${ICON_FLAME}<span>${buzz}</span></span>`
+        : `<span class="price-tag">${escapeHtml(badgeText)}</span>`;
+
       this.hoverPopup
         .setLngLat(coords)
         .setHTML(`
           <div class="map-popup-row">
             <span class="map-popup-name">${escapeHtml(p.name)}</span>
-            <span class="price-tag">${escapeHtml(badgeText)}</span>
+            ${badgeHtml}
           </div>
           <div class="map-popup-sub">${escapeHtml(subText)}</div>
         `)
@@ -891,7 +928,7 @@ export class WalkishDayMap {
     this.map.addControl(
       new maplibregl.AttributionControl({
         compact: true,
-        customAttribution: "© OpenFreeMap · © OpenStreetMap contributors"
+        customAttribution: "© CARTO · © OpenStreetMap contributors"
       }),
       "bottom-right"
     );
@@ -909,10 +946,10 @@ export class WalkishDayMap {
         source: "walkish-day-route",
         layout: { "line-join": "round", "line-cap": "round" },
         paint: {
-          "line-color": "#1E4D40",
+          "line-color": "#111827",
           "line-width": 3,
           "line-dasharray": [2.2, 2.2],
-          "line-opacity": 0.82
+          "line-opacity": 0.85
         }
       });
 

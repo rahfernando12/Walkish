@@ -196,14 +196,17 @@ export const appState = {
   activeRegion: "global",
   manifest: null,
   cities: [],
+  majorCities: [],
   cityCache: new Map(),
   hostelCache: new Map(),
   hostelCitiesSet: new Set(),
   socialCache: new Map(),
   socialCitiesSet: new Set(),
+  socialMetaBySlug: new Map(),
   customPlacesByCity: new Map(),
   filters: {
-    category: "all",
+    category: "social",
+    socialSubCategory: "all",
     subType: null,
     priceTiers: [],
     guideTier: null,
@@ -427,7 +430,9 @@ export function setSelectedCitySlug(slug) {
 
 export function getActiveCityMeta() {
   if (!appState.selectedCitySlug) return null;
-  return appState.cities.find((c) => c.slug === appState.selectedCitySlug) || null;
+  return appState.majorCities.find((c) => c.slug === appState.selectedCitySlug)
+    || appState.cities.find((c) => c.slug === appState.selectedCitySlug)
+    || null;
 }
 
 export function getActiveCityPlaces() {
@@ -467,34 +472,67 @@ export function getActiveCityPlaces() {
   return Array.from(map.values());
 }
 
+export const SOCIAL_SUBCATEGORIES = [
+  { id: "all",          label: "All" },
+  { id: "restaurants",  label: "Restaurants" },
+  { id: "cafes",        label: "Cafes & Bakeries" },
+  { id: "things_to_do", label: "Things to Do" },
+  { id: "bars",         label: "Bars & Nightlife" },
+  { id: "stays",        label: "Trending Stays" }
+];
+
+export function getBuzzTier(score) {
+  const n = Number(score || 0);
+  if (n >= 90) {
+    return { id: "hot", label: "Hot", className: "buzz-tier-hot", bg: "#EF4444", ink: "#FFFFFF" };
+  }
+  if (n >= 70) {
+    return { id: "fairly_hot", label: "Fairly Hot", className: "buzz-tier-warm", bg: "#F97316", ink: "#FFFFFF" };
+  }
+  if (n >= 50) {
+    return { id: "rising", label: "Rising", className: "buzz-tier-mid", bg: "#FACC15", ink: "#111827" };
+  }
+  return { id: "emerging", label: "Emerging", className: "buzz-tier-cool", bg: "#3B82F6", ink: "#FFFFFF" };
+}
+
+export function getSocialSubCategory(place) {
+  if (!place) return "things_to_do";
+  const explicitSubCat = String(place.sub_category || "").toLowerCase();
+  if (explicitSubCat === "restaurants") return "restaurants";
+  if (explicitSubCat === "cafes") return "cafes";
+  if (explicitSubCat === "things_to_do") return "things_to_do";
+  if (explicitSubCat === "nightlife" || explicitSubCat === "bars") return "bars";
+  if (explicitSubCat === "stays") return "stays";
+
+  const cat = String(place.social_category || place.category || "").toLowerCase();
+  const sub = String(place.subtype || getPlaceSubType(place) || "").toLowerCase();
+
+  if (cat === "stay" || cat === "hotel" || /luxury_stay|boutique_stay|budget_stay|hostel_stay|luxury|boutique|budget|hostel/.test(sub)) {
+    return "stays";
+  }
+  if (cat === "sight" || cat === "attraction" || /museum|landmark|heritage|temple|park|garden|viewpoint|market|historic/.test(sub)) {
+    return "things_to_do";
+  }
+  if (/bar|cocktail|rooftop|wine|izakaya|pub|nightlife|speakeasy/.test(sub)) {
+    return "bars";
+  }
+  if (/cafe|bakery|coffee|dessert|matcha|pastry|patisserie/.test(sub)) {
+    return "cafes";
+  }
+  return "restaurants";
+}
+
 export function getActiveCitySocialPlaces() {
   const slug = appState.selectedCitySlug;
   if (!slug) return [];
-  const rawSocial = appState.socialCache.get(slug) || [];
-  if (!rawSocial.length) return [];
-
-  const catalogById = new Map((appState.cityCache.get(slug) || []).map((p) => [p.id, p]));
-  return rawSocial.map((s) => {
-    const matched = s.matched_place_id ? catalogById.get(s.matched_place_id) : null;
-    if (!matched) return s;
-    return {
-      ...matched,
-      id: matched.id,
-      social_id: s.social_id,
-      matched_place_id: matched.id,
-      isSocialDiscovery: false,
-      subtype: s.subtype || matched.subtype || "",
-      neighborhood: s.neighborhood || matched.neighborhood || "",
-      buzz_score: s.social.buzz_score,
-      social: s.social
-    };
-  });
+  return appState.socialCache.get(slug) || [];
 }
 
 export function computeSocialFilteredState(socialPlaces) {
   const f = appState.filters;
   const q = (f.query || "").trim().toLowerCase();
   const activePrices = Array.isArray(f.priceTiers) ? f.priceTiers : [];
+  const activeSubCat = f.socialSubCategory || "all";
   const bounds = f.mapBounds;
 
   const baseMatches = (p, ignoreDim = null) => {
@@ -509,13 +547,14 @@ export function computeSocialFilteredState(socialPlaces) {
       const hay = [
         p.name,
         p.neighborhood,
+        p.subtype,
         p.cuisine_or_type,
         p.social?.viral_hook,
-        p.social?.guide_match,
         ...(p.social?.platforms || [])
       ].join(" ").toLowerCase();
       if (!hay.includes(q)) return false;
     }
+    if (ignoreDim !== "subCategory" && activeSubCat !== "all" && getSocialSubCategory(p) !== activeSubCat) return false;
     if (ignoreDim !== "priceTiers" && activePrices.length > 0 && !activePrices.includes(Number(p.price_tier))) return false;
     if (ignoreDim !== "platform" && f.socialPlatform && !(p.social?.platforms || []).includes(f.socialPlatform)) return false;
     return true;
@@ -528,6 +567,22 @@ export function computeSocialFilteredState(socialPlaces) {
     f.priceTiers = f.priceTiers.filter((t) => avail.has(t));
   }
 
+  // Bidirectional Sub-Category Counts
+  const subCatPool = socialPlaces.filter((p) => baseMatches(p, "subCategory"));
+  const subCategoryCounts = {
+    all: subCatPool.length,
+    restaurants: 0,
+    cafes: 0,
+    things_to_do: 0,
+    bars: 0,
+    stays: 0
+  };
+  for (const p of subCatPool) {
+    const sc = getSocialSubCategory(p);
+    if (subCategoryCounts[sc] !== undefined) subCategoryCounts[sc]++;
+  }
+
+  // Bidirectional Price Counts
   const pricePool = socialPlaces.filter((p) => baseMatches(p, "priceTiers"));
   const priceMap = new Map();
   for (const p of pricePool) {
@@ -538,8 +593,9 @@ export function computeSocialFilteredState(socialPlaces) {
     .filter((pt) => (priceMap.get(pt.tier) || 0) > 0)
     .map((pt) => ({ ...pt, count: priceMap.get(pt.tier) }));
 
+  // Bidirectional Platform Counts (TikTok, Instagram, YouTube — Reddit hidden in MVP)
   const platPool = socialPlaces.filter((p) => baseMatches(p, "platform"));
-  const platformCounts = { all: platPool.length, tiktok: 0, instagram: 0, reddit: 0 };
+  const platformCounts = { all: platPool.length, tiktok: 0, instagram: 0, youtube: 0 };
   for (const p of platPool) {
     for (const pl of p.social?.platforms || []) {
       if (platformCounts[pl] !== undefined) platformCounts[pl]++;
@@ -550,17 +606,23 @@ export function computeSocialFilteredState(socialPlaces) {
   filtered.sort((a, b) => {
     const sa = a.social || {};
     const sb = b.social || {};
-    if (f.socialSort === "creators") {
-      const volA = (sa.video_count || 0) + (sa.creator_count || 0) * 5;
-      const volB = (sb.video_count || 0) + (sb.creator_count || 0) * 5;
-      return (volB - volA) || (sb.buzz_score - sa.buzz_score);
+    if (f.socialSort === "views") {
+      return ((sb.total_views || 0) - (sa.total_views || 0)) || ((sb.buzz_score || 0) - (sa.buzz_score || 0));
     }
-    if (f.socialSort === "views") return (sb.total_views - sa.total_views) || (sb.buzz_score - sa.buzz_score);
-    return (sb.buzz_score - sa.buzz_score) || ((sb.video_count || 0) - (sa.video_count || 0)) || a.name.localeCompare(b.name);
+    if (f.socialSort === "creators") {
+      const cA = (sa.creator_count || 0) * 10 + (sa.video_count || 0);
+      const cB = (sb.creator_count || 0) * 10 + (sb.video_count || 0);
+      return (cB - cA) || ((sb.buzz_score || 0) - (sa.buzz_score || 0));
+    }
+    if (f.socialSort === "price_asc") {
+      return (Number(a.price_tier || 2) - Number(b.price_tier || 2)) || ((sb.buzz_score || 0) - (sa.buzz_score || 0));
+    }
+    return ((sb.buzz_score || 0) - (sa.buzz_score || 0)) || ((sb.total_views || 0) - (sa.total_views || 0)) || a.name.localeCompare(b.name);
   });
 
   return {
     filtered,
+    subCategoryCounts,
     platformCounts,
     priceOptions,
     totalSocial: socialPlaces.length

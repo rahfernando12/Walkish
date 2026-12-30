@@ -1,100 +1,56 @@
 {
-  "schema_version": "1.2.0",
-  "built_at": "2026-12-26T12:52:36.616671+00:00",
-  "fetched_at": "2026-12-25T15:49:15.718483+00:00",
-  "spatial_match_km": 35.0,
-  "dedup_radius_m": 100.0,
-  "duplicates_merged": 34,
-  "stay_duplicates_merged": 414,
-  "popular_hubs_count": 25,
-  "total_cities": 6200,
-  "total_places": 25797,
-  "published_hotels_by_segment": {
-    "flagship_luxury": 1183,
-    "boutique_design": 555,
-    "budget_gem": 946
-  },
-  "sources": {
-    "michelin-my-maps": {
-      "label": "Michelin Restaurants",
-      "raw_rows": 20055,
-      "indexed_rows": 20055,
-      "file": "michelin_my_maps.csv"
-    },
-    "pearl_matches": {
-      "label": "Pearl Michelin Keys + Forbes Matches",
-      "raw_rows": 74,
-      "indexed_rows": 61,
-      "file": "pearl_matches.csv"
-    },
-    "pearl_cities": {
-      "label": "Pearl Keys vs Forbes (City Index)",
-      "raw_rows": 12667,
-      "indexed_rows": 5727,
-      "file": "pearl_cities.csv"
-    },
-    "svami": {
-      "label": "Luxury Hotels (SVAMI Agentic ID)",
-      "raw_rows": 2425,
-      "indexed_rows": 1320,
-      "file": "svami_hotels.csv"
-    },
-    "unesco": {
-      "label": "UNESCO World Heritage Sites",
-      "raw_rows": 1273,
-      "indexed_rows": 1084,
-      "file": "unesco_whc.csv"
-    },
-    "wikivoyage": {
-      "label": "Wikivoyage Curated Listings",
-      "raw_rows": 0,
-      "indexed_rows": 0,
-      "file": "wikivoyage_en.csv (skipped - mirror unreachable)"
-    },
-    "wikidata": {
-      "label": "Wikidata Landmarks + Pageviews",
-      "raw_rows": 679,
-      "indexed_rows": 679,
-      "file": "landmarks/wikidata_landmarks.json"
-    },
-    "overture": {
-      "label": "Overture Maps Activities",
-      "raw_rows": 1329,
-      "indexed_rows": 1329,
-      "file": "landmarks/overture_places.parquet"
-    },
-    "overture_stays": {
-      "label": "Overture Maps Lodging",
-      "raw_rows": 2074,
-      "indexed_rows": 2074,
-      "file": "stays/overture_stays.json"
-    },
-    "wikivoyage_sleep": {
-      "label": "Wikivoyage Sleep Tiers",
-      "raw_rows": 76,
-      "indexed_rows": 76,
-      "file": "stays/wikivoyage_stays.json"
-    },
-    "monid": {
-      "label": "Monid Social Trends & POIs (TikTok · IG · Reddit)",
-      "raw_rows": 726,
-      "indexed_rows": 271,
-      "file": "data/raw/social/spend_ledger.json"
-    }
-  },
+  "generated_at": "2026-12-29T21:44:47.415373+00:00",
+  "mvp_branch": "walkish-mvp",
+  "platforms": [
+    "TikTok",
+    "Instagram",
+    "YouTube"
+  ],
+  "total_cities": 25,
+  "total_social_venues": 1225,
+  "featured_top5": [
+    "new-york",
+    "paris",
+    "london",
+    "tokyo",
+    "rome"
+  ],
   "monid_social": {
-    "last_synced_at": "2026-12-26T19:41:54.962866+00:00",
-    "total_spent_usd": 0.10145,
+    "last_synced_at": "2026-12-29T21:31:04.031559+00:00",
+    "platforms": [
+      "TikTok",
+      "Instagram",
+      "YouTube"
+    ],
+    "mvp_spend_usd": 0.182255,
+    "max_budget_usd": 0.75,
     "cities_synced": [
-      "bangkok",
-      "lisbon",
-      "london",
       "new-york",
       "paris",
-      "tokyo"
+      "london",
+      "tokyo",
+      "rome",
+      "istanbul",
+      "bali",
+      "barcelona",
+      "milan",
+      "bangkok",
+      "mexico-city",
+      "los-angeles",
+      "lisbon",
+      "madrid",
+      "hong-kong",
+      "singapore",
+      "florence",
+      "amsterdam",
+      "sydney",
+      "dubai",
+      "seoul",
+      "athens",
+      "osaka",
+      "taipei",
+      "kyoto"
     ],
-    "total_social_venues": 271,
-    "guide_match_venues": 96,
-    "social_discovery_venues": 175
+    "total_social_venues": 1225
   }
 }

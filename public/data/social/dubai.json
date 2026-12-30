@@ -1,0 +1,2019 @@
+[
+  {
+    "id": "dubai-burj-khalifa",
+    "matched_place_id": null,
+    "name": "Burj Khalifa",
+    "city_slug": "dubai",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Downtown Dubai",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 45,
+    "lat": 25.197034,
+    "lon": 55.274133,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 10,
+    "video_count": 286,
+    "total_views": 1281603,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Newest rooftop restaurant opening with amazing Burj Khalifa views @caved.dxb Huge choice of m…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelwithlowerys",
+        "metric_label": "415.8K views",
+        "age": "4mo ago",
+        "excerpt": "TOP 10 PLACES TO VISIT IN DUBAI ✨ Planning a trip to Dubai? SAVE this for your itinerary! 📌 1️⃣ 🌸 Dubai Miracle Garden — AED 100…",
+        "url": "https://www.tiktok.com/@travelwithlowerys/video/7681807168726732054"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TIFFYCOOKS",
+        "metric_label": "79.3K views",
+        "age": "4w ago",
+        "excerpt": "a week in DUBAI *first time ever* | desert tour, burj khalifa, keynote speaking, trying new foods!",
+        "url": "https://www.youtube.com/watch?v=4CNQiRfGhNg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (1.2mi · 1, Mohammed Bin Rashid Boulevard)",
+        "url": "https://www.instagram.com/explore/locations/108081339219541/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-saya-cafe",
+    "matched_place_id": null,
+    "name": "Saya Cafe",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 25.20762,
+    "lon": 55.262605,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 420780,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@uaediscoveries",
+        "metric_label": "221.8K views",
+        "age": "3mo ago",
+        "excerpt": "Take the abra ride at Souk Madinat Jumeirah and glide through these stunning waterways. This traditional boat ride takes you thro…",
+        "url": "https://www.tiktok.com/@uaediscoveries/video/7690662462617750802"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Oriana Findlay",
+        "metric_label": "85.5K views",
+        "age": "1y ago",
+        "excerpt": "Hidden Gems Dubai 🇦🇪 The Best Foodie Spots & Restaurants in the City",
+        "url": "https://www.youtube.com/watch?v=uYqfLaZ4O1M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (<0.1mi · City Walk 2)",
+        "url": "https://www.instagram.com/explore/locations/1051345881920911/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-museum-of-the-future",
+    "matched_place_id": "wd-dubai-museum-of-the-future",
+    "name": "Museum of the Future",
+    "city_slug": "dubai",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "Dubai",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 25.21912,
+    "lon": 55.2821,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 136,
+    "total_views": 484895,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"ad 🇦🇪 Incredible rooftop pool in Dubai ⬇️ Welcome to @25hours Hotel Dubai – a cool and quirky…\"",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelwithlowerys",
+        "metric_label": "415.8K views",
+        "age": "4mo ago",
+        "excerpt": "TOP 10 PLACES TO VISIT IN DUBAI ✨ Planning a trip to Dubai? SAVE this for your itinerary! 📌 1️⃣ 🌸 Dubai Miracle Garden — AED 100…",
+        "url": "https://www.tiktok.com/@travelwithlowerys/video/7681807168726732054"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Sindhus foodandspices",
+        "metric_label": "316 views",
+        "age": "Today",
+        "excerpt": "Free Christmas Market in Dubai at Winter District Near Museum of the Future EP 421",
+        "url": "https://www.youtube.com/watch?v=SdYlvXW3S48"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (1.5mi)",
+        "url": "https://www.instagram.com/explore/locations/353107015732016/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-jbr-beach",
+    "matched_place_id": null,
+    "name": "JBR Beach",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dubai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.080271,
+    "lon": 55.133456,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 427336,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Dubai Marina & JBR.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@oohdubai",
+        "metric_label": "198.2K views",
+        "age": "2mo ago",
+        "excerpt": "Dubai’s rotisserie chicken trend has a new favourite! 🍗🔥 Discover Istinye Rotisserie at Dubai Mall, bringing authentic Istanbul f…",
+        "url": "https://www.tiktok.com/@oohdubai/video/7707210204433239303"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mike Chen Clips & BEST Eats",
+        "metric_label": "132.5K views",
+        "age": "4w ago",
+        "excerpt": "Dubai's Top 10 BEST Street Foods You Have to Try | ULTIMATE Food Tour of OLD DUBAI",
+        "url": "https://www.youtube.com/watch?v=XRpPHM0u1uk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Dubai Marina & JBR",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dubai Marina & JBR (0.4mi)",
+        "url": "https://www.instagram.com/explore/locations/419751334782522/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-city-walk-dubai",
+    "matched_place_id": null,
+    "name": "City Walk Dubai",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.207425,
+    "lon": 55.262494,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 268,
+    "total_views": 240381,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelwithlowerys",
+        "metric_label": "54.4K views",
+        "age": "4mo ago",
+        "excerpt": "Most people miss these 9 hidden gems in Dubai - from heart-shaped lakes to roads reclaimed by the desert. 🏜️📸 Add these to your 2…",
+        "url": "https://www.tiktok.com/@travelwithlowerys/video/7683645436774583574"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Travel Everywhere With Me",
+        "metric_label": "5.4K views",
+        "age": "4w ago",
+        "excerpt": "Dubai Marina Walk 2026: Best Restaurants & Views",
+        "url": "https://www.youtube.com/watch?v=UDCKv3U-mUs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (<0.1mi · Al Safa street, Al Wasl)",
+        "url": "https://www.instagram.com/explore/locations/214057115430677/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-the-green-planet-dubai",
+    "matched_place_id": null,
+    "name": "The Green Planet Dubai",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.206362,
+    "lon": 55.260584,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 189067,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@uaediscoveries",
+        "metric_label": "74.5K views",
+        "age": "2mo ago",
+        "excerpt": "Experience the ultimate calm right in the heart of the city with a traditional abra ride through the gorgeous waterways of Souk M…",
+        "url": "https://www.tiktok.com/@uaediscoveries/video/7701067727980498196"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Travel Everywhere With Me",
+        "metric_label": "5.4K views",
+        "age": "4w ago",
+        "excerpt": "Dubai Marina Walk 2026: Best Restaurants & Views",
+        "url": "https://www.youtube.com/watch?v=UDCKv3U-mUs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (<0.1mi · CITYWALK)",
+        "url": "https://www.instagram.com/explore/locations/299877733705812/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-at-the-top",
+    "matched_place_id": null,
+    "name": "At the Top",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Dubai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.197095,
+    "lon": 55.274374,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 147,
+    "total_views": 1275521,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Downtown Dubai & DIFC.",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelwithlowerys",
+        "metric_label": "415.8K views",
+        "age": "4mo ago",
+        "excerpt": "TOP 10 PLACES TO VISIT IN DUBAI ✨ Planning a trip to Dubai? SAVE this for your itinerary! 📌 1️⃣ 🌸 Dubai Miracle Garden — AED 100…",
+        "url": "https://www.tiktok.com/@travelwithlowerys/video/7681807168726732054"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Alexander The Guest",
+        "metric_label": "801K views",
+        "age": "1y ago",
+        "excerpt": "I Ate at EVERY MICHELIN Starred Restaurant in DUBAI",
+        "url": "https://www.youtube.com/watch?v=CHwWZi_CP2Y"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Downtown Dubai & DIFC",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Downtown Dubai & DIFC (0.6mi · The Lounge Burj Khalifa)",
+        "url": "https://www.instagram.com/explore/locations/136798939666667/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-burj-khalifa-by-emaar",
+    "matched_place_id": null,
+    "name": "Burj Khalifa By Emaar",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.197207,
+    "lon": 55.274157,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 373341,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelwithlowerys",
+        "metric_label": "54.4K views",
+        "age": "4mo ago",
+        "excerpt": "Most people miss these 9 hidden gems in Dubai - from heart-shaped lakes to roads reclaimed by the desert. 🏜️📸 Add these to your 2…",
+        "url": "https://www.tiktok.com/@travelwithlowerys/video/7683645436774583574"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rimjhim Dewangan",
+        "metric_label": "230.8K views",
+        "age": "4w ago",
+        "excerpt": "A Few Days in Dubai 🇦🇪 | Exploring Cafés, Old Streets & Finding Little Gems | Aesthetic ASMR Vlog",
+        "url": "https://www.youtube.com/watch?v=vYXfuGGNydQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (1mi · 1, Mohammed Bin Rashid Boulevard)",
+        "url": "https://www.instagram.com/explore/locations/102627429803979/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-rixos-premium-dubai-jbr",
+    "matched_place_id": null,
+    "name": "Rixos Premium Dubai JBR",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dubai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.080083,
+    "lon": 55.135891,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 262547,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Dubai Marina & JBR.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@traveltomtom",
+        "metric_label": "93K views",
+        "age": "3mo ago",
+        "excerpt": "You and me here? 🫶🏼🇦🇪 Follow for more travel inspiration! 📍 High Society, The Lana Hotel Dubai Classy rooftop vibes with unobstru…",
+        "url": "https://www.tiktok.com/@traveltomtom/video/7687153564640202006"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Oriana Findlay",
+        "metric_label": "85.5K views",
+        "age": "1y ago",
+        "excerpt": "Hidden Gems Dubai 🇦🇪 The Best Foodie Spots & Restaurants in the City",
+        "url": "https://www.youtube.com/watch?v=uYqfLaZ4O1M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Dubai Marina & JBR",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dubai Marina & JBR (0.3mi · The Walk, JBR)",
+        "url": "https://www.instagram.com/explore/locations/1835656796708177/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-al-wasl",
+    "matched_place_id": null,
+    "name": "Al Wasl",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.196283,
+    "lon": 55.254976,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 5,
+    "video_count": 101,
+    "total_views": 190408,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"You can watch them bake everything fresh right in front of you 🥖 Popns is a little bakery rig…\"",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thedubailist",
+        "metric_label": "40.2K views",
+        "age": "4mo ago",
+        "excerpt": "You can watch them bake everything fresh right in front of you 🥖 Popns is a little bakery right above Number Five cafe ✨ Seriousl…",
+        "url": "https://www.tiktok.com/@thedubailist/video/7682327945901247764"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Oriana Findlay",
+        "metric_label": "85.5K views",
+        "age": "1y ago",
+        "excerpt": "Hidden Gems Dubai 🇦🇪 The Best Foodie Spots & Restaurants in the City",
+        "url": "https://www.youtube.com/watch?v=uYqfLaZ4O1M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@smokdeatery",
+        "metric_label": "25 likes",
+        "age": "3mo ago",
+        "excerpt": "Two worlds. One epic bite. NEW ON THE MENU. Come try the new steak n shrimp roll and let’s get messy. @boxparkdubai #dubaieats #d…",
+        "url": "https://www.instagram.com/p/DeZLpovKV3l/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-the-ritz-carlton",
+    "matched_place_id": null,
+    "name": "The Ritz-Carlton",
+    "city_slug": "dubai",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "luxury",
+    "neighborhood": "Dubai",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "est_cost_usd": 680,
+    "lat": 25.082622,
+    "lon": 55.138108,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 207,
+    "total_views": 317840,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Dubai Marina & JBR.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@yalla_dubai",
+        "metric_label": "153.5K views",
+        "age": "2mo ago",
+        "excerpt": "Don’t explore Dubai without having the best spots on your list! 👀🇦🇪✨ From iconic landmarks to hidden gems, unforgettable food, an…",
+        "url": "https://www.tiktok.com/@yalla_dubai/video/7705749011004656904"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jan and Ann",
+        "metric_label": "84.5K views",
+        "age": "4w ago",
+        "excerpt": "DUBAI Is Better Than Ever 🇦🇪 This Is UAE!",
+        "url": "https://www.youtube.com/watch?v=XDZvhmdN4Eo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Dubai Marina & JBR",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dubai Marina & JBR (0.2mi · Al Mamsha Street, Jumeirah Beach Residences)",
+        "url": "https://www.instagram.com/explore/locations/205791769469222/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-baku-cafe-dubai",
+    "matched_place_id": null,
+    "name": "BAKU Café Dubai",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 25.2073,
+    "lon": 55.2618,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 171,
+    "total_views": 372427,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@uaediscoveries",
+        "metric_label": "74.5K views",
+        "age": "2mo ago",
+        "excerpt": "Experience the ultimate calm right in the heart of the city with a traditional abra ride through the gorgeous waterways of Souk M…",
+        "url": "https://www.tiktok.com/@uaediscoveries/video/7701067727980498196"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rimjhim Dewangan",
+        "metric_label": "230.8K views",
+        "age": "4w ago",
+        "excerpt": "A Few Days in Dubai 🇦🇪 | Exploring Cafés, Old Streets & Finding Little Gems | Aesthetic ASMR Vlog",
+        "url": "https://www.youtube.com/watch?v=vYXfuGGNydQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk",
+        "url": "https://www.instagram.com/explore/locations/219308401862212/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-city-walk-by-meraas",
+    "matched_place_id": null,
+    "name": "City Walk by Meraas",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.20866,
+    "lon": 55.26375,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 183,
+    "total_views": 294462,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@uaediscoveries",
+        "metric_label": "221.8K views",
+        "age": "3mo ago",
+        "excerpt": "Take the abra ride at Souk Madinat Jumeirah and glide through these stunning waterways. This traditional boat ride takes you thro…",
+        "url": "https://www.tiktok.com/@uaediscoveries/video/7690662462617750802"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Sitchu",
+        "metric_label": "1.2K views",
+        "age": "4w ago",
+        "excerpt": "Leederville Perth Guide: Best Cafes, Shops & Things To Do in a Day",
+        "url": "https://www.youtube.com/watch?v=eIZeG06pmOU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (0.2mi · Al Safa St)",
+        "url": "https://www.instagram.com/explore/locations/101243741308888/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-secret-garden-by-l-eto",
+    "matched_place_id": null,
+    "name": "Secret Garden by L'ETO",
+    "city_slug": "dubai",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 25.208433,
+    "lon": 55.261314,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 159,
+    "total_views": 202914,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelwithlowerys",
+        "metric_label": "54.4K views",
+        "age": "4mo ago",
+        "excerpt": "Most people miss these 9 hidden gems in Dubai - from heart-shaped lakes to roads reclaimed by the desert. 🏜️📸 Add these to your 2…",
+        "url": "https://www.tiktok.com/@travelwithlowerys/video/7683645436774583574"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Oriana Findlay",
+        "metric_label": "85.5K views",
+        "age": "1y ago",
+        "excerpt": "Hidden Gems Dubai 🇦🇪 The Best Foodie Spots & Restaurants in the City",
+        "url": "https://www.youtube.com/watch?v=uYqfLaZ4O1M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (<0.1mi · Al Safa Road, 16)",
+        "url": "https://www.instagram.com/explore/locations/100143199276700/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-rove-hotel",
+    "matched_place_id": null,
+    "name": "Rove Hotel",
+    "city_slug": "dubai",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Dubai",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 25.080542,
+    "lon": 55.140343,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 159,
+    "total_views": 166273,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Dubai Marina & JBR.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@uaediscoveries",
+        "metric_label": "74.5K views",
+        "age": "2mo ago",
+        "excerpt": "Experience the ultimate calm right in the heart of the city with a traditional abra ride through the gorgeous waterways of Souk M…",
+        "url": "https://www.tiktok.com/@uaediscoveries/video/7701067727980498196"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Nomac Guides",
+        "metric_label": "28.8K views",
+        "age": "4w ago",
+        "excerpt": "20 Things To Know BEFORE Visiting Dubai UAE 🇦🇪",
+        "url": "https://www.youtube.com/watch?v=U5BDqEsOnu8"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Dubai Marina & JBR",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dubai Marina & JBR (<0.1mi · Dubai Marina)",
+        "url": "https://www.instagram.com/explore/locations/492219904621936/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-dubai-in-uae",
+    "matched_place_id": null,
+    "name": "Dubai in UAE",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dubai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.212144,
+    "lon": 55.276273,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 159,
+    "total_views": 128724,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Downtown Dubai & DIFC.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@joliekoelewijn",
+        "metric_label": "41.7K views",
+        "age": "7d ago",
+        "excerpt": "1000/10 Hidden Café, Dubai",
+        "url": "https://www.tiktok.com/@joliekoelewijn/video/7722079875208678695"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Daniela",
+        "metric_label": "24.1K views",
+        "age": "4w ago",
+        "excerpt": "Where I'd take you in Dubai | My favorite places, restaurants and hidden gems ♡",
+        "url": "https://www.youtube.com/watch?v=rJsDE4uI8O8"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Downtown Dubai & DIFC",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Downtown Dubai & DIFC (0.5mi)",
+        "url": "https://www.instagram.com/explore/locations/324967714285162/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-le-royal-meridien-beach-resort-spa",
+    "matched_place_id": null,
+    "name": "Le Royal Méridien Beach Resort & Spa",
+    "city_slug": "dubai",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Dubai",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 25.085137,
+    "lon": 55.139564,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 147,
+    "total_views": 167307,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Dubai Marina & JBR.",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@coffee.storeez",
+        "metric_label": "88.1K views",
+        "age": "5w ago",
+        "excerpt": "📍Lune, DIFC, Roofline #dubaicafe #dubaipopup #burjkhalifa #newindubai",
+        "url": "https://www.tiktok.com/@coffee.storeez/video/7710574927602142465"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ditch The Silver",
+        "metric_label": "20.4K views",
+        "age": "4w ago",
+        "excerpt": "Dubai Marina isn't just expensive food",
+        "url": "https://www.youtube.com/watch?v=hoWCkFPYvGQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Dubai Marina & JBR",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dubai Marina & JBR (0.3mi · Al Mamsha Street, PO Box 24970)",
+        "url": "https://www.instagram.com/explore/locations/100982960670/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-coca-cola-arena",
+    "matched_place_id": null,
+    "name": "Coca-Cola Arena",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.204244,
+    "lon": 55.265546,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 195,
+    "total_views": 85905,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@slsdubai",
+        "metric_label": "4.9K views",
+        "age": "2mo ago",
+        "excerpt": "Above the city, where the views are just as unforgettable as the moments ✨ #SLSDubai #dubai #views #rooftopbar #rooftop",
+        "url": "https://www.tiktok.com/@slsdubai/video/7700694524649147654"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Travel Everywhere With Me",
+        "metric_label": "5.4K views",
+        "age": "4w ago",
+        "excerpt": "Dubai Marina Walk 2026: Best Restaurants & Views",
+        "url": "https://www.youtube.com/watch?v=UDCKv3U-mUs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (0.3mi · Coca-Cola Arena)",
+        "url": "https://www.instagram.com/explore/locations/1531280187006437/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-the-pavilion",
+    "matched_place_id": null,
+    "name": "The Pavilion",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "ramen",
+    "neighborhood": "Dubai",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 25.07495,
+    "lon": 55.130052,
+    "buzz_score": 84,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 4,
+    "total_views": 549874,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"You can chase it on your screen. Or you could just come eat it.😋 Wagyu beef buns, Thai boat n…\"",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@uaediscoveries",
+        "metric_label": "221.8K views",
+        "age": "3mo ago",
+        "excerpt": "Take the abra ride at Souk Madinat Jumeirah and glide through these stunning waterways. This traditional boat ride takes you thro…",
+        "url": "https://www.tiktok.com/@uaediscoveries/video/7690662462617750802"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Feed Kiani and WhereKianiEats",
+        "metric_label": "327.8K views",
+        "age": "4w ago",
+        "excerpt": "What Can You Eat for Breakfast in Dubai? 🇦🇪4 Spots in One Morning!",
+        "url": "https://www.youtube.com/watch?v=-mnON-oZgQM"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@superbowlcafe",
+        "metric_label": "135 views",
+        "age": "2mo ago",
+        "excerpt": "You can chase it on your screen. Or you could just come eat it.😋 Wagyu beef buns, Thai boat noodles, beef tapas with fried egg on…",
+        "url": "https://www.instagram.com/reel/DfedJ8FgMBy/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-golftec-uae",
+    "matched_place_id": null,
+    "name": "Golftec UAE",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.207318,
+    "lon": 55.2617,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 146,
+    "total_views": 289559,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 29,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Rimjhim Dewangan",
+        "metric_label": "230.8K views",
+        "age": "4w ago",
+        "excerpt": "A Few Days in Dubai 🇦🇪 | Exploring Cafés, Old Streets & Finding Little Gems | Aesthetic ASMR Vlog",
+        "url": "https://www.youtube.com/watch?v=vYXfuGGNydQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (<0.1mi · City Walk 2 - Al Wasl)",
+        "url": "https://www.instagram.com/explore/locations/101787909517154/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-at-mosphere",
+    "matched_place_id": "mich-dubai-at-mosphere",
+    "name": "At.Mosphere",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dubai",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "est_cost_usd": 260,
+    "lat": 25.197272,
+    "lon": 55.274218,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 720416,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"Hidden Green Lush Spot In Dubai With Free Entry 🪴 Calm Atmosphere , Nature Vibes & Peaceful P…\"",
+    "score_breakdown": {
+      "volume": 33,
+      "reach": 31,
+      "multi_platform": 8,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@foodventurres",
+        "metric_label": "71.7K views",
+        "age": "2w ago",
+        "excerpt": "Hidden Green Lush Spot In Dubai With Free Entry 🪴 Calm Atmosphere , Nature Vibes & Peaceful Ponds 📍Green Trend Landscape, Warsan…",
+        "url": "https://www.tiktok.com/@foodventurres/video/7718771034312297746"
+      },
+      {
+        "platform": "youtube",
+        "handle": "The Global Stroll",
+        "metric_label": "634.5K views",
+        "age": "1y ago",
+        "excerpt": "15 BEST Things you NEED to Do In Dubai in 2026!",
+        "url": "https://www.youtube.com/watch?v=FiZYkdGmYAs"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@kelseyinlondon",
+        "metric_label": "14.2K views",
+        "age": "2mo ago",
+        "excerpt": "ad 🇦🇪 Incredible rooftop pool in Dubai ⬇️ Welcome to @25hours Hotel Dubai – a cool and quirky 5-star lifestyle hotel in One Centr…",
+        "url": "https://www.tiktok.com/@kelseyinlondon/video/7699809664854215958"
+      }
+    ]
+  },
+  {
+    "id": "dubai-the-platform-studios-uae",
+    "matched_place_id": null,
+    "name": "The Platform Studios UAE",
+    "city_slug": "dubai",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Dubai",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 25.08209,
+    "lon": 55.141376,
+    "buzz_score": 79,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 134,
+    "total_views": 72816,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Dubai Marina & JBR.",
+    "score_breakdown": {
+      "volume": 34,
+      "reach": 27,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "European Coffee Trip",
+        "metric_label": "18.2K views",
+        "age": "4w ago",
+        "excerpt": "Best Coffee in Dubai? 5 Must-Visit Specialty Coffee Shops (+ Surprise!)",
+        "url": "https://www.youtube.com/watch?v=yi_2mWi3MZA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Dubai Marina & JBR",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dubai Marina & JBR (0.1mi · Ground floor Park Islands, Dubai Marina)",
+        "url": "https://www.instagram.com/explore/locations/362034114769/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-ce-la-vi-dubai",
+    "matched_place_id": null,
+    "name": "CÉ LA VI Dubai",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.202077,
+    "lon": 55.270666,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (0.7mi · 140 Sheikh Zayed Rd)",
+        "url": "https://www.instagram.com/explore/locations/870059800021695/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-movenpick-hotel-jumeirah-beach",
+    "matched_place_id": null,
+    "name": "Mövenpick Hotel Jumeirah Beach",
+    "city_slug": "dubai",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Dubai",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 25.080275,
+    "lon": 55.136805,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Dubai Marina & JBR.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Dubai Marina & JBR",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dubai Marina & JBR (0.2mi · Movenpick Jumeirah Beach Hotel)",
+        "url": "https://www.instagram.com/explore/locations/249755355079969/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-aya-city-walk",
+    "matched_place_id": null,
+    "name": "Aya City Walk",
+    "city_slug": "dubai",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 25.207975,
+    "lon": 55.261586,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (<0.1mi · The Square, City Walk)",
+        "url": "https://www.instagram.com/explore/locations/109657100508776/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-dubai-aquarium-underwater-zoo-by-emaar",
+    "matched_place_id": null,
+    "name": "Dubai Aquarium & Underwater Zoo by Emaar",
+    "city_slug": "dubai",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Dubai",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 25.197462,
+    "lon": 55.278496,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Downtown Dubai & DIFC.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Downtown Dubai & DIFC",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Downtown Dubai & DIFC (0.5mi · Dubai Aquarium & Underwater Zoo)",
+        "url": "https://www.instagram.com/explore/locations/121229854597645/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-the-walk",
+    "matched_place_id": null,
+    "name": "The Walk",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dubai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.081803,
+    "lon": 55.138223,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Dubai Marina & JBR.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Dubai Marina & JBR",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dubai Marina & JBR (0.2mi · Jumeirah Beach Residence, Dubai, United Arab Emirates)",
+        "url": "https://www.instagram.com/explore/locations/276174515811633/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-chef-yasir-pk",
+    "matched_place_id": null,
+    "name": "chef.yasir.pk",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dubai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.204839,
+    "lon": 55.277956,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Downtown Dubai & DIFC.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Downtown Dubai & DIFC",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Downtown Dubai & DIFC (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/213279166085533/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-swissotel-al-murooj-dubai",
+    "matched_place_id": null,
+    "name": "Swissôtel Al Murooj Dubai",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dubai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 25.202998,
+    "lon": 55.277915,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Downtown Dubai & DIFC.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Downtown Dubai & DIFC",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Downtown Dubai & DIFC (0.1mi · DOWNTOWN OPPOSITE DUBAI MALL)",
+        "url": "https://www.instagram.com/explore/locations/1816939611919412/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-desert-safari-dubai",
+    "matched_place_id": null,
+    "name": "Desert Safari Dubai",
+    "city_slug": "dubai",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 25.202576,
+    "lon": 55.276713,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 37,
+    "total_views": 21000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#25 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (1mi · arabian Village)",
+        "url": "https://www.instagram.com/explore/locations/505130509505293/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-dubai-miracle-garden",
+    "matched_place_id": "wd-dubai-dubai-miracle-garden",
+    "name": "Dubai Miracle Garden",
+    "city_slug": "dubai",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Dubai",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 25.05981,
+    "lon": 55.24454,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 415752,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "High creator activity and recent mentions on TikTok.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 31,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelwithlowerys",
+        "metric_label": "415.8K views",
+        "age": "4mo ago",
+        "excerpt": "TOP 10 PLACES TO VISIT IN DUBAI ✨ Planning a trip to Dubai? SAVE this for your itinerary! 📌 1️⃣ 🌸 Dubai Miracle Garden — AED 100…",
+        "url": "https://www.tiktok.com/@travelwithlowerys/video/7681807168726732054"
+      }
+    ]
+  },
+  {
+    "id": "dubai-sky-views-observatory",
+    "matched_place_id": null,
+    "name": "Sky Views Observatory",
+    "city_slug": "dubai",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 25.200737,
+    "lon": 55.27005,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 25,
+    "total_views": 16800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#26 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (0.7mi · The Address Sky View Tower 1, Downtown Dubai)",
+        "url": "https://www.instagram.com/explore/locations/279921217133572/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-the-beach-jbr",
+    "matched_place_id": null,
+    "name": "The Beach JBR",
+    "city_slug": "dubai",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Dubai",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 25.076212,
+    "lon": 55.131283,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 25,
+    "total_views": 16800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Dubai Marina & JBR.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#26 in Dubai Marina & JBR",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dubai Marina & JBR (0.6mi · Al Mamsha Street, Located in Dubai Marina opposite JBR between the Hilton and Sheraton Hotel)",
+        "url": "https://www.instagram.com/explore/locations/292403404241032/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-the-lana",
+    "matched_place_id": "svami-dubai-the-lana",
+    "name": "The Lana",
+    "city_slug": "dubai",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Dubai",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 25.16689,
+    "lon": 55.22807,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 93015,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"You and me here? 🫶🏼🇦🇪 Follow for more travel inspiration! 📍 High Society, The Lana Hotel Duba…\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@traveltomtom",
+        "metric_label": "93K views",
+        "age": "3mo ago",
+        "excerpt": "You and me here? 🫶🏼🇦🇪 Follow for more travel inspiration! 📍 High Society, The Lana Hotel Dubai Classy rooftop vibes with unobstru…",
+        "url": "https://www.tiktok.com/@traveltomtom/video/7687153564640202006"
+      }
+    ]
+  },
+  {
+    "id": "dubai-souk-madinat-jumeirah",
+    "matched_place_id": null,
+    "name": "Souk Madinat Jumeirah",
+    "city_slug": "dubai",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Dubai",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 25.133424,
+    "lon": 55.185786,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 74468,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Experience the ultimate calm right in the heart of the city with a traditional abra ride thro…\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@uaediscoveries",
+        "metric_label": "74.5K views",
+        "age": "2mo ago",
+        "excerpt": "Experience the ultimate calm right in the heart of the city with a traditional abra ride through the gorgeous waterways of Souk M…",
+        "url": "https://www.tiktok.com/@uaediscoveries/video/7701067727980498196"
+      }
+    ]
+  },
+  {
+    "id": "dubai-address-sky-view",
+    "matched_place_id": null,
+    "name": "Address Sky View",
+    "city_slug": "dubai",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 25.201605,
+    "lon": 55.270484,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#28 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (0.7mi · Downtown Dubai)",
+        "url": "https://www.instagram.com/explore/locations/838809669557563/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-central-park-towers-at-difc",
+    "matched_place_id": null,
+    "name": "Central Park Towers at DIFC",
+    "city_slug": "dubai",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Dubai",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 25.205112,
+    "lon": 55.274926,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Downtown Dubai & DIFC.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#30 in Downtown Dubai & DIFC",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Downtown Dubai & DIFC (0.2mi · Financial Centre)",
+        "url": "https://www.instagram.com/explore/locations/695931737262714/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-dubai-harbour-marina",
+    "matched_place_id": null,
+    "name": "Dubai Harbour Marina",
+    "city_slug": "dubai",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Dubai",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 25.07593,
+    "lon": 55.1408,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Dubai Marina & JBR.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#30 in Dubai Marina & JBR",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dubai Marina & JBR (0.3mi · Dubai Marina)",
+        "url": "https://www.instagram.com/explore/locations/818348775209754/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-dubai-mall-world-s-biggest-aquarium",
+    "matched_place_id": null,
+    "name": "Dubai Mall...World's Biggest Aquarium....",
+    "city_slug": "dubai",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Jumeirah & City Walk",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 25.197394,
+    "lon": 55.278913,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Jumeirah & City Walk.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#29 in Jumeirah & City Walk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jumeirah & City Walk (1.3mi · Dubai Mall)",
+        "url": "https://www.instagram.com/explore/locations/331016288287/"
+      }
+    ]
+  },
+  {
+    "id": "dubai-ninive",
+    "matched_place_id": "mich-dubai-ninive",
+    "name": "Ninive",
+    "city_slug": "dubai",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Sheikh Zayed Road",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "est_cost_usd": 260,
+    "lat": 25.217834,
+    "lon": 55.283404,
+    "buzz_score": 46,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 4600,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"The ideal place for rooftop date nights 😍 @ninivedubai The romantic, dimly lit ambience with…\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@innout.uae",
+        "metric_label": "4.6K views",
+        "age": "2mo ago",
+        "excerpt": "The ideal place for rooftop date nights 😍 @ninivedubai The romantic, dimly lit ambience with gorgeous Dubai skyline views makes t…",
+        "url": "https://www.tiktok.com/@innout.uae/video/7698618988615470357"
+      }
+    ]
+  },
+  {
+    "id": "dubai-box-park-al-wasl-road",
+    "matched_place_id": null,
+    "name": "Box Park Al Wasl Road",
+    "city_slug": "dubai",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Dubai",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 25.202825,
+    "lon": 55.251462,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"Two worlds. One epic bite. NEW ON THE MENU. Come try the new steak n shrimp roll and let’s ge…\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 14,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@smokdeatery",
+        "metric_label": "25 likes",
+        "age": "3mo ago",
+        "excerpt": "Two worlds. One epic bite. NEW ON THE MENU. Come try the new steak n shrimp roll and let’s get messy. @boxparkdubai #dubaieats #d…",
+        "url": "https://www.instagram.com/p/DeZLpovKV3l/"
+      }
+    ]
+  }
+]

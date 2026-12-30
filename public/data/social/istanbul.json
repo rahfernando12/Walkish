@@ -1,0 +1,2578 @@
+[
+  {
+    "id": "istanbul-galeyan-restaurant",
+    "matched_place_id": null,
+    "name": "Galeyan Restaurant",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.008744,
+    "lon": 28.975942,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 256,
+    "total_views": 1401045,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@inceptiontravelers",
+        "metric_label": "1.1M views",
+        "age": "5mo ago",
+        "excerpt": "20 unmissable things to do in Istanbul, Turkey 🇹🇷 Everyone knows the Hagia Sophia… but what about the hidden book café, the €1 fe…",
+        "url": "https://www.tiktok.com/@inceptiontravelers/video/7665399216893644065"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Turkey Travel Planner",
+        "metric_label": "196.7K views",
+        "age": "10mo ago",
+        "excerpt": "Turkey's Cheapest Street Food to Most Expensive Kebabs",
+        "url": "https://www.youtube.com/watch?v=AN_HCdkkDQE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi · Alemdar, Ticarethane Sk. No:13/B)",
+        "url": "https://www.instagram.com/explore/locations/105585085096604/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-deraliye-rooftop-restaurant",
+    "matched_place_id": null,
+    "name": "Deraliye Rooftop Restaurant",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.008713,
+    "lon": 28.975968,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 328,
+    "total_views": 651557,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hijabitravelguide",
+        "metric_label": "102.7K views",
+        "age": "3mo ago",
+        "excerpt": "Don’t waste your time in Istanbul. Here’s the perfect 4‑day itinerary to make sure you actually see everything! DAY 1 - Modern Ci…",
+        "url": "https://www.tiktok.com/@hijabitravelguide/video/7693211210287680790"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Bery Istanbul Tips",
+        "metric_label": "355.7K views",
+        "age": "2y ago",
+        "excerpt": "Top 24 Turkish Foods to try in 2025 | EAT LIKE A LOCAL IN ISTANBUL (COMPILATION)",
+        "url": "https://www.youtube.com/watch?v=cMQWqWXU_04"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi · Ticarethane Sk. No: 13 Sultanahmet)",
+        "url": "https://www.instagram.com/explore/locations/100128878043106/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-galata-tower",
+    "matched_place_id": "wd-istanbul-galata-tower",
+    "name": "Galata Tower",
+    "city_slug": "istanbul",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Türkiye",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.025632,
+    "lon": 28.974153,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 5,
+    "video_count": 187,
+    "total_views": 541328,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"If you’re looking for a stylish boutique stay in Istanbul 🇹🇷 this hotel should be on your lis…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@biancas.plates",
+        "metric_label": "154.3K views",
+        "age": "6mo ago",
+        "excerpt": "If you’re looking for a stylish boutique stay in Istanbul 🇹🇷 this hotel should be on your list. Beautifully designed, spacious ro…",
+        "url": "https://www.tiktok.com/@biancas.plates/video/7662374661270801686"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Sara & Ryan",
+        "metric_label": "128.4K views",
+        "age": "4w ago",
+        "excerpt": "Is this Istanbul's coolest neighbourhood? 🇹🇷 24h in Kadiköy!",
+        "url": "https://www.youtube.com/watch?v=PuyZ4tx7Y_U"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Karaköy & Galata",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Karaköy & Galata (<0.1mi · Galata Kulesi, Istanbul, Turkey)",
+        "url": "https://www.instagram.com/explore/locations/119271828507444/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-galata-kulesi",
+    "matched_place_id": null,
+    "name": "Galata Kulesi",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Karaköy & Galata",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.025639,
+    "lon": 28.97421,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 317,
+    "total_views": 424230,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Karaköy & Galata.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hijabitravelguide",
+        "metric_label": "102.7K views",
+        "age": "3mo ago",
+        "excerpt": "Don’t waste your time in Istanbul. Here’s the perfect 4‑day itinerary to make sure you actually see everything! DAY 1 - Modern Ci…",
+        "url": "https://www.tiktok.com/@hijabitravelguide/video/7693211210287680790"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Exciting Tourism",
+        "metric_label": "2.3K views",
+        "age": "4w ago",
+        "excerpt": "Istanbul Turkey 4K Walking Tour | Karakoy, Hipster Paradise, Bosphorus Cafes & Street Foods",
+        "url": "https://www.youtube.com/watch?v=XDNEJlDI3dM"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Karaköy & Galata",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Karaköy & Galata (<0.1mi · Büyükhendek Caddesi 2)",
+        "url": "https://www.instagram.com/explore/locations/160340114173416/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-ayasofya-cami",
+    "matched_place_id": null,
+    "name": "Ayasofya Cami",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.00767,
+    "lon": 28.978631,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 244,
+    "total_views": 424732,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hijabitravelguide",
+        "metric_label": "102.7K views",
+        "age": "3mo ago",
+        "excerpt": "Don’t waste your time in Istanbul. Here’s the perfect 4‑day itinerary to make sure you actually see everything! DAY 1 - Modern Ci…",
+        "url": "https://www.tiktok.com/@hijabitravelguide/video/7693211210287680790"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Turkey Travel Planner",
+        "metric_label": "162.4K views",
+        "age": "1y ago",
+        "excerpt": "Top Food Spots in Istanbul’s Tourist Center (NO TOURIST TRAPS)",
+        "url": "https://www.youtube.com/watch?v=2u41-9CeqU0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (0.2mi · Sultan Ahmet, Ayasofya meydanı No:1 Fatih İstanbul)",
+        "url": "https://www.instagram.com/explore/locations/108010470985566/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-sura-hagia-sophia-hotel",
+    "matched_place_id": null,
+    "name": "Sura Hagia Sophia Hotel",
+    "city_slug": "istanbul",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 41.008776,
+    "lon": 28.976152,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 316,
+    "total_views": 273750,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thebougiebackpackerr",
+        "metric_label": "108.7K views",
+        "age": "6mo ago",
+        "excerpt": "This trip to Istanbul I finally got back to my norm of looking for hidden foodie gems after being disappointed by a few too many…",
+        "url": "https://www.tiktok.com/@thebougiebackpackerr/video/7659885159172345102"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Saharistanbul",
+        "metric_label": "1.3K views",
+        "age": "4w ago",
+        "excerpt": "Nişantaşı Istanbul is SO Underrated 🇹🇷 | Hidden Cafes, Boutiques & My Favorite Spots",
+        "url": "https://www.youtube.com/watch?v=zzRoZKRMFFk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi · Divanyolu Cd. Alemdar Mh. Ticarethane Sk. No:10 Sultanahmet, Fatih, 34122 İstanbul, Türkiye)",
+        "url": "https://www.instagram.com/explore/locations/1494123937563744/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-victor-levi-moda",
+    "matched_place_id": null,
+    "name": "Victor Levi Moda",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 40.987347,
+    "lon": 29.026014,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 225358,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hijabitravelguide",
+        "metric_label": "102.7K views",
+        "age": "3mo ago",
+        "excerpt": "Don’t waste your time in Istanbul. Here’s the perfect 4‑day itinerary to make sure you actually see everything! DAY 1 - Modern Ci…",
+        "url": "https://www.tiktok.com/@hijabitravelguide/video/7693211210287680790"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Turkish Travels",
+        "metric_label": "875 views",
+        "age": "4w ago",
+        "excerpt": "Moda Istanbul Guide 🇹🇷 | Best Things to Do, Seafront, Cafés & Sunset Views (Kadikoy)",
+        "url": "https://www.youtube.com/watch?v=RBhcALztRrA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · Caferağa Mahallesi Moda Caddesi Damacı Sokak No:4 Kadıköy (Reks Sinemasının arka sokağı))",
+        "url": "https://www.instagram.com/explore/locations/226510757359672/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-galata-tower-istanbul",
+    "matched_place_id": null,
+    "name": "Galata Tower Istanbul",
+    "city_slug": "istanbul",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Karaköy & Galata",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 41.025599,
+    "lon": 28.97416,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 219657,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Karaköy & Galata.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thebougiebackpackerr",
+        "metric_label": "95.5K views",
+        "age": "3mo ago",
+        "excerpt": "📍 ISTANBUL TRAVEL GUIDE 🇹🇷 How to spend a day in Galata & Balat, Istanbul 🇹🇷 Find the Balat Food & Culture Tour linked in my bio…",
+        "url": "https://www.tiktok.com/@thebougiebackpackerr/video/7693295959421291790"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Exciting Tourism",
+        "metric_label": "2.3K views",
+        "age": "4w ago",
+        "excerpt": "Istanbul Turkey 4K Walking Tour | Karakoy, Hipster Paradise, Bosphorus Cafes & Street Foods",
+        "url": "https://www.youtube.com/watch?v=XDNEJlDI3dM"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Karaköy & Galata",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Karaköy & Galata (<0.1mi · Bereketzade Mahallesi, Galata Kulesi Sok, Beyoğlu)",
+        "url": "https://www.instagram.com/explore/locations/252073352088947/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-vamos-estambul-restaurant-cafe",
+    "matched_place_id": null,
+    "name": "Vamos Estambul Restaurant & cafe",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 41.008608,
+    "lon": 28.976143,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 274520,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hijabitravelguide",
+        "metric_label": "102.7K views",
+        "age": "3mo ago",
+        "excerpt": "Don’t waste your time in Istanbul. Here’s the perfect 4‑day itinerary to make sure you actually see everything! DAY 1 - Modern Ci…",
+        "url": "https://www.tiktok.com/@hijabitravelguide/video/7693211210287680790"
+      },
+      {
+        "platform": "youtube",
+        "handle": "maxíme",
+        "metric_label": "66.8K views",
+        "age": "4w ago",
+        "excerpt": "solo trip to istanbul | food, places, vintage stores",
+        "url": "https://www.youtube.com/watch?v=yF9JC-l1NtI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi · alemdar mah ticarethane sokak no 39/42)",
+        "url": "https://www.instagram.com/explore/locations/2424223807814964/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-sura-hotels",
+    "matched_place_id": null,
+    "name": "Sura Hotels",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.008353,
+    "lon": 28.976497,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 241312,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hijabitravelguide",
+        "metric_label": "102.7K views",
+        "age": "3mo ago",
+        "excerpt": "Don’t waste your time in Istanbul. Here’s the perfect 4‑day itinerary to make sure you actually see everything! DAY 1 - Modern Ci…",
+        "url": "https://www.tiktok.com/@hijabitravelguide/video/7693211210287680790"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Bery Istanbul Tips",
+        "metric_label": "25.2K views",
+        "age": "1y ago",
+        "excerpt": "Top Street Foods to Try in Istanbul in 2026! (Where to Eat with Prices!)",
+        "url": "https://www.youtube.com/watch?v=_VR2ovm9pHY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi · Divanyolu Cad. Alemdar Mah. Ticarethane Sk. No:10 34122 Istanbul / TURKEY)",
+        "url": "https://www.instagram.com/explore/locations/264602906899232/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-kad-koy-bogas",
+    "matched_place_id": null,
+    "name": "Kadıköy Boğası",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.991015,
+    "lon": 29.028771,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 221158,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hijabitravelguide",
+        "metric_label": "102.7K views",
+        "age": "3mo ago",
+        "excerpt": "Don’t waste your time in Istanbul. Here’s the perfect 4‑day itinerary to make sure you actually see everything! DAY 1 - Modern Ci…",
+        "url": "https://www.tiktok.com/@hijabitravelguide/video/7693211210287680790"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Turkish Travels",
+        "metric_label": "875 views",
+        "age": "4w ago",
+        "excerpt": "Moda Istanbul Guide 🇹🇷 | Best Things to Do, Seafront, Cafés & Sunset Views (Kadikoy)",
+        "url": "https://www.youtube.com/watch?v=RBhcALztRrA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (0.2mi · Istanbul, Turkey)",
+        "url": "https://www.instagram.com/explore/locations/104975974671090/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-bira-fabrikas-moda",
+    "matched_place_id": null,
+    "name": "Bira Fabrikası Moda",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 40.987583,
+    "lon": 29.026244,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 216958,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hijabitravelguide",
+        "metric_label": "102.7K views",
+        "age": "3mo ago",
+        "excerpt": "Don’t waste your time in Istanbul. Here’s the perfect 4‑day itinerary to make sure you actually see everything! DAY 1 - Modern Ci…",
+        "url": "https://www.tiktok.com/@hijabitravelguide/video/7693211210287680790"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Turkish Travels",
+        "metric_label": "875 views",
+        "age": "4w ago",
+        "excerpt": "Moda Istanbul Guide 🇹🇷 | Best Things to Do, Seafront, Cafés & Sunset Views (Kadikoy)",
+        "url": "https://www.youtube.com/watch?v=RBhcALztRrA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · Caferağa mah. Sakızgülü sok. No:10/A)",
+        "url": "https://www.instagram.com/explore/locations/108418216168063/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-donence",
+    "matched_place_id": null,
+    "name": "Dönence",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.987835,
+    "lon": 29.025442,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 212758,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hijabitravelguide",
+        "metric_label": "102.7K views",
+        "age": "3mo ago",
+        "excerpt": "Don’t waste your time in Istanbul. Here’s the perfect 4‑day itinerary to make sure you actually see everything! DAY 1 - Modern Ci…",
+        "url": "https://www.tiktok.com/@hijabitravelguide/video/7693211210287680790"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Turkish Travels",
+        "metric_label": "875 views",
+        "age": "4w ago",
+        "excerpt": "Moda Istanbul Guide 🇹🇷 | Best Things to Do, Seafront, Cafés & Sunset Views (Kadikoy)",
+        "url": "https://www.youtube.com/watch?v=RBhcALztRrA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/751681454863132/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-mathilda-s-cocktail-bar",
+    "matched_place_id": null,
+    "name": "Mathilda’s Cocktail Bar",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.988335,
+    "lon": 29.026694,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 208558,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hijabitravelguide",
+        "metric_label": "102.7K views",
+        "age": "3mo ago",
+        "excerpt": "Don’t waste your time in Istanbul. Here’s the perfect 4‑day itinerary to make sure you actually see everything! DAY 1 - Modern Ci…",
+        "url": "https://www.tiktok.com/@hijabitravelguide/video/7693211210287680790"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Turkish Travels",
+        "metric_label": "875 views",
+        "age": "4w ago",
+        "excerpt": "Moda Istanbul Guide 🇹🇷 | Best Things to Do, Seafront, Cafés & Sunset Views (Kadikoy)",
+        "url": "https://www.youtube.com/watch?v=RBhcALztRrA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · Caferaga mahallesi Sakız Sokak no10/a önal iş merkezi)",
+        "url": "https://www.instagram.com/explore/locations/666472913805537/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-istanbul-turkiye",
+    "matched_place_id": null,
+    "name": "Istanbul Türkiye",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "street",
+    "neighborhood": "Istanbul",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 41.007029,
+    "lon": 28.965473,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 5,
+    "video_count": 6,
+    "total_views": 3744440,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Where locals actually eat in Istanbul, Türkiye 🇹🇷 Part 1 We spent two weeks eating our way ar…\"",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@inceptiontravelers",
+        "metric_label": "1.1M views",
+        "age": "5mo ago",
+        "excerpt": "20 unmissable things to do in Istanbul, Turkey 🇹🇷 Everyone knows the Hagia Sophia… but what about the hidden book café, the €1 fe…",
+        "url": "https://www.tiktok.com/@inceptiontravelers/video/7665399216893644065"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mark Wiens",
+        "metric_label": "2.5M views",
+        "age": "2y ago",
+        "excerpt": "Epic Turkish Food Tour!! 🇹🇷 10 MUST-EAT Turkish Foods in Istanbul, Turkey!",
+        "url": "https://www.youtube.com/watch?v=juWJMvAaTOc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@foodietravellersguide",
+        "metric_label": "112.2K views",
+        "age": "4mo ago",
+        "excerpt": "Where locals actually eat in Istanbul, Türkiye 🇹🇷 Part 1 We spent two weeks eating our way around Istanbul, finding the places lo…",
+        "url": "https://www.instagram.com/reel/DcWgY4mNP7h/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-grand-bazaar",
+    "matched_place_id": null,
+    "name": "Grand Bazaar",
+    "city_slug": "istanbul",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "market",
+    "neighborhood": "Fatih",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.010954,
+    "lon": 28.968022,
+    "buzz_score": 86,
+    "is_hot": false,
+    "creator_count": 4,
+    "video_count": 4,
+    "total_views": 1252113,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"20 unmissable things to do in Istanbul, Turkey 🇹🇷 Everyone knows the Hagia Sophia… but what a…\"",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@inceptiontravelers",
+        "metric_label": "1.1M views",
+        "age": "5mo ago",
+        "excerpt": "20 unmissable things to do in Istanbul, Turkey 🇹🇷 Everyone knows the Hagia Sophia… but what about the hidden book café, the €1 fe…",
+        "url": "https://www.tiktok.com/@inceptiontravelers/video/7665399216893644065"
+      },
+      {
+        "platform": "youtube",
+        "handle": "sara",
+        "metric_label": "79.5K views",
+        "age": "4w ago",
+        "excerpt": "the ISTANBUL nobody shows you: trendy cafes, books & hidden gems (GIRLY VLOG)",
+        "url": "https://www.youtube.com/watch?v=RY-g6OJpidA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@truebluetour",
+        "metric_label": "21 likes",
+        "age": "5w ago",
+        "excerpt": "Ask a guide where to eat in Istanbul and you'll get a polite answer. Follow one after work and you'll get the real one.😂 Our day…",
+        "url": "https://www.instagram.com/p/DgAnAn7BxO8/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-viyana-kahvesi",
+    "matched_place_id": null,
+    "name": "Viyana Kahvesi",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Karaköy & Galata",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.026172,
+    "lon": 28.973446,
+    "buzz_score": 86,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 159,
+    "total_views": 160857,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"📍 ISTANBUL TRAVEL GUIDE 🇹🇷 How to spend a day in Galata & Balat, Istanbul 🇹🇷 Find the Balat F…\"",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thebougiebackpackerr",
+        "metric_label": "95.5K views",
+        "age": "3mo ago",
+        "excerpt": "📍 ISTANBUL TRAVEL GUIDE 🇹🇷 How to spend a day in Galata & Balat, Istanbul 🇹🇷 Find the Balat Food & Culture Tour linked in my bio…",
+        "url": "https://www.tiktok.com/@thebougiebackpackerr/video/7693295959421291790"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Exciting Tourism",
+        "metric_label": "2.3K views",
+        "age": "4w ago",
+        "excerpt": "Istanbul Turkey 4K Walking Tour | Karakoy, Hipster Paradise, Bosphorus Cafes & Street Foods",
+        "url": "https://www.youtube.com/watch?v=XDNEJlDI3dM"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Karaköy & Galata",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Karaköy & Galata (<0.1mi · Büyükhendek Cad. No:19)",
+        "url": "https://www.instagram.com/explore/locations/389365471832780/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-blue-mosque",
+    "matched_place_id": null,
+    "name": "Blue Mosque",
+    "city_slug": "istanbul",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.005363,
+    "lon": 28.976851,
+    "buzz_score": 84,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 147,
+    "total_views": 169190,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Don’t waste your time in Istanbul. Here’s the perfect 4‑day itinerary to make sure you actual…\"",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hijabitravelguide",
+        "metric_label": "102.7K views",
+        "age": "3mo ago",
+        "excerpt": "Don’t waste your time in Istanbul. Here’s the perfect 4‑day itinerary to make sure you actually see everything! DAY 1 - Modern Ci…",
+        "url": "https://www.tiktok.com/@hijabitravelguide/video/7693211210287680790"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Turkey Travel Planner",
+        "metric_label": "7.7K views",
+        "age": "4w ago",
+        "excerpt": "Istanbul's Asian Side: Kadıköy & Üsküdar (Where Locals Go!)",
+        "url": "https://www.youtube.com/watch?v=om-f3PC4J4A"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (0.2mi · Sultanahmet Meydanı Fatih)",
+        "url": "https://www.instagram.com/explore/locations/209936422474214/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-galeyan-helvahane",
+    "matched_place_id": null,
+    "name": "Galeyan Helvahane",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.008697,
+    "lon": 28.976109,
+    "buzz_score": 81,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 266,
+    "total_views": 105722,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 26,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Travels of Eda and Hannah",
+        "metric_label": "4.9K views",
+        "age": "4w ago",
+        "excerpt": "🇹🇷 Kadıköy, Istanbul — 10 Days on the Asian Side | Skip the Tourist Side & Eat Like a Local",
+        "url": "https://www.youtube.com/watch?v=O-jd8oviu-Q"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi · Adres: Alemdar, Ticarethane Sk. No:13/B,)",
+        "url": "https://www.instagram.com/explore/locations/102832755127257/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-revolte-cafe-pub",
+    "matched_place_id": null,
+    "name": "Revolte Cafe Pub",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 40.988126,
+    "lon": 29.027057,
+    "buzz_score": 81,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 266,
+    "total_views": 101675,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 26,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Turkish Travels",
+        "metric_label": "875 views",
+        "age": "4w ago",
+        "excerpt": "Moda Istanbul Guide 🇹🇷 | Best Things to Do, Seafront, Cafés & Sunset Views (Kadikoy)",
+        "url": "https://www.youtube.com/watch?v=RBhcALztRrA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · Caferağa Mah. Arayıcıbaşı Sok. Kadıköy/İstanbul)",
+        "url": "https://www.instagram.com/explore/locations/260173624161262/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-caml-ca-mosque",
+    "matched_place_id": "wd-istanbul-caml-ca-mosque",
+    "name": "Çamlıca Mosque",
+    "city_slug": "istanbul",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Türkiye",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.0343,
+    "lon": 29.0704,
+    "buzz_score": 76,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 1361876,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"A hidden gem in Istanbul 🇹🇷✨ Colorful houses, the sea at the end of the street, and the stunn…\"",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 30,
+      "multi_platform": 8,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@yakuptastravel",
+        "metric_label": "1.1M views",
+        "age": "5mo ago",
+        "excerpt": "A hidden gem in Istanbul 🇹🇷✨ Colorful houses, the sea at the end of the street, and the stunning Çamlıca Mosque overlooking it al…",
+        "url": "https://www.tiktok.com/@yakuptastravel/video/7672640422862163220"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Sara & Ryan",
+        "metric_label": "128.4K views",
+        "age": "4w ago",
+        "excerpt": "Is this Istanbul's coolest neighbourhood? 🇹🇷 24h in Kadiköy!",
+        "url": "https://www.youtube.com/watch?v=PuyZ4tx7Y_U"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@hijabitravelguide",
+        "metric_label": "102.7K views",
+        "age": "3mo ago",
+        "excerpt": "Don’t waste your time in Istanbul. Here’s the perfect 4‑day itinerary to make sure you actually see everything! DAY 1 - Modern Ci…",
+        "url": "https://www.tiktok.com/@hijabitravelguide/video/7693211210287680790"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-hagia-sophia",
+    "matched_place_id": "wd-istanbul-hagia-sophia",
+    "name": "Hagia Sophia",
+    "city_slug": "istanbul",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Türkiye",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.008333,
+    "lon": 28.98,
+    "buzz_score": 76,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 1301050,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"20 unmissable things to do in Istanbul, Turkey 🇹🇷 Everyone knows the Hagia Sophia… but what a…\"",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 30,
+      "multi_platform": 8,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@inceptiontravelers",
+        "metric_label": "1.1M views",
+        "age": "5mo ago",
+        "excerpt": "20 unmissable things to do in Istanbul, Turkey 🇹🇷 Everyone knows the Hagia Sophia… but what about the hidden book café, the €1 fe…",
+        "url": "https://www.tiktok.com/@inceptiontravelers/video/7665399216893644065"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Sara & Ryan",
+        "metric_label": "128.4K views",
+        "age": "4w ago",
+        "excerpt": "Is this Istanbul's coolest neighbourhood? 🇹🇷 24h in Kadiköy!",
+        "url": "https://www.youtube.com/watch?v=PuyZ4tx7Y_U"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@hijabitravelguide",
+        "metric_label": "102.7K views",
+        "age": "3mo ago",
+        "excerpt": "Don’t waste your time in Istanbul. Here’s the perfect 4‑day itinerary to make sure you actually see everything! DAY 1 - Modern Ci…",
+        "url": "https://www.tiktok.com/@hijabitravelguide/video/7693211210287680790"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-istanbul-galata-kulesi",
+    "matched_place_id": null,
+    "name": "Istanbul Galata Kulesi",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Karaköy & Galata",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.025761,
+    "lon": 28.974159,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 253,
+    "total_views": 96600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Karaköy & Galata.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Karaköy & Galata",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Karaköy & Galata (<0.1mi · Istanbul, Turkey)",
+        "url": "https://www.instagram.com/explore/locations/102704209870621/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-turkiye-cumhuriyeti",
+    "matched_place_id": null,
+    "name": "Türkiye Cumhuriyeti",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.987528,
+    "lon": 29.026986,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 253,
+    "total_views": 96600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · TC)",
+        "url": "https://www.instagram.com/explore/locations/306258923543394/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-kadikoy-bahariye-moda",
+    "matched_place_id": null,
+    "name": "Kadikoy Bahariye Moda",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.989105,
+    "lon": 29.027948,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 241,
+    "total_views": 92400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (0.1mi · Bahariye Caddesi)",
+        "url": "https://www.instagram.com/explore/locations/165584916905276/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-black-sea",
+    "matched_place_id": null,
+    "name": "Black Sea",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.008366,
+    "lon": 28.975464,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 229,
+    "total_views": 88200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/461489883873871/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-rainbow45-records-store",
+    "matched_place_id": null,
+    "name": "Rainbow45 Records Store",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 40.987783,
+    "lon": 29.026339,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 229,
+    "total_views": 88200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · Caferaga Mah. Sakız Sok. No: 2-D Kadıköy - Istanbul)",
+        "url": "https://www.instagram.com/explore/locations/132723950136815/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-caferaga-spor-salonu",
+    "matched_place_id": null,
+    "name": "Caferağa Spor Salonu",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 40.988259,
+    "lon": 29.026353,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 217,
+    "total_views": 84000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/160699673955556/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-galata-konak-cafe",
+    "matched_place_id": null,
+    "name": "Galata Konak Cafe",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Karaköy & Galata",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 41.02482,
+    "lon": 28.97445,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 217,
+    "total_views": 84000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Karaköy & Galata.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Karaköy & Galata",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Karaköy & Galata (<0.1mi · Bereketzade Mahallesi Hacı Ali Sokak No:2  Kuledibi / Beyoğlu)",
+        "url": "https://www.instagram.com/explore/locations/49713481451/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-sura-design-hotel",
+    "matched_place_id": null,
+    "name": "Sura Design Hotel",
+    "city_slug": "istanbul",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 41.00872,
+    "lon": 28.976076,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 217,
+    "total_views": 84000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi · Divanyolu cad alemdar mah ticarethane sok no:45 sultanahmet istanbul)",
+        "url": "https://www.instagram.com/explore/locations/258679427501515/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-istambul",
+    "matched_place_id": null,
+    "name": "Istambul",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.008377,
+    "lon": 28.974344,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi · Istanbul, Turkey)",
+        "url": "https://www.instagram.com/explore/locations/424928854198671/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-living-room-art-cafe-social-club",
+    "matched_place_id": null,
+    "name": "Living Room \"Art Cafe & Social Club\"",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 40.988005,
+    "lon": 29.026952,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · Caferağa Mah. Arayıcıbaşı Sok No:9 Kadıköy)",
+        "url": "https://www.instagram.com/explore/locations/169035839811731/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-otantik-cafe-galata",
+    "matched_place_id": null,
+    "name": "Otantik Cafe Galata",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Karaköy & Galata",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 41.025395,
+    "lon": 28.974295,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Karaköy & Galata.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Karaköy & Galata",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Karaköy & Galata (<0.1mi · Bereketzade mah. Camekan sok. no:4/A)",
+        "url": "https://www.instagram.com/explore/locations/107805203922055/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-cisterna-bazilika",
+    "matched_place_id": null,
+    "name": "Cisterna bazilika",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.008056,
+    "lon": 28.977778,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (0.1mi · Istanbul, Turkey)",
+        "url": "https://www.instagram.com/explore/locations/2047590155540849/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-zurich-pub-kadikoy",
+    "matched_place_id": null,
+    "name": "Zürich PUB Kadiköy",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.987693,
+    "lon": 29.025935,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · sakızgülü sokak no 9/a)",
+        "url": "https://www.instagram.com/explore/locations/318278325044269/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-mosquito",
+    "matched_place_id": null,
+    "name": "mosquito",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.987827,
+    "lon": 29.026987,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · arayıcıbaşı sk.no :4)",
+        "url": "https://www.instagram.com/explore/locations/118234844924497/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-caferaga",
+    "matched_place_id": null,
+    "name": "Caferağa",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 40.987707,
+    "lon": 29.026486,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · Istanbul, Turkey)",
+        "url": "https://www.instagram.com/explore/locations/205817539442746/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-kadikoy-sahil",
+    "matched_place_id": null,
+    "name": "Kadiköy Sahil",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.992333,
+    "lon": 29.024097,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (0.3mi · kadıköy, Istanbul, Turkey)",
+        "url": "https://www.instagram.com/explore/locations/211631795626518/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-khaldi-coffee",
+    "matched_place_id": null,
+    "name": "Khaldi Coffee",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 41.008789,
+    "lon": 28.976123,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi · Divanyolu Cd. Alemdar Mh. Ticarethane Sk. No:10 Sultanahmet / İstanbul)",
+        "url": "https://www.instagram.com/explore/locations/101803032052669/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-caferaga-mah-moda-istanbul",
+    "matched_place_id": null,
+    "name": "Caferağa Mah Moda Istanbul",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 40.985086,
+    "lon": 29.024747,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (0.2mi)",
+        "url": "https://www.instagram.com/explore/locations/529679167395282/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-dby-yayinlari",
+    "matched_place_id": null,
+    "name": "DBY YAYINLARI",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.008694,
+    "lon": 28.976153,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (0.2mi · Hobyar Mah. Ankara Cad. No: 21/4 Eminönü)",
+        "url": "https://www.instagram.com/explore/locations/173903626001764/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-zapata-burger",
+    "matched_place_id": null,
+    "name": "Zapata Burger",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 40.987778,
+    "lon": 29.026194,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · Caferağa Mah. Sakız Sokak c1)",
+        "url": "https://www.instagram.com/explore/locations/493052300748165/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-ceneviz-cafe",
+    "matched_place_id": null,
+    "name": "Ceneviz Cafe",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Karaköy & Galata",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 41.025713,
+    "lon": 28.974555,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Karaköy & Galata.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Karaköy & Galata",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Karaköy & Galata (<0.1mi · Bereketzade Mh. Fırçacı Sk. No:4)",
+        "url": "https://www.instagram.com/explore/locations/1123140161152840/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-sevgi-cafe",
+    "matched_place_id": null,
+    "name": "Sevgi Cafe",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 40.987865,
+    "lon": 29.026927,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · Arayıcıbaşı Sokak No: 5\\A)",
+        "url": "https://www.instagram.com/explore/locations/240540066099889/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-sura-restaurant",
+    "matched_place_id": null,
+    "name": "Sura Restaurant",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.008737,
+    "lon": 28.976017,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi · Binbirdirek, Divan Yolu Cd. No:45, 34110 Fatih/İstanbul)",
+        "url": "https://www.instagram.com/explore/locations/104317724451326/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-turnul-galata",
+    "matched_place_id": null,
+    "name": "Turnul Galata",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Karaköy & Galata",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.025735,
+    "lon": 28.974321,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Karaköy & Galata.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Karaköy & Galata",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Karaköy & Galata (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/1563589667253209/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-civi-bar",
+    "matched_place_id": null,
+    "name": "Çivi Bar",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.98772,
+    "lon": 29.026939,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · Caferaga Mah. Arayicibasi Sokak. No 2/1B)",
+        "url": "https://www.instagram.com/explore/locations/202230019970618/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-beyoglu-kule-dibi",
+    "matched_place_id": null,
+    "name": "Beyoğlu Kule Dibi",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Karaköy & Galata",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.025771,
+    "lon": 28.974362,
+    "buzz_score": 50,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Karaköy & Galata.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Karaköy & Galata",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Karaköy & Galata (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/290957001025333/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-sapanca",
+    "matched_place_id": null,
+    "name": "Sapanca",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.00823,
+    "lon": 28.97609,
+    "buzz_score": 50,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi · Istanbul)",
+        "url": "https://www.instagram.com/explore/locations/516455468834355/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-sweet-point-moda",
+    "matched_place_id": null,
+    "name": "Sweet Point Moda",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 40.987708,
+    "lon": 29.026828,
+    "buzz_score": 50,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · Caferağa Mh. Arayıcıbaşı Sk. No:1)",
+        "url": "https://www.instagram.com/explore/locations/183859781482493/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-fil-pub",
+    "matched_place_id": null,
+    "name": "Fil Pub",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.987524,
+    "lon": 29.026015,
+    "buzz_score": 48,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (<0.1mi · Caferağa Mah. Sakızgülü Sok. No:8/B)",
+        "url": "https://www.instagram.com/explore/locations/1492695430980936/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-harab-be-cafe-hookah-lounge",
+    "matched_place_id": null,
+    "name": "Harab'be Cafe & Hookah Lounge",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 41.008405,
+    "lon": 28.976111,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi · Alemdar, Ticarethane Çıkmazı No:4B)",
+        "url": "https://www.instagram.com/explore/locations/355373388239781/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-moda-sahili",
+    "matched_place_id": null,
+    "name": "Moda Sahili",
+    "city_slug": "istanbul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kadıköy & Moda",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.98389,
+    "lon": 29.024137,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kadıköy & Moda.",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Kadıköy & Moda",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kadıköy & Moda (0.3mi)",
+        "url": "https://www.instagram.com/explore/locations/110605315686490/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-sura-hotel-istanbul",
+    "matched_place_id": null,
+    "name": "Sura Hotel İstanbul",
+    "city_slug": "istanbul",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 41.00824,
+    "lon": 28.97464,
+    "buzz_score": 45,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 61,
+    "total_views": 29400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 16,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#23 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi · Alemdar Mah. Divanyolu Cad. Divanyolu Center No:50 Kat 2, Sultanahmet / İstanbul)",
+        "url": "https://www.instagram.com/explore/locations/248607275848841/"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-lapis-inn-hotel-spa",
+    "matched_place_id": null,
+    "name": "Lapis Inn Hotel & SPA",
+    "city_slug": "istanbul",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Sultanahmet & Eminönü",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 41.008366,
+    "lon": 28.976124,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 49,
+    "total_views": 25200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Sultanahmet & Eminönü.",
+    "score_breakdown": {
+      "volume": 14,
+      "reach": 15,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#24 in Sultanahmet & Eminönü",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Sultanahmet & Eminönü (<0.1mi · Alemdar, Ticarethane Çk. No.:3)",
+        "url": "https://www.instagram.com/explore/locations/104092157826183/"
+      }
+    ]
+  }
+]

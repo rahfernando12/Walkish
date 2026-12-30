@@ -1,0 +1,2420 @@
+[
+  {
+    "id": "sydney-catmosphere-cat-cafe",
+    "matched_place_id": null,
+    "name": "Catmosphere Cat Cafe",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": -33.884557,
+    "lon": 151.211285,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 389655,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@vyjustwannahavefun",
+        "metric_label": "267.4K views",
+        "age": "2mo ago",
+        "excerpt": "UNGATEKEEPING SYDNEY’S HIDDEN GEM MATCHA SPOT 🍵 matcha served through a tiny window in surry hills? SAY LESSSS 🥹 hand-whisked mat…",
+        "url": "https://www.tiktok.com/@vyjustwannahavefun/video/7702030732230757653"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Perfectly Cozy",
+        "metric_label": "8.9K views",
+        "age": "4w ago",
+        "excerpt": "Surry Hills: The Brunswick of Sydney? | Cozy Cafe Guide",
+        "url": "https://www.youtube.com/watch?v=HU6KOqU-kFo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (<0.1mi · 66 Foveaux Street)",
+        "url": "https://www.instagram.com/explore/locations/1565145703732998/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-manly-beach",
+    "matched_place_id": null,
+    "name": "Manly Beach",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.88492,
+    "lon": 151.20848,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 372912,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@vyjustwannahavefun",
+        "metric_label": "267.4K views",
+        "age": "2mo ago",
+        "excerpt": "UNGATEKEEPING SYDNEY’S HIDDEN GEM MATCHA SPOT 🍵 matcha served through a tiny window in surry hills? SAY LESSSS 🥹 hand-whisked mat…",
+        "url": "https://www.tiktok.com/@vyjustwannahavefun/video/7702030732230757653"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Edward Tu",
+        "metric_label": "538 views",
+        "age": "4w ago",
+        "excerpt": "sydney coffee shops in 24 hours",
+        "url": "https://www.youtube.com/watch?v=xNA2zNyDOi4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (0.2mi)",
+        "url": "https://www.instagram.com/explore/locations/327233470732115/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-sculpture-by-the-sea",
+    "matched_place_id": null,
+    "name": "Sculpture by the Sea",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bondi Beach",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.891436,
+    "lon": 151.277275,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 600758,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Bondi Beach.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@jackybg0",
+        "metric_label": "342.4K views",
+        "age": "3w ago",
+        "excerpt": "Best beach in sydney ✨ #kuttibeach #sydneybeach",
+        "url": "https://www.tiktok.com/@jackybg0/video/7716546033068641556"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "170.1K views",
+        "age": "4w ago",
+        "excerpt": "2 Days in Sydney Australia 🇦🇺 Cafes, Surry Hills Shopping & Bondi to Coogee Walk | Sydney Vlog 2026",
+        "url": "https://www.youtube.com/watch?v=n9ZK060b4s4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Bondi Beach",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bondi Beach (<0.1mi · Bondi-Tamarama Coastal Walk)",
+        "url": "https://www.instagram.com/explore/locations/112347278783354/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-chuuan-chim-thai",
+    "matched_place_id": null,
+    "name": "Chuuan Chim Thai",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.88429,
+    "lon": 151.21104,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 525715,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@vyjustwannahavefun",
+        "metric_label": "267.4K views",
+        "age": "2mo ago",
+        "excerpt": "UNGATEKEEPING SYDNEY’S HIDDEN GEM MATCHA SPOT 🍵 matcha served through a tiny window in surry hills? SAY LESSSS 🥹 hand-whisked mat…",
+        "url": "https://www.tiktok.com/@vyjustwannahavefun/video/7702030732230757653"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "170.1K views",
+        "age": "4w ago",
+        "excerpt": "2 Days in Sydney Australia 🇦🇺 Cafes, Surry Hills Shopping & Bondi to Coogee Walk | Sydney Vlog 2026",
+        "url": "https://www.youtube.com/watch?v=n9ZK060b4s4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (<0.1mi · 60-62 Foveaux street)",
+        "url": "https://www.instagram.com/explore/locations/990281127491552/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-le-monde",
+    "matched_place_id": null,
+    "name": "Le Monde",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.88465,
+    "lon": 151.211193,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 359970,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@vyjustwannahavefun",
+        "metric_label": "267.4K views",
+        "age": "2mo ago",
+        "excerpt": "UNGATEKEEPING SYDNEY’S HIDDEN GEM MATCHA SPOT 🍵 matcha served through a tiny window in surry hills? SAY LESSSS 🥹 hand-whisked mat…",
+        "url": "https://www.tiktok.com/@vyjustwannahavefun/video/7702030732230757653"
+      },
+      {
+        "platform": "youtube",
+        "handle": "lifewithvivien ☁️",
+        "metric_label": "196 views",
+        "age": "4w ago",
+        "excerpt": "what to do in sydney 🍵 surry hills brunch and matcha cafe hopping",
+        "url": "https://www.youtube.com/watch?v=gCBX7rew34E"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (<0.1mi · 83 Foveaux St)",
+        "url": "https://www.instagram.com/explore/locations/717877148323355/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-bondi-beach-sydney",
+    "matched_place_id": null,
+    "name": "Bondi Beach Sydney",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bondi Beach",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.892932,
+    "lon": 151.275558,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 596558,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Bondi Beach.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@jackybg0",
+        "metric_label": "342.4K views",
+        "age": "3w ago",
+        "excerpt": "Best beach in sydney ✨ #kuttibeach #sydneybeach",
+        "url": "https://www.tiktok.com/@jackybg0/video/7716546033068641556"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "170.1K views",
+        "age": "4w ago",
+        "excerpt": "2 Days in Sydney Australia 🇦🇺 Cafes, Surry Hills Shopping & Bondi to Coogee Walk | Sydney Vlog 2026",
+        "url": "https://www.youtube.com/watch?v=n9ZK060b4s4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Bondi Beach",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bondi Beach (0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/851288584957602/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-bondi-beach-strand",
+    "matched_place_id": null,
+    "name": "Bondi Beach (strand)",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bondi Beach",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.89169,
+    "lon": 151.27762,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 207,
+    "total_views": 592358,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Bondi Beach.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@jackybg0",
+        "metric_label": "342.4K views",
+        "age": "3w ago",
+        "excerpt": "Best beach in sydney ✨ #kuttibeach #sydneybeach",
+        "url": "https://www.tiktok.com/@jackybg0/video/7716546033068641556"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "170.1K views",
+        "age": "4w ago",
+        "excerpt": "2 Days in Sydney Australia 🇦🇺 Cafes, Surry Hills Shopping & Bondi to Coogee Walk | Sydney Vlog 2026",
+        "url": "https://www.youtube.com/watch?v=n9ZK060b4s4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Bondi Beach",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bondi Beach (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/1657853251154257/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-the-rocks",
+    "matched_place_id": null,
+    "name": "The Rocks",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.85985,
+    "lon": 151.20901,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 293,
+    "total_views": 169716,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Best food I've eaten recently in Sydney 🔥 (10+ spots) Big month of indulgent eating! 🫄 You gu…\"",
+    "score_breakdown": {
+      "volume": 44,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@therockssydney",
+        "metric_label": "1.6K views",
+        "age": "6mo ago",
+        "excerpt": "New rooftop bar unlocked in The Rocks 🍻 #therocks #themercantilehotel #rooftopbar #sydneyrooftopbar #sydneyeat",
+        "url": "https://www.tiktok.com/@therockssydney/video/7661193840384118033"
+      },
+      {
+        "platform": "youtube",
+        "handle": "atventure journal",
+        "metric_label": "84 views",
+        "age": "4w ago",
+        "excerpt": "Exploring Sydney CBD 🇦🇺 | Barangaroo Waterfront, Best Cafes & Sunset at Circular Quay",
+        "url": "https://www.youtube.com/watch?v=l1g9e9tbf_w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@sydneyfoodboy",
+        "metric_label": "2.8K likes",
+        "age": "1y ago",
+        "excerpt": "Best food I've eaten recently in Sydney 🔥 (10+ spots) Big month of indulgent eating! 🫄 You guys loved the last one so I'll do one…",
+        "url": "https://www.instagram.com/p/DUiUbr5E0Wp/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-mca-genext",
+    "matched_place_id": null,
+    "name": "MCA Genext",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.85995,
+    "lon": 151.20904,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 123516,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Circular Quay & The Rocks.",
+    "score_breakdown": {
+      "volume": 44,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@therockssydney",
+        "metric_label": "1.6K views",
+        "age": "6mo ago",
+        "excerpt": "New rooftop bar unlocked in The Rocks 🍻 #therocks #themercantilehotel #rooftopbar #sydneyrooftopbar #sydneyeat",
+        "url": "https://www.tiktok.com/@therockssydney/video/7661193840384118033"
+      },
+      {
+        "platform": "youtube",
+        "handle": "atventure journal",
+        "metric_label": "84 views",
+        "age": "4w ago",
+        "excerpt": "Exploring Sydney CBD 🇦🇺 | Barangaroo Waterfront, Best Cafes & Sunset at Circular Quay",
+        "url": "https://www.youtube.com/watch?v=l1g9e9tbf_w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks (<0.1mi · 140 George Street, The Rocks)",
+        "url": "https://www.instagram.com/explore/locations/136793203078845/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-tentaciones-food-coffee",
+    "matched_place_id": null,
+    "name": "Tentaciones food & coffee",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": -33.884152,
+    "lon": 151.210832,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 207,
+    "total_views": 356055,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@vyjustwannahavefun",
+        "metric_label": "267.4K views",
+        "age": "2mo ago",
+        "excerpt": "UNGATEKEEPING SYDNEY’S HIDDEN GEM MATCHA SPOT 🍵 matcha served through a tiny window in surry hills? SAY LESSSS 🥹 hand-whisked mat…",
+        "url": "https://www.tiktok.com/@vyjustwannahavefun/video/7702030732230757653"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Perfectly Cozy",
+        "metric_label": "8.9K views",
+        "age": "4w ago",
+        "excerpt": "Surry Hills: The Brunswick of Sydney? | Cozy Cafe Guide",
+        "url": "https://www.youtube.com/watch?v=HU6KOqU-kFo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (<0.1mi · 50-52 foveaux street)",
+        "url": "https://www.instagram.com/explore/locations/101865108779761/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-onecoach",
+    "matched_place_id": null,
+    "name": "OneCoach",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.8847,
+    "lon": 151.2108,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 351904,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@vyjustwannahavefun",
+        "metric_label": "267.4K views",
+        "age": "2mo ago",
+        "excerpt": "UNGATEKEEPING SYDNEY’S HIDDEN GEM MATCHA SPOT 🍵 matcha served through a tiny window in surry hills? SAY LESSSS 🥹 hand-whisked mat…",
+        "url": "https://www.tiktok.com/@vyjustwannahavefun/video/7702030732230757653"
+      },
+      {
+        "platform": "youtube",
+        "handle": "RestroSpot",
+        "metric_label": "530 views",
+        "age": "4w ago",
+        "excerpt": "Top 10 Best cafe in Surry Hills, Australia",
+        "url": "https://www.youtube.com/watch?v=cL0FhLvSx_g"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/130469157711620/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-wella-studios",
+    "matched_place_id": null,
+    "name": "Wella Studios",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.884542,
+    "lon": 151.210913,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 195,
+    "total_views": 343170,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@vyjustwannahavefun",
+        "metric_label": "267.4K views",
+        "age": "2mo ago",
+        "excerpt": "UNGATEKEEPING SYDNEY’S HIDDEN GEM MATCHA SPOT 🍵 matcha served through a tiny window in surry hills? SAY LESSSS 🥹 hand-whisked mat…",
+        "url": "https://www.tiktok.com/@vyjustwannahavefun/video/7702030732230757653"
+      },
+      {
+        "platform": "youtube",
+        "handle": "lifewithvivien ☁️",
+        "metric_label": "196 views",
+        "age": "4w ago",
+        "excerpt": "what to do in sydney 🍵 surry hills brunch and matcha cafe hopping",
+        "url": "https://www.youtube.com/watch?v=gCBX7rew34E"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (<0.1mi · Level 3 65-67 Foveaux Street, Sydney, Australia)",
+        "url": "https://www.instagram.com/explore/locations/156866847681808/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-harbour-bridge",
+    "matched_place_id": null,
+    "name": "Harbour Bridge",
+    "city_slug": "sydney",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": -33.860509,
+    "lon": 151.211182,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 209683,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Views and vibes 10/10! We went in for coffee and dessert, but will def be back for their dinn…\"",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@walla_abueid",
+        "metric_label": "107.9K views",
+        "age": "4mo ago",
+        "excerpt": "Views and vibes 10/10! We went in for coffee and dessert, but will def be back for their dinner menu soon (their meat and chicken…",
+        "url": "https://www.tiktok.com/@walla_abueid/video/7677480896542379282"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Happy go MK",
+        "metric_label": "981 views",
+        "age": "4w ago",
+        "excerpt": "SYDNEY LOCAL'S TRAVEL GUIDE! BEST CAFES, RESTAURANTS, SUNSET SPOTS, FERRY RIDE, HARBOUR BRIDGE WALK",
+        "url": "https://www.youtube.com/watch?v=_NMQ7j9EYoQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks (0.1mi · Bennelong Point, Sydney, Australia)",
+        "url": "https://www.instagram.com/explore/locations/145622778822899/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-sydney-harbour",
+    "matched_place_id": null,
+    "name": "Sydney Harbour",
+    "city_slug": "sydney",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -33.85879,
+    "lon": 151.2132,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 244,
+    "total_views": 102894,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"I think we found the best spot in Sydney!? 🌇✨ Sky-high sunset views from Aster Rooftop Bar, a…\"",
+    "score_breakdown": {
+      "volume": 44,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@s.m.boulton",
+        "metric_label": "9.4K views",
+        "age": "6mo ago",
+        "excerpt": "I think we found the best spot in Sydney!? 🌇✨ Sky-high sunset views from Aster Rooftop Bar, an epic 32 levels above Sydney Harbou…",
+        "url": "https://www.tiktok.com/@s.m.boulton/video/7662918394789858580"
+      },
+      {
+        "platform": "youtube",
+        "handle": "atventure journal",
+        "metric_label": "84 views",
+        "age": "4w ago",
+        "excerpt": "Exploring Sydney CBD 🇦🇺 | Barangaroo Waterfront, Best Cafes & Sunset at Circular Quay",
+        "url": "https://www.youtube.com/watch?v=l1g9e9tbf_w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks (0.3mi · Sydney Harbour)",
+        "url": "https://www.instagram.com/explore/locations/108531479205758/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-museum-of-contemporary-art-australia",
+    "matched_place_id": null,
+    "name": "Museum of Contemporary Art Australia",
+    "city_slug": "sydney",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": -33.8599,
+    "lon": 151.209,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 119316,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Circular Quay & The Rocks.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@therockssydney",
+        "metric_label": "1.6K views",
+        "age": "6mo ago",
+        "excerpt": "New rooftop bar unlocked in The Rocks 🍻 #therocks #themercantilehotel #rooftopbar #sydneyrooftopbar #sydneyeat",
+        "url": "https://www.tiktok.com/@therockssydney/video/7661193840384118033"
+      },
+      {
+        "platform": "youtube",
+        "handle": "atventure journal",
+        "metric_label": "84 views",
+        "age": "4w ago",
+        "excerpt": "Exploring Sydney CBD 🇦🇺 | Barangaroo Waterfront, Best Cafes & Sunset at Circular Quay",
+        "url": "https://www.youtube.com/watch?v=l1g9e9tbf_w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks",
+        "url": "https://www.instagram.com/explore/locations/42320265665/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-darling-harbour",
+    "matched_place_id": null,
+    "name": "Darling Harbour",
+    "city_slug": "sydney",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -33.874884,
+    "lon": 151.200905,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 114094,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"View of from the @zephyrbarsyd a in\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@bumirajulun",
+        "metric_label": "4.4K views",
+        "age": "5mo ago",
+        "excerpt": "View of #darlingharbour from the @zephyrbarsyd a #rooftopbar in #hyattregency #sydney #australia",
+        "url": "https://www.tiktok.com/@bumirajulun/video/7669038057827421461"
+      },
+      {
+        "platform": "youtube",
+        "handle": "RestroSpot",
+        "metric_label": "530 views",
+        "age": "4w ago",
+        "excerpt": "Top 10 Best cafe in Surry Hills, Australia",
+        "url": "https://www.youtube.com/watch?v=cL0FhLvSx_g"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (1mi · Darling Harbour)",
+        "url": "https://www.instagram.com/explore/locations/155538657795377/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-vivid-sydney",
+    "matched_place_id": null,
+    "name": "Vivid Sydney",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.860397,
+    "lon": 151.209623,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 106716,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Circular Quay & The Rocks.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@therockssydney",
+        "metric_label": "1.6K views",
+        "age": "6mo ago",
+        "excerpt": "New rooftop bar unlocked in The Rocks 🍻 #therocks #themercantilehotel #rooftopbar #sydneyrooftopbar #sydneyeat",
+        "url": "https://www.tiktok.com/@therockssydney/video/7661193840384118033"
+      },
+      {
+        "platform": "youtube",
+        "handle": "atventure journal",
+        "metric_label": "84 views",
+        "age": "4w ago",
+        "excerpt": "Exploring Sydney CBD 🇦🇺 | Barangaroo Waterfront, Best Cafes & Sunset at Circular Quay",
+        "url": "https://www.youtube.com/watch?v=l1g9e9tbf_w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/59995633396/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-circular-quay-local",
+    "matched_place_id": null,
+    "name": "Circular Quay Local",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.861104,
+    "lon": 151.210729,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 89916,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Circular Quay & The Rocks.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@therockssydney",
+        "metric_label": "1.6K views",
+        "age": "6mo ago",
+        "excerpt": "New rooftop bar unlocked in The Rocks 🍻 #therocks #themercantilehotel #rooftopbar #sydneyrooftopbar #sydneyeat",
+        "url": "https://www.tiktok.com/@therockssydney/video/7661193840384118033"
+      },
+      {
+        "platform": "youtube",
+        "handle": "atventure journal",
+        "metric_label": "84 views",
+        "age": "4w ago",
+        "excerpt": "Exploring Sydney CBD 🇦🇺 | Barangaroo Waterfront, Best Cafes & Sunset at Circular Quay",
+        "url": "https://www.youtube.com/watch?v=l1g9e9tbf_w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks (0.1mi · Circular Quay - between Bennelong Point and The Rocks)",
+        "url": "https://www.instagram.com/explore/locations/143494265694822/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-harbourside-room-at-the-mca",
+    "matched_place_id": null,
+    "name": "Harbourside Room at the MCA",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.860149,
+    "lon": 151.20918,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 85716,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Circular Quay & The Rocks.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@therockssydney",
+        "metric_label": "1.6K views",
+        "age": "6mo ago",
+        "excerpt": "New rooftop bar unlocked in The Rocks 🍻 #therocks #themercantilehotel #rooftopbar #sydneyrooftopbar #sydneyeat",
+        "url": "https://www.tiktok.com/@therockssydney/video/7661193840384118033"
+      },
+      {
+        "platform": "youtube",
+        "handle": "atventure journal",
+        "metric_label": "84 views",
+        "age": "4w ago",
+        "excerpt": "Exploring Sydney CBD 🇦🇺 | Barangaroo Waterfront, Best Cafes & Sunset at Circular Quay",
+        "url": "https://www.youtube.com/watch?v=l1g9e9tbf_w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks (<0.1mi · 140 George St , The Rocks, Sydney)",
+        "url": "https://www.instagram.com/explore/locations/266653467582744/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-sydney-opera-house",
+    "matched_place_id": null,
+    "name": "Sydney Opera House",
+    "city_slug": "sydney",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -33.856749,
+    "lon": 151.21531,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 207,
+    "total_views": 81516,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Circular Quay & The Rocks.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@therockssydney",
+        "metric_label": "1.6K views",
+        "age": "6mo ago",
+        "excerpt": "New rooftop bar unlocked in The Rocks 🍻 #therocks #themercantilehotel #rooftopbar #sydneyrooftopbar #sydneyeat",
+        "url": "https://www.tiktok.com/@therockssydney/video/7661193840384118033"
+      },
+      {
+        "platform": "youtube",
+        "handle": "atventure journal",
+        "metric_label": "84 views",
+        "age": "4w ago",
+        "excerpt": "Exploring Sydney CBD 🇦🇺 | Barangaroo Waterfront, Best Cafes & Sunset at Circular Quay",
+        "url": "https://www.youtube.com/watch?v=l1g9e9tbf_w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks (0.4mi · Bennelong Point)",
+        "url": "https://www.instagram.com/explore/locations/60562220722/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-bondi-to-bronte-ocean-swim",
+    "matched_place_id": null,
+    "name": "Bondi To Bronte Ocean Swim",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bondi Beach",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.89105,
+    "lon": 151.276388,
+    "buzz_score": 85,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 194,
+    "total_views": 245741,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Bondi Beach.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 30,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "170.1K views",
+        "age": "4w ago",
+        "excerpt": "2 Days in Sydney Australia 🇦🇺 Cafes, Surry Hills Shopping & Bondi to Coogee Walk | Sydney Vlog 2026",
+        "url": "https://www.youtube.com/watch?v=n9ZK060b4s4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Bondi Beach",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bondi Beach (<0.1mi · Bondi, New South Wales)",
+        "url": "https://www.instagram.com/explore/locations/176816595747375/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-sydney-harbour-bridge",
+    "matched_place_id": null,
+    "name": "Sydney Harbour Bridge",
+    "city_slug": "sydney",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": -33.857224,
+    "lon": 151.211165,
+    "buzz_score": 83,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 194,
+    "total_views": 75684,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Circular Quay & The Rocks.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 28,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "atventure journal",
+        "metric_label": "84 views",
+        "age": "4w ago",
+        "excerpt": "Exploring Sydney CBD 🇦🇺 | Barangaroo Waterfront, Best Cafes & Sunset at Circular Quay",
+        "url": "https://www.youtube.com/watch?v=l1g9e9tbf_w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks (0.2mi · Sydney Harbour Bridge)",
+        "url": "https://www.instagram.com/explore/locations/166140513986814/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-black-and-white-espresso-bar",
+    "matched_place_id": null,
+    "name": "Black and White Espresso Bar",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.859941,
+    "lon": 151.208898,
+    "buzz_score": 74,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Circular Quay & The Rocks.",
+    "score_breakdown": {
+      "volume": 33,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks (<0.1mi · 140 George Street)",
+        "url": "https://www.instagram.com/explore/locations/858271887551781/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-kado-restaurant",
+    "matched_place_id": null,
+    "name": "Kadō Restaurant",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.884258,
+    "lon": 151.210512,
+    "buzz_score": 74,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 33,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (1.4mi · Shop 4, 10-20 Bond Street)",
+        "url": "https://www.instagram.com/explore/locations/108813053862579/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-bondi-to-bronte-walk",
+    "matched_place_id": null,
+    "name": "Bondi to Bronte Walk",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bondi Beach",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.895968,
+    "lon": 151.274673,
+    "buzz_score": 73,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Bondi Beach.",
+    "score_breakdown": {
+      "volume": 32,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Bondi Beach",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bondi Beach (0.3mi · 1 Notts Ave , Sydney, NSW)",
+        "url": "https://www.instagram.com/explore/locations/1115314575157332/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-tamarama-beach",
+    "matched_place_id": null,
+    "name": "Tamarama Beach",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bondi Beach",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.90042,
+    "lon": 151.270429,
+    "buzz_score": 73,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Bondi Beach.",
+    "score_breakdown": {
+      "volume": 32,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Bondi Beach",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bondi Beach (0.7mi · Tamarama Marine Drive)",
+        "url": "https://www.instagram.com/explore/locations/138140566231754/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-sbta-s-kitchen-lab",
+    "matched_place_id": null,
+    "name": "Sbta’s Kitchen Lab",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.884429,
+    "lon": 151.211043,
+    "buzz_score": 72,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (<0.1mi · 81 Foveaux Street Surry Hills NSW 2010 Australia, Surry Hills, New South Wales, Australia)",
+        "url": "https://www.instagram.com/explore/locations/177200939886205/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-innit-cafe-and-bar",
+    "matched_place_id": null,
+    "name": "Innit Cafe and Bar",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": -33.884195,
+    "lon": 151.210888,
+    "buzz_score": 71,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (<0.1mi · Shop 1 & Shop 2, 54-58 Foveaux Street)",
+        "url": "https://www.instagram.com/explore/locations/197860020088103/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-bondi-beach-australia",
+    "matched_place_id": null,
+    "name": "Bondi Beach Australia",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bondi Beach",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.891053,
+    "lon": 151.276472,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Bondi Beach.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Bondi Beach",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bondi Beach (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/504148659609679/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-reuben-hills",
+    "matched_place_id": null,
+    "name": "Reuben Hills",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.882822,
+    "lon": 151.211057,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (<0.1mi · 61 Albion St)",
+        "url": "https://www.instagram.com/explore/locations/214224208661661/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-department-of-veterans-affairs",
+    "matched_place_id": null,
+    "name": "Department of Veterans' Affairs",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.882135,
+    "lon": 151.208634,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (0.2mi · 280  Elizabeth St, Sydney, Australia)",
+        "url": "https://www.instagram.com/explore/locations/157885997603027/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-north-bondi",
+    "matched_place_id": null,
+    "name": "North Bondi",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bondi Beach",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.89288,
+    "lon": 151.283589,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Bondi Beach.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Bondi Beach",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bondi Beach (0.4mi)",
+        "url": "https://www.instagram.com/explore/locations/630640157091509/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-bronte-beach",
+    "matched_place_id": null,
+    "name": "Bronte Beach",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bondi Beach",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.903423,
+    "lon": 151.268264,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Bondi Beach.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Bondi Beach",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bondi Beach (1mi)",
+        "url": "https://www.instagram.com/explore/locations/125805534108408/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-capitol-theatre",
+    "matched_place_id": null,
+    "name": "Capitol Theatre",
+    "city_slug": "sydney",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -33.879368,
+    "lon": 151.206331,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (0.4mi · 13 Campbell Street)",
+        "url": "https://www.instagram.com/explore/locations/225196718734/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-four-seasons-hotel-sydney",
+    "matched_place_id": null,
+    "name": "Four Seasons Hotel Sydney",
+    "city_slug": "sydney",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "luxury",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "est_cost_usd": 680,
+    "lat": -33.861511,
+    "lon": 151.207708,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Circular Quay & The Rocks.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks (0.1mi · 199 George Street)",
+        "url": "https://www.instagram.com/explore/locations/207613087171/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-bondi-beach",
+    "matched_place_id": null,
+    "name": "Bondi Beach",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.884959,
+    "lon": 151.208265,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (0.2mi · Queen Elizabeth Dr, Sydney, Australia)",
+        "url": "https://www.instagram.com/explore/locations/213354525485478/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-botanic-gardens-of-sydney",
+    "matched_place_id": null,
+    "name": "Botanic Gardens of Sydney",
+    "city_slug": "sydney",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -33.866612,
+    "lon": 151.218063,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Circular Quay & The Rocks.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks (0.7mi · Mrs Macquaries Road)",
+        "url": "https://www.instagram.com/explore/locations/99618764845/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-north-bondi-beach",
+    "matched_place_id": null,
+    "name": "North Bondi Beach",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bondi Beach",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.89046,
+    "lon": 151.280957,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Bondi Beach.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Bondi Beach",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bondi Beach (0.3mi · Ramsgate Avenue, North Bondi)",
+        "url": "https://www.instagram.com/explore/locations/135063809876234/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-love-livin-bondi-beach",
+    "matched_place_id": null,
+    "name": "Love Livin' Bondi Beach",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bondi Beach",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.891782,
+    "lon": 151.274432,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Bondi Beach.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Bondi Beach",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bondi Beach (0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/197080734362900/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-wandee-thai-restaurant",
+    "matched_place_id": null,
+    "name": "Wandee Thai Restaurant",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Surry Hills & CBD",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.884406,
+    "lon": 151.210984,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Surry Hills & CBD.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Surry Hills & CBD",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Surry Hills & CBD (<0.1mi · Shop1/60-62 Foveaux Street)",
+        "url": "https://www.instagram.com/explore/locations/1388686998063157/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-parsley-bay",
+    "matched_place_id": null,
+    "name": "Parsley Bay",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Sydney",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -33.84862,
+    "lon": 151.276169,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 234133,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"No gatekeeping here 🌊 this swim spot is actually along the Rose Bay to Watson Bay walk too! A…\"",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 32,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@katybyrne6",
+        "metric_label": "234.1K views",
+        "age": "3mo ago",
+        "excerpt": "No gatekeeping here 🌊 this swim spot is actually along the Rose Bay to Watson Bay walk too! A great spot to stop off to cool down…",
+        "url": "https://www.tiktok.com/@katybyrne6/video/7694411301174643991"
+      }
+    ]
+  },
+  {
+    "id": "sydney-north-terrace",
+    "matched_place_id": null,
+    "name": "North Terrace",
+    "city_slug": "sydney",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Sydney",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -33.917257,
+    "lon": 151.038987,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 253729,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Baked 🥞 📍 North Terrace, Bankstown NSW 2200 What we ordered ⬇️ - bueno & crème brulee pancake…\"",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 31,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@halalbrosau",
+        "metric_label": "253.7K views",
+        "age": "3mo ago",
+        "excerpt": "Baked 🥞 📍 North Terrace, Bankstown NSW 2200 What we ordered ⬇️ - bueno & crème brulee pancake $30 each - Iced Spanish latte $13…",
+        "url": "https://www.tiktok.com/@halalbrosau/video/7692300233417542932"
+      }
+    ]
+  },
+  {
+    "id": "sydney-circular-quay-ferry-wharf",
+    "matched_place_id": null,
+    "name": "Circular Quay ferry wharf",
+    "city_slug": "sydney",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -33.860835,
+    "lon": 151.21107,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 25,
+    "total_views": 16800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Circular Quay & The Rocks.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#26 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks (0.1mi · Alfred Street)",
+        "url": "https://www.instagram.com/explore/locations/110346795684809/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-luca-luca",
+    "matched_place_id": null,
+    "name": "Luca & Luca",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Sydney",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": -33.888842,
+    "lon": 151.276534,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 205294,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Rating all the viral hot chocolate spots in Sydney and seeing if they’re worth the hype 🍫☕️ C…\"",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 31,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@eatswithclaire",
+        "metric_label": "205.3K views",
+        "age": "5mo ago",
+        "excerpt": "Rating all the viral hot chocolate spots in Sydney and seeing if they’re worth the hype 🍫☕️ Can confirm all three hot chocolates…",
+        "url": "https://www.tiktok.com/@eatswithclaire/video/7673275316034473224"
+      }
+    ]
+  },
+  {
+    "id": "sydney-rivareno-gelato",
+    "matched_place_id": null,
+    "name": "Rivareno Gelato",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Sydney",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": -33.87177,
+    "lon": 151.224931,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 205294,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Rating all the viral hot chocolate spots in Sydney and seeing if they’re worth the hype 🍫☕️ C…\"",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 31,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@eatswithclaire",
+        "metric_label": "205.3K views",
+        "age": "5mo ago",
+        "excerpt": "Rating all the viral hot chocolate spots in Sydney and seeing if they’re worth the hype 🍫☕️ Can confirm all three hot chocolates…",
+        "url": "https://www.tiktok.com/@eatswithclaire/video/7673275316034473224"
+      }
+    ]
+  },
+  {
+    "id": "sydney-karloo-pool",
+    "matched_place_id": null,
+    "name": "Karloo Pool",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Sydney",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -34.091922,
+    "lon": 151.029842,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 154850,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"This walk was an absolute dream 💭 🌞 the track down is absolutely STUNNING and leads you to th…\"",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 30,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@katybyrne6",
+        "metric_label": "154.8K views",
+        "age": "3mo ago",
+        "excerpt": "This walk was an absolute dream 💭 🌞 the track down is absolutely STUNNING and leads you to the most beautiful natural swimming po…",
+        "url": "https://www.tiktok.com/@katybyrne6/video/7687748078627048726"
+      }
+    ]
+  },
+  {
+    "id": "sydney-art-gallery-of-new-south-wales",
+    "matched_place_id": null,
+    "name": "Art Gallery of New South Wales",
+    "city_slug": "sydney",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": -33.868802,
+    "lon": 151.21621,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 12600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Circular Quay & The Rocks.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#27 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks (0.8mi · Art Gallery Road, The Domain)",
+        "url": "https://www.instagram.com/explore/locations/25274327104/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-sydney-museum-of-words",
+    "matched_place_id": null,
+    "name": "Sydney Museum of Words",
+    "city_slug": "sydney",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "Circular Quay & The Rocks",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": -33.859549,
+    "lon": 151.209228,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Circular Quay & The Rocks.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#28 in Circular Quay & The Rocks",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Circular Quay & The Rocks (<0.1mi · 73 George Street)",
+        "url": "https://www.instagram.com/explore/locations/441490699294009/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-the-fenwick-balmain",
+    "matched_place_id": null,
+    "name": "The Fenwick Balmain",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Sydney",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": -33.857367,
+    "lon": 151.195726,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 107902,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Views and vibes 10/10! We went in for coffee and dessert, but will def be back for their dinn…\"",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@walla_abueid",
+        "metric_label": "107.9K views",
+        "age": "4mo ago",
+        "excerpt": "Views and vibes 10/10! We went in for coffee and dessert, but will def be back for their dinner menu soon (their meat and chicken…",
+        "url": "https://www.tiktok.com/@walla_abueid/video/7677480896542379282"
+      }
+    ]
+  },
+  {
+    "id": "sydney-north-strathfield",
+    "matched_place_id": null,
+    "name": "North Strathfield",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "street",
+    "neighborhood": "Sydney",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": -33.857387,
+    "lon": 151.092065,
+    "buzz_score": 46,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 2693,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "High creator activity and recent mentions on Instagram.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@taco.street",
+        "metric_label": "2.7K views",
+        "age": "4mo ago",
+        "excerpt": "What’s your fav? #sydneyfood #birriatacos #tacos",
+        "url": "https://www.instagram.com/reel/DdNXp3pycLy/"
+      }
+    ]
+  },
+  {
+    "id": "sydney-a-p-bakery",
+    "matched_place_id": null,
+    "name": "A.P Bakery",
+    "city_slug": "sydney",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Surry Hills",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": -33.880488,
+    "lon": 151.21103,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 196,
+    "platforms": [
+      "youtube"
+    ],
+    "viral_hook": "Trending on YouTube: \"what to do in sydney 🍵 surry hills brunch and matcha cafe hopping\"",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 11,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "lifewithvivien ☁️",
+        "metric_label": "196 views",
+        "age": "4w ago",
+        "excerpt": "what to do in sydney 🍵 surry hills brunch and matcha cafe hopping",
+        "url": "https://www.youtube.com/watch?v=gCBX7rew34E"
+      }
+    ]
+  }
+]

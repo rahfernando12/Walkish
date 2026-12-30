@@ -1,0 +1,1579 @@
+[
+  {
+    "id": "seoul-cheongsudang",
+    "matched_place_id": null,
+    "name": "Cheongsudang",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ikseon-dong & Anguk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.573948,
+    "lon": 126.989788,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 180551,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ikseon-dong & Anguk.",
+    "score_breakdown": {
+      "volume": 45,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@itshelenmelon",
+        "metric_label": "64.9K views",
+        "age": "2mo ago",
+        "excerpt": "new favorite breakfast cafe in Seoul! Get the fruit yogurt bowls!! Honestly very filling since it’s greek yogurt, lots of granola…",
+        "url": "https://www.tiktok.com/@itshelenmelon/video/7705472200886783262"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Ikseon-dong & Anguk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ikseon-dong & Anguk (서울 종로구 돈화문로11나길 31-9)",
+        "url": "https://www.instagram.com/explore/locations/104017896029460/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-studio-muse",
+    "matched_place_id": null,
+    "name": "Studio MUSE",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seongsu-dong",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.544628,
+    "lon": 127.056026,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 180551,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Seongsu-dong.",
+    "score_breakdown": {
+      "volume": 45,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@itshelenmelon",
+        "metric_label": "64.9K views",
+        "age": "2mo ago",
+        "excerpt": "new favorite breakfast cafe in Seoul! Get the fruit yogurt bowls!! Honestly very filling since it’s greek yogurt, lots of granola…",
+        "url": "https://www.tiktok.com/@itshelenmelon/video/7705472200886783262"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Seongsu-dong",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seongsu-dong",
+        "url": "https://www.instagram.com/explore/locations/668194463211414/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-yellow-brick",
+    "matched_place_id": null,
+    "name": "Yellow Brick",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ikseon-dong & Anguk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.57461,
+    "lon": 126.989606,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 230833,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ikseon-dong & Anguk.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@danieliva97",
+        "metric_label": "140.3K views",
+        "age": "5mo ago",
+        "excerpt": "Le Style Restaurant & Bar, Seoul 📍 Great views of Seoul Tower and a beautiful list of cocktails & bites #seoul #rooftopbar #seoul…",
+        "url": "https://www.tiktok.com/@danieliva97/video/7669022161721511188"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Ikseon-dong & Anguk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ikseon-dong & Anguk",
+        "url": "https://www.instagram.com/explore/locations/158406110976224/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-schedule-seongsu",
+    "matched_place_id": null,
+    "name": "Schedule Seongsu",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seongsu-dong",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.544508,
+    "lon": 127.055317,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 166352,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Seongsu-dong.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@milkyghxst",
+        "metric_label": "67.5K views",
+        "age": "3mo ago",
+        "excerpt": "The cutest bear bread cafe in all of Seoul 🧸🍞🤎 📍 Dalimbread 310-1 Seongsu-dong 2(i)-ga, Seongdong-gu Seoul 📎: #seoul #seoungsu #s…",
+        "url": "https://www.tiktok.com/@milkyghxst/video/7694013314736655648"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Seongsu-dong",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seongsu-dong (104 Achasan-ro, Seongdong-gu)",
+        "url": "https://www.instagram.com/explore/locations/102434389464224/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-my-hunk",
+    "matched_place_id": null,
+    "name": "MY HUNK",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ikseon-dong & Anguk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.57426,
+    "lon": 126.989959,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 207,
+    "total_views": 151151,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ikseon-dong & Anguk.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@itshelenmelon",
+        "metric_label": "64.9K views",
+        "age": "2mo ago",
+        "excerpt": "new favorite breakfast cafe in Seoul! Get the fruit yogurt bowls!! Honestly very filling since it’s greek yogurt, lots of granola…",
+        "url": "https://www.tiktok.com/@itshelenmelon/video/7705472200886783262"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Ikseon-dong & Anguk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ikseon-dong & Anguk (94-3 Ikseon-dong, Jongro-gu)",
+        "url": "https://www.instagram.com/explore/locations/2003638483282275/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-saladaeng-bangkok",
+    "matched_place_id": null,
+    "name": "Saladaeng Bangkok",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ikseon-dong & Anguk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.573722,
+    "lon": 126.989869,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 147872,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ikseon-dong & Anguk.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@marissadaily_",
+        "metric_label": "40.6K views",
+        "age": "3w ago",
+        "excerpt": "One of the coolest FREE things to do in Seoul, South Korea 🇰🇷👀 Seoul really is living in the future! Located in Seongsu-dong, one…",
+        "url": "https://www.tiktok.com/@marissadaily_/video/7717338642280140063"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Ikseon-dong & Anguk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ikseon-dong & Anguk (익선동 166-16)",
+        "url": "https://www.instagram.com/explore/locations/1585958081443667/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-kakao-friends",
+    "matched_place_id": null,
+    "name": "Kakao Friends",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Hongdae & Yeonnam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.556566,
+    "lon": 126.923716,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 207,
+    "total_views": 123772,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Hongdae & Yeonnam.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mijuapp",
+        "metric_label": "43.8K views",
+        "age": "5mo ago",
+        "excerpt": "5 Seoul spots that never make it onto the tourist map 📍 Haneul Park, Mapo-gu. Silver grass fields, and the sunset here beats anyw…",
+        "url": "https://www.tiktok.com/@mijuapp/video/7673126500727754006"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Travel Whiskers",
+        "metric_label": "203 views",
+        "age": "7mo ago",
+        "excerpt": "Seoul, Korea | HONGDAE ★★Seoul's Most Artsy Neighborhood, Best Pavlova Cafe & Treeline Park★★ 홍대",
+        "url": "https://www.youtube.com/watch?v=JT_k244kack"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Hongdae & Yeonnam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Hongdae & Yeonnam (신촌로 83)",
+        "url": "https://www.instagram.com/explore/locations/1364446466970077/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-grand-intercontinental-seoul-parnas-hotel",
+    "matched_place_id": null,
+    "name": "Grand Intercontinental Seoul Parnas Hotel",
+    "city_slug": "seoul",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Ikseon-dong & Anguk",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 37.574322,
+    "lon": 126.989786,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 195,
+    "total_views": 122672,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ikseon-dong & Anguk.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@marissadaily_",
+        "metric_label": "40.6K views",
+        "age": "3w ago",
+        "excerpt": "One of the coolest FREE things to do in Seoul, South Korea 🇰🇷👀 Seoul really is living in the future! Located in Seongsu-dong, one…",
+        "url": "https://www.tiktok.com/@marissadaily_/video/7717338642280140063"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Ikseon-dong & Anguk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ikseon-dong & Anguk (서울특별시 강남구 삼성동 159-8)",
+        "url": "https://www.instagram.com/explore/locations/1629476680627825/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-brew-3-14",
+    "matched_place_id": null,
+    "name": "Brew 3.14",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ikseon-dong & Anguk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.574406,
+    "lon": 126.989894,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 97424,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ikseon-dong & Anguk.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@luciasway",
+        "metric_label": "2.7K views",
+        "age": "3w ago",
+        "excerpt": "Getting lost in Ikseon-dong is a must in Seoul. Every narrow alleyway leads to a dreamy hanok café, hidden courtyard, and retro a…",
+        "url": "https://www.tiktok.com/@luciasway/video/7716617104253783329"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Ikseon-dong & Anguk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ikseon-dong & Anguk (39 Donhwamun-ro 11na-gil)",
+        "url": "https://www.instagram.com/explore/locations/614318545266601/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-musinsaterrace",
+    "matched_place_id": null,
+    "name": "musinsaterrace",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seongsu-dong",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.544478,
+    "lon": 127.05543,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 183,
+    "total_views": 151047,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Seongsu-dong.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@_lena527_",
+        "metric_label": "73.2K views",
+        "age": "3mo ago",
+        "excerpt": "the cutest bakery in seongsu, seoul and it’s actually delicious?? ✨🍰🧁 📍etf bakery seongsu branch, seoul, korea . #korea #koreatra…",
+        "url": "https://www.tiktok.com/@_lena527_/video/7689046627847490824"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Seongsu-dong",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seongsu-dong (성동구 아차산로 104, 3층)",
+        "url": "https://www.instagram.com/explore/locations/106693057348749/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-indie-space",
+    "matched_place_id": null,
+    "name": "Indie Space",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Hongdae & Yeonnam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.55718,
+    "lon": 126.924869,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 195,
+    "total_views": 119572,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Hongdae & Yeonnam.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mijuapp",
+        "metric_label": "43.8K views",
+        "age": "5mo ago",
+        "excerpt": "5 Seoul spots that never make it onto the tourist map 📍 Haneul Park, Mapo-gu. Silver grass fields, and the sunset here beats anyw…",
+        "url": "https://www.tiktok.com/@mijuapp/video/7673126500727754006"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Travel Whiskers",
+        "metric_label": "203 views",
+        "age": "7mo ago",
+        "excerpt": "Seoul, Korea | HONGDAE ★★Seoul's Most Artsy Neighborhood, Best Pavlova Cafe & Treeline Park★★ 홍대",
+        "url": "https://www.youtube.com/watch?v=JT_k244kack"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Hongdae & Yeonnam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Hongdae & Yeonnam (176 Yanghwa-ro)",
+        "url": "https://www.instagram.com/explore/locations/142497879113457/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-jongno3-sam-ga",
+    "matched_place_id": null,
+    "name": "jongno3(sam)-ga",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ikseon-dong & Anguk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.574988,
+    "lon": 126.989476,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 147,
+    "total_views": 130151,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ikseon-dong & Anguk.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@itshelenmelon",
+        "metric_label": "64.9K views",
+        "age": "2mo ago",
+        "excerpt": "new favorite breakfast cafe in Seoul! Get the fruit yogurt bowls!! Honestly very filling since it’s greek yogurt, lots of granola…",
+        "url": "https://www.tiktok.com/@itshelenmelon/video/7705472200886783262"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Ikseon-dong & Anguk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ikseon-dong & Anguk",
+        "url": "https://www.instagram.com/explore/locations/190634981019289/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-mai-haus",
+    "matched_place_id": null,
+    "name": "Mai Haus",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Hongdae & Yeonnam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.557562,
+    "lon": 126.924462,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 183,
+    "total_views": 115372,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Hongdae & Yeonnam.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mijuapp",
+        "metric_label": "43.8K views",
+        "age": "5mo ago",
+        "excerpt": "5 Seoul spots that never make it onto the tourist map 📍 Haneul Park, Mapo-gu. Silver grass fields, and the sunset here beats anyw…",
+        "url": "https://www.tiktok.com/@mijuapp/video/7673126500727754006"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Travel Whiskers",
+        "metric_label": "203 views",
+        "age": "7mo ago",
+        "excerpt": "Seoul, Korea | HONGDAE ★★Seoul's Most Artsy Neighborhood, Best Pavlova Cafe & Treeline Park★★ 홍대",
+        "url": "https://www.youtube.com/watch?v=JT_k244kack"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Hongdae & Yeonnam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Hongdae & Yeonnam (175, Yanghwa-ro)",
+        "url": "https://www.instagram.com/explore/locations/109609247290810/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-roll-in-ikseon",
+    "matched_place_id": null,
+    "name": "Roll in Ikseon",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ikseon-dong & Anguk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.574305,
+    "lon": 126.989757,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 87,
+    "total_views": 184633,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ikseon-dong & Anguk.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@danieliva97",
+        "metric_label": "140.3K views",
+        "age": "5mo ago",
+        "excerpt": "Le Style Restaurant & Bar, Seoul 📍 Great views of Seoul Tower and a beautiful list of cocktails & bites #seoul #rooftopbar #seoul…",
+        "url": "https://www.tiktok.com/@danieliva97/video/7669022161721511188"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Ikseon-dong & Anguk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ikseon-dong & Anguk (Ikseon-dong, 93번지 101호)",
+        "url": "https://www.instagram.com/explore/locations/112936247005843/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-musinsa-empty-seongsu",
+    "matched_place_id": null,
+    "name": "Musinsa Empty Seongsu",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seongsu-dong",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.543623,
+    "lon": 127.056646,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 147,
+    "total_views": 109057,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Seongsu-dong.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mijuapp",
+        "metric_label": "43.8K views",
+        "age": "5mo ago",
+        "excerpt": "5 Seoul spots that never make it onto the tourist map 📍 Haneul Park, Mapo-gu. Silver grass fields, and the sunset here beats anyw…",
+        "url": "https://www.tiktok.com/@mijuapp/video/7673126500727754006"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Seongsu-dong",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seongsu-dong (97 Seongsui-ro)",
+        "url": "https://www.instagram.com/explore/locations/103308575838189/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-coffee-prince",
+    "matched_place_id": null,
+    "name": "Coffee Prince",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Hongdae & Yeonnam",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 37.558063,
+    "lon": 126.924676,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 147,
+    "total_views": 102772,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Hongdae & Yeonnam.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mijuapp",
+        "metric_label": "43.8K views",
+        "age": "5mo ago",
+        "excerpt": "5 Seoul spots that never make it onto the tourist map 📍 Haneul Park, Mapo-gu. Silver grass fields, and the sunset here beats anyw…",
+        "url": "https://www.tiktok.com/@mijuapp/video/7673126500727754006"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Travel Whiskers",
+        "metric_label": "203 views",
+        "age": "7mo ago",
+        "excerpt": "Seoul, Korea | HONGDAE ★★Seoul's Most Artsy Neighborhood, Best Pavlova Cafe & Treeline Park★★ 홍대",
+        "url": "https://www.youtube.com/watch?v=JT_k244kack"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Hongdae & Yeonnam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Hongdae & Yeonnam (Donggyo-dong, 155-30번지 1층)",
+        "url": "https://www.instagram.com/explore/locations/138642109619990/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-ibis-ambassador-seoul-insadong",
+    "matched_place_id": null,
+    "name": "ibis Ambassador Seoul Insadong",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ikseon-dong & Anguk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.574344,
+    "lon": 126.989442,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 75,
+    "total_views": 104951,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ikseon-dong & Anguk.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@itshelenmelon",
+        "metric_label": "64.9K views",
+        "age": "2mo ago",
+        "excerpt": "new favorite breakfast cafe in Seoul! Get the fruit yogurt bowls!! Honestly very filling since it’s greek yogurt, lots of granola…",
+        "url": "https://www.tiktok.com/@itshelenmelon/video/7705472200886783262"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Ikseon-dong & Anguk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ikseon-dong & Anguk",
+        "url": "https://www.instagram.com/explore/locations/590375530828248/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-mil-toast-ikseon",
+    "matched_place_id": null,
+    "name": "Mil Toast Ikseon",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ikseon-dong & Anguk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.573116,
+    "lon": 126.990348,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 99,
+    "total_views": 92257,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ikseon-dong & Anguk.",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mijuapp",
+        "metric_label": "43.8K views",
+        "age": "5mo ago",
+        "excerpt": "5 Seoul spots that never make it onto the tourist map 📍 Haneul Park, Mapo-gu. Silver grass fields, and the sunset here beats anyw…",
+        "url": "https://www.tiktok.com/@mijuapp/video/7673126500727754006"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Ikseon-dong & Anguk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ikseon-dong & Anguk (30-3 Supyo-ro 28-gil)",
+        "url": "https://www.instagram.com/explore/locations/484957488657930/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-ryan-cafe",
+    "matched_place_id": null,
+    "name": "Ryan Cafe",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Hongdae & Yeonnam",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 37.556237,
+    "lon": 126.923914,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 99,
+    "total_views": 85972,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Hongdae & Yeonnam.",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mijuapp",
+        "metric_label": "43.8K views",
+        "age": "5mo ago",
+        "excerpt": "5 Seoul spots that never make it onto the tourist map 📍 Haneul Park, Mapo-gu. Silver grass fields, and the sunset here beats anyw…",
+        "url": "https://www.tiktok.com/@mijuapp/video/7673126500727754006"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Travel Whiskers",
+        "metric_label": "203 views",
+        "age": "7mo ago",
+        "excerpt": "Seoul, Korea | HONGDAE ★★Seoul's Most Artsy Neighborhood, Best Pavlova Cafe & Treeline Park★★ 홍대",
+        "url": "https://www.youtube.com/watch?v=JT_k244kack"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Hongdae & Yeonnam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Hongdae & Yeonnam (162 Yanghwa-ro, Donggyo-dong)",
+        "url": "https://www.instagram.com/explore/locations/125903151234110/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-nudake-seongsu",
+    "matched_place_id": null,
+    "name": "Nudake Seongsu",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Seongsu-dong",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 24,
+    "lat": 37.541511,
+    "lon": 127.054156,
+    "buzz_score": 84,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 679225,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"Everything I ate at the Gentle Monster Cafe! 🥐👞🍌 📍Nudake Teahouse (inside HAUS NOWHERE SEOUL)…\"",
+    "score_breakdown": {
+      "volume": 34,
+      "reach": 34,
+      "multi_platform": 8,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@biteswithlily",
+        "metric_label": "632.2K views",
+        "age": "5mo ago",
+        "excerpt": "Everything I ate at the Gentle Monster Cafe! 🥐👞🍌 📍Nudake Teahouse (inside HAUS NOWHERE SEOUL), Seoul 🇰🇷 @GENTLE MONSTER #gentlemo…",
+        "url": "https://www.tiktok.com/@biteswithlily/video/7673764112484076831"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@marissadaily_",
+        "metric_label": "40.6K views",
+        "age": "3w ago",
+        "excerpt": "One of the coolest FREE things to do in Seoul, South Korea 🇰🇷👀 Seoul really is living in the future! Located in Seongsu-dong, one…",
+        "url": "https://www.tiktok.com/@marissadaily_/video/7717338642280140063"
+      }
+    ]
+  },
+  {
+    "id": "seoul-mixxo",
+    "matched_place_id": null,
+    "name": "MIXXO",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Hongdae & Yeonnam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.557076,
+    "lon": 126.924988,
+    "buzz_score": 74,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 74,
+    "total_views": 33803,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Hongdae & Yeonnam.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 25,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Travel Whiskers",
+        "metric_label": "203 views",
+        "age": "7mo ago",
+        "excerpt": "Seoul, Korea | HONGDAE ★★Seoul's Most Artsy Neighborhood, Best Pavlova Cafe & Treeline Park★★ 홍대",
+        "url": "https://www.youtube.com/watch?v=JT_k244kack"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Hongdae & Yeonnam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Hongdae & Yeonnam (176 Yanghwa-ro, 서교동)",
+        "url": "https://www.instagram.com/explore/locations/1105140872980407/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-cafe-1993",
+    "matched_place_id": null,
+    "name": "Cafe 1993",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Ikseon-dong & Anguk",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 37.57417,
+    "lon": 126.9895,
+    "buzz_score": 73,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 50,
+    "total_views": 31688,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Ikseon-dong & Anguk.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 25,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "TasteKoreanFood",
+        "metric_label": "6.5K views",
+        "age": "6mo ago",
+        "excerpt": "Seoul Myeongdong Food Tour: 14 Must-Eat Spots in Seoul! 🇰🇷",
+        "url": "https://www.youtube.com/watch?v=dTcRGpG1M4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#24 in Ikseon-dong & Anguk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ikseon-dong & Anguk (34 Samil-daero 30-gil, Ikseon-dong)",
+        "url": "https://www.instagram.com/explore/locations/510468365789861/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-bukchon-hanok-village",
+    "matched_place_id": null,
+    "name": "Bukchon Hanok Village",
+    "city_slug": "seoul",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Bukchon",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 37.582392,
+    "lon": 126.985865,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 363380,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"one of the prettiest new cafés in Seoul, tucked away in Bukchon Hanok Village 😍 from the beau…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 31,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@julesparkim",
+        "metric_label": "363.4K views",
+        "age": "5w ago",
+        "excerpt": "one of the prettiest new cafés in Seoul, tucked away in Bukchon Hanok Village 😍 from the beautiful interiors to the fluffy castel…",
+        "url": "https://www.tiktok.com/@julesparkim/video/7713050695993249037"
+      }
+    ]
+  },
+  {
+    "id": "seoul-nudake-teahouse",
+    "matched_place_id": null,
+    "name": "Nudake Teahouse",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Seoul",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 37.538238,
+    "lon": 127.058926,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 632153,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Everything I ate at the Gentle Monster Cafe! 🥐👞🍌 📍Nudake Teahouse (inside HAUS NOWHERE SEOUL)…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 30,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@biteswithlily",
+        "metric_label": "632.2K views",
+        "age": "5mo ago",
+        "excerpt": "Everything I ate at the Gentle Monster Cafe! 🥐👞🍌 📍Nudake Teahouse (inside HAUS NOWHERE SEOUL), Seoul 🇰🇷 @GENTLE MONSTER #gentlemo…",
+        "url": "https://www.tiktok.com/@biteswithlily/video/7673764112484076831"
+      }
+    ]
+  },
+  {
+    "id": "seoul-madang-flower-cafe",
+    "matched_place_id": null,
+    "name": "Madang Flower Cafe",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Ikseon-dong & Anguk",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 37.573687,
+    "lon": 126.990142,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 37,
+    "total_views": 21000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ikseon-dong & Anguk.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#25 in Ikseon-dong & Anguk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ikseon-dong & Anguk (\"166-23, Ikseon-dong\")",
+        "url": "https://www.instagram.com/explore/locations/223480658104201/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-haus-nowhere-seoul-433-ttukseom-ro",
+    "matched_place_id": null,
+    "name": "HAUS NOWHERE SEOUL 433 Ttukseom-ro",
+    "city_slug": "seoul",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Seoul",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 37.538138,
+    "lon": 127.058948,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 40584,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"One of the coolest FREE things to do in Seoul, South Korea 🇰🇷👀 Seoul really is living in the…\"",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@marissadaily_",
+        "metric_label": "40.6K views",
+        "age": "3w ago",
+        "excerpt": "One of the coolest FREE things to do in Seoul, South Korea 🇰🇷👀 Seoul really is living in the future! Located in Seongsu-dong, one…",
+        "url": "https://www.tiktok.com/@marissadaily_/video/7717338642280140063"
+      }
+    ]
+  },
+  {
+    "id": "seoul-artist-bakery",
+    "matched_place_id": null,
+    "name": "Artist Bakery",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Anguk",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 37.576227,
+    "lon": 126.984337,
+    "buzz_score": 49,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 127150,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"If café-hopping is on your Seoul bucket list, The Hyundai Seoul is one place you shouldn't sk…\"",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@louanntravels",
+        "metric_label": "127.2K views",
+        "age": "5mo ago",
+        "excerpt": "If café-hopping is on your Seoul bucket list, The Hyundai Seoul is one place you shouldn't skip ☕ You can find there some of the…",
+        "url": "https://www.tiktok.com/@louanntravels/video/7670166774494580001"
+      }
+    ]
+  },
+  {
+    "id": "seoul-the-hyundai-seoul",
+    "matched_place_id": null,
+    "name": "The Hyundai Seoul",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Seoul",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 37.525964,
+    "lon": 126.928418,
+    "buzz_score": 49,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 127150,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"If café-hopping is on your Seoul bucket list, The Hyundai Seoul is one place you shouldn't sk…\"",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@louanntravels",
+        "metric_label": "127.2K views",
+        "age": "5mo ago",
+        "excerpt": "If café-hopping is on your Seoul bucket list, The Hyundai Seoul is one place you shouldn't skip ☕ You can find there some of the…",
+        "url": "https://www.tiktok.com/@louanntravels/video/7670166774494580001"
+      }
+    ]
+  },
+  {
+    "id": "seoul-bistro-88",
+    "matched_place_id": null,
+    "name": "Bistro 88",
+    "city_slug": "seoul",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ikseon-dong & Anguk",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.574023,
+    "lon": 126.989594,
+    "buzz_score": 49,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ikseon-dong & Anguk.",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#29 in Ikseon-dong & Anguk",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ikseon-dong & Anguk (34-5 Samil-daero 30-gil, Ikseon-dong)",
+        "url": "https://www.instagram.com/explore/locations/427462624067173/"
+      }
+    ]
+  },
+  {
+    "id": "seoul-n-seoul-tower",
+    "matched_place_id": null,
+    "name": "N Seoul Tower",
+    "city_slug": "seoul",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Namsan",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 37.55127,
+    "lon": 126.988281,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 23521,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"One of the best rooftop bars with a view of N Seoul Tower🥂 📍FRAMER 4F, 18-8 Sinheung-ro 15-gi…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@jellyhaeni",
+        "metric_label": "23.5K views",
+        "age": "6mo ago",
+        "excerpt": "One of the best rooftop bars with a view of N Seoul Tower🥂 📍FRAMER 4F, 18-8 Sinheung-ro 15-gil, Yongsan-gu, Seoul Go around sunse…",
+        "url": "https://www.tiktok.com/@jellyhaeni/video/7660528314037488916"
+      }
+    ]
+  }
+]

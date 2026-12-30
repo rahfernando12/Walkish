@@ -1,38 +1,352 @@
 [
   {
-    "slug": "bangkok",
-    "name": "Bangkok",
-    "social_count": 46,
-    "top_buzz": 95
+    "slug": "new-york",
+    "name": "New York",
+    "social_count": 55,
+    "buzz_score": 97,
+    "top_buzz": 97,
+    "views_label": "100.4M views",
+    "is_featured_top5": true,
+    "platform_counts": {
+      "tiktok": 22,
+      "instagram": 51,
+      "youtube": 22
+    }
   },
   {
-    "slug": "lisbon",
-    "name": "Lisbon",
-    "social_count": 44,
-    "top_buzz": 90
+    "slug": "paris",
+    "name": "Paris",
+    "social_count": 55,
+    "buzz_score": 96,
+    "top_buzz": 96,
+    "views_label": "52.3M views",
+    "is_featured_top5": true,
+    "platform_counts": {
+      "tiktok": 25,
+      "instagram": 49,
+      "youtube": 21
+    }
   },
   {
     "slug": "london",
     "name": "London",
     "social_count": 55,
-    "top_buzz": 90
-  },
-  {
-    "slug": "new-york",
-    "name": "New York",
-    "social_count": 50,
-    "top_buzz": 95
-  },
-  {
-    "slug": "paris",
-    "name": "Paris",
-    "social_count": 28,
-    "top_buzz": 95
+    "buzz_score": 95,
+    "top_buzz": 95,
+    "views_label": "55M views",
+    "is_featured_top5": true,
+    "platform_counts": {
+      "tiktok": 19,
+      "instagram": 54,
+      "youtube": 21
+    }
   },
   {
     "slug": "tokyo",
     "name": "Tokyo",
+    "social_count": 51,
+    "buzz_score": 93,
+    "top_buzz": 93,
+    "views_label": "27.6M views",
+    "is_featured_top5": true,
+    "platform_counts": {
+      "tiktok": 28,
+      "instagram": 40,
+      "youtube": 23
+    }
+  },
+  {
+    "slug": "rome",
+    "name": "Rome",
+    "social_count": 53,
+    "buzz_score": 92,
+    "top_buzz": 92,
+    "views_label": "67.5M views",
+    "is_featured_top5": true,
+    "platform_counts": {
+      "tiktok": 25,
+      "instagram": 47,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "istanbul",
+    "name": "Istanbul",
+    "social_count": 55,
+    "buzz_score": 91,
+    "top_buzz": 91,
+    "views_label": "34.8M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 20,
+      "instagram": 53,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "bali",
+    "name": "Bali (Canggu & Ubud)",
+    "social_count": 55,
+    "buzz_score": 91,
+    "top_buzz": 91,
+    "views_label": "33.2M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 22,
+      "instagram": 53,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "barcelona",
+    "name": "Barcelona",
+    "social_count": 55,
+    "buzz_score": 91,
+    "top_buzz": 91,
+    "views_label": "31M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 29,
+      "instagram": 45,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "milan",
+    "name": "Milan",
+    "social_count": 55,
+    "buzz_score": 90,
+    "top_buzz": 90,
+    "views_label": "21.7M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 22,
+      "instagram": 53,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "bangkok",
+    "name": "Bangkok",
+    "social_count": 55,
+    "buzz_score": 90,
+    "top_buzz": 90,
+    "views_label": "27.1M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 27,
+      "instagram": 47,
+      "youtube": 20
+    }
+  },
+  {
+    "slug": "mexico-city",
+    "name": "Mexico City",
+    "social_count": 55,
+    "buzz_score": 90,
+    "top_buzz": 90,
+    "views_label": "19.9M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 21,
+      "instagram": 54,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "los-angeles",
+    "name": "Los Angeles",
+    "social_count": 53,
+    "buzz_score": 90,
+    "top_buzz": 90,
+    "views_label": "29.1M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 26,
+      "instagram": 45,
+      "youtube": 23
+    }
+  },
+  {
+    "slug": "lisbon",
+    "name": "Lisbon",
+    "social_count": 55,
+    "buzz_score": 90,
+    "top_buzz": 90,
+    "views_label": "18.1M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 22,
+      "instagram": 52,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "madrid",
+    "name": "Madrid",
+    "social_count": 55,
+    "buzz_score": 90,
+    "top_buzz": 90,
+    "views_label": "17.4M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 20,
+      "instagram": 55,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "hong-kong",
+    "name": "Hong Kong",
+    "social_count": 55,
+    "buzz_score": 90,
+    "top_buzz": 90,
+    "views_label": "16.8M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 22,
+      "instagram": 51,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "singapore",
+    "name": "Singapore",
+    "social_count": 55,
+    "buzz_score": 90,
+    "top_buzz": 90,
+    "views_label": "16.4M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 23,
+      "instagram": 49,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "florence",
+    "name": "Florence",
+    "social_count": 55,
+    "buzz_score": 88,
+    "top_buzz": 88,
+    "views_label": "7.3M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 25,
+      "instagram": 49,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "amsterdam",
+    "name": "Amsterdam",
     "social_count": 48,
-    "top_buzz": 95
+    "buzz_score": 88,
+    "top_buzz": 88,
+    "views_label": "32.8M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 20,
+      "instagram": 48,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "sydney",
+    "name": "Sydney",
+    "social_count": 51,
+    "buzz_score": 88,
+    "top_buzz": 88,
+    "views_label": "14M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 26,
+      "instagram": 44,
+      "youtube": 23
+    }
+  },
+  {
+    "slug": "dubai",
+    "name": "Dubai",
+    "social_count": 41,
+    "buzz_score": 85,
+    "top_buzz": 85,
+    "views_label": "25.9M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 24,
+      "instagram": 36,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "seoul",
+    "name": "Seoul",
+    "social_count": 30,
+    "buzz_score": 84,
+    "top_buzz": 84,
+    "views_label": "29.8M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 26,
+      "instagram": 23,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "athens",
+    "name": "Athens",
+    "social_count": 42,
+    "buzz_score": 84,
+    "top_buzz": 84,
+    "views_label": "12.2M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 30,
+      "instagram": 32,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "osaka",
+    "name": "Osaka",
+    "social_count": 33,
+    "buzz_score": 83,
+    "top_buzz": 83,
+    "views_label": "46.6M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 22,
+      "instagram": 29,
+      "youtube": 22
+    }
+  },
+  {
+    "slug": "taipei",
+    "name": "Taipei",
+    "social_count": 30,
+    "buzz_score": 79,
+    "top_buzz": 79,
+    "views_label": "12.3M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 21,
+      "instagram": 27,
+      "youtube": 23
+    }
+  },
+  {
+    "slug": "kyoto",
+    "name": "Kyoto",
+    "social_count": 23,
+    "buzz_score": 78,
+    "top_buzz": 78,
+    "views_label": "34M views",
+    "is_featured_top5": false,
+    "platform_counts": {
+      "tiktok": 21,
+      "instagram": 22,
+      "youtube": 22
+    }
   }
 ]

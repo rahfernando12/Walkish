@@ -1,81 +1,52 @@
 [
   {
-    "id": "tokyo-tokyo-tower",
-    "matched_place_id": "wd-tokyo-tokyo-tower",
-    "name": "Tokyo Tower",
-    "city_slug": "tokyo",
-    "category": "sight",
-    "subtype": "viewpoint",
-    "neighborhood": "Tokyo",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 35.658611,
-    "lon": 139.745556,
-    "buzz_score": 95,
-    "is_hot": true,
-    "creator_count": 2,
-    "video_count": 324,
-    "total_views": 0,
-    "platforms": [
-      "instagram",
-      "reddit"
-    ],
-    "viral_hook": "Iconic Landmark favorite on Instagram & Reddit: \"Back from Japan: January Favorites & Recommendations\"",
-    "guide_match": "Iconic Landmark",
-    "score_breakdown": {
-      "volume": 45,
-      "reach": 32,
-      "multi_platform": 8,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#5 in Tokyo restaurant",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Tokyo restaurant (芝公園4丁目2-8)",
-        "url": "https://www.instagram.com/explore/locations/808500552689983/"
-      },
-      {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "59 upvotes",
-        "age": "10mo ago",
-        "excerpt": "Back from Japan: January Favorites & Recommendations",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1rj1au0/back_from_japan_january_favorites_recommendations/"
-      }
-    ]
-  },
-  {
     "id": "tokyo-shibuya-crossing",
     "matched_place_id": null,
     "name": "Shibuya Crossing",
     "city_slug": "tokyo",
     "category": "sight",
-    "subtype": "landmark",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
     "neighborhood": "Tokyo",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 0,
     "lat": 35.659423,
     "lon": 139.700391,
-    "buzz_score": 92,
+    "buzz_score": 97,
     "is_hot": true,
-    "creator_count": 2,
-    "video_count": 380,
-    "total_views": 30470,
+    "creator_count": 4,
+    "video_count": 330,
+    "total_views": 2520744,
     "platforms": [
-      "instagram"
+      "instagram",
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "High social check-in activity around Shibuya & Harajuku.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Shibuya & Harajuku.",
     "score_breakdown": {
-      "volume": 45,
+      "volume": 43,
       "reach": 34,
-      "multi_platform": 3,
+      "multi_platform": 10,
       "recency": 10
     },
     "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@halal.ikebukuro",
+        "metric_label": "982.4K views",
+        "age": "5mo ago",
+        "excerpt": "Looking for a prayer room in Tokyo? We have a dedicated prayer room🕌 Enjoy authentic halal Wagyu ramen after your prayer🍜✨ 🌟Super…",
+        "url": "https://www.tiktok.com/@halal.ikebukuro/video/7668702129061645589"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Japan byFood",
+        "metric_label": "1.2M views",
+        "age": "5mo ago",
+        "excerpt": "What Locals Actually Eat in Tokyo (Not Tourists) | Hidden Bites | Japan byFood",
+        "url": "https://www.youtube.com/watch?v=kwKTahcliE0"
+      },
       {
         "platform": "instagram",
         "handle": "@asukunavi.tokyo_food",
@@ -83,53 +54,122 @@
         "age": "3mo ago",
         "excerpt": "Comment “Guide” for more info!🇯🇵 I’ve handpicked my favorite restaurants across the city — from sushi and ramen to Wagyu, yakitor…",
         "url": "https://www.instagram.com/reel/Dd8sVmfpN0e/"
-      },
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#1 in Shibuya & Harajuku",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Shibuya & Harajuku (Udagawacho)",
-        "url": "https://www.instagram.com/explore/locations/141699725955745/"
       }
     ]
   },
   {
-    "id": "tokyo-hachiko-statue",
+    "id": "tokyo-shibuya-109",
     "matched_place_id": null,
-    "name": "Hachiko Statue",
+    "name": "Shibuya 109",
     "city_slug": "tokyo",
-    "category": "sight",
-    "subtype": "landmark",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
     "neighborhood": "Shibuya & Harajuku",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 35.65907,
-    "lon": 139.700813,
-    "buzz_score": 89,
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.65959,
+    "lon": 139.698886,
+    "buzz_score": 96,
     "is_hot": true,
-    "creator_count": 1,
-    "video_count": 365,
-    "total_views": 0,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 836920,
     "platforms": [
-      "instagram"
+      "instagram",
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "High social check-in activity around Shibuya & Harajuku.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Shibuya & Harajuku.",
     "score_breakdown": {
-      "volume": 44,
-      "reach": 32,
-      "multi_platform": 3,
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
       "recency": 10
     },
     "top_mentions": [
       {
+        "platform": "tiktok",
+        "handle": "@pariseoofficial",
+        "metric_label": "303.3K views",
+        "age": "6mo ago",
+        "excerpt": "The Latin party in Tokyo that no one wants to miss PARISEO 🩵🩷 #tokyo #shibuya #japan #latinparty #tokyonight",
+        "url": "https://www.tiktok.com/@pariseoofficial/video/7659187534043434247"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Juan Marcel & Rhylan",
+        "metric_label": "424.4K views",
+        "age": "4w ago",
+        "excerpt": "TOKYO VLOG 🇯🇵🗼✨ Best Cafes, Sushi Omakase, Thrifting in Harajuku & MORE..",
+        "url": "https://www.youtube.com/watch?v=MuBcNrIRi_U"
+      },
+      {
         "platform": "instagram",
         "handle": "Instagram Places",
-        "metric_label": "#2 in Shibuya & Harajuku",
+        "metric_label": "#4 in Shibuya & Harajuku",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Shibuya & Harajuku (道玄坂2-1)",
-        "url": "https://www.instagram.com/explore/locations/110351885813066/"
+        "excerpt": "Top-tagged Instagram spot in Shibuya & Harajuku (2 Chome-29-1 Dogenzaka)",
+        "url": "https://www.instagram.com/explore/locations/172448149478249/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-oimo-tokyo",
+    "matched_place_id": null,
+    "name": "＆OIMO TOKYO 中目黒",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Tokyo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.648152,
+    "lon": 139.696229,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 653730,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Tokyo cafe.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@kawaiiicoco",
+        "metric_label": "94.3K views",
+        "age": "3w ago",
+        "excerpt": "SAVE this video to help support local businesses in Japan 🇯🇵 @kylesgoodfinds was actually the first video I ever posted that went…",
+        "url": "https://www.tiktok.com/@kawaiiicoco/video/7715988481700351245"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jack's Dining Room",
+        "metric_label": "437.6K views",
+        "age": "1y ago",
+        "excerpt": "I Tried All The Best Food In Tokyo, Japan! | Part 1",
+        "url": "https://www.youtube.com/watch?v=US9Y9q5aTP4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Tokyo cafe",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tokyo cafe (青葉台1-14-4 CONTRAL nakameguro 1F)",
+        "url": "https://www.instagram.com/explore/locations/143677065495465/"
       }
     ]
   },
@@ -139,257 +179,55 @@
     "name": "Cafe & Dining Terrace Tokyo",
     "city_slug": "tokyo",
     "category": "dining",
+    "sub_category": "cafes",
     "subtype": "cafe",
     "neighborhood": "Tokyo",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 12,
     "lat": 35.646699,
     "lon": 139.623537,
-    "buzz_score": 88,
+    "buzz_score": 95,
     "is_hot": true,
-    "creator_count": 1,
-    "video_count": 351,
-    "total_views": 0,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 596506,
     "platforms": [
-      "instagram"
+      "instagram",
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "High social check-in activity around local cafes & bakeries.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Tokyo cafe.",
     "score_breakdown": {
-      "volume": 43,
-      "reach": 32,
-      "multi_platform": 3,
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
       "recency": 10
     },
     "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@ellarosezohra",
+        "metric_label": "188.9K views",
+        "age": "3mo ago",
+        "excerpt": "If there’s one thing I’m good at it’s finding good hotel deals and this Tokyo one might be my best find yet #japan #tokyo #tokyoh…",
+        "url": "https://www.tiktok.com/@ellarosezohra/video/7688720405808401686"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Paolo fromTOKYO",
+        "metric_label": "294.2K views",
+        "age": "8mo ago",
+        "excerpt": "Japan's $6 Michelin Udon Noodles | Tokyo On Ten",
+        "url": "https://www.youtube.com/watch?v=Q7Vs6pfUvf4"
+      },
       {
         "platform": "instagram",
         "handle": "Instagram Places",
         "metric_label": "#3 in Tokyo cafe",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Tokyo cafe",
+        "excerpt": "Top-tagged Instagram spot in Tokyo cafe",
         "url": "https://www.instagram.com/explore/locations/100526792490388/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-l-occitane-cafe-shibuya",
-    "matched_place_id": null,
-    "name": "L'Occitane Cafe Shibuya",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Shibuya & Harajuku",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 35.659402,
-    "lon": 139.700057,
-    "buzz_score": 84,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 239,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Shibuya & Harajuku.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 40,
-      "reach": 31,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#11 in Shibuya & Harajuku",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Shibuya & Harajuku (Dogenzaka, 2 Chome−3−1 Shibuya Ekimae Bldg., 2-3階)",
-        "url": "https://www.instagram.com/explore/locations/108500627363230/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-coffee-rin",
-    "matched_place_id": null,
-    "name": "COFFEE RIN",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Ginza & Tsukiji",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 35.672081,
-    "lon": 139.765068,
-    "buzz_score": 83,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 225,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Ginza & Tsukiji.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 39,
-      "reach": 31,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#12 in Ginza & Tsukiji",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Ginza & Tsukiji (銀座4丁目4-5)",
-        "url": "https://www.instagram.com/explore/locations/100922415753029/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-tokyo-skytree",
-    "matched_place_id": "wd-tokyo-tokyo-skytree",
-    "name": "Tokyo Skytree",
-    "city_slug": "tokyo",
-    "category": "sight",
-    "subtype": "viewpoint",
-    "neighborhood": "Tokyo",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 35.710056,
-    "lon": 139.810722,
-    "buzz_score": 82,
-    "is_hot": false,
-    "creator_count": 2,
-    "video_count": 3,
-    "total_views": 0,
-    "platforms": [
-      "reddit",
-      "tiktok"
-    ],
-    "viral_hook": "Iconic Landmark favorite on Reddit & TikTok: \"First-time Japan food trip (Tokyo → Osaka) – food-focused suggestions welcome 🍣🍜\"",
-    "guide_match": "Iconic Landmark",
-    "score_breakdown": {
-      "volume": 36,
-      "reach": 30,
-      "multi_platform": 8,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@fickcard",
-        "metric_label": "1.7K likes",
-        "age": "3w ago",
-        "excerpt": "Review jujur hotel 700 ribuan di Tokyo, cuma 5 menit jalan kaki ke Tokyo Skytree ​Namanya Hotel LiVEMAX Asakusa Skyfront. Lokasin…",
-        "url": "https://www.tiktok.com/@fickcard/video/7716044845558549780"
-      },
-      {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "80 upvotes",
-        "age": "3mo ago",
-        "excerpt": "I spent 1 month in Tokyo",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1wzc8a1/i_spent_1_month_in_tokyo/"
-      },
-      {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "25 comments",
-        "age": "12mo ago",
-        "excerpt": "First-time Japan food trip (Tokyo → Osaka) – food-focused suggestions welcome 🍣🍜",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1qdfxj0/firsttime_japan_food_trip_tokyo_osaka_foodfocused/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-art-aquarium-museum-ginza",
-    "matched_place_id": null,
-    "name": "Art Aquarium Museum Ginza",
-    "city_slug": "tokyo",
-    "category": "sight",
-    "subtype": "museum",
-    "neighborhood": "Ginza & Tsukiji",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 35.671074,
-    "lon": 139.765754,
-    "buzz_score": 81,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 169,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Ginza & Tsukiji.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 38,
-      "reach": 30,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#16 in Ginza & Tsukiji",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Ginza & Tsukiji (北海道苫小牧市ときわ町４丁目６−１６)",
-        "url": "https://www.instagram.com/explore/locations/102317445753260/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-1-hotel-tokyo",
-    "matched_place_id": "svami-tokyo-1-hotel-tokyo",
-    "name": "1 Hotel Tokyo",
-    "city_slug": "tokyo",
-    "category": "stay",
-    "subtype": "boutique",
-    "neighborhood": "Tokyo",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 35.67029,
-    "lon": 139.73309,
-    "buzz_score": 80,
-    "is_hot": false,
-    "creator_count": 2,
-    "video_count": 2,
-    "total_views": 27932,
-    "platforms": [
-      "instagram",
-      "tiktok"
-    ],
-    "viral_hook": "Boutique Collection favorite on Instagram & TikTok: \"another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍ts…\"",
-    "guide_match": "Boutique Collection",
-    "score_breakdown": {
-      "volume": 35,
-      "reach": 31,
-      "multi_platform": 8,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@andys.collectionss",
-        "metric_label": "177 likes",
-        "age": "6w ago",
-        "excerpt": "the most stunning hotel with amazing service!! we had a great time at the @1 Hotels & can’t wait to visit more of their locations",
-        "url": "https://www.tiktok.com/@andys.collectionss/video/7707459462327438623"
-      },
-      {
-        "platform": "instagram",
-        "handle": "@gwynethyuma",
-        "metric_label": "27.9K views",
-        "age": "7w ago",
-        "excerpt": "another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍tsujihan",
-        "url": "https://www.instagram.com/reel/DflDvZ3ioVg/"
       }
     ]
   },
@@ -399,45 +237,849 @@
     "name": "Tokyo Disneyland",
     "city_slug": "tokyo",
     "category": "sight",
-    "subtype": "park",
-    "neighborhood": "Tokyo",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Japan",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 0,
     "lat": 35.632778,
     "lon": 139.880556,
-    "buzz_score": 80,
-    "is_hot": false,
-    "creator_count": 2,
-    "video_count": 2,
-    "total_views": 0,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 770241,
     "platforms": [
-      "reddit",
-      "tiktok"
+      "instagram",
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "Iconic Landmark favorite on Reddit & TikTok: \"First-time Japan food trip (Tokyo → Osaka) – food-focused suggestions welcome 🍣🍜\"",
-    "guide_match": "Iconic Landmark",
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Review jujur hotel 700 ribuan di Tokyo, cuma 5 menit jalan kaki ke Tokyo Skytree ​Namanya Hot…\"",
     "score_breakdown": {
-      "volume": 35,
-      "reach": 29,
-      "multi_platform": 8,
-      "recency": 8
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
     },
     "top_mentions": [
       {
         "platform": "tiktok",
         "handle": "@fickcard",
-        "metric_label": "1.7K likes",
+        "metric_label": "156.2K views",
         "age": "3w ago",
         "excerpt": "Review jujur hotel 700 ribuan di Tokyo, cuma 5 menit jalan kaki ke Tokyo Skytree ​Namanya Hotel LiVEMAX Asakusa Skyfront. Lokasin…",
         "url": "https://www.tiktok.com/@fickcard/video/7716044845558549780"
       },
       {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "25 comments",
-        "age": "12mo ago",
-        "excerpt": "First-time Japan food trip (Tokyo → Osaka) – food-focused suggestions welcome 🍣🍜",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1qdfxj0/firsttime_japan_food_trip_tokyo_osaka_foodfocused/"
+        "platform": "youtube",
+        "handle": "KarissaEats",
+        "metric_label": "504.8K views",
+        "age": "2mo ago",
+        "excerpt": "Eating the Most Viral Food in Tokyo, Japan!",
+        "url": "https://www.youtube.com/watch?v=dAT8I7VQ_38"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Tokyo restaurant",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tokyo restaurant (舞浜１−１, Urayasu)",
+        "url": "https://www.instagram.com/explore/locations/102661073172510/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-abc-tokyo-tower",
+    "matched_place_id": null,
+    "name": "ABC Tokyo Tower",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Tokyo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 35.658595,
+    "lon": 139.745444,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 442677,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Tokyo restaurant.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@bernzinjapan",
+        "metric_label": "99.8K views",
+        "age": "3mo ago",
+        "excerpt": "I saw the video of @Eri Neeman featuring this ramen shop in Takadanobaba, so I had to check it out! One of the best ramen shops i…",
+        "url": "https://www.tiktok.com/@bernzinjapan/video/7694541762961886484"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "237.8K views",
+        "age": "4w ago",
+        "excerpt": "Tokyo Vlog 2026 🇯🇵 Ginza & Tsukiji Market Food, Cafes, Restaurants & Shopping | Japan Travel Guide",
+        "url": "https://www.youtube.com/watch?v=4aascOBnYdg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Tokyo restaurant",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tokyo restaurant (芝公園4丁目2-8)",
+        "url": "https://www.instagram.com/explore/locations/808500552689983/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-qfront",
+    "matched_place_id": null,
+    "name": "QFront",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shibuya & Harajuku",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.659486,
+    "lon": 139.70035,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 632509,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Shibuya & Harajuku.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@maya_hangai",
+        "metric_label": "119.9K views",
+        "age": "3mo ago",
+        "excerpt": "Hidden Gyukatsu Motomura location in Shibuya 👀🥩 Save this location for your next Japan trip! 📍 Gyukatsu Motomura, Shibuya locatio…",
+        "url": "https://www.tiktok.com/@maya_hangai/video/7686505501974170881"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Juan Marcel & Rhylan",
+        "metric_label": "424.4K views",
+        "age": "4w ago",
+        "excerpt": "TOKYO VLOG 🇯🇵🗼✨ Best Cafes, Sushi Omakase, Thrifting in Harajuku & MORE..",
+        "url": "https://www.youtube.com/watch?v=MuBcNrIRi_U"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Shibuya & Harajuku",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shibuya & Harajuku (宇田川町21-6)",
+        "url": "https://www.instagram.com/explore/locations/147318652140644/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-kimuraya",
+    "matched_place_id": null,
+    "name": "Kimuraya",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ginza & Tsukiji",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.671343,
+    "lon": 139.765566,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 431562,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ginza & Tsukiji.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@annikakimchi",
+        "metric_label": "101.3K views",
+        "age": "5mo ago",
+        "excerpt": "ugh I need this in my mouth again 🫦💦📍Ginza Kagari Soba (they have multiple locations across Japan!) #ginzakagari #japanramen #tok…",
+        "url": "https://www.tiktok.com/@annikakimchi/video/7666714704961735944"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "237.8K views",
+        "age": "4w ago",
+        "excerpt": "Tokyo Vlog 2026 🇯🇵 Ginza & Tsukiji Market Food, Cafes, Restaurants & Shopping | Japan Travel Guide",
+        "url": "https://www.youtube.com/watch?v=4aascOBnYdg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Ginza & Tsukiji",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji (Ginza, 4 Chome−6−16 三越銀座 店 地下2階)",
+        "url": "https://www.instagram.com/explore/locations/117031201686153/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-wako",
+    "matched_place_id": null,
+    "name": "WAKO",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ginza & Tsukiji",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.671467,
+    "lon": 139.764918,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 348165,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ginza & Tsukiji.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@tangwinnie",
+        "metric_label": "11.3K views",
+        "age": "4mo ago",
+        "excerpt": "Part 1 of finding the best and underrated local cafes in Tokyo! #tokyocafes #tokyomatcha #ginza #tokyolife #tokyovlogs 東京ブイログ",
+        "url": "https://www.tiktok.com/@tangwinnie/video/7680593410264157462"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mike Chen Clips & BEST Eats",
+        "metric_label": "231.8K views",
+        "age": "8mo ago",
+        "excerpt": "Top 10 MUST EATS at the LEGEDARY Tsukiji FISH MARKET in Tokyo Japan (Ultimate Food Guide!)",
+        "url": "https://www.youtube.com/watch?v=SNoEgoyWuOg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Ginza & Tsukiji",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji (東京都中央区銀座４丁目５−１１)",
+        "url": "https://www.instagram.com/explore/locations/516945585030220/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-laduree",
+    "matched_place_id": null,
+    "name": "Ladurée",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ginza & Tsukiji",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.671174,
+    "lon": 139.765581,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 299560,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ginza & Tsukiji.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@annikakimchi",
+        "metric_label": "101.3K views",
+        "age": "5mo ago",
+        "excerpt": "ugh I need this in my mouth again 🫦💦📍Ginza Kagari Soba (they have multiple locations across Japan!) #ginzakagari #japanramen #tok…",
+        "url": "https://www.tiktok.com/@annikakimchi/video/7666714704961735944"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Tokyo Cheapo",
+        "metric_label": "80.6K views",
+        "age": "4w ago",
+        "excerpt": "15 NEW TIPS for Ginza, Tokyo - 2026",
+        "url": "https://www.youtube.com/watch?v=mcc0shQkzBc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Ginza & Tsukiji",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji (銀座4丁目6-16)",
+        "url": "https://www.instagram.com/explore/locations/984739948238976/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-hachiko-statue",
+    "matched_place_id": null,
+    "name": "Hachiko Statue",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Shibuya & Harajuku",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 35.65907,
+    "lon": 139.700813,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 289984,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Shibuya & Harajuku.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@voyaflair",
+        "metric_label": "43.7K views",
+        "age": "4mo ago",
+        "excerpt": "📍 Tokyu Plaza Omotesando “Omokado”, Harajuku, Tokyo 🇯🇵 Hidden above the busy streets of Harajuku, Omokado’s rooftop offers a comp…",
+        "url": "https://www.tiktok.com/@voyaflair/video/7676752340606553366"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "128.7K views",
+        "age": "4w ago",
+        "excerpt": "Tokyo Neighborhood Vlog 🇯🇵 Cafes & Shopping in Nakameguro, Daikanyama, Jiyugaoka, Shibuya",
+        "url": "https://www.youtube.com/watch?v=10jwiklw6jI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Shibuya & Harajuku",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shibuya & Harajuku (道玄坂2-1)",
+        "url": "https://www.instagram.com/explore/locations/110351885813066/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-ginza-toku",
+    "matched_place_id": null,
+    "name": "Ginza Toku",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ginza & Tsukiji",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.67277,
+    "lon": 139.765256,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 243116,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ginza & Tsukiji.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@eatswithclaire",
+        "metric_label": "74.3K views",
+        "age": "3mo ago",
+        "excerpt": "Had the most incredible experience at this Michelin starred theatrical omakase restaurant in Tokyo 🍣 We booked the 25-course meal…",
+        "url": "https://www.tiktok.com/@eatswithclaire/video/7691845892055321863"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Tokyo Cheapo",
+        "metric_label": "80.6K views",
+        "age": "4w ago",
+        "excerpt": "15 NEW TIPS for Ginza, Tokyo - 2026",
+        "url": "https://www.youtube.com/watch?v=mcc0shQkzBc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Ginza & Tsukiji",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji (銀座3丁目3-11)",
+        "url": "https://www.instagram.com/explore/locations/354128624642621/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-ginza-sta",
+    "matched_place_id": null,
+    "name": "Ginza Sta.",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ginza & Tsukiji",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.672242,
+    "lon": 139.763973,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 202128,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ginza & Tsukiji.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@walkwithshumpei",
+        "metric_label": "12.3K views",
+        "age": "2mo ago",
+        "excerpt": "Top3 matcha spot in Tokyo ranked by local 🍵🇯🇵 📍 Sabo Tokyo（Asakusabashi） A new matcha café where you can choose your matcha by re…",
+        "url": "https://www.tiktok.com/@walkwithshumpei/video/7706937654117453057"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Tokyo Cheapo",
+        "metric_label": "80.6K views",
+        "age": "4w ago",
+        "excerpt": "15 NEW TIPS for Ginza, Tokyo - 2026",
+        "url": "https://www.youtube.com/watch?v=mcc0shQkzBc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Ginza & Tsukiji",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji (銀座4-3)",
+        "url": "https://www.instagram.com/explore/locations/2203844579885544/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-harbs",
+    "matched_place_id": null,
+    "name": "HARBS",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shinjuku",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.691218,
+    "lon": 139.701226,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 212325,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Shinjuku.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@eatsbyellaa",
+        "metric_label": "96.2K views",
+        "age": "5mo ago",
+        "excerpt": "Bakery crawl in📍Tokyo using my airalo data esim to hit all the best spots | AD 1. Morethan, Shinjuku (must try the vegan doughnut…",
+        "url": "https://www.tiktok.com/@eatsbyellaa/video/7666854754311490849"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Maya Lee",
+        "metric_label": "32.2K views",
+        "age": "4w ago",
+        "excerpt": "Japan Travel Vlog: Best Things to Eat & Do in Tokyo",
+        "url": "https://www.youtube.com/watch?v=qLM9_6f0n3E"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Shinjuku",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shinjuku (Shinjuku, 3 Chome−38−1 ルミネエスト新宿 地下 ２階)",
+        "url": "https://www.instagram.com/explore/locations/183439081669573/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-lumine-est",
+    "matched_place_id": null,
+    "name": "Lumine Est",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shinjuku",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.691238,
+    "lon": 139.701183,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 177730,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Shinjuku.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@walkwithshumpei",
+        "metric_label": "12.3K views",
+        "age": "2mo ago",
+        "excerpt": "Top3 matcha spot in Tokyo ranked by local 🍵🇯🇵 📍 Sabo Tokyo（Asakusabashi） A new matcha café where you can choose your matcha by re…",
+        "url": "https://www.tiktok.com/@walkwithshumpei/video/7706937654117453057"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mina Rome",
+        "metric_label": "64.6K views",
+        "age": "8mo ago",
+        "excerpt": "Everything I ate in JAPAN. (Tokyo vegan eats + Convenience store food)",
+        "url": "https://www.youtube.com/watch?v=7djLj9v_hz8"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Shinjuku",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shinjuku (3 Chome-38-1 Shinjuku)",
+        "url": "https://www.instagram.com/explore/locations/100829261655783/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-l-occitane-cafe-shibuya",
+    "matched_place_id": null,
+    "name": "L'Occitane Cafe Shibuya",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Shibuya & Harajuku",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 35.659402,
+    "lon": 139.700057,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 207,
+    "total_views": 215827,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Shibuya & Harajuku.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lorenzoagudelo_",
+        "metric_label": "7.3K views",
+        "age": "2mo ago",
+        "excerpt": "High above the streets of Shibuya, CÉ LA VI Tokyo is the perfect place to experience the city from a whole new perspective. Rooft…",
+        "url": "https://www.tiktok.com/@lorenzoagudelo_/video/7704827403540974880"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "128.7K views",
+        "age": "4w ago",
+        "excerpt": "Tokyo Neighborhood Vlog 🇯🇵 Cafes & Shopping in Nakameguro, Daikanyama, Jiyugaoka, Shibuya",
+        "url": "https://www.youtube.com/watch?v=10jwiklw6jI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Shibuya & Harajuku",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shibuya & Harajuku (Dogenzaka, 2 Chome−3−1 Shibuya Ekimae Bldg., 2-3階)",
+        "url": "https://www.instagram.com/explore/locations/108500627363230/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-tsutaya",
+    "matched_place_id": null,
+    "name": "TSUTAYA",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shibuya & Harajuku",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.659902,
+    "lon": 139.700417,
+    "buzz_score": 83,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 194,
+    "total_views": 204298,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Shibuya & Harajuku.",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 29,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "128.7K views",
+        "age": "4w ago",
+        "excerpt": "Tokyo Neighborhood Vlog 🇯🇵 Cafes & Shopping in Nakameguro, Daikanyama, Jiyugaoka, Shibuya",
+        "url": "https://www.youtube.com/watch?v=10jwiklw6jI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Shibuya & Harajuku",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shibuya & Harajuku (宇田川町21-6)",
+        "url": "https://www.instagram.com/explore/locations/658851207798687/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-shinjuku-tokyo-city",
+    "matched_place_id": null,
+    "name": "Shinjuku Tokyo City",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shinjuku",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.690937,
+    "lon": 139.699233,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 194,
+    "total_views": 102065,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Shinjuku.",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 28,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Bingo and Binew",
+        "metric_label": "26.5K views",
+        "age": "4w ago",
+        "excerpt": "5 days in Tokyo, Japan! 🇯🇵 Best shopping, cafes, and food spots (Tokyo travel vlog)",
+        "url": "https://www.youtube.com/watch?v=JvtE_fxI5Rw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Shinjuku",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shinjuku",
+        "url": "https://www.instagram.com/explore/locations/2142760402691062/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-1-hotel-tokyo",
+    "matched_place_id": "svami-tokyo-1-hotel-tokyo",
+    "name": "1 Hotel Tokyo",
+    "city_slug": "tokyo",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Japan",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 35.67029,
+    "lon": 139.73309,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 325426,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"3 days in tokyo (for introverts)\"",
+    "score_breakdown": {
+      "volume": 33,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@andys.collectionss",
+        "metric_label": "7.8K views",
+        "age": "2mo ago",
+        "excerpt": "the most stunning hotel with amazing service!! we had a great time at the @1 Hotels & can’t wait to visit more of their locations…",
+        "url": "https://www.tiktok.com/@andys.collectionss/video/7707459462327438623"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Sam and Victor",
+        "metric_label": "289.7K views",
+        "age": "4w ago",
+        "excerpt": "3 days in tokyo (for introverts)",
+        "url": "https://www.youtube.com/watch?v=FHymFD5HC9s"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@gwynethyuma",
+        "metric_label": "27.9K views",
+        "age": "2mo ago",
+        "excerpt": "another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍tsujihan #japanesefood #tokyoeats #wha…",
+        "url": "https://www.instagram.com/reel/DflDvZ3ioVg/"
       }
     ]
   },
@@ -447,45 +1089,112 @@
     "name": "Gyukatsu Motomura",
     "city_slug": "tokyo",
     "category": "dining",
+    "sub_category": "restaurants",
     "subtype": "bistro",
     "neighborhood": "Shibuya",
     "price_tier": 2,
     "price_label": "$$",
+    "est_cost_usd": 48,
     "lat": 35.656978,
     "lon": 139.704018,
-    "buzz_score": 78,
+    "buzz_score": 80,
     "is_hot": false,
-    "creator_count": 2,
-    "video_count": 2,
-    "total_views": 0,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 248614,
     "platforms": [
       "instagram",
-      "tiktok"
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "Noted on Instagram & TikTok: \"Hidden Gyukatsu Motomura location in Shibuya 👀🥩 Save this location for your next Japan trip!…\"",
-    "guide_match": null,
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Hidden Gyukatsu Motomura location in Shibuya 👀🥩 Save this location for your next Japan trip!…\"",
     "score_breakdown": {
-      "volume": 35,
-      "reach": 31,
-      "multi_platform": 8,
-      "recency": 4
+      "volume": 33,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 8
     },
     "top_mentions": [
       {
         "platform": "tiktok",
         "handle": "@maya_hangai",
-        "metric_label": "4.3K likes",
+        "metric_label": "119.9K views",
         "age": "3mo ago",
         "excerpt": "Hidden Gyukatsu Motomura location in Shibuya 👀🥩 Save this location for your next Japan trip! 📍 Gyukatsu Motomura, Shibuya locatio…",
         "url": "https://www.tiktok.com/@maya_hangai/video/7686505501974170881"
       },
       {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "128.7K views",
+        "age": "4w ago",
+        "excerpt": "Tokyo Neighborhood Vlog 🇯🇵 Cafes & Shopping in Nakameguro, Daikanyama, Jiyugaoka, Shibuya",
+        "url": "https://www.youtube.com/watch?v=10jwiklw6jI"
+      },
+      {
         "platform": "instagram",
         "handle": "@yonaeats",
-        "metric_label": "8 comments",
+        "metric_label": "0 likes",
         "age": "5mo ago",
         "excerpt": "Top 3 Eats in Tokyo, Japan (pt. 4) 🇯🇵🍜 1. Famous carbonara udon -📍Menchirashi Udon in Harajuku/Omotesando 2. Cook-Your-Own gyukat…",
         "url": "https://www.instagram.com/reel/DcBRBeopa0e/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-tsukiji-outer-market",
+    "matched_place_id": null,
+    "name": "Tsukiji Outer Market",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "market",
+    "neighborhood": "Tsukiji",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 35.665388,
+    "lon": 139.770473,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 565848,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"Tokyo Vlog 2026 🇯🇵 Ginza & Tsukiji Market Food, Cafes, Restaurants & Shopping | Japan Travel…\"",
+    "score_breakdown": {
+      "volume": 33,
+      "reach": 31,
+      "multi_platform": 8,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@eatsbyellaa",
+        "metric_label": "96.2K views",
+        "age": "5mo ago",
+        "excerpt": "Bakery crawl in📍Tokyo using my airalo data esim to hit all the best spots | AD 1. Morethan, Shinjuku (must try the vegan doughnut…",
+        "url": "https://www.tiktok.com/@eatsbyellaa/video/7666854754311490849"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "237.8K views",
+        "age": "4w ago",
+        "excerpt": "Tokyo Vlog 2026 🇯🇵 Ginza & Tsukiji Market Food, Cafes, Restaurants & Shopping | Japan Travel Guide",
+        "url": "https://www.youtube.com/watch?v=4aascOBnYdg"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mike Chen Clips & BEST Eats",
+        "metric_label": "231.8K views",
+        "age": "8mo ago",
+        "excerpt": "Top 10 MUST EATS at the LEGEDARY Tsukiji FISH MARKET in Tokyo Japan (Ultimate Food Guide!)",
+        "url": "https://www.youtube.com/watch?v=SNoEgoyWuOg"
       }
     ]
   },
@@ -495,41 +1204,51 @@
     "name": "I'm Donut?",
     "city_slug": "tokyo",
     "category": "dining",
-    "subtype": "bakery",
+    "sub_category": "cafes",
+    "subtype": "cafe",
     "neighborhood": "Nakameguro",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 12,
     "lat": 35.644444,
     "lon": 139.699293,
-    "buzz_score": 77,
+    "buzz_score": 79,
     "is_hot": false,
-    "creator_count": 2,
-    "video_count": 2,
-    "total_views": 0,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 284644,
     "platforms": [
-      "tiktok"
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "Noted on TikTok: \"Bakery crawl in📍Tokyo using my airalo data esim to hit all the best spots | AD 1. Morethan, S…\"",
-    "guide_match": null,
+    "viral_hook": "Trending on TikTok & YouTube: \"Bakery crawl in📍Tokyo using my airalo data esim to hit all the best spots | AD 1. Morethan, S…\"",
     "score_breakdown": {
-      "volume": 35,
-      "reach": 33,
-      "multi_platform": 3,
-      "recency": 6
+      "volume": 33,
+      "reach": 30,
+      "multi_platform": 8,
+      "recency": 8
     },
     "top_mentions": [
       {
         "platform": "tiktok",
         "handle": "@eatsbyellaa",
-        "metric_label": "3.9K likes",
+        "metric_label": "96.2K views",
         "age": "5mo ago",
         "excerpt": "Bakery crawl in📍Tokyo using my airalo data esim to hit all the best spots | AD 1. Morethan, Shinjuku (must try the vegan doughnut…",
         "url": "https://www.tiktok.com/@eatsbyellaa/video/7666854754311490849"
       },
       {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "128.7K views",
+        "age": "4w ago",
+        "excerpt": "Tokyo Neighborhood Vlog 🇯🇵 Cafes & Shopping in Nakameguro, Daikanyama, Jiyugaoka, Shibuya",
+        "url": "https://www.youtube.com/watch?v=10jwiklw6jI"
+      },
+      {
         "platform": "tiktok",
         "handle": "@shelbyscafediary",
-        "metric_label": "3.7K likes",
+        "metric_label": "59.8K views",
         "age": "2mo ago",
         "excerpt": "don’t make fun of my for saying more fresher ok, idk what happened to my English these days smh. Anyway, tbh I love going to Daco…",
         "url": "https://www.tiktok.com/@shelbyscafediary/video/7699686232380411157"
@@ -537,78 +1256,391 @@
     ]
   },
   {
-    "id": "tokyo-a-bridge",
-    "matched_place_id": "ov-tokyo-a-bridge",
-    "name": "A-Bridge",
+    "id": "tokyo-coffee-rin",
+    "matched_place_id": null,
+    "name": "COFFEE RIN",
     "city_slug": "tokyo",
-    "category": "sight",
-    "subtype": "museum",
-    "neighborhood": "Tokyo",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Ginza & Tsukiji",
     "price_tier": 1,
     "price_label": "$",
-    "lat": 35.643318,
-    "lon": 139.670052,
-    "buzz_score": 76,
+    "est_cost_usd": 12,
+    "lat": 35.672081,
+    "lon": 139.765068,
+    "buzz_score": 71,
     "is_hot": false,
-    "creator_count": 2,
-    "video_count": 2,
-    "total_views": 0,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
     "platforms": [
-      "reddit",
-      "tiktok"
+      "instagram"
     ],
-    "viral_hook": "Curated Activity favorite on Reddit & TikTok: \"Back from Japan: January Favorites & Recommendations\"",
-    "guide_match": "Curated Activity",
+    "viral_hook": "Top-tagged Instagram favorite around Ginza & Tsukiji.",
     "score_breakdown": {
-      "volume": 35,
+      "volume": 31,
       "reach": 27,
-      "multi_platform": 8,
-      "recency": 6
+      "multi_platform": 3,
+      "recency": 10
     },
     "top_mentions": [
       {
-        "platform": "tiktok",
-        "handle": "@annatituude",
-        "metric_label": "421 likes",
-        "age": "8w ago",
-        "excerpt": "Une petite pépite cachée sur le rooftop d’un vieil immeuble à Sangenjaya ! 🌿 Un café bar à l’ambiance vintage, avec une déco dépa…",
-        "url": "https://www.tiktok.com/@annatituude/video/7702025615456685344"
-      },
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Ginza & Tsukiji",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji (銀座4丁目4-5)",
+        "url": "https://www.instagram.com/explore/locations/100922415753029/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-yamano-music-ginza",
+    "matched_place_id": null,
+    "name": "Yamano Music Ginza",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ginza & Tsukiji",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.671848,
+    "lon": 139.765195,
+    "buzz_score": 71,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ginza & Tsukiji.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "59 upvotes",
-        "age": "10mo ago",
-        "excerpt": "Back from Japan: January Favorites & Recommendations",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1rj1au0/back_from_japan_january_favorites_recommendations/"
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Ginza & Tsukiji",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji (Ginza, 4 Chome−5−6 山野楽器本店ビル)",
+        "url": "https://www.instagram.com/explore/locations/455200381168743/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-tokyo-ginza",
+    "matched_place_id": null,
+    "name": "Tokyo Ginza",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ginza & Tsukiji",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.671306,
+    "lon": 139.765166,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ginza & Tsukiji.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Ginza & Tsukiji",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji",
+        "url": "https://www.instagram.com/explore/locations/134375093359702/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-matsuya-ginza",
+    "matched_place_id": null,
+    "name": "Matsuya Ginza",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ginza & Tsukiji",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.67227,
+    "lon": 139.766484,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ginza & Tsukiji.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Ginza & Tsukiji",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji (3-6-1 Ginza)",
+        "url": "https://www.instagram.com/explore/locations/152720871414535/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-shibuchika-temporary-luggage-storage",
+    "matched_place_id": null,
+    "name": "Shibuchika Temporary Luggage Storage",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shibuya & Harajuku",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.659418,
+    "lon": 139.700394,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Shibuya & Harajuku.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Shibuya & Harajuku",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shibuya & Harajuku (Dogenzaka, 1 Chome−2−1 B1)",
+        "url": "https://www.instagram.com/explore/locations/222093497870101/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-art-aquarium-museum-ginza",
+    "matched_place_id": null,
+    "name": "Art Aquarium Museum Ginza",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "Ginza & Tsukiji",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 35.671074,
+    "lon": 139.765754,
+    "buzz_score": 69,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ginza & Tsukiji.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Ginza & Tsukiji",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji (北海道苫小牧市ときわ町４丁目６−１６)",
+        "url": "https://www.instagram.com/explore/locations/102317445753260/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-shibuya-nishimura-fruit-parlor-dogenzaka",
+    "matched_place_id": null,
+    "name": "Shibuya Nishimura Fruit Parlor Dogenzaka",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shibuya & Harajuku",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.65985,
+    "lon": 139.699934,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Shibuya & Harajuku.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Shibuya & Harajuku",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shibuya & Harajuku (宇田川町22-2)",
+        "url": "https://www.instagram.com/explore/locations/197729023625609/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-ginza-456",
+    "matched_place_id": null,
+    "name": "GINZA 456",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ginza & Tsukiji",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.671799,
+    "lon": 139.765337,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ginza & Tsukiji.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Ginza & Tsukiji",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji (4 Chome-5-5 Ginza)",
+        "url": "https://www.instagram.com/explore/locations/103325928205243/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-ginza-place",
+    "matched_place_id": null,
+    "name": "Ginza Place",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ginza & Tsukiji",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.67084,
+    "lon": 139.765147,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ginza & Tsukiji.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Ginza & Tsukiji",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji (5 Chome-8-1 Ginza)",
+        "url": "https://www.instagram.com/explore/locations/1188329367857236/"
       }
     ]
   },
   {
     "id": "tokyo-tokyo-cafe-collection",
     "matched_place_id": null,
-    "name": "Tokyo Cafe Collection トウキョウ　カフェ　コレクション",
+    "name": "Tokyo Cafe Collection",
     "city_slug": "tokyo",
     "category": "dining",
+    "sub_category": "cafes",
     "subtype": "cafe",
     "neighborhood": "Tokyo",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 12,
     "lat": 35.721435,
     "lon": 139.644632,
-    "buzz_score": 76,
+    "buzz_score": 64,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 99,
-    "total_views": 0,
+    "video_count": 85,
+    "total_views": 37800,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around local cafes & bakeries.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Tokyo cafe.",
     "score_breakdown": {
-      "volume": 34,
-      "reach": 29,
+      "volume": 26,
+      "reach": 25,
       "multi_platform": 3,
       "recency": 10
     },
@@ -618,36 +1650,37 @@
         "handle": "Instagram Places",
         "metric_label": "#21 in Tokyo cafe",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Tokyo cafe (神宮前5-29-9)",
+        "excerpt": "Top-tagged Instagram spot in Tokyo cafe (神宮前5-29-9)",
         "url": "https://www.instagram.com/explore/locations/726409647375784/"
       }
     ]
   },
   {
-    "id": "tokyo-famous-shibuya-crossing",
+    "id": "tokyo-nina",
     "matched_place_id": null,
-    "name": "Famous Shibuya Crossing",
+    "name": "東京・恵比寿まつげエクステサロンnina",
     "city_slug": "tokyo",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "Shibuya & Harajuku",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 35.659491,
-    "lon": 139.700328,
-    "buzz_score": 75,
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shinjuku",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.691002,
+    "lon": 139.700024,
+    "buzz_score": 62,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 85,
-    "total_views": 0,
+    "video_count": 73,
+    "total_views": 33600,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Shibuya & Harajuku.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Shinjuku.",
     "score_breakdown": {
-      "volume": 33,
-      "reach": 29,
+      "volume": 25,
+      "reach": 24,
       "multi_platform": 3,
       "recency": 10
     },
@@ -655,57 +1688,10 @@
       {
         "platform": "instagram",
         "handle": "Instagram Places",
-        "metric_label": "#22 in Shibuya & Harajuku",
+        "metric_label": "#22 in Shinjuku",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Shibuya & Harajuku (東京都渋谷区道玄坂２丁目)",
-        "url": "https://www.instagram.com/explore/locations/341801542609103/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-truffle-bakery",
-    "matched_place_id": null,
-    "name": "Truffle Bakery",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "bakery",
-    "neighborhood": "Hiroo",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 35.65088,
-    "lon": 139.722465,
-    "buzz_score": 75,
-    "is_hot": false,
-    "creator_count": 2,
-    "video_count": 2,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "viral_hook": "Noted on TikTok: \"Bakery crawl in📍Tokyo using my airalo data esim to hit all the best spots | AD 1. Morethan, S…\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 35,
-      "reach": 31,
-      "multi_platform": 3,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@eatsbyellaa",
-        "metric_label": "3.9K likes",
-        "age": "5mo ago",
-        "excerpt": "Bakery crawl in📍Tokyo using my airalo data esim to hit all the best spots | AD 1. Morethan, Shinjuku (must try the vegan doughnut…",
-        "url": "https://www.tiktok.com/@eatsbyellaa/video/7666854754311490849"
-      },
-      {
-        "platform": "tiktok",
-        "handle": "@sunbeamcass",
-        "metric_label": "52 likes",
-        "age": "3mo ago",
-        "excerpt": "my honest thoughts on these super viral matcha and bakery spots in tokyo!! 🇯🇵 • would revisit: Amam Dacotan, Cloud Club Matcha, H…",
-        "url": "https://www.tiktok.com/@sunbeamcass/video/7690950300332477704"
+        "excerpt": "Top-tagged Instagram spot in Shinjuku (恵比寿西1-3-10 EBISU TANAKA BLDG7F.)",
+        "url": "https://www.instagram.com/explore/locations/244659515642779/"
       }
     ]
   },
@@ -715,25 +1701,26 @@
     "name": "Yep.Tokyo Cafe",
     "city_slug": "tokyo",
     "category": "dining",
+    "sub_category": "cafes",
     "subtype": "cafe",
     "neighborhood": "Tokyo",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 12,
     "lat": 35.691092,
     "lon": 139.706609,
-    "buzz_score": 73,
+    "buzz_score": 61,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 71,
-    "total_views": 0,
+    "video_count": 61,
+    "total_views": 29400,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around local cafes & bakeries.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Tokyo cafe.",
     "score_breakdown": {
-      "volume": 32,
-      "reach": 28,
+      "volume": 24,
+      "reach": 24,
       "multi_platform": 3,
       "recency": 10
     },
@@ -743,47 +1730,8 @@
         "handle": "Instagram Places",
         "metric_label": "#23 in Tokyo cafe",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Tokyo cafe (4F, 9-3, Shinjuku 3-Chome)",
+        "excerpt": "Top-tagged Instagram spot in Tokyo cafe (4F, 9-3, Shinjuku 3-Chome)",
         "url": "https://www.instagram.com/explore/locations/315567594971540/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-yakiniku-ushihachi-shibuya",
-    "matched_place_id": null,
-    "name": "Yakiniku Ushihachi Shibuya",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Shibuya & Harajuku",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 35.659201,
-    "lon": 139.699887,
-    "buzz_score": 73,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 57,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Shibuya & Harajuku.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 32,
-      "reach": 28,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#24 in Shibuya & Harajuku",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Shibuya & Harajuku (道玄坂2丁目3-1)",
-        "url": "https://www.instagram.com/explore/locations/110666886279041/"
       }
     ]
   },
@@ -793,25 +1741,26 @@
     "name": "Series",
     "city_slug": "tokyo",
     "category": "dining",
-    "subtype": "fine_dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
     "neighborhood": "Minato-ku",
     "price_tier": 3,
     "price_label": "$$$",
+    "est_cost_usd": 125,
     "lat": 35.660599,
     "lon": 139.738995,
-    "buzz_score": 73,
+    "buzz_score": 59,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
-    "total_views": 0,
+    "total_views": 94286,
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "1 Michelin Star favorite on TikTok: \"SAVE this video to help support local businesses in Japan 🇯🇵 @kylesgoodfinds was actually the…\"",
-    "guide_match": "1 Michelin Star",
+    "viral_hook": "Trending on TikTok: \"SAVE this video to help support local businesses in Japan 🇯🇵 @kylesgoodfinds was actually the…\"",
     "score_breakdown": {
-      "volume": 27,
-      "reach": 35,
+      "volume": 19,
+      "reach": 29,
       "multi_platform": 3,
       "recency": 8
     },
@@ -819,10 +1768,90 @@
       {
         "platform": "tiktok",
         "handle": "@kawaiiicoco",
-        "metric_label": "16.6K likes",
+        "metric_label": "94.3K views",
         "age": "3w ago",
         "excerpt": "SAVE this video to help support local businesses in Japan 🇯🇵 @kylesgoodfinds was actually the first video I ever posted that went…",
         "url": "https://www.tiktok.com/@kawaiiicoco/video/7715988481700351245"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-yakiniku-ushihachi-shibuya",
+    "matched_place_id": null,
+    "name": "Yakiniku Ushihachi Shibuya",
+    "city_slug": "tokyo",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shibuya & Harajuku",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.659201,
+    "lon": 139.699887,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 49,
+    "total_views": 25200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Shibuya & Harajuku.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#24 in Shibuya & Harajuku",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shibuya & Harajuku (道玄坂2丁目3-1)",
+        "url": "https://www.instagram.com/explore/locations/110666886279041/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-hie-shrine",
+    "matched_place_id": "wd-tokyo-hie-shrine",
+    "name": "Hie Shrine",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Japan",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 35.674722,
+    "lon": 139.739583,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 289698,
+    "platforms": [
+      "youtube"
+    ],
+    "viral_hook": "Trending on YouTube: \"3 days in tokyo (for introverts)\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Sam and Victor",
+        "metric_label": "289.7K views",
+        "age": "4w ago",
+        "excerpt": "3 days in tokyo (for introverts)",
+        "url": "https://www.youtube.com/watch?v=FHymFD5HC9s"
       }
     ]
   },
@@ -832,25 +1861,26 @@
     "name": "David Myers Cafe",
     "city_slug": "tokyo",
     "category": "dining",
+    "sub_category": "cafes",
     "subtype": "cafe",
     "neighborhood": "Ginza & Tsukiji",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 12,
     "lat": 35.671392,
     "lon": 139.765777,
-    "buzz_score": 72,
+    "buzz_score": 58,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 43,
-    "total_views": 0,
+    "video_count": 37,
+    "total_views": 21000,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Ginza & Tsukiji.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Ginza & Tsukiji.",
     "score_breakdown": {
-      "volume": 31,
-      "reach": 28,
+      "volume": 22,
+      "reach": 23,
       "multi_platform": 3,
       "recency": 10
     },
@@ -860,7 +1890,7 @@
         "handle": "Instagram Places",
         "metric_label": "#25 in Ginza & Tsukiji",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Ginza & Tsukiji (銀座4丁目6-16)",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji (銀座4丁目6-16)",
         "url": "https://www.instagram.com/explore/locations/775371622628488/"
       }
     ]
@@ -871,25 +1901,26 @@
     "name": "Shinjuku Kitchen",
     "city_slug": "tokyo",
     "category": "dining",
+    "sub_category": "restaurants",
     "subtype": "bistro",
     "neighborhood": "Shinjuku",
     "price_tier": 2,
     "price_label": "$$",
+    "est_cost_usd": 48,
     "lat": 35.69136,
     "lon": 139.699506,
-    "buzz_score": 72,
+    "buzz_score": 58,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 43,
-    "total_views": 0,
+    "video_count": 37,
+    "total_views": 21000,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Shinjuku.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Shinjuku.",
     "score_breakdown": {
-      "volume": 31,
-      "reach": 28,
+      "volume": 22,
+      "reach": 23,
       "multi_platform": 3,
       "recency": 10
     },
@@ -899,91 +1930,77 @@
         "handle": "Instagram Places",
         "metric_label": "#25 in Shinjuku",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Shinjuku (西新宿1丁目1-3)",
+        "excerpt": "Top-tagged Instagram spot in Shinjuku (西新宿1丁目1-3)",
         "url": "https://www.instagram.com/explore/locations/142829219213700/"
       }
     ]
   },
   {
-    "id": "tokyo-teamlab-borderless",
-    "matched_place_id": null,
-    "name": "teamLab Borderless",
+    "id": "tokyo-tokyo-skytree",
+    "matched_place_id": "wd-tokyo-tokyo-skytree",
+    "name": "Tokyo Skytree",
     "city_slug": "tokyo",
     "category": "sight",
-    "subtype": "museum",
-    "neighborhood": "Azabudai Hills",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 35.662002,
-    "lon": 139.743418,
-    "buzz_score": 70,
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Japan",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 35.710056,
+    "lon": 139.810722,
+    "buzz_score": 57,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 3,
-    "total_views": 0,
+    "video_count": 1,
+    "total_views": 156211,
     "platforms": [
-      "reddit"
+      "tiktok"
     ],
-    "viral_hook": "Noted on Reddit: \"Back from Japan: January Favorites & Recommendations\"",
-    "guide_match": null,
+    "viral_hook": "Trending on TikTok: \"Review jujur hotel 700 ribuan di Tokyo, cuma 5 menit jalan kaki ke Tokyo Skytree ​Namanya Hot…\"",
     "score_breakdown": {
-      "volume": 34,
+      "volume": 19,
       "reach": 27,
       "multi_platform": 3,
-      "recency": 6
+      "recency": 8
     },
     "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "59 upvotes",
-        "age": "10mo ago",
-        "excerpt": "Back from Japan: January Favorites & Recommendations",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1rj1au0/back_from_japan_january_favorites_recommendations/"
-      },
-      {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "80 upvotes",
-        "age": "3mo ago",
-        "excerpt": "I spent 1 month in Tokyo",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1wzc8a1/i_spent_1_month_in_tokyo/"
-      },
-      {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "25 comments",
-        "age": "12mo ago",
-        "excerpt": "First-time Japan food trip (Tokyo → Osaka) – food-focused suggestions welcome 🍣🍜",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1qdfxj0/firsttime_japan_food_trip_tokyo_osaka_foodfocused/"
+        "platform": "tiktok",
+        "handle": "@fickcard",
+        "metric_label": "156.2K views",
+        "age": "3w ago",
+        "excerpt": "Review jujur hotel 700 ribuan di Tokyo, cuma 5 menit jalan kaki ke Tokyo Skytree ​Namanya Hotel LiVEMAX Asakusa Skyfront. Lokasin…",
+        "url": "https://www.tiktok.com/@fickcard/video/7716044845558549780"
       }
     ]
   },
   {
-    "id": "tokyo-ginza-lecrin",
-    "matched_place_id": "mich-tokyo-ginza-l-ecrin",
-    "name": "Ginza L’écrin",
+    "id": "tokyo-nissan-crossing-ginza",
+    "matched_place_id": null,
+    "name": "Nissan Crossing GINZA",
     "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "bakery",
-    "neighborhood": "Chuo-ku",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 35.671863,
-    "lon": 139.765499,
-    "buzz_score": 69,
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Ginza & Tsukiji",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 35.671329,
+    "lon": 139.765347,
+    "buzz_score": 56,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 29,
-    "total_views": 0,
+    "video_count": 25,
+    "total_views": 16800,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Michelin Selected favorite among top-tagged spots in Ginza & Tsukiji.",
-    "guide_match": "Michelin Selected",
+    "viral_hook": "Top-tagged Instagram favorite around Ginza & Tsukiji.",
     "score_breakdown": {
-      "volume": 29,
-      "reach": 27,
+      "volume": 21,
+      "reach": 22,
       "multi_platform": 3,
       "recency": 10
     },
@@ -993,7 +2010,7 @@
         "handle": "Instagram Places",
         "metric_label": "#26 in Ginza & Tsukiji",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Ginza & Tsukiji",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji",
         "url": "https://www.instagram.com/explore/locations/1232355193497061/"
       }
     ]
@@ -1004,25 +2021,26 @@
     "name": "Shibuya Crossing Intersection",
     "city_slug": "tokyo",
     "category": "sight",
-    "subtype": "landmark",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
     "neighborhood": "Shibuya & Harajuku",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 0,
     "lat": 35.659698,
     "lon": 139.700137,
-    "buzz_score": 69,
+    "buzz_score": 56,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 29,
-    "total_views": 0,
+    "video_count": 25,
+    "total_views": 16800,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Shibuya & Harajuku.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Shibuya & Harajuku.",
     "score_breakdown": {
-      "volume": 29,
-      "reach": 27,
+      "volume": 21,
+      "reach": 22,
       "multi_platform": 3,
       "recency": 10
     },
@@ -1032,86 +2050,88 @@
         "handle": "Instagram Places",
         "metric_label": "#26 in Shibuya & Harajuku",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Shibuya & Harajuku (道玄坂2/宇田川町/神南1)",
+        "excerpt": "Top-tagged Instagram spot in Shibuya & Harajuku (道玄坂2/宇田川町/神南1)",
         "url": "https://www.instagram.com/explore/locations/169776243608028/"
       }
     ]
   },
   {
-    "id": "tokyo-tsujihan",
+    "id": "tokyo-ginza-kagari",
     "matched_place_id": null,
-    "name": "Tsujihan",
+    "name": "Ginza Kagari",
     "city_slug": "tokyo",
     "category": "dining",
-    "subtype": "sushi",
-    "neighborhood": "Nihonbashi",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 35.680759,
-    "lon": 139.771599,
-    "buzz_score": 68,
+    "sub_category": "restaurants",
+    "subtype": "ramen",
+    "neighborhood": "Tokyo",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 35.671134,
+    "lon": 139.761513,
+    "buzz_score": 54,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
-    "total_views": 27932,
+    "total_views": 75809,
     "platforms": [
-      "instagram"
+      "tiktok"
     ],
-    "viral_hook": "Noted on Instagram: \"another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍ts…\"",
-    "guide_match": null,
+    "viral_hook": "Trending on TikTok: \"🚨 Add this place to your Tokyo itinerary!🚨 🍜 This was my favorite ramen of my whole trip! The…\"",
     "score_breakdown": {
-      "volume": 27,
-      "reach": 32,
+      "volume": 19,
+      "reach": 26,
       "multi_platform": 3,
       "recency": 6
     },
     "top_mentions": [
       {
-        "platform": "instagram",
-        "handle": "@gwynethyuma",
-        "metric_label": "27.9K views",
-        "age": "7w ago",
-        "excerpt": "another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍tsujihan",
-        "url": "https://www.instagram.com/reel/DflDvZ3ioVg/"
+        "platform": "tiktok",
+        "handle": "@nicolelazotravel",
+        "metric_label": "75.8K views",
+        "age": "3mo ago",
+        "excerpt": "🚨 Add this place to your Tokyo itinerary!🚨 🍜 This was my favorite ramen of my whole trip! They are known for their creamy chicken…",
+        "url": "https://www.tiktok.com/@nicolelazotravel/video/7695785144405314847"
       }
     ]
   },
   {
-    "id": "tokyo-ippodo-tea",
+    "id": "tokyo-onibus-coffee",
     "matched_place_id": null,
-    "name": "Ippodo Tea",
+    "name": "Onibus coffee",
     "city_slug": "tokyo",
     "category": "dining",
+    "sub_category": "cafes",
     "subtype": "cafe",
-    "neighborhood": "Ginza & Tsukiji",
+    "neighborhood": "Tokyo",
     "price_tier": 1,
     "price_label": "$",
-    "lat": 35.67146,
-    "lon": 139.765172,
-    "buzz_score": 67,
+    "est_cost_usd": 12,
+    "lat": 35.603737,
+    "lon": 139.67124,
+    "buzz_score": 54,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
+    "video_count": 1,
+    "total_views": 42830,
     "platforms": [
-      "instagram"
+      "tiktok"
     ],
-    "viral_hook": "High social check-in activity around Ginza & Tsukiji.",
-    "guide_match": null,
+    "viral_hook": "Trending on TikTok: \"Banana bread with espresso butter + coffee in Tokyo 📍Onibus coffee\"",
     "score_breakdown": {
-      "volume": 28,
+      "volume": 19,
       "reach": 26,
       "multi_platform": 3,
-      "recency": 10
+      "recency": 6
     },
     "top_mentions": [
       {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#29 in Ginza & Tsukiji",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Ginza & Tsukiji (東京都中央区銀座４丁目６−１６)",
-        "url": "https://www.instagram.com/explore/locations/606723639836298/"
+        "platform": "tiktok",
+        "handle": "@ahc.alice",
+        "metric_label": "42.8K views",
+        "age": "2mo ago",
+        "excerpt": "Banana bread with espresso butter + coffee in Tokyo 📍Onibus coffee #tokyo #tokyocoffee #tokyocafe #tokyoguide #tokyolife",
+        "url": "https://www.tiktok.com/@ahc.alice/video/7705962669655772438"
       }
     ]
   },
@@ -1121,25 +2141,26 @@
     "name": "Tokyo Imperial Palace",
     "city_slug": "tokyo",
     "category": "sight",
-    "subtype": "landmark",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
     "neighborhood": "Tokyo",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 0,
     "lat": 35.685175,
     "lon": 139.7528,
-    "buzz_score": 67,
+    "buzz_score": 54,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
+    "video_count": 13,
+    "total_views": 12600,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around local cafes & bakeries.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Tokyo cafe.",
     "score_breakdown": {
-      "volume": 28,
-      "reach": 26,
+      "volume": 20,
+      "reach": 21,
       "multi_platform": 3,
       "recency": 10
     },
@@ -1149,86 +2170,128 @@
         "handle": "Instagram Places",
         "metric_label": "#27 in Tokyo cafe",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Tokyo cafe (千代田1-1)",
+        "excerpt": "Top-tagged Instagram spot in Tokyo cafe (千代田1-1)",
         "url": "https://www.instagram.com/explore/locations/107016779335099/"
       }
     ]
   },
   {
-    "id": "tokyo-conrad-tokyo",
-    "matched_place_id": "svami-tokyo-conrad-tokyo",
-    "name": "Conrad Tokyo",
+    "id": "tokyo-ippodo-tea",
+    "matched_place_id": null,
+    "name": "Ippodo Tea",
     "city_slug": "tokyo",
-    "category": "stay",
-    "subtype": "luxury",
-    "neighborhood": "Tokyo",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 35.67029,
-    "lon": 139.73309,
-    "buzz_score": 63,
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ginza & Tsukiji",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.67146,
+    "lon": 139.765172,
+    "buzz_score": 54,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
+    "video_count": 13,
+    "total_views": 8400,
     "platforms": [
-      "tiktok"
+      "instagram"
     ],
-    "viral_hook": "Luxury Guide favorite on TikTok: \"Japanese quiet luxury done really well 👌🏻 info & key takeaways ⬇️ from my stay at 📍Conrad Tok…\"",
-    "guide_match": "Luxury Guide",
+    "viral_hook": "Top-tagged Instagram favorite around Ginza & Tsukiji.",
     "score_breakdown": {
-      "volume": 28,
-      "reach": 28,
+      "volume": 20,
+      "reach": 21,
       "multi_platform": 3,
-      "recency": 4
+      "recency": 10
     },
     "top_mentions": [
       {
-        "platform": "tiktok",
-        "handle": "@aspirations2destinations",
-        "metric_label": "504 likes",
-        "age": "4mo ago",
-        "excerpt": "Japanese quiet luxury done really well 👌🏻 info & key takeaways ⬇️ from my stay at 📍Conrad Tokyo -I stayed in 2 different rooms, t…",
-        "url": "https://www.tiktok.com/@aspirations2destinations/video/7679449284030319886"
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#29 in Ginza & Tsukiji",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ginza & Tsukiji (東京都中央区銀座４丁目６−１６)",
+        "url": "https://www.instagram.com/explore/locations/606723639836298/"
       }
     ]
   },
   {
-    "id": "tokyo-bar-benfiddich",
+    "id": "tokyo-tsujihan",
     "matched_place_id": null,
-    "name": "Bar Benfiddich",
+    "name": "Tsujihan",
     "city_slug": "tokyo",
     "category": "dining",
-    "subtype": "bar",
-    "neighborhood": "Shinjuku",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 35.689499,
-    "lon": 139.696595,
-    "buzz_score": 62,
+    "sub_category": "restaurants",
+    "subtype": "sushi",
+    "neighborhood": "Nihonbashi",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.680759,
+    "lon": 139.771599,
+    "buzz_score": 53,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
-    "total_views": 0,
+    "total_views": 27932,
     "platforms": [
-      "reddit"
+      "instagram"
     ],
-    "viral_hook": "Noted on Reddit: \"For those that've been to Tokyo more than 5 times\"",
-    "guide_match": null,
+    "viral_hook": "Trending on Instagram: \"another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍ts…\"",
     "score_breakdown": {
-      "volume": 28,
-      "reach": 29,
+      "volume": 19,
+      "reach": 25,
       "multi_platform": 3,
-      "recency": 2
+      "recency": 6
     },
     "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/JapanTravelTips",
-        "metric_label": "491 upvotes",
-        "age": "10mo ago",
-        "excerpt": "For those that've been to Tokyo more than 5 times...",
-        "url": "https://www.reddit.com/r/JapanTravelTips/comments/1r9ibcq/for_those_thatve_been_to_tokyo_more_than_5_times/"
+        "platform": "instagram",
+        "handle": "@gwynethyuma",
+        "metric_label": "27.9K views",
+        "age": "2mo ago",
+        "excerpt": "another day of yummy eats in tokyoooo ⋆˙⟡ spots mentioned: 📍1 Hotel Tokyo 📍tonkatsu oribe 📍tsujihan #japanesefood #tokyoeats #wha…",
+        "url": "https://www.instagram.com/reel/DflDvZ3ioVg/"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-a-bridge",
+    "matched_place_id": "ov-tokyo-a-bridge",
+    "name": "A-Bridge",
+    "city_slug": "tokyo",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Tokyo",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 35.643318,
+    "lon": 139.670052,
+    "buzz_score": 48,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 6958,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Une petite pépite cachée sur le rooftop d’un vieil immeuble à Sangenjaya ! 🌿 Un café bar à l’…\"",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@annatituude",
+        "metric_label": "7K views",
+        "age": "2mo ago",
+        "excerpt": "Une petite pépite cachée sur le rooftop d’un vieil immeuble à Sangenjaya ! 🌿 Un café bar à l’ambiance vintage, avec une déco dépa…",
+        "url": "https://www.tiktok.com/@annatituude/video/7702025615456685344"
       }
     ]
   },
@@ -1238,25 +2301,26 @@
     "name": "SŌWADŌ",
     "city_slug": "tokyo",
     "category": "dining",
+    "sub_category": "nightlife",
     "subtype": "bar",
     "neighborhood": "Shibuya-ku",
     "price_tier": 2,
     "price_label": "$$",
+    "est_cost_usd": 48,
     "lat": 35.647992,
     "lon": 139.715191,
-    "buzz_score": 62,
+    "buzz_score": 47,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
-    "total_views": 0,
+    "total_views": 21223,
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Michelin Selected favorite on TikTok: \"A restaurant you need to book for your trip to Tokyo… Hidden behind an unmarked concrete wall…\"",
-    "guide_match": "Michelin Selected",
+    "viral_hook": "Trending on TikTok: \"A restaurant you need to book for your trip to Tokyo… Hidden behind an unmarked concrete wall…\"",
     "score_breakdown": {
-      "volume": 28,
-      "reach": 27,
+      "volume": 18,
+      "reach": 22,
       "multi_platform": 3,
       "recency": 4
     },
@@ -1264,7 +2328,7 @@
       {
         "platform": "tiktok",
         "handle": "@jesslouiseellis",
-        "metric_label": "493 likes",
+        "metric_label": "21.2K views",
         "age": "6mo ago",
         "excerpt": "A restaurant you need to book for your trip to Tokyo… Hidden behind an unmarked concrete wall, Sowado is an elevated take on izak…",
         "url": "https://www.tiktok.com/@jesslouiseellis/video/7660199629295734036"
@@ -1272,197 +2336,42 @@
     ]
   },
   {
-    "id": "tokyo-meiji-jingu",
-    "matched_place_id": "wd-tokyo-meiji-jingu",
-    "name": "Meiji Jingū",
+    "id": "tokyo-conrad-tokyo",
+    "matched_place_id": "svami-tokyo-conrad-tokyo",
+    "name": "Conrad Tokyo",
     "city_slug": "tokyo",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "Tokyo",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 35.676111,
-    "lon": 139.699167,
-    "buzz_score": 61,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Top Attraction favorite on Reddit: \"2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)\"",
-    "guide_match": "Top Attraction",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "3 upvotes",
-        "age": "4w ago",
-        "excerpt": "2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1y7rn4h/2_weeks_in_tokyo_and_sapporo_itinerary_check_with/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-shinjuku-gyoen",
-    "matched_place_id": "wd-tokyo-shinjuku-gyoen",
-    "name": "Shinjuku Gyoen",
-    "city_slug": "tokyo",
-    "category": "sight",
-    "subtype": "park",
-    "neighborhood": "Tokyo",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 35.687169,
-    "lon": 139.710644,
-    "buzz_score": 61,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Notable Sight spot seeing strong recent mentions on Reddit.",
-    "guide_match": "Notable Sight",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 24,
-      "multi_platform": 3,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "80 upvotes",
-        "age": "3mo ago",
-        "excerpt": "I spent 1 month in Tokyo",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1wzc8a1/i_spent_1_month_in_tokyo/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-tamawarai",
-    "matched_place_id": "mich-tokyo-tamawarai",
-    "name": "Tamawarai",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "ramen",
-    "neighborhood": "Shibuya-ku",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Japan",
     "price_tier": 3,
     "price_label": "$$$",
-    "lat": 35.664462,
-    "lon": 139.70467,
-    "buzz_score": 61,
+    "est_cost_usd": 390,
+    "lat": 35.67029,
+    "lon": 139.73309,
+    "buzz_score": 47,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
-    "total_views": 0,
+    "total_views": 11604,
     "platforms": [
-      "reddit"
+      "tiktok"
     ],
-    "viral_hook": "Michelin Selected favorite on Reddit: \"2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)\"",
-    "guide_match": "Michelin Selected",
+    "viral_hook": "Trending on TikTok: \"Japanese quiet luxury done really well 👌🏻 info & key takeaways ⬇️ from my stay at 📍Conrad Tok…\"",
     "score_breakdown": {
-      "volume": 28,
+      "volume": 18,
       "reach": 22,
       "multi_platform": 3,
-      "recency": 8
+      "recency": 4
     },
     "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "3 upvotes",
-        "age": "4w ago",
-        "excerpt": "2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1y7rn4h/2_weeks_in_tokyo_and_sapporo_itinerary_check_with/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-tensuke",
-    "matched_place_id": "mich-tokyo-tensuke",
-    "name": "Tensuke",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Suginami-ku",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 35.705867,
-    "lon": 139.64872,
-    "buzz_score": 61,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Bib Gourmand favorite on Reddit: \"2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)\"",
-    "guide_match": "Bib Gourmand",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "3 upvotes",
-        "age": "4w ago",
-        "excerpt": "2 Weeks in Tokyo and Sapporo Itinerary Check (with restaurant options you can steal)",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1y7rn4h/2_weeks_in_tokyo_and_sapporo_itinerary_check_with/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-the-sg-club",
-    "matched_place_id": null,
-    "name": "The SG Club",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "bar",
-    "neighborhood": "Shibuya",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 35.664254,
-    "lon": 139.699239,
-    "buzz_score": 61,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Active recent mentions across Reddit.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 24,
-      "multi_platform": 3,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "80 upvotes",
-        "age": "3mo ago",
-        "excerpt": "I spent 1 month in Tokyo",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1wzc8a1/i_spent_1_month_in_tokyo/"
+        "platform": "tiktok",
+        "handle": "@aspirations2destinations",
+        "metric_label": "11.6K views",
+        "age": "4mo ago",
+        "excerpt": "Japanese quiet luxury done really well 👌🏻 info & key takeaways ⬇️ from my stay at 📍Conrad Tokyo -I stayed in 2 different rooms, t…",
+        "url": "https://www.tiktok.com/@aspirations2destinations/video/7679449284030319886"
       }
     ]
   },
@@ -1472,504 +2381,37 @@
     "name": "Age.3 Ginza",
     "city_slug": "tokyo",
     "category": "dining",
-    "subtype": "bakery",
+    "sub_category": "cafes",
+    "subtype": "cafe",
     "neighborhood": "Ginza",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 12,
     "lat": 35.672791,
     "lon": 139.7713,
-    "buzz_score": 59,
+    "buzz_score": 42,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
-    "total_views": 0,
+    "total_views": 1594,
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Noted on TikTok: \"my honest thoughts on these super viral matcha and bakery spots in tokyo!! 🇯🇵 • would revisit…\"",
-    "guide_match": null,
+    "viral_hook": "Trending on TikTok: \"my honest thoughts on these super viral matcha and bakery spots in tokyo!! 🇯🇵 • would revisit…\"",
     "score_breakdown": {
-      "volume": 28,
-      "reach": 22,
+      "volume": 18,
+      "reach": 17,
       "multi_platform": 3,
-      "recency": 6
+      "recency": 4
     },
     "top_mentions": [
       {
         "platform": "tiktok",
         "handle": "@sunbeamcass",
-        "metric_label": "52 likes",
+        "metric_label": "1.6K views",
         "age": "3mo ago",
         "excerpt": "my honest thoughts on these super viral matcha and bakery spots in tokyo!! 🇯🇵 • would revisit: Amam Dacotan, Cloud Club Matcha, H…",
         "url": "https://www.tiktok.com/@sunbeamcass/video/7690950300332477704"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-crony",
-    "matched_place_id": "mich-tokyo-crony",
-    "name": "Crony",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "fine_dining",
-    "neighborhood": "Minato-ku",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 35.655769,
-    "lon": 139.743334,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "2 Michelin Stars favorite on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
-    "guide_match": "2 Michelin Stars",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 23,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/finedining",
-        "metric_label": "6 upvotes",
-        "age": "5mo ago",
-        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
-        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-depth-brianza",
-    "matched_place_id": "mich-tokyo-depth-brianza",
-    "name": "DepTH brianza",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Azabudai Hills Residence A",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 35.662017,
-    "lon": 139.74026,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Michelin Selected favorite on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 23,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/finedining",
-        "metric_label": "6 upvotes",
-        "age": "5mo ago",
-        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
-        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-florilege",
-    "matched_place_id": "mich-tokyo-florilege",
-    "name": "Florilège",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "fine_dining",
-    "neighborhood": "5-10-7 Toranomon",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 35.661598,
-    "lon": 139.743562,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "2 Michelin Stars favorite on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
-    "guide_match": "2 Michelin Stars",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 23,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/finedining",
-        "metric_label": "6 upvotes",
-        "age": "5mo ago",
-        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
-        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-ginza-katsukami-ii",
-    "matched_place_id": "mich-tokyo-ginza-katsukami-ii",
-    "name": "GINZA KATSUKAMI II",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Kojun Bldg",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 35.670064,
-    "lon": 139.762822,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Bib Gourmand favorite on Reddit: \"3 week Japan food report - Kyoto/Kanazawa/Tokyo/Osaka\"",
-    "guide_match": "Bib Gourmand",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 25,
-      "multi_platform": 3,
-      "recency": 2
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "87 upvotes",
-        "age": "8mo ago",
-        "excerpt": "3 week Japan food report - Kyoto/Kanazawa/Tokyo/Osaka",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1t3b7nd/3_week_japan_food_report_kyotokanazawatokyoosaka/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-ghibli-museum",
-    "matched_place_id": "wd-tokyo-ghibli-museum",
-    "name": "Ghibli Museum",
-    "city_slug": "tokyo",
-    "category": "sight",
-    "subtype": "museum",
-    "neighborhood": "Tokyo",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 35.696233,
-    "lon": 139.570431,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Notable Sight favorite on Reddit: \"Back from Japan: January Favorites & Recommendations\"",
-    "guide_match": "Notable Sight",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 25,
-      "multi_platform": 3,
-      "recency": 2
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "59 upvotes",
-        "age": "10mo ago",
-        "excerpt": "Back from Japan: January Favorites & Recommendations",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1rj1au0/back_from_japan_january_favorites_recommendations/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-ichiran",
-    "matched_place_id": null,
-    "name": "Ichiran",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "ramen",
-    "neighborhood": "Shibuya",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 35.66096,
-    "lon": 139.6987,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Noted on Reddit: \"3 week Japan food report - Kyoto/Kanazawa/Tokyo/Osaka\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 25,
-      "multi_platform": 3,
-      "recency": 2
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "87 upvotes",
-        "age": "8mo ago",
-        "excerpt": "3 week Japan food report - Kyoto/Kanazawa/Tokyo/Osaka",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1t3b7nd/3_week_japan_food_report_kyotokanazawatokyoosaka/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-ichiu",
-    "matched_place_id": "mich-tokyo-ichiu",
-    "name": "Ichiu",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "sushi",
-    "neighborhood": "Chuo-ku",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 35.689085,
-    "lon": 139.77119,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Michelin Selected favorite on Reddit: \"Back from Japan: January Favorites & Recommendations\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 25,
-      "multi_platform": 3,
-      "recency": 2
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/JapanTravel",
-        "metric_label": "59 upvotes",
-        "age": "10mo ago",
-        "excerpt": "Back from Japan: January Favorites & Recommendations",
-        "url": "https://www.reddit.com/r/JapanTravel/comments/1rj1au0/back_from_japan_january_favorites_recommendations/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-julia",
-    "matched_place_id": "mich-tokyo-julia",
-    "name": "JULIA",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "sushi",
-    "neighborhood": "Shibuya-ku",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 35.669816,
-    "lon": 139.714034,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Michelin Selected favorite on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 23,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/finedining",
-        "metric_label": "6 upvotes",
-        "age": "5mo ago",
-        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
-        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-l-effervescence",
-    "matched_place_id": "mich-tokyo-l-effervescence",
-    "name": "L'Effervescence",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "fine_dining",
-    "neighborhood": "Minato-ku",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 35.660299,
-    "lon": 139.719454,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "3 Michelin Stars favorite on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
-    "guide_match": "3 Michelin Stars",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 23,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/finedining",
-        "metric_label": "6 upvotes",
-        "age": "5mo ago",
-        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
-        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-sazenka",
-    "matched_place_id": "mich-tokyo-sazenka",
-    "name": "Sazenka",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Minato-ku",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 35.649578,
-    "lon": 139.728395,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "3 Michelin Stars favorite on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
-    "guide_match": "3 Michelin Stars",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 23,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/finedining",
-        "metric_label": "6 upvotes",
-        "age": "5mo ago",
-        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
-        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-tsukiji-outer-market",
-    "matched_place_id": null,
-    "name": "Tsukiji Outer Market",
-    "city_slug": "tokyo",
-    "category": "sight",
-    "subtype": "market",
-    "neighborhood": "Tsukiji",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 35.665388,
-    "lon": 139.770473,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Noted on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 23,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/finedining",
-        "metric_label": "6 upvotes",
-        "age": "5mo ago",
-        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
-        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
-      }
-    ]
-  },
-  {
-    "id": "tokyo-hakunei",
-    "matched_place_id": "mich-tokyo-hakunei",
-    "name": "hakunei",
-    "city_slug": "tokyo",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Minato-ku",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 35.657009,
-    "lon": 139.722224,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "1 Michelin Star favorite on Reddit: \"Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize\"",
-    "guide_match": "1 Michelin Star",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 23,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/finedining",
-        "metric_label": "6 upvotes",
-        "age": "5mo ago",
-        "excerpt": "Tokyo Honeymoon Restaurant Shortlist – Which Would You Prioritize?",
-        "url": "https://www.reddit.com/r/finedining/comments/1uz43en/tokyo_honeymoon_restaurant_shortlist_which_would/"
       }
     ]
   }

@@ -1,60 +1,80 @@
 /* ==========================================================================
-   Walkish Design Tokens — Sunlit Modern Cartography
-   Typography: Outfit (Display & UI), DM Sans (Body), JetBrains Mono (Telemetry only)
+   Walkish MVP Design Tokens — Light Social Discovery (Instagram / Pinterest Aesthetic)
+   Typography: Plus Jakarta Sans (Display), DM Sans (UI/Body), JetBrains Mono (Telemetry only)
    ========================================================================== */
 
 :root {
-  /* Surfaces */
-  --bg-canvas: #F9F8F6;
+  --bg-canvas: #FAFAFB;
   --bg-surface: #FFFFFF;
-  --bg-subtle: #F2EFE9;
-  --border-soft: rgba(24, 34, 31, 0.09);
-  --border-strong: rgba(24, 34, 31, 0.16);
-  --shadow-sm: 0 2px 8px rgba(20, 32, 28, 0.04);
-  --shadow-md: 0 8px 24px rgba(20, 32, 28, 0.08);
-  --shadow-lg: 0 18px 48px rgba(20, 32, 28, 0.14);
+  --bg-subtle: #F3F4F6;
+  --bg-hover: #ECEEF2;
+  --border-soft: rgba(17, 24, 39, 0.08);
+  --border-strong: rgba(17, 24, 39, 0.14);
+  --shadow-xs: 0 1px 3px rgba(17, 24, 39, 0.05);
+  --shadow-sm: 0 4px 12px rgba(17, 24, 39, 0.06);
+  --shadow-md: 0 12px 32px rgba(17, 24, 39, 0.10);
+  --shadow-lg: 0 24px 56px rgba(17, 24, 39, 0.14);
 
-  /* Ink */
-  --ink-primary: #18221F;
-  --ink-secondary: #43524C;
-  --ink-muted: #5B6B64;
+  --ink-primary: #111827;
+  --ink-secondary: #4B5563;
+  --ink-muted: #6B7280;
 
-  /* Brand Accents */
-  --brand-pine: #1E4D40;
-  --brand-pine-hover: #15382E;
-  --brand-pine-soft: #EAF3F0;
-  --brand-pine-ring: rgba(30, 77, 64, 0.15);
-  --brand-terracotta: #E86A33;
-  --brand-terracotta-hover: #CF5824;
-  --brand-terracotta-soft: #FDF0EA;
+  /* Social Accent Palette */
+  --accent-rose: #FF385C;
+  --accent-rose-hover: #E01E46;
+  --accent-rose-soft: #FFF1F4;
+  --accent-rose-ring: rgba(255, 56, 92, 0.16);
+  --accent-gradient: linear-gradient(135deg, #FF385C 0%, #FF6B4A 100%);
+  --accent-dark: #111827;
 
-  /* Compatibility aliases for Walklist & PDF Board */
-  --brand-primary: var(--brand-pine);
-  --brand-primary-hover: var(--brand-pine-hover);
-  --brand-primary-soft: var(--brand-pine-soft);
-  --brand-warm: var(--brand-terracotta);
-  --brand-warm-hover: var(--brand-terracotta-hover);
-  --brand-warm-soft: var(--brand-terracotta-soft);
+  /* Social Buzz 4-Tier Heat Scale */
+  --buzz-hot-bg: #EF4444;        /* 90+ Hot (Red) */
+  --buzz-hot-ink: #FFFFFF;
+  --buzz-hot-glow: rgba(239, 68, 68, 0.28);
+
+  --buzz-warm-bg: #F97316;       /* 70–89 Fairly Hot (Orange) */
+  --buzz-warm-ink: #FFFFFF;
+
+  --buzz-mid-bg: #FACC15;        /* 50–69 Rising (Yellow) */
+  --buzz-mid-ink: #111827;       /* Dark ink for WCAG contrast */
+
+  --buzz-cool-bg: #3B82F6;       /* <50 Emerging (Blue) */
+  --buzz-cool-ink: #FFFFFF;
+
+  /* Walklist, Day Map & PDF Board Compatibility Aliases (Light Social Theme) */
+  --brand-pine: var(--accent-dark);
+  --brand-pine-hover: #1F2937;
+  --brand-pine-soft: var(--bg-subtle);
+  --brand-pine-ring: rgba(17, 24, 39, 0.12);
+  --brand-terracotta: var(--accent-rose);
+  --brand-terracotta-hover: var(--accent-rose-hover);
+  --brand-terracotta-soft: var(--accent-rose-soft);
+  --brand-primary: var(--accent-dark);
+  --brand-primary-hover: #1F2937;
+  --brand-primary-soft: var(--bg-subtle);
+  --brand-warm: var(--accent-rose);
+  --brand-warm-hover: var(--accent-rose-hover);
+  --brand-warm-soft: var(--accent-rose-soft);
   --shadow-card: var(--shadow-sm);
   --shadow-panel: var(--shadow-md);
-  --cat-stay: var(--brand-pine);
-  --cat-dining: var(--brand-terracotta);
-  --cat-sight: #2558B8;
-  --budget-2: #2558B8;
-  --budget-2-bg: #EDF3FD;
+  --cat-stay: var(--accent-dark);
+  --cat-dining: var(--accent-rose);
+  --cat-sight: #2563EB;
+  --budget-2: #2563EB;
+  --budget-2-bg: #EFF6FF;
 
   /* Typography */
-  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
   /* Radii & Spacing */
-  --topbar-h: 56px;
+  --topbar-h: 58px;
   --mobile-nav-h: 64px;
-  --max-w: 1220px;
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-card: 16px;
+  --max-w: 1240px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-card: 18px;
   --radius-pill: 999px;
 }
 
@@ -77,7 +97,7 @@ html, body {
 h1, h2, h3, h4 {
   font-family: var(--font-display);
   color: var(--ink-primary);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
 }
 
 button, input, select, textarea {

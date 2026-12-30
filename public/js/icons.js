@@ -77,6 +77,12 @@ export const ICON_INSTAGRAM = `
   </svg>
 `;
 
+export const ICON_YOUTUBE = `
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><polygon points="10 9.5 15.5 12 10 14.5 10 9.5" fill="currentColor" stroke="none"/>
+  </svg>
+`;
+
 export const ICON_REDDIT = `
   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <circle cx="12" cy="14" r="7"/><path d="M12 7l2-4 4 1"/><circle cx="19" cy="4.5" r="1.2"/>
@@ -341,6 +347,7 @@ const SOCIAL_SUBTYPE_MAP = {
   ramen: "ramen_noodles",
   noodles: "ramen_noodles",
   udon: "ramen_noodles",
+  fine: "fine_dining",
   fine_dining: "fine_dining",
   bistro: "bistro_brasserie",
   dining: "bistro_brasserie",
@@ -348,6 +355,7 @@ const SOCIAL_SUBTYPE_MAP = {
   bakery: "cafe_bakery",
   dessert: "cafe_bakery",
   matcha: "cafe_bakery",
+  street: "street_food",
   street_food: "street_food",
   bar: "bar_wine",
   cocktail: "bar_wine",
@@ -357,8 +365,10 @@ const SOCIAL_SUBTYPE_MAP = {
   budget: "budget_stay",
   hostel: "hostel_stay",
   museum: "museum_art",
+  heritage: "historic_heritage",
   landmark: "historic_heritage",
   temple: "historic_heritage",
+  garden: "park_garden",
   park: "park_garden",
   viewpoint: "viewpoint_arch",
   market: "market_district"

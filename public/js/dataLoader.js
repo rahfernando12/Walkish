@@ -16,11 +16,49 @@ export async function loadManifest() {
   }
 }
 
+const FEATURED_TOP5_SLUGS = ["tokyo", "london", "new-york", "paris", "seoul"];
+
+export function enrichMajorCitiesWithSocial() {
+  const socialMap = appState.socialMetaBySlug || new Map();
+  const allCities = Array.isArray(appState.cities) ? appState.cities : [];
+  const popular = allCities.length <= 25
+    ? allCities
+    : allCities.filter((c) => c.is_popular).slice(0, 25);
+
+  const hasExplicitTop5 = popular.some((c) => c.is_featured_top5 === true);
+
+  const enriched = popular.map((c) => {
+    const sMeta = socialMap.get(c.slug) || null;
+    const isTop5 = hasExplicitTop5
+      ? Boolean(c.is_featured_top5)
+      : (sMeta ? Boolean(sMeta.is_featured_top5 || FEATURED_TOP5_SLUGS.includes(c.slug)) : FEATURED_TOP5_SLUGS.includes(c.slug));
+    const buzzScore = Number(c.buzz_score || sMeta?.buzz_score || sMeta?.top_buzz || c.top_buzz || 0);
+    return {
+      ...c,
+      social_count: Number(c.social_count ?? sMeta?.social_count ?? 0),
+      buzz_score: buzzScore,
+      top_buzz: buzzScore,
+      views_label: c.views_label || sMeta?.views_label || "",
+      is_featured_top5: isTop5
+    };
+  });
+
+  // Top 5 featured cities first (by buzz_score desc), then remaining major cities by buzz_score & social_count
+  enriched.sort((a, b) => {
+    if (a.is_featured_top5 !== b.is_featured_top5) return a.is_featured_top5 ? -1 : 1;
+    return (b.buzz_score - a.buzz_score) || (b.social_count - a.social_count) || ((b.volume_score || 0) - (a.volume_score || 0));
+  });
+
+  appState.majorCities = enriched;
+  return enriched;
+}
+
 export async function loadCitiesIndex() {
   const res = await fetch("./data/cities_index.json", { cache: "no-cache" });
   if (!res.ok) throw new Error(`Failed to load cities_index.json (HTTP ${res.status})`);
   const cities = await res.json();
   appState.cities = Array.isArray(cities) ? cities : [];
+  enrichMajorCitiesWithSocial();
   return appState.cities;
 }
 
@@ -84,8 +122,18 @@ export async function loadSocialIndex() {
     const res = await fetch("./data/social/index.json", { cache: "no-cache" });
     if (!res.ok) return new Set();
     const rows = await res.json();
-    const set = new Set((Array.isArray(rows) ? rows : []).map((r) => (typeof r === "string" ? r : r.slug)).filter(Boolean));
+    const list = Array.isArray(rows) ? rows : [];
+    const set = new Set();
+    const metaMap = new Map();
+    for (const r of list) {
+      const slug = typeof r === "string" ? r : r?.slug;
+      if (!slug) continue;
+      set.add(slug);
+      if (typeof r === "object") metaMap.set(slug, r);
+    }
     appState.socialCitiesSet = set;
+    appState.socialMetaBySlug = metaMap;
+    if (appState.cities.length) enrichMajorCitiesWithSocial();
     return set;
   } catch {
     return new Set();
@@ -106,6 +154,18 @@ function estimateSocialCostUsd(socialItem, mappedCategory) {
   return [18, 48, 125, 260][pt - 1];
 }
 
+function cleanSocialViralHook(raw) {
+  let text = String(raw || "").trim();
+  if (!text) return "";
+  text = text
+    .replace(/\s*&\s*Reddit/gi, "")
+    .replace(/Reddit\s*&\s*/gi, "")
+    .replace(/\bon Reddit\b/gi, "on social")
+    .replace(/\bReddit\b/gi, "social")
+    .trim();
+  return text;
+}
+
 export function normalizeSocialItem(item, cityMeta = null) {
   const mappedCat = mapSocialCategory(item.category);
   const priceTier = Math.max(1, Math.min(4, Number(item.price_tier) || 2));
@@ -113,17 +173,25 @@ export function normalizeSocialItem(item, cityMeta = null) {
   const hasGeo = Number.isFinite(Number(item.lat)) && Number.isFinite(Number(item.lon))
     && !(Math.abs(Number(item.lat)) < 1e-5 && Math.abs(Number(item.lon)) < 1e-5);
 
+  const rawPlatforms = Array.isArray(item.platforms) ? item.platforms : [];
+  // Keep TikTok, Instagram, and YouTube visible in MVP (hide Reddit for now)
+  const visiblePlatforms = rawPlatforms.filter((p) => p !== "reddit");
+  const visibleMentions = (Array.isArray(item.top_mentions) ? item.top_mentions : [])
+    .filter((m) => m && m.platform !== "reddit");
+
+  const cleanHook = cleanSocialViralHook(item.viral_hook);
+
   const socialMeta = {
     buzz_score: Number(item.buzz_score || 0),
     creator_count: Number(item.creator_count || 0),
     video_count: Number(item.video_count || 0),
     total_views: Number(item.total_views || 0),
-    platforms: Array.isArray(item.platforms) ? item.platforms : [],
-    viral_hook: item.viral_hook || "",
+    platforms: visiblePlatforms.length ? visiblePlatforms : ["instagram"],
+    viral_hook: cleanHook,
     guide_match: item.guide_match || null,
     is_hot: Boolean(item.is_hot || Number(item.buzz_score || 0) >= 85),
     score_breakdown: item.score_breakdown || { volume: 0, reach: 0, multi_platform: 0, recency: 0 },
-    top_mentions: Array.isArray(item.top_mentions) ? item.top_mentions : []
+    top_mentions: visibleMentions
   };
 
   return {
@@ -137,24 +205,25 @@ export function normalizeSocialItem(item, cityMeta = null) {
     country: cityMeta?.country || item.country || "",
     category: mappedCat,
     social_category: item.category || "dining",
+    sub_category: item.sub_category || "",
     subtype: item.subtype || "",
     neighborhood: item.neighborhood || "",
-    guide_tier: item.guide_match ? "social_matched" : "social_discovery",
-    guide_label: item.guide_match || "Social Discovery",
+    guide_tier: "social_discovery",
+    guide_label: "Trending Spot",
     source: "monid",
     sources: ["monid"],
-    badges: item.guide_match ? [item.guide_match, "Social Buzz"] : ["Social Discovery"],
+    badges: ["Trending Spot"],
     price_tier: priceTier,
     price_label: priceLabel,
-    est_cost_usd: estimateSocialCostUsd(item, mappedCat),
-    cuisine_or_type: item.neighborhood ? `${item.subtype || "Trending"} · ${item.neighborhood}` : (item.subtype || "Social Discovery"),
+    est_cost_usd: Number(item.est_cost_usd) || estimateSocialCostUsd(item, mappedCat),
+    cuisine_or_type: item.neighborhood ? `${item.subtype || "Trending"} · ${item.neighborhood}` : (item.subtype || "Trending Spot"),
     lat: hasGeo ? Number(item.lat) : (cityMeta?.lat ?? null),
     lon: hasGeo ? Number(item.lon) : (cityMeta?.lon ?? null),
     approx_location: !hasGeo,
     address: item.neighborhood
       ? `${item.neighborhood}, ${cityMeta?.name || item.city_slug}`
       : `${cityMeta?.name || item.city_slug}${cityMeta?.country ? `, ${cityMeta.country}` : ""}`,
-    summary: item.viral_hook || "Trending across TikTok, Instagram, and Reddit.",
+    summary: cleanHook || "Trending across TikTok, Instagram, and YouTube.",
     url: socialMeta.top_mentions[0]?.url || "",
     buzz_score: socialMeta.buzz_score,
     social: socialMeta

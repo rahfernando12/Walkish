@@ -1,6 +1,6 @@
 /* ==========================================================================
    Walkish — Walklist Matrix (Time-X x Days-Y) + Landscape A4 Editorial PDF
-   (Sunlit Modern Cartography — Deep Pine #1E4D40 & Sunset Terracotta #E86A33)
+   (Light Social Discovery — Charcoal #111827 & Coral-Rose #FF385C)
    ========================================================================== */
 
 .walklist-shell {
@@ -125,9 +125,9 @@
 }
 
 .btn-subtle-clear:hover:not(:disabled) {
-  background: var(--brand-terracotta-soft);
-  border-color: rgba(232, 106, 51, 0.35);
-  color: var(--brand-terracotta);
+  background: var(--accent-rose-soft);
+  border-color: rgba(255, 56, 92, 0.35);
+  color: var(--accent-rose);
 }
 
 /* Calm Walklist Empty State */
@@ -273,8 +273,8 @@
 }
 
 .studio-metric-box.highlight {
-  background: var(--brand-pine-soft);
-  border-color: rgba(30, 77, 64, 0.22);
+  background: var(--accent-rose-soft);
+  border-color: rgba(255, 56, 92, 0.24);
 }
 
 .studio-metric-lbl { font-size: 11px; font-weight: 500; color: var(--ink-muted); }
@@ -1353,8 +1353,8 @@
 
 .dossier-masthead.landscape-masthead {
   background:
-    radial-gradient(circle at 88% 20%, rgba(232, 106, 51, 0.25), transparent 44%),
-    linear-gradient(135deg, #163A30 0%, #1E4D40 100%);
+    radial-gradient(circle at 88% 20%, rgba(255, 56, 92, 0.28), transparent 44%),
+    linear-gradient(135deg, #111827 0%, #1F2937 100%);
   color: #FFFFFF;
   padding: 22px 28px 20px;
 }
@@ -1435,7 +1435,7 @@
 
 /* Warm Parchment Stay Spotlight */
 .pdf-stays-spotlight {
-  background: #F2EFE9;
+  background: var(--bg-subtle);
   border: 1px solid var(--border-soft);
   border-radius: 12px;
   padding: 12px 16px;
@@ -1574,7 +1574,7 @@
 .pdf-stop-note {
   font-size: 10px;
   color: var(--ink-secondary);
-  background: #F2EFE9;
+  background: var(--bg-subtle);
   border-left: 2px solid var(--brand-pine);
   padding: 3px 6px;
   border-radius: 4px;

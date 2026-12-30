@@ -1,0 +1,2579 @@
+[
+  {
+    "id": "barcelona-casa-batllo",
+    "matched_place_id": null,
+    "name": "Casa Batlló",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Eixample",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.391712,
+    "lon": 2.164748,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 332,
+    "total_views": 1441840,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"The PERFECT 3 Days in Barcelona! Best Things to Do & Eat (Travel Guide)\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@viento.liibre",
+        "metric_label": "67.8K views",
+        "age": "5w ago",
+        "excerpt": "Barcelona would not be the same without Gaudí ✨ From colourful façades and hidden palaces to surreal interiors and a fairytale pa…",
+        "url": "https://www.tiktok.com/@viento.liibre/video/7711431844432071968"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Naick & Kim",
+        "metric_label": "544.7K views",
+        "age": "4w ago",
+        "excerpt": "The PERFECT 3 Days in Barcelona! Best Things to Do & Eat (Travel Guide)",
+        "url": "https://www.youtube.com/watch?v=9tyzP8YDjDw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Eixample",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Eixample (<0.1mi · Passeig de Gràcia, 43)",
+        "url": "https://www.instagram.com/explore/locations/191314040889925/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-barrio-de-gracia",
+    "matched_place_id": null,
+    "name": "Barrio de Gracia",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Gràcia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.392744,
+    "lon": 2.164314,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 220,
+    "total_views": 1368312,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@silly.girl.guide",
+        "metric_label": "543.6K views",
+        "age": "5mo ago",
+        "excerpt": "#viralfruitdesserts in #barcelona 📍 slitie always see these all over our fyp and happy to say we found them in barcelona ✨ usuall…",
+        "url": "https://www.tiktok.com/@silly.girl.guide/video/7664678740164709654"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TOPJAW",
+        "metric_label": "677.7K views",
+        "age": "4y ago",
+        "excerpt": "48 HOURS IN BARCELONA - Ft. The Top 10 Bars & Restaurants",
+        "url": "https://www.youtube.com/watch?v=Arc3WWNm9Jg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia (0.8mi · Barcelona, Barcelona)",
+        "url": "https://www.instagram.com/explore/locations/825772537552173/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-barri-de-gracia",
+    "matched_place_id": null,
+    "name": "Barri de Gràcia",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Gràcia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.402637,
+    "lon": 2.157267,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 577385,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@ordatwins",
+        "metric_label": "246.8K views",
+        "age": "3mo ago",
+        "excerpt": "Our favorite breakfast/ brunch spot in Barcelona 🥑🥞 located near Parc de la Ciutadella ☕️ save this spots for your next brunch in…",
+        "url": "https://www.tiktok.com/@ordatwins/video/7691005255965756705"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Naick & Kim",
+        "metric_label": "213K views",
+        "age": "9mo ago",
+        "excerpt": "Top 10 Restaurants In Barcelona (Barcelona Food Guide 2026)",
+        "url": "https://www.youtube.com/watch?v=2Uo_wFnCpP8"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia (<0.1mi · Barcelona, Spain)",
+        "url": "https://www.instagram.com/explore/locations/124620131025764/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-moco-museum",
+    "matched_place_id": null,
+    "name": "Moco Museum",
+    "city_slug": "barcelona",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 41.384712,
+    "lon": 2.181535,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 270285,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@worktravelbalance",
+        "metric_label": "91.1K views",
+        "age": "5mo ago",
+        "excerpt": "Everyone walks the Gothic Quarter in Barcelona, but most miss its best hidden gems... Save this video for later - get my city gui…",
+        "url": "https://www.tiktok.com/@worktravelbalance/video/7663853864705150230"
+      },
+      {
+        "platform": "youtube",
+        "handle": "WalksDevour",
+        "metric_label": "57.4K views",
+        "age": "1y ago",
+        "excerpt": "EPIC Food & Market Guide to Barcelona’s Gothic Quarter",
+        "url": "https://www.youtube.com/watch?v=ls3lhgZdVas"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (<0.1mi · Carrer de Montcada 25)",
+        "url": "https://www.instagram.com/explore/locations/268240939698814/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-faborit-casa-amatller",
+    "matched_place_id": null,
+    "name": "Faborit Casa Amatller",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Eixample",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.391539,
+    "lon": 2.165001,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 340442,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Eixample.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@ordatwins",
+        "metric_label": "246.8K views",
+        "age": "3mo ago",
+        "excerpt": "Our favorite breakfast/ brunch spot in Barcelona 🥑🥞 located near Parc de la Ciutadella ☕️ save this spots for your next brunch in…",
+        "url": "https://www.tiktok.com/@ordatwins/video/7691005255965756705"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Brodie Vissers",
+        "metric_label": "1.3K views",
+        "age": "7d ago",
+        "excerpt": "Barcelona's Most Iconic Market With a Local: Where to Actually Eat in La Boqueria",
+        "url": "https://www.youtube.com/watch?v=c-qoh0ysbxY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Eixample",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Eixample (<0.1mi · Passeig de Gràcia, 41)",
+        "url": "https://www.instagram.com/explore/locations/1493074787650326/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-institut-amatller-d-art-hispanic",
+    "matched_place_id": null,
+    "name": "Institut Amatller d'Art Hispànic",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Eixample",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.391596,
+    "lon": 2.16508,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 274744,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Eixample.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@silly.girl.guide",
+        "metric_label": "24.8K views",
+        "age": "2mo ago",
+        "excerpt": "Viral #bakeries in #barcelona 📍 hofmann This dessert was so fall we had to get it 😏 love love love their fancy desserts like this…",
+        "url": "https://www.tiktok.com/@silly.girl.guide/video/7703666101720222998"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Eating With Tod",
+        "metric_label": "136.6K views",
+        "age": "10mo ago",
+        "excerpt": "24 Hours In Barcelona (THE ULTIMATE FOOD GUIDE)",
+        "url": "https://www.youtube.com/watch?v=eumUyzjL1RI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Eixample",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Eixample (<0.1mi · Passeig de Gràcia, 41 1r 1a)",
+        "url": "https://www.instagram.com/explore/locations/293215640710377/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-jardin-guell-barcelone",
+    "matched_place_id": null,
+    "name": "Jardin Guell Barcelone",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Eixample",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.3888,
+    "lon": 2.1681,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 253485,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Eixample.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@worktravelbalance",
+        "metric_label": "91.1K views",
+        "age": "5mo ago",
+        "excerpt": "Everyone walks the Gothic Quarter in Barcelona, but most miss its best hidden gems... Save this video for later - get my city gui…",
+        "url": "https://www.tiktok.com/@worktravelbalance/video/7663853864705150230"
+      },
+      {
+        "platform": "youtube",
+        "handle": "WalksDevour",
+        "metric_label": "57.4K views",
+        "age": "1y ago",
+        "excerpt": "EPIC Food & Market Guide to Barcelona’s Gothic Quarter",
+        "url": "https://www.youtube.com/watch?v=ls3lhgZdVas"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Eixample",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Eixample (0.3mi)",
+        "url": "https://www.instagram.com/explore/locations/1501271186649690/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-santa-maria-del-mar",
+    "matched_place_id": null,
+    "name": "Santa Maria del Mar",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.383518,
+    "lon": 2.181919,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 244,
+    "total_views": 246021,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@worktravelbalance",
+        "metric_label": "8K views",
+        "age": "4mo ago",
+        "excerpt": "The best free visit in Barcelona is somewhere you'd never think to go 🏛️✨ It's the city hall. Same building since 1399, gothic co…",
+        "url": "https://www.tiktok.com/@worktravelbalance/video/7680926712682663190"
+      },
+      {
+        "platform": "youtube",
+        "handle": "WalksDevour",
+        "metric_label": "57.4K views",
+        "age": "1y ago",
+        "excerpt": "EPIC Food & Market Guide to Barcelona’s Gothic Quarter",
+        "url": "https://www.youtube.com/watch?v=ls3lhgZdVas"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (<0.1mi · Barcelona)",
+        "url": "https://www.instagram.com/explore/locations/1026349510726389/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-museu-picasso-barcelona",
+    "matched_place_id": null,
+    "name": "Museu Picasso Barcelona",
+    "city_slug": "barcelona",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 41.38516,
+    "lon": 2.181057,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 245085,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@worktravelbalance",
+        "metric_label": "91.1K views",
+        "age": "5mo ago",
+        "excerpt": "Everyone walks the Gothic Quarter in Barcelona, but most miss its best hidden gems... Save this video for later - get my city gui…",
+        "url": "https://www.tiktok.com/@worktravelbalance/video/7663853864705150230"
+      },
+      {
+        "platform": "youtube",
+        "handle": "WalksDevour",
+        "metric_label": "57.4K views",
+        "age": "1y ago",
+        "excerpt": "EPIC Food & Market Guide to Barcelona’s Gothic Quarter",
+        "url": "https://www.youtube.com/watch?v=ls3lhgZdVas"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (<0.1mi · C/ Montcada 15-23)",
+        "url": "https://www.instagram.com/explore/locations/91269482124/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-casa-gaudi",
+    "matched_place_id": null,
+    "name": "Casa Gaudi",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Eixample",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.391161,
+    "lon": 2.16602,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 237947,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Eixample.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@silly.girl.guide",
+        "metric_label": "84.4K views",
+        "age": "3w ago",
+        "excerpt": "New #lindt cafe in #barcelona Omggg this was so good! Super busy as they just opened but they have a full menu of ice creams, hot…",
+        "url": "https://www.tiktok.com/@silly.girl.guide/video/7715905584633056534"
+      },
+      {
+        "platform": "youtube",
+        "handle": "ExcitingEurope",
+        "metric_label": "52.7K views",
+        "age": "4w ago",
+        "excerpt": "First Time in Barcelona? Here's Exactly What to Do & How to Avoid Tourist Traps",
+        "url": "https://www.youtube.com/watch?v=tUZSaTNgE1M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Eixample",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Eixample (<0.1mi · Barcelona, Spain)",
+        "url": "https://www.instagram.com/explore/locations/151992048187124/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-euskal-etxea-euskal-taberna",
+    "matched_place_id": null,
+    "name": "Euskal Etxea Euskal Taberna",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.384471,
+    "lon": 2.181998,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 210227,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@worktravelbalance",
+        "metric_label": "39.4K views",
+        "age": "7d ago",
+        "excerpt": "I can't believe people visit Barcelona but miss these 11 places: 📍 La Model: walk the cell blocks of the city's old prison, free…",
+        "url": "https://www.tiktok.com/@worktravelbalance/video/7719832384237047062"
+      },
+      {
+        "platform": "youtube",
+        "handle": "WalksDevour",
+        "metric_label": "57.4K views",
+        "age": "1y ago",
+        "excerpt": "EPIC Food & Market Guide to Barcelona’s Gothic Quarter",
+        "url": "https://www.youtube.com/watch?v=ls3lhgZdVas"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (<0.1mi · Placeta de Montcada, 1)",
+        "url": "https://www.instagram.com/explore/locations/107817330646286/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-carrer-verdi",
+    "matched_place_id": null,
+    "name": "Carrer Verdi",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Gràcia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.403457,
+    "lon": 2.157323,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 191085,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@nebraskitaa",
+        "metric_label": "54.6K views",
+        "age": "2mo ago",
+        "excerpt": "📍Ubicado Frente a la plaza Buenos Aires, en Barcelona. Es un lugar en Barcelona donde puedes reunirte, trabajar y disfrutar de un…",
+        "url": "https://www.tiktok.com/@nebraskitaa/video/7705077641606466836"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TJ Stories 티제이",
+        "metric_label": "39.9K views",
+        "age": "1y ago",
+        "excerpt": "Barcelona Food Hunt 🇪🇸 | Must-Eat Catalan Tapas, Local Gems & Gaudí Landmarks!",
+        "url": "https://www.youtube.com/watch?v=m2uPddKbtOg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia (<0.1mi · Carrer de Verdi, 14, Barcelona, Catalonia)",
+        "url": "https://www.instagram.com/explore/locations/115007775242429/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-el-xampanyet",
+    "matched_place_id": null,
+    "name": "El Xampanyet",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.384549,
+    "lon": 2.181686,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 183021,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@worktravelbalance",
+        "metric_label": "8K views",
+        "age": "4mo ago",
+        "excerpt": "The best free visit in Barcelona is somewhere you'd never think to go 🏛️✨ It's the city hall. Same building since 1399, gothic co…",
+        "url": "https://www.tiktok.com/@worktravelbalance/video/7680926712682663190"
+      },
+      {
+        "platform": "youtube",
+        "handle": "WalksDevour",
+        "metric_label": "57.4K views",
+        "age": "1y ago",
+        "excerpt": "EPIC Food & Market Guide to Barcelona’s Gothic Quarter",
+        "url": "https://www.youtube.com/watch?v=ls3lhgZdVas"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (<0.1mi · Carrer de Montcada 22)",
+        "url": "https://www.instagram.com/explore/locations/1427201254238228/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-vila-de-gracia",
+    "matched_place_id": null,
+    "name": "Vila De Gràcia",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Gràcia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.404847,
+    "lon": 2.157175,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 178976,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@ordatwins",
+        "metric_label": "12.4K views",
+        "age": "5mo ago",
+        "excerpt": "New bakery in Barcelona ⭐️ Great pastries and coffee! 🥮☕️ #barcelonanewspots #barcelonacafe #barcelonabakery #barcelonacoffeespot…",
+        "url": "https://www.tiktok.com/@ordatwins/video/7666883697836035350"
+      },
+      {
+        "platform": "youtube",
+        "handle": "WalksDevour",
+        "metric_label": "57.4K views",
+        "age": "1y ago",
+        "excerpt": "EPIC Food & Market Guide to Barcelona’s Gothic Quarter",
+        "url": "https://www.youtube.com/watch?v=ls3lhgZdVas"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia (<0.1mi · Vila De Gràcia)",
+        "url": "https://www.instagram.com/explore/locations/1774471269517104/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-festes-gracia",
+    "matched_place_id": null,
+    "name": "Festes Gràcia",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Gràcia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.40445,
+    "lon": 2.15505,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 158189,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@annamirela_",
+        "metric_label": "13.3K views",
+        "age": "3mo ago",
+        "excerpt": "Hands down one of my biggest bakery / cafe recommendations 🍪🍪 📍 Demasie, Barcelona Probably our favourite cookie spot of all time…",
+        "url": "https://www.tiktok.com/@annamirela_/video/7694724249356881174"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TJ Stories 티제이",
+        "metric_label": "39.9K views",
+        "age": "1y ago",
+        "excerpt": "Barcelona Food Hunt 🇪🇸 | Must-Eat Catalan Tapas, Local Gems & Gaudí Landmarks!",
+        "url": "https://www.youtube.com/watch?v=m2uPddKbtOg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/253552581860859/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-euskal-etxea",
+    "matched_place_id": null,
+    "name": "Euskal Etxea",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.384747,
+    "lon": 2.18186,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 197627,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@worktravelbalance",
+        "metric_label": "39.4K views",
+        "age": "7d ago",
+        "excerpt": "I can't believe people visit Barcelona but miss these 11 places: 📍 La Model: walk the cell blocks of the city's old prison, free…",
+        "url": "https://www.tiktok.com/@worktravelbalance/video/7719832384237047062"
+      },
+      {
+        "platform": "youtube",
+        "handle": "WalksDevour",
+        "metric_label": "57.4K views",
+        "age": "1y ago",
+        "excerpt": "EPIC Food & Market Guide to Barcelona’s Gothic Quarter",
+        "url": "https://www.youtube.com/watch?v=ls3lhgZdVas"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (<0.1mi · Calle Seca, 2)",
+        "url": "https://www.instagram.com/explore/locations/219517444768645/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-basilica-de-la-sagrada-familia",
+    "matched_place_id": null,
+    "name": "Basílica de la Sagrada Família",
+    "city_slug": "barcelona",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Gràcia",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.403685,
+    "lon": 2.174297,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 122966,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@nicoleadiwinata_",
+        "metric_label": "19.5K views",
+        "age": "5mo ago",
+        "excerpt": "if you’re in Barcelona this is your sign to try out the TooGoodtoGo app!!! I got a WHOLE fresh sourdough loaf + 2 pastries for ab…",
+        "url": "https://www.tiktok.com/@nicoleadiwinata_/video/7673321420377705736"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Easy Travel Dude",
+        "metric_label": "2.6K views",
+        "age": "4w ago",
+        "excerpt": "Barcelona's Hidden Gems: Beyond the Tourist Traps",
+        "url": "https://www.youtube.com/watch?v=7mOOcNdg9Z8"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia (0.9mi · Carrer Mallorca 401)",
+        "url": "https://www.instagram.com/explore/locations/324908597566854/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-casa-mila",
+    "matched_place_id": null,
+    "name": "Casa Mila",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Eixample",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.39526,
+    "lon": 2.16211,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 147,
+    "total_views": 671302,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Barcelona would not be the same without Gaudí ✨ From colourful façades and hidden palaces to…\"",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@viento.liibre",
+        "metric_label": "67.8K views",
+        "age": "5w ago",
+        "excerpt": "Barcelona would not be the same without Gaudí ✨ From colourful façades and hidden palaces to surreal interiors and a fairytale pa…",
+        "url": "https://www.tiktok.com/@viento.liibre/video/7711431844432071968"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Naick & Kim",
+        "metric_label": "544.7K views",
+        "age": "4w ago",
+        "excerpt": "The PERFECT 3 Days in Barcelona! Best Things to Do & Eat (Travel Guide)",
+        "url": "https://www.youtube.com/watch?v=9tyzP8YDjDw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Eixample",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Eixample (0.3mi)",
+        "url": "https://www.instagram.com/explore/locations/105522941980347/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-sagrada-familia",
+    "matched_place_id": null,
+    "name": "Sagrada Família",
+    "city_slug": "barcelona",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Eixample",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 41.403505,
+    "lon": 2.174428,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 5,
+    "video_count": 5,
+    "total_views": 3259942,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"Forget expensive rooftops, Barcelona's best view is completely free 🌇 Bunkers del Carmel - 36…\"",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 33,
+      "multi_platform": 8,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@worktravelbalance",
+        "metric_label": "2.8M views",
+        "age": "6mo ago",
+        "excerpt": "Forget expensive rooftops, Barcelona's best view is completely free 🌇 Bunkers del Carmel - 360° views over the entire city, from…",
+        "url": "https://www.tiktok.com/@worktravelbalance/video/7663102815849516310"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Naick & Kim",
+        "metric_label": "424.5K views",
+        "age": "4w ago",
+        "excerpt": "24 Tourist MISTAKES To Avoid In BARCELONA (must know before you go)",
+        "url": "https://www.youtube.com/watch?v=q2F7sevwwF4"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@viento.liibre",
+        "metric_label": "67.8K views",
+        "age": "5w ago",
+        "excerpt": "Barcelona would not be the same without Gaudí ✨ From colourful façades and hidden palaces to surreal interiors and a fairytale pa…",
+        "url": "https://www.tiktok.com/@viento.liibre/video/7711431844432071968"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-gaudi-barcelona",
+    "matched_place_id": null,
+    "name": "Gaudi Barcelona",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Eixample",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.392268,
+    "lon": 2.165539,
+    "buzz_score": 85,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 75,
+    "total_views": 525906,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Barcelona would not be the same without Gaudí ✨ From colourful façades and hidden palaces to…\"",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@viento.liibre",
+        "metric_label": "67.8K views",
+        "age": "5w ago",
+        "excerpt": "Barcelona would not be the same without Gaudí ✨ From colourful façades and hidden palaces to surreal interiors and a fairytale pa…",
+        "url": "https://www.tiktok.com/@viento.liibre/video/7711431844432071968"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Naick & Kim",
+        "metric_label": "424.5K views",
+        "age": "4w ago",
+        "excerpt": "24 Tourist MISTAKES To Avoid In BARCELONA (must know before you go)",
+        "url": "https://www.youtube.com/watch?v=q2F7sevwwF4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Eixample",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Eixample (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/136111486467139/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-el-born-barrie-gothic-barcelona",
+    "matched_place_id": null,
+    "name": "El Born Barrie Gothic Barcelona",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.383504,
+    "lon": 2.181687,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 218,
+    "total_views": 141397,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 27,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "WalksDevour",
+        "metric_label": "57.4K views",
+        "age": "1y ago",
+        "excerpt": "EPIC Food & Market Guide to Barcelona’s Gothic Quarter",
+        "url": "https://www.youtube.com/watch?v=ls3lhgZdVas"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (<0.1mi · Trompetes, 4)",
+        "url": "https://www.instagram.com/explore/locations/307388429437776/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-la-trini",
+    "matched_place_id": null,
+    "name": "La Trini",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Gràcia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.403894,
+    "lon": 2.156904,
+    "buzz_score": 79,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 206,
+    "total_views": 80354,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 26,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "WORLD UNLOCKED",
+        "metric_label": "554 views",
+        "age": "4mo ago",
+        "excerpt": "TOP 5 Barcelona Food Spots You MUST Try 🇪🇸",
+        "url": "https://www.youtube.com/watch?v=Q3Mx3MdCiu4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia (<0.1mi · Verdi, 30)",
+        "url": "https://www.instagram.com/explore/locations/485690284856494/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-bodega-la-puntual",
+    "matched_place_id": null,
+    "name": "Bodega La Puntual",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.3845,
+    "lon": 2.182,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter",
+        "url": "https://www.instagram.com/explore/locations/918040711573431/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-barcellona-casa-batllo-gaudi",
+    "matched_place_id": null,
+    "name": "Barcellona Casa Batllò Gaudì",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Eixample",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.391609,
+    "lon": 2.164912,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Eixample.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Eixample",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Eixample (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/471613786208396/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-cines-verdi-barcelona",
+    "matched_place_id": null,
+    "name": "Cines Verdi Barcelona",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Gràcia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.404117,
+    "lon": 2.15717,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia (<0.1mi · calle Verdi 32)",
+        "url": "https://www.instagram.com/explore/locations/116168751780169/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-en-el-barrio-gotico",
+    "matched_place_id": null,
+    "name": "En el Barrio Gótico",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.383577,
+    "lon": 2.177851,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (0.2mi)",
+        "url": "https://www.instagram.com/explore/locations/103155639824593/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-museu-del-perfum",
+    "matched_place_id": null,
+    "name": "Museu del Perfum",
+    "city_slug": "barcelona",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "Eixample",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 41.39139,
+    "lon": 2.165106,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Eixample.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Eixample",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Eixample (<0.1mi · Passeig de Gracia, 39 Interior)",
+        "url": "https://www.instagram.com/explore/locations/135698329818346/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-askadinya",
+    "matched_place_id": null,
+    "name": "Askadinya",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Gràcia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.40384,
+    "lon": 2.15692,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia (<0.1mi · Carrer de Verdi 28)",
+        "url": "https://www.instagram.com/explore/locations/112919115443818/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-museum-of-modern-art-barcelona",
+    "matched_place_id": null,
+    "name": "Museum Of Modern Art Barcelona",
+    "city_slug": "barcelona",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 41.385229,
+    "lon": 2.180893,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/211966108861353/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-la-pedrera-casa-mila",
+    "matched_place_id": null,
+    "name": "La Pedrera-Casa Milà",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Gràcia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.395214,
+    "lon": 2.161903,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia (0.6mi · Passeig de Gràcia, 92)",
+        "url": "https://www.instagram.com/explore/locations/429182007214758/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-tapeo-born-gracia",
+    "matched_place_id": null,
+    "name": "Tapeo Born/Gracia",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.384574,
+    "lon": 2.181746,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (<0.1mi · Montcada 29)",
+        "url": "https://www.instagram.com/explore/locations/124188344311296/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-barcelona-passeig-de-gracia",
+    "matched_place_id": null,
+    "name": "Barcelona Passeig de Gràcia",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Eixample",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.391319,
+    "lon": 2.1657,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Eixample.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Eixample",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Eixample (<0.1mi · Passeig de Gracia)",
+        "url": "https://www.instagram.com/explore/locations/578020179008945/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-vi-negre",
+    "matched_place_id": null,
+    "name": "Vi Negre",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Gràcia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.40336,
+    "lon": 2.156594,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia (<0.1mi · Carrer Guilleries, 17)",
+        "url": "https://www.instagram.com/explore/locations/1652947334925543/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-lonja-de-tapas",
+    "matched_place_id": null,
+    "name": "Lonja de Tapas",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.384428,
+    "lon": 2.182068,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (<0.1mi · Placeta Montcada, 5 , Barcelona, Barcelona)",
+        "url": "https://www.instagram.com/explore/locations/213597659008622/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-placa-del-sol",
+    "matched_place_id": null,
+    "name": "Plaça del Sol",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Gràcia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.401403,
+    "lon": 2.156679,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia (0.2mi · Barcelona, Catalonia)",
+        "url": "https://www.instagram.com/explore/locations/183925208301373/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-loewe",
+    "matched_place_id": null,
+    "name": "LOEWE",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Eixample",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.391348,
+    "lon": 2.165592,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Eixample.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Eixample",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Eixample (<0.1mi · Paseo de Gracia, 35)",
+        "url": "https://www.instagram.com/explore/locations/105081375511125/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-placa-de-la-virreina",
+    "matched_place_id": null,
+    "name": "Plaça de la Virreina",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Gràcia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.404906,
+    "lon": 2.15723,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia (<0.1mi · Plaça de la Virreina, 1, 08024 Barcelona, Spain)",
+        "url": "https://www.instagram.com/explore/locations/445282102191542/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-passeig-del-born",
+    "matched_place_id": null,
+    "name": "Passeig del Born",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.38403,
+    "lon": 2.18242,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (<0.1mi · Passeig del Born)",
+        "url": "https://www.instagram.com/explore/locations/1200958370006465/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-placa-del-diamant",
+    "matched_place_id": null,
+    "name": "Plaça Del Diamant",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Gràcia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.403385,
+    "lon": 2.156191,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/1614529442110194/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-do-vins-i-platillos",
+    "matched_place_id": null,
+    "name": "DO. Vins i platillos",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Gràcia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.4036,
+    "lon": 2.1566,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Gràcia.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Gràcia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gràcia",
+        "url": "https://www.instagram.com/explore/locations/521359577923851/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-estimar",
+    "matched_place_id": null,
+    "name": "Estimar",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.384172,
+    "lon": 2.181729,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (<0.1mi · C/ Sant Antoni dels Sombrerers nº 3)",
+        "url": "https://www.instagram.com/explore/locations/104740074291734/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-passeid-de-gracia",
+    "matched_place_id": null,
+    "name": "Дом Бальо Passeid De Gracia Барселона",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Eixample",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.391845,
+    "lon": 2.165242,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Eixample.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Eixample",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Eixample (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/450824848819710/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-palau-dalmases",
+    "matched_place_id": null,
+    "name": "Palau Dalmases",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.384521,
+    "lon": 2.181329,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (<0.1mi · Carrer de Montcada 20)",
+        "url": "https://www.instagram.com/explore/locations/199157843462945/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-picasso-museum",
+    "matched_place_id": null,
+    "name": "Picasso Museum",
+    "city_slug": "barcelona",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 41.383754,
+    "lon": 2.17878,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 61,
+    "total_views": 29400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#23 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (0.2mi · Barcelona, Catalonia)",
+        "url": "https://www.instagram.com/explore/locations/160967833960712/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-sagrada-famillia",
+    "matched_place_id": null,
+    "name": "Sagrada Famillia",
+    "city_slug": "barcelona",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Eixample",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.391185,
+    "lon": 2.165449,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 37,
+    "total_views": 21000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Eixample.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#25 in Eixample",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Eixample (<0.1mi · Barcelona, Spain)",
+        "url": "https://www.instagram.com/explore/locations/246604852095958/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-drassanes-reials",
+    "matched_place_id": null,
+    "name": "Drassanes Reials",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Barcelona",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.375324,
+    "lon": 2.176082,
+    "buzz_score": 50,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 39430,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"I can't believe people visit Barcelona but miss these 11 places: 📍 La Model: walk the cell bl…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@worktravelbalance",
+        "metric_label": "39.4K views",
+        "age": "7d ago",
+        "excerpt": "I can't believe people visit Barcelona but miss these 11 places: 📍 La Model: walk the cell blocks of the city's old prison, free…",
+        "url": "https://www.tiktok.com/@worktravelbalance/video/7719832384237047062"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-la-model",
+    "matched_place_id": null,
+    "name": "La Model",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Barcelona",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 41.382571,
+    "lon": 2.144084,
+    "buzz_score": 50,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 39430,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"I can't believe people visit Barcelona but miss these 11 places: 📍 La Model: walk the cell bl…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@worktravelbalance",
+        "metric_label": "39.4K views",
+        "age": "7d ago",
+        "excerpt": "I can't believe people visit Barcelona but miss these 11 places: 📍 La Model: walk the cell blocks of the city's old prison, free…",
+        "url": "https://www.tiktok.com/@worktravelbalance/video/7719832384237047062"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-placa-d-espanya",
+    "matched_place_id": "wd-barcelona-placa-d-espanya",
+    "name": "Plaça d'Espanya",
+    "city_slug": "barcelona",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Spain",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.375038,
+    "lon": 2.149108,
+    "buzz_score": 50,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 39430,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"I can't believe people visit Barcelona but miss these 11 places: 📍 La Model: walk the cell bl…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@worktravelbalance",
+        "metric_label": "39.4K views",
+        "age": "7d ago",
+        "excerpt": "I can't believe people visit Barcelona but miss these 11 places: 📍 La Model: walk the cell blocks of the city's old prison, free…",
+        "url": "https://www.tiktok.com/@worktravelbalance/video/7719832384237047062"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-placa-del-rei",
+    "matched_place_id": "wd-barcelona-placa-del-rei",
+    "name": "plaça del Rei",
+    "city_slug": "barcelona",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Spain",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.38413,
+    "lon": 2.17744,
+    "buzz_score": 50,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 39430,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"I can't believe people visit Barcelona but miss these 11 places: 📍 La Model: walk the cell bl…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@worktravelbalance",
+        "metric_label": "39.4K views",
+        "age": "7d ago",
+        "excerpt": "I can't believe people visit Barcelona but miss these 11 places: 📍 La Model: walk the cell blocks of the city's old prison, free…",
+        "url": "https://www.tiktok.com/@worktravelbalance/video/7719832384237047062"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-palau-guell",
+    "matched_place_id": "wd-barcelona-palau-guell",
+    "name": "Palau Güell",
+    "city_slug": "barcelona",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Spain",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.37882,
+    "lon": 2.17439,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 67798,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Barcelona would not be the same without Gaudí ✨ From colourful façades and hidden palaces to…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@viento.liibre",
+        "metric_label": "67.8K views",
+        "age": "5w ago",
+        "excerpt": "Barcelona would not be the same without Gaudí ✨ From colourful façades and hidden palaces to surreal interiors and a fairytale pa…",
+        "url": "https://www.tiktok.com/@viento.liibre/video/7711431844432071968"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-park-guell",
+    "matched_place_id": "wd-barcelona-park-guell",
+    "name": "Park Güell",
+    "city_slug": "barcelona",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Spain",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.413611,
+    "lon": 2.152778,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 67798,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Barcelona would not be the same without Gaudí ✨ From colourful façades and hidden palaces to…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@viento.liibre",
+        "metric_label": "67.8K views",
+        "age": "5w ago",
+        "excerpt": "Barcelona would not be the same without Gaudí ✨ From colourful façades and hidden palaces to surreal interiors and a fairytale pa…",
+        "url": "https://www.tiktok.com/@viento.liibre/video/7711431844432071968"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-disfrutar",
+    "matched_place_id": "mich-barcelona-disfrutar",
+    "name": "Disfrutar",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Spain",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "est_cost_usd": 260,
+    "lat": 41.387976,
+    "lon": 2.153037,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 54599,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"📍Ubicado Frente a la plaza Buenos Aires, en Barcelona. Es un lugar en Barcelona donde puedes…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@nebraskitaa",
+        "metric_label": "54.6K views",
+        "age": "2mo ago",
+        "excerpt": "📍Ubicado Frente a la plaza Buenos Aires, en Barcelona. Es un lugar en Barcelona donde puedes reunirte, trabajar y disfrutar de un…",
+        "url": "https://www.tiktok.com/@nebraskitaa/video/7705077641606466836"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-barcelona-cathedral",
+    "matched_place_id": null,
+    "name": "Barcelona Cathedral",
+    "city_slug": "barcelona",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "El Born & Gothic Quarter",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 41.384513,
+    "lon": 2.175754,
+    "buzz_score": 46,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around El Born & Gothic Quarter.",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#30 in El Born & Gothic Quarter",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in El Born & Gothic Quarter (0.3mi · Pla de la Seu s/n)",
+        "url": "https://www.instagram.com/explore/locations/115073721842062/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-angle",
+    "matched_place_id": "mich-barcelona-angle",
+    "name": "Angle",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Spain",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "est_cost_usd": 260,
+    "lat": 41.388267,
+    "lon": 2.159702,
+    "buzz_score": 45,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 91088,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Everyone walks the Gothic Quarter in Barcelona, but most miss its best hidden gems... Save th…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@worktravelbalance",
+        "metric_label": "91.1K views",
+        "age": "5mo ago",
+        "excerpt": "Everyone walks the Gothic Quarter in Barcelona, but most miss its best hidden gems... Save this video for later - get my city gui…",
+        "url": "https://www.tiktok.com/@worktravelbalance/video/7663853864705150230"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-hofmann",
+    "matched_place_id": "mich-barcelona-hofmann",
+    "name": "Hofmann",
+    "city_slug": "barcelona",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Spain",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 125,
+    "lat": 41.397171,
+    "lon": 2.153061,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 24785,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Viral in 📍 hofmann This dessert was so fall we had to get it 😏 love love love their fancy des…\"",
+    "score_breakdown": {
+      "volume": 14,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@silly.girl.guide",
+        "metric_label": "24.8K views",
+        "age": "2mo ago",
+        "excerpt": "Viral #bakeries in #barcelona 📍 hofmann This dessert was so fall we had to get it 😏 love love love their fancy desserts like this…",
+        "url": "https://www.tiktok.com/@silly.girl.guide/video/7703666101720222998"
+      }
+    ]
+  }
+]

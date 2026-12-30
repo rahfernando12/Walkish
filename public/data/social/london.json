@@ -5,53 +5,55 @@
     "name": "Borough Market",
     "city_slug": "london",
     "category": "sight",
+    "sub_category": "things_to_do",
     "subtype": "market",
     "neighborhood": "Southwark",
     "price_tier": 1,
     "price_label": "$",
-    "lat": 51.505676,
-    "lon": -0.0911,
-    "buzz_score": 90,
+    "est_cost_usd": 0,
+    "lat": 51.505581,
+    "lon": -0.090198,
+    "buzz_score": 97,
     "is_hot": true,
-    "creator_count": 2,
-    "video_count": 353,
-    "total_views": 0,
+    "creator_count": 4,
+    "video_count": 320,
+    "total_views": 4887447,
     "platforms": [
       "instagram",
-      "reddit"
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "Noted on Instagram & Reddit: \"First Time Travelling to London - Overwhelmed by options\"",
-    "guide_match": null,
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Best London Street Food at Borough Market (1,000 Years Old!!)\"",
     "score_breakdown": {
       "volume": 43,
-      "reach": 29,
-      "multi_platform": 8,
+      "reach": 34,
+      "multi_platform": 10,
       "recency": 10
     },
     "top_mentions": [
       {
+        "platform": "tiktok",
+        "handle": "@chewyorkcity",
+        "metric_label": "2.2M views",
+        "age": "6mo ago",
+        "excerpt": "Trying all the foods that came up on my FYP in London 🇬🇧 Which spots did I miss?? #londonfood #londonitinerary",
+        "url": "https://www.tiktok.com/@chewyorkcity/video/7658021151515364621"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mark Wiens",
+        "metric_label": "2.4M views",
+        "age": "4w ago",
+        "excerpt": "Best London Street Food at Borough Market (1,000 Years Old!!)",
+        "url": "https://www.youtube.com/watch?v=8frIFTQJg1c"
+      },
+      {
         "platform": "instagram",
         "handle": "Instagram Places",
-        "metric_label": "#3 in Borough Market & Southwark",
+        "metric_label": "#2 in Borough Market & Southwark",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark",
-        "url": "https://www.instagram.com/explore/locations/322912337786720/"
-      },
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "48 upvotes",
-        "age": "3mo ago",
-        "excerpt": "London Food! Help me cut this list!",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
-      },
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "2 upvotes",
-        "age": "11mo ago",
-        "excerpt": "First Time Travelling to London - Overwhelmed by options!",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1qql5tv/first_time_travelling_to_london_overwhelmed_by/"
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (Winchester Walk)",
+        "url": "https://www.instagram.com/explore/locations/126162914911117/"
       }
     ]
   },
@@ -61,75 +63,55 @@
     "name": "Borough Road Gallery",
     "city_slug": "london",
     "category": "sight",
+    "sub_category": "things_to_do",
     "subtype": "museum",
     "neighborhood": "Borough Market & Southwark",
     "price_tier": 2,
     "price_label": "$$",
+    "est_cost_usd": 20,
     "lat": 51.505485,
     "lon": -0.090737,
-    "buzz_score": 82,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 379,
-    "total_views": 0,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 541851,
     "platforms": [
-      "instagram"
+      "instagram",
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Borough Market & Southwark.",
     "score_breakdown": {
-      "volume": 40,
-      "reach": 29,
-      "multi_platform": 3,
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
       "recency": 10
     },
     "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@aton_of_food",
+        "metric_label": "373.9K views",
+        "age": "4w ago",
+        "excerpt": "London’s New American Pie Hatch 🥧 Welcome back to East Has Got That Juice (S1EP6) the series we are discovering some of the best…",
+        "url": "https://www.tiktok.com/@aton_of_food/video/7715413779298667798"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jess Ellis",
+        "metric_label": "46.1K views",
+        "age": "4w ago",
+        "excerpt": "Don’t Visit Borough Market, Do This | Bermondsey Guide — Cafés, Markets & Local Gems",
+        "url": "https://www.youtube.com/watch?v=arZJemJVqgw"
+      },
       {
         "platform": "instagram",
         "handle": "Instagram Places",
         "metric_label": "#1 in Borough Market & Southwark",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (8 Southwark Street)",
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (8 Southwark Street)",
         "url": "https://www.instagram.com/explore/locations/146210155448494/"
-      }
-    ]
-  },
-  {
-    "id": "london-borough-market-kitchen",
-    "matched_place_id": null,
-    "name": "Borough Market Kitchen",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Borough Market & Southwark",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.506099,
-    "lon": -0.090657,
-    "buzz_score": 82,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 365,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 40,
-      "reach": 29,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#2 in Borough Market & Southwark",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (Winchester Walk)",
-        "url": "https://www.instagram.com/explore/locations/126162914911117/"
       }
     ]
   },
@@ -139,36 +121,229 @@
     "name": "Milk & Honey (bar)",
     "city_slug": "london",
     "category": "dining",
-    "subtype": "bar",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
     "neighborhood": "Soho & Covent Garden",
     "price_tier": 2,
     "price_label": "$$",
+    "est_cost_usd": 48,
     "lat": 51.513691,
     "lon": -0.136468,
-    "buzz_score": 81,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 323,
-    "total_views": 0,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 1416370,
     "platforms": [
-      "instagram"
+      "instagram",
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "High social check-in activity around Soho & Covent Garden.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Soho & Covent Garden.",
     "score_breakdown": {
-      "volume": 39,
-      "reach": 29,
-      "multi_platform": 3,
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
       "recency": 10
     },
     "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@exploringlondon.uk",
+        "metric_label": "913K views",
+        "age": "4mo ago",
+        "excerpt": "ad This is Secretly Affordable London, cheap eats around the city where you’d least expect them! This is funkynoodlelondon in Soh…",
+        "url": "https://www.tiktok.com/@exploringlondon.uk/video/7677134961245195552"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Great Big Story",
+        "metric_label": "398.4K views",
+        "age": "4w ago",
+        "excerpt": "Where to Eat in London: The Ultimate Guide",
+        "url": "https://www.youtube.com/watch?v=-BdY_IwN1G0"
+      },
       {
         "platform": "instagram",
         "handle": "Instagram Places",
         "metric_label": "#5 in Soho & Covent Garden",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Soho & Covent Garden (61 Poland Street)",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (61 Poland Street)",
         "url": "https://www.instagram.com/explore/locations/147977628567387/"
+      }
+    ]
+  },
+  {
+    "id": "london-shoreditch-east-london",
+    "matched_place_id": null,
+    "name": "Shoreditch East London",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.523031,
+    "lon": -0.077791,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 1376265,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Shoreditch.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@izruan",
+        "metric_label": "376.3K views",
+        "age": "6mo ago",
+        "excerpt": "Check out this new Shoreditch rooftop bar that allows you have pints + view in old tube carriages! @Village Underground & EartH #…",
+        "url": "https://www.tiktok.com/@izruan/video/7658342332672216322"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Locavore Eats",
+        "metric_label": "882.3K views",
+        "age": "3y ago",
+        "excerpt": "LONDON Food Guide | 15 Great Places to Eat!",
+        "url": "https://www.youtube.com/watch?v=dWlRyYtf1Iw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Shoreditch",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shoreditch",
+        "url": "https://www.instagram.com/explore/locations/294858073871826/"
+      }
+    ]
+  },
+  {
+    "id": "london-owl-and-pussycat",
+    "matched_place_id": null,
+    "name": "Owl and Pussycat",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.524321,
+    "lon": -0.07549,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 1261482,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Shoreditch.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@izruan",
+        "metric_label": "376.3K views",
+        "age": "6mo ago",
+        "excerpt": "Check out this new Shoreditch rooftop bar that allows you have pints + view in old tube carriages! @Village Underground & EartH #…",
+        "url": "https://www.tiktok.com/@izruan/video/7658342332672216322"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Condé Nast Traveler",
+        "metric_label": "771.7K views",
+        "age": "4w ago",
+        "excerpt": "Angela Hartnett’s Favorite Places to Eat in London | Where the Chefs Eat | Condé Nast Traveler",
+        "url": "https://www.youtube.com/watch?v=bKhkG5z5jxU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Shoreditch",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shoreditch (34 Redchurch St)",
+        "url": "https://www.instagram.com/explore/locations/189445027850509/"
+      }
+    ]
+  },
+  {
+    "id": "london-shoreditch-house",
+    "matched_place_id": null,
+    "name": "Shoreditch House",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.52379,
+    "lon": -0.0759,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 963233,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Shoreditch.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@izruan",
+        "metric_label": "376.3K views",
+        "age": "6mo ago",
+        "excerpt": "Check out this new Shoreditch rooftop bar that allows you have pints + view in old tube carriages! @Village Underground & EartH #…",
+        "url": "https://www.tiktok.com/@izruan/video/7658342332672216322"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Harrison Webb",
+        "metric_label": "477.7K views",
+        "age": "4w ago",
+        "excerpt": "I Tried London's Best Date Night Spots",
+        "url": "https://www.youtube.com/watch?v=QRJolaDb7SE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Shoreditch",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shoreditch (Ebor St)",
+        "url": "https://www.instagram.com/explore/locations/117321899027/"
       }
     ]
   },
@@ -178,36 +353,403 @@
     "name": "Monmouth Coffee Company",
     "city_slug": "london",
     "category": "dining",
+    "sub_category": "cafes",
     "subtype": "cafe",
     "neighborhood": "Borough Market & Southwark",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 12,
     "lat": 51.505539,
     "lon": -0.091384,
-    "buzz_score": 81,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 323,
-    "total_views": 0,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 839316,
     "platforms": [
-      "instagram"
+      "instagram",
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Borough Market & Southwark.",
     "score_breakdown": {
-      "volume": 39,
-      "reach": 29,
-      "multi_platform": 3,
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
       "recency": 10
     },
     "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@aton_of_food",
+        "metric_label": "373.9K views",
+        "age": "4w ago",
+        "excerpt": "London’s New American Pie Hatch 🥧 Welcome back to East Has Got That Juice (S1EP6) the series we are discovering some of the best…",
+        "url": "https://www.tiktok.com/@aton_of_food/video/7715413779298667798"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Hannah Ricketts",
+        "metric_label": "360.4K views",
+        "age": "4w ago",
+        "excerpt": "Trying London's MOST POPULAR Food- So You Don't Have To..",
+        "url": "https://www.youtube.com/watch?v=DZKrelx9oMw"
+      },
       {
         "platform": "instagram",
         "handle": "Instagram Places",
         "metric_label": "#5 in Borough Market & Southwark",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (2 Park St)",
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (2 Park St)",
         "url": "https://www.instagram.com/explore/locations/441561982558162/"
+      }
+    ]
+  },
+  {
+    "id": "london-dishoom-shoreditch",
+    "matched_place_id": null,
+    "name": "Dishoom Shoreditch",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.524507,
+    "lon": -0.076549,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 770029,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Shoreditch.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@izruan",
+        "metric_label": "376.3K views",
+        "age": "6mo ago",
+        "excerpt": "Check out this new Shoreditch rooftop bar that allows you have pints + view in old tube carriages! @Village Underground & EartH #…",
+        "url": "https://www.tiktok.com/@izruan/video/7658342332672216322"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Strictly Dumpling",
+        "metric_label": "288.7K views",
+        "age": "4w ago",
+        "excerpt": "Top 25 BEST FOODS in London | ULTIMATE London Food Tour!",
+        "url": "https://www.youtube.com/watch?v=En0rWGJaEHI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Shoreditch",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shoreditch (7 Boundary Street)",
+        "url": "https://www.instagram.com/explore/locations/407724549280956/"
+      }
+    ]
+  },
+  {
+    "id": "london-richard-haward-s-oysters",
+    "matched_place_id": null,
+    "name": "Richard Haward's Oysters",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "sushi",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 125,
+    "lat": 51.505406,
+    "lon": -0.091097,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 529251,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Borough Market & Southwark.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@aton_of_food",
+        "metric_label": "373.9K views",
+        "age": "4w ago",
+        "excerpt": "London’s New American Pie Hatch 🥧 Welcome back to East Has Got That Juice (S1EP6) the series we are discovering some of the best…",
+        "url": "https://www.tiktok.com/@aton_of_food/video/7715413779298667798"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jess Ellis",
+        "metric_label": "46.1K views",
+        "age": "4w ago",
+        "excerpt": "Don’t Visit Borough Market, Do This | Bermondsey Guide — Cafés, Markets & Local Gems",
+        "url": "https://www.youtube.com/watch?v=arZJemJVqgw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (35 Stoney St)",
+        "url": "https://www.instagram.com/explore/locations/226343850709157/"
+      }
+    ]
+  },
+  {
+    "id": "london-wright-brothers",
+    "matched_place_id": null,
+    "name": "Wright Brothers",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.505626,
+    "lon": -0.091298,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 989609,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Borough Market & Southwark.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@aton_of_food",
+        "metric_label": "373.9K views",
+        "age": "4w ago",
+        "excerpt": "London’s New American Pie Hatch 🥧 Welcome back to East Has Got That Juice (S1EP6) the series we are discovering some of the best…",
+        "url": "https://www.tiktok.com/@aton_of_food/video/7715413779298667798"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Eating With Tod",
+        "metric_label": "514.9K views",
+        "age": "4w ago",
+        "excerpt": "WORST vs BEST food at London's Camden Market (Is this market overhyped?)",
+        "url": "https://www.youtube.com/watch?v=5dU9oITOrqo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (11 Stoney Street)",
+        "url": "https://www.instagram.com/explore/locations/126447657407246/"
+      }
+    ]
+  },
+  {
+    "id": "london-portena-london",
+    "matched_place_id": null,
+    "name": "Porteña London",
+    "city_slug": "london",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 51.505395,
+    "lon": -0.090969,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 826716,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Borough Market & Southwark.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@aton_of_food",
+        "metric_label": "373.9K views",
+        "age": "4w ago",
+        "excerpt": "London’s New American Pie Hatch 🥧 Welcome back to East Has Got That Juice (S1EP6) the series we are discovering some of the best…",
+        "url": "https://www.tiktok.com/@aton_of_food/video/7715413779298667798"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Hannah Ricketts",
+        "metric_label": "360.4K views",
+        "age": "4w ago",
+        "excerpt": "Trying London's MOST POPULAR Food- So You Don't Have To..",
+        "url": "https://www.youtube.com/watch?v=DZKrelx9oMw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (Pontifex Wharf Apartments, 36 Stoney Street)",
+        "url": "https://www.instagram.com/explore/locations/141439655891344/"
+      }
+    ]
+  },
+  {
+    "id": "london-boxpark-shoreditch",
+    "matched_place_id": null,
+    "name": "BOXPARK Shoreditch",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.523476,
+    "lon": -0.075759,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 617363,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Shoreditch.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@izruan",
+        "metric_label": "376.3K views",
+        "age": "6mo ago",
+        "excerpt": "Check out this new Shoreditch rooftop bar that allows you have pints + view in old tube carriages! @Village Underground & EartH #…",
+        "url": "https://www.tiktok.com/@izruan/video/7658342332672216322"
+      },
+      {
+        "platform": "youtube",
+        "handle": "heyytheresmile",
+        "metric_label": "140.2K views",
+        "age": "4w ago",
+        "excerpt": "LONDON SOLO TRIP | autumn in london, vintage shopping, notting hill, cozy cafes, good eats",
+        "url": "https://www.youtube.com/watch?v=dKUCOLzHPGo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Shoreditch",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shoreditch (10 Bethnal Green Road)",
+        "url": "https://www.instagram.com/explore/locations/195268303825361/"
+      }
+    ]
+  },
+  {
+    "id": "london-soho-radio",
+    "matched_place_id": null,
+    "name": "Soho Radio",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.513375,
+    "lon": -0.136188,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 574097,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Soho & Covent Garden.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@alexandraaemily",
+        "metric_label": "62.3K views",
+        "age": "4mo ago",
+        "excerpt": "Cool Girl Stays: there’s a new IT girl in London, and her name is Templeton Gardens in Earl’s Court. This luxury London hotel is…",
+        "url": "https://www.tiktok.com/@alexandraaemily/video/7680625640197999894"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Great Big Story",
+        "metric_label": "398.4K views",
+        "age": "4w ago",
+        "excerpt": "Where to Eat in London: The Ultimate Guide",
+        "url": "https://www.youtube.com/watch?v=-BdY_IwN1G0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (33 Broadwick Street)",
+        "url": "https://www.instagram.com/explore/locations/906051703066687/"
       }
     ]
   },
@@ -217,83 +759,287 @@
     "name": "Restaurant & Takeaway Staff",
     "city_slug": "london",
     "category": "dining",
+    "sub_category": "restaurants",
     "subtype": "bistro",
     "neighborhood": "London",
     "price_tier": 2,
     "price_label": "$$",
+    "est_cost_usd": 48,
     "lat": 51.420294,
     "lon": -0.296553,
-    "buzz_score": 80,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 309,
-    "total_views": 0,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 566812,
     "platforms": [
-      "instagram"
+      "instagram",
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "High social check-in activity around London restaurant.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around London restaurant.",
     "score_breakdown": {
-      "volume": 38,
-      "reach": 29,
-      "multi_platform": 3,
+      "volume": 40,
+      "reach": 32,
+      "multi_platform": 10,
       "recency": 10
     },
     "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@phoodndrinx",
+        "metric_label": "293K views",
+        "age": "4mo ago",
+        "excerpt": "Hands down THE BEST breakfast burrito in London 🫦",
+        "url": "https://www.tiktok.com/@phoodndrinx/video/7684942510526958850"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TOPJAW",
+        "metric_label": "173K views",
+        "age": "1y ago",
+        "excerpt": "4 Best New Restaurants in London",
+        "url": "https://www.youtube.com/watch?v=jIEhjCAUuCc"
+      },
       {
         "platform": "instagram",
         "handle": "Instagram Places",
         "metric_label": "#6 in London restaurant",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in London restaurant",
+        "excerpt": "Top-tagged Instagram spot in London restaurant",
         "url": "https://www.instagram.com/explore/locations/112775538066041/"
       }
     ]
   },
   {
-    "id": "london-london-eye",
-    "matched_place_id": "wd-london-london-eye",
-    "name": "London Eye",
+    "id": "london-social-eating-house",
+    "matched_place_id": null,
+    "name": "Social Eating House",
     "city_slug": "london",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "London",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.503333,
-    "lon": -0.119722,
-    "buzz_score": 80,
-    "is_hot": false,
-    "creator_count": 2,
-    "video_count": 226,
-    "total_views": 0,
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.513857,
+    "lon": -0.13665,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 379518,
     "platforms": [
-      "instagram"
+      "instagram",
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "Iconic Landmark favorite on Instagram: \"From street food to chic dining, options are endless in London 😋 Which one would you choose ? 👇\"",
-    "guide_match": "Iconic Landmark",
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Soho & Covent Garden.",
     "score_breakdown": {
-      "volume": 39,
-      "reach": 28,
-      "multi_platform": 3,
+      "volume": 41,
+      "reach": 31,
+      "multi_platform": 10,
       "recency": 10
     },
     "top_mentions": [
       {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#12 in London bakery",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in London bakery (Riverside Building, County Hall, Westminster Bridge Rd, County Hall, Westminster Bridge Rd)",
-        "url": "https://www.instagram.com/explore/locations/51878489215/"
+        "platform": "tiktok",
+        "handle": "@eat.snack.repeat",
+        "metric_label": "150.5K views",
+        "age": "4mo ago",
+        "excerpt": "5 of my favourite dessert spots in London 🍨 The variety of sweet treats in London is unmatched… @Puffy Cookies @bigkidicecream @M…",
+        "url": "https://www.tiktok.com/@eat.snack.repeat/video/7676436380930641174"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Riri Travels",
+        "metric_label": "119.8K views",
+        "age": "4w ago",
+        "excerpt": "A Different Side of London 🇬🇧 Secret Gardens, Cozy Cafés & Vintage Cinema",
+        "url": "https://www.youtube.com/watch?v=72QBUyLADWg"
       },
       {
         "platform": "instagram",
-        "handle": "@atelierdekinza",
-        "metric_label": "2 comments",
-        "age": "7w ago",
-        "excerpt": "From street food to chic dining, options are endless in London 😋 Which one would you choose ? 👇",
-        "url": "https://www.instagram.com/p/DfjzKxwjpoW/"
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (58 Poland Street)",
+        "url": "https://www.instagram.com/explore/locations/232621020227254/"
+      }
+    ]
+  },
+  {
+    "id": "london-john-snow-public-house",
+    "matched_place_id": null,
+    "name": "John Snow (public house)",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.513299,
+    "lon": -0.13665,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 366918,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Soho & Covent Garden.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@eat.snack.repeat",
+        "metric_label": "150.5K views",
+        "age": "4mo ago",
+        "excerpt": "5 of my favourite dessert spots in London 🍨 The variety of sweet treats in London is unmatched… @Puffy Cookies @bigkidicecream @M…",
+        "url": "https://www.tiktok.com/@eat.snack.repeat/video/7676436380930641174"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Riri Travels",
+        "metric_label": "119.8K views",
+        "age": "4w ago",
+        "excerpt": "A Different Side of London 🇬🇧 Secret Gardens, Cozy Cafés & Vintage Cinema",
+        "url": "https://www.youtube.com/watch?v=72QBUyLADWg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (39 Broadwick Street)",
+        "url": "https://www.instagram.com/explore/locations/577764122307171/"
+      }
+    ]
+  },
+  {
+    "id": "london-star-garter",
+    "matched_place_id": null,
+    "name": "Star & Garter",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.51366,
+    "lon": -0.136526,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 230262,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Soho & Covent Garden.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@igorfain",
+        "metric_label": "9.6K views",
+        "age": "6mo ago",
+        "excerpt": "This is probably one of the most magnificent restaurants in London, hidden inside one of the city's most luxurious five-star hote…",
+        "url": "https://www.tiktok.com/@igorfain/video/7663087159120907542"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Riri Travels",
+        "metric_label": "119.8K views",
+        "age": "4w ago",
+        "excerpt": "A Different Side of London 🇬🇧 Secret Gardens, Cozy Cafés & Vintage Cinema",
+        "url": "https://www.youtube.com/watch?v=72QBUyLADWg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (62 Poland Street)",
+        "url": "https://www.instagram.com/explore/locations/102574945523893/"
+      }
+    ]
+  },
+  {
+    "id": "london-smiths-hair-beauty-soho",
+    "matched_place_id": null,
+    "name": "Smiths Hair & Beauty Soho",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.513914,
+    "lon": -0.136584,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 221862,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Soho & Covent Garden.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@igorfain",
+        "metric_label": "9.6K views",
+        "age": "6mo ago",
+        "excerpt": "This is probably one of the most magnificent restaurants in London, hidden inside one of the city's most luxurious five-star hote…",
+        "url": "https://www.tiktok.com/@igorfain/video/7663087159120907542"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Riri Travels",
+        "metric_label": "119.8K views",
+        "age": "4w ago",
+        "excerpt": "A Different Side of London 🇬🇧 Secret Gardens, Cozy Cafés & Vintage Cinema",
+        "url": "https://www.youtube.com/watch?v=72QBUyLADWg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (57 Poland Street)",
+        "url": "https://www.instagram.com/explore/locations/308597315862035/"
       }
     ]
   },
@@ -302,37 +1048,153 @@
     "matched_place_id": null,
     "name": "Roast",
     "city_slug": "london",
-    "category": "sight",
-    "subtype": "landmark",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
     "neighborhood": "Borough Market & Southwark",
-    "price_tier": 1,
-    "price_label": "$",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
     "lat": 51.50563,
     "lon": -0.091222,
-    "buzz_score": 78,
+    "buzz_score": 85,
     "is_hot": false,
-    "creator_count": 1,
-    "video_count": 267,
-    "total_views": 0,
+    "creator_count": 2,
+    "video_count": 230,
+    "total_views": 2440612,
     "platforms": [
-      "instagram"
+      "instagram",
+      "youtube"
     ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Borough Market & Southwark.",
     "score_breakdown": {
-      "volume": 37,
-      "reach": 28,
-      "multi_platform": 3,
+      "volume": 36,
+      "reach": 31,
+      "multi_platform": 8,
       "recency": 10
     },
     "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Mark Wiens",
+        "metric_label": "2.4M views",
+        "age": "4w ago",
+        "excerpt": "Best London Street Food at Borough Market (1,000 Years Old!!)",
+        "url": "https://www.youtube.com/watch?v=8frIFTQJg1c"
+      },
       {
         "platform": "instagram",
         "handle": "Instagram Places",
         "metric_label": "#9 in Borough Market & Southwark",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (The Floral Hall, Stoney St)",
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (The Floral Hall, Stoney St)",
         "url": "https://www.instagram.com/explore/locations/543150642393724/"
+      }
+    ]
+  },
+  {
+    "id": "london-kate-macgarry",
+    "matched_place_id": null,
+    "name": "Kate MacGarry",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.52474,
+    "lon": -0.075566,
+    "buzz_score": 76,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 230,
+    "total_views": 91420,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Shoreditch.",
+    "score_breakdown": {
+      "volume": 34,
+      "reach": 24,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Jay Influencer - The Luxury Travel Consultant",
+        "metric_label": "3.2K views",
+        "age": "1y ago",
+        "excerpt": "The Top 20 BEST (Fine Dining) Restaurants in London, UK (2026)",
+        "url": "https://www.youtube.com/watch?v=eAx8b2wLG1g"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Shoreditch",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shoreditch (27 Old Nichol St)",
+        "url": "https://www.instagram.com/explore/locations/405915362796718/"
+      }
+    ]
+  },
+  {
+    "id": "london-fred-bakery",
+    "matched_place_id": null,
+    "name": "Fred Bakery",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "London",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 51.516497,
+    "lon": -0.141519,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 1121821,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"Prettiest pastries in the prettiest cafe 🥐🥹🍂 📍Fred Bakery (Invite) …\"",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 27,
+      "multi_platform": 8,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@liza_kayyy",
+        "metric_label": "88.9K views",
+        "age": "2mo ago",
+        "excerpt": "Prettiest pastries in the prettiest cafe 🥐🥹🍂 📍Fred Bakery (Invite) #londoncafe #londonbakery #londonlife #Lifestyle #londonhotspo…",
+        "url": "https://www.tiktok.com/@liza_kayyy/video/7705852737900055840"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mark Wiens",
+        "metric_label": "994.1K views",
+        "age": "6mo ago",
+        "excerpt": "We Ate London's BEST FOOD in 24 Hours! (Ultimate British Food Tour)",
+        "url": "https://www.youtube.com/watch?v=VlYD4iSEe-4"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@_withsof",
+        "metric_label": "38.9K views",
+        "age": "2mo ago",
+        "excerpt": "One of the prettiest bakeries in London... but is it actually worth it? 👀 Continuing my hunt for London’s best cafe spots with Fr…",
+        "url": "https://www.tiktok.com/@_withsof/video/7698360176084061458"
       }
     ]
   },
@@ -342,25 +1204,26 @@
     "name": "SEA LIFE London Aquarium™",
     "city_slug": "london",
     "category": "sight",
-    "subtype": "landmark",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
     "neighborhood": "London",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 0,
     "lat": 51.501603,
     "lon": -0.119404,
-    "buzz_score": 78,
+    "buzz_score": 61,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 267,
-    "total_views": 0,
+    "video_count": 229,
+    "total_views": 88200,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around local cafes & bakeries.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around London bakery.",
     "score_breakdown": {
-      "volume": 37,
-      "reach": 28,
+      "volume": 27,
+      "reach": 21,
       "multi_platform": 3,
       "recency": 10
     },
@@ -370,8 +1233,48 @@
         "handle": "Instagram Places",
         "metric_label": "#9 in London bakery",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in London bakery (Riverside Building  County Hall, Westminster Bridge Road)",
+        "excerpt": "Top-tagged Instagram spot in London bakery (Riverside Building  County Hall, Westminster Bridge Road)",
         "url": "https://www.instagram.com/explore/locations/127759097240561/"
+      }
+    ]
+  },
+  {
+    "id": "london-the-blind-pig",
+    "matched_place_id": null,
+    "name": "The Blind Pig",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.513862,
+    "lon": -0.136528,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 229,
+    "total_views": 88200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Soho & Covent Garden.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (19 Mortimer Street)",
+        "url": "https://www.instagram.com/explore/locations/151998078167689/"
       }
     ]
   },
@@ -381,25 +1284,26 @@
     "name": "Bistrot Walluc",
     "city_slug": "london",
     "category": "dining",
+    "sub_category": "restaurants",
     "subtype": "bistro",
     "neighborhood": "Shoreditch",
     "price_tier": 2,
     "price_label": "$$",
+    "est_cost_usd": 48,
     "lat": 51.524343,
     "lon": -0.075248,
-    "buzz_score": 77,
+    "buzz_score": 59,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 253,
-    "total_views": 0,
+    "video_count": 217,
+    "total_views": 84000,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Shoreditch.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Shoreditch.",
     "score_breakdown": {
-      "volume": 36,
-      "reach": 28,
+      "volume": 25,
+      "reach": 21,
       "multi_platform": 3,
       "recency": 10
     },
@@ -409,36 +1313,37 @@
         "handle": "Instagram Places",
         "metric_label": "#10 in Shoreditch",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Shoreditch (40 Redchurch St)",
+        "excerpt": "Top-tagged Instagram spot in Shoreditch (40 Redchurch St)",
         "url": "https://www.instagram.com/explore/locations/104393088046950/"
       }
     ]
   },
   {
-    "id": "london-national-portrait-gallery",
-    "matched_place_id": "wd-london-national-portrait-gallery",
-    "name": "National Portrait Gallery",
+    "id": "london-national-gallery",
+    "matched_place_id": null,
+    "name": "National Gallery",
     "city_slug": "london",
     "category": "sight",
+    "sub_category": "things_to_do",
     "subtype": "museum",
     "neighborhood": "London",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.509444,
-    "lon": -0.128056,
-    "buzz_score": 77,
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 51.508855,
+    "lon": -0.128279,
+    "buzz_score": 59,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 253,
-    "total_views": 0,
+    "video_count": 217,
+    "total_views": 84000,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Top Attraction favorite among top-tagged spots in local cafes & bakeries.",
-    "guide_match": "Top Attraction",
+    "viral_hook": "Top-tagged Instagram favorite around London bakery.",
     "score_breakdown": {
-      "volume": 36,
-      "reach": 28,
+      "volume": 25,
+      "reach": 21,
       "multi_platform": 3,
       "recency": 10
     },
@@ -448,7 +1353,7 @@
         "handle": "Instagram Places",
         "metric_label": "#10 in London bakery",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in London bakery (Trafalgar Square)",
+        "excerpt": "Top-tagged Instagram spot in London bakery (Trafalgar Square)",
         "url": "https://www.instagram.com/explore/locations/83395535556/"
       }
     ]
@@ -459,25 +1364,26 @@
     "name": "Boundary Rooftop",
     "city_slug": "london",
     "category": "dining",
-    "subtype": "bar",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
     "neighborhood": "Shoreditch",
     "price_tier": 2,
     "price_label": "$$",
+    "est_cost_usd": 48,
     "lat": 51.524385,
     "lon": -0.076327,
-    "buzz_score": 77,
+    "buzz_score": 57,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 239,
-    "total_views": 0,
+    "video_count": 205,
+    "total_views": 79800,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Shoreditch.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Shoreditch.",
     "score_breakdown": {
-      "volume": 36,
-      "reach": 28,
+      "volume": 25,
+      "reach": 19,
       "multi_platform": 3,
       "recency": 10
     },
@@ -487,7 +1393,7 @@
         "handle": "Instagram Places",
         "metric_label": "#11 in Shoreditch",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Shoreditch (2-4 Boundary Street)",
+        "excerpt": "Top-tagged Instagram spot in Shoreditch (2-4 Boundary Street)",
         "url": "https://www.instagram.com/explore/locations/142865945724034/"
       }
     ]
@@ -498,25 +1404,26 @@
     "name": "Furness fish market",
     "city_slug": "london",
     "category": "sight",
+    "sub_category": "things_to_do",
     "subtype": "market",
     "neighborhood": "Borough Market & Southwark",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 0,
     "lat": 51.50559,
     "lon": -0.090438,
-    "buzz_score": 77,
+    "buzz_score": 57,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 239,
-    "total_views": 0,
+    "video_count": 205,
+    "total_views": 79800,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Borough Market & Southwark.",
     "score_breakdown": {
-      "volume": 36,
-      "reach": 28,
+      "volume": 25,
+      "reach": 19,
       "multi_platform": 3,
       "recency": 10
     },
@@ -526,36 +1433,37 @@
         "handle": "Instagram Places",
         "metric_label": "#11 in Borough Market & Southwark",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (Borough Market, 8 Southwark St)",
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (Borough Market, 8 Southwark St)",
         "url": "https://www.instagram.com/explore/locations/102117616241835/"
       }
     ]
   },
   {
-    "id": "london-bourough-market-london",
+    "id": "london-tapas-brindisa-soho",
     "matched_place_id": null,
-    "name": "Bourough Market London",
+    "name": "Tapas Brindisa Soho",
     "city_slug": "london",
-    "category": "sight",
-    "subtype": "market",
-    "neighborhood": "Borough Market & Southwark",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.505503,
-    "lon": -0.090425,
-    "buzz_score": 76,
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.513452,
+    "lon": -0.136549,
+    "buzz_score": 57,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 225,
-    "total_views": 0,
+    "video_count": 205,
+    "total_views": 79800,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Soho & Covent Garden.",
     "score_breakdown": {
-      "volume": 35,
-      "reach": 28,
+      "volume": 25,
+      "reach": 19,
       "multi_platform": 3,
       "recency": 10
     },
@@ -563,10 +1471,170 @@
       {
         "platform": "instagram",
         "handle": "Instagram Places",
-        "metric_label": "#12 in Borough Market & Southwark",
+        "metric_label": "#11 in Soho & Covent Garden",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (8 Southwark Street)",
-        "url": "https://www.instagram.com/explore/locations/477362395712512/"
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (46 Broadwick Street)",
+        "url": "https://www.instagram.com/explore/locations/141400402713049/"
+      }
+    ]
+  },
+  {
+    "id": "london-broadwick-soho",
+    "matched_place_id": null,
+    "name": "Broadwick Soho",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.513897,
+    "lon": -0.13513,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Soho & Covent Garden.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (20 Broadwick St)",
+        "url": "https://www.instagram.com/explore/locations/103600678706818/"
+      }
+    ]
+  },
+  {
+    "id": "london-the-official-london-eye",
+    "matched_place_id": null,
+    "name": "The Official London Eye",
+    "city_slug": "london",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "London",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 51.503267,
+    "lon": -0.1195,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around London bakery.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in London bakery",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in London bakery (Riverside Building, County Hall, Westminster Bridge Rd, County Hall, Westminster Bridge Rd)",
+        "url": "https://www.instagram.com/explore/locations/51878489215/"
+      }
+    ]
+  },
+  {
+    "id": "london-timothy-everest-redchurch",
+    "matched_place_id": null,
+    "name": "Timothy Everest Redchurch",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.524445,
+    "lon": -0.075392,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Shoreditch.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Shoreditch",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shoreditch (37 Redchurch St)",
+        "url": "https://www.instagram.com/explore/locations/112369052145632/"
+      }
+    ]
+  },
+  {
+    "id": "london-house-party",
+    "matched_place_id": null,
+    "name": "House Party",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.513749,
+    "lon": -0.136592,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Soho & Covent Garden.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (61 Poland St)",
+        "url": "https://www.instagram.com/explore/locations/255928070928357/"
       }
     ]
   },
@@ -576,25 +1644,26 @@
     "name": "London Bridge",
     "city_slug": "london",
     "category": "sight",
-    "subtype": "landmark",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
     "neighborhood": "Borough Market & Southwark",
-    "price_tier": 1,
-    "price_label": "$",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
     "lat": 51.508088,
     "lon": -0.087673,
-    "buzz_score": 76,
+    "buzz_score": 56,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 211,
-    "total_views": 0,
+    "video_count": 181,
+    "total_views": 71400,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Borough Market & Southwark.",
     "score_breakdown": {
-      "volume": 35,
-      "reach": 28,
+      "volume": 24,
+      "reach": 19,
       "multi_platform": 3,
       "recency": 10
     },
@@ -604,84 +1673,117 @@
         "handle": "Instagram Places",
         "metric_label": "#13 in Borough Market & Southwark",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (King William St)",
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (King William St)",
         "url": "https://www.instagram.com/explore/locations/1081444665061027/"
       }
     ]
   },
   {
-    "id": "london-buns-from-home",
+    "id": "london-arthur-hooper-s",
     "matched_place_id": null,
-    "name": "Buns From Home",
+    "name": "Arthur Hooper's",
     "city_slug": "london",
     "category": "dining",
-    "subtype": "bakery",
-    "neighborhood": "Notting Hill",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.516147,
-    "lon": -0.204471,
-    "buzz_score": 73,
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.505355,
+    "lon": -0.091171,
+    "buzz_score": 54,
     "is_hot": false,
-    "creator_count": 2,
-    "video_count": 2,
-    "total_views": 0,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
     "platforms": [
-      "reddit",
-      "tiktok"
+      "instagram"
     ],
-    "viral_hook": "Noted on Reddit & TikTok: \"London Food! Help me cut this list\"",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Borough Market & Southwark.",
     "score_breakdown": {
-      "volume": 30,
-      "reach": 29,
-      "multi_platform": 8,
-      "recency": 6
+      "volume": 22,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
     },
     "top_mentions": [
       {
-        "platform": "tiktok",
-        "handle": "@martinisandmunch",
-        "metric_label": "4.7K likes",
-        "age": "3mo ago",
-        "excerpt": "📍Best Bakeries in LONDON Pastries are my friends, I LOVE them!! I do think the bakery scene and queue is getting out of control i…",
-        "url": "https://www.tiktok.com/@martinisandmunch/video/7693984750167395606"
-      },
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (8 Stoney St, London Brg)",
+        "url": "https://www.instagram.com/explore/locations/301353146967164/"
+      }
+    ]
+  },
+  {
+    "id": "london-hearst-magazines-uk",
+    "matched_place_id": null,
+    "name": "Hearst Magazines UK",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.513077,
+    "lon": -0.137072,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Soho & Covent Garden.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "48 upvotes",
-        "age": "3mo ago",
-        "excerpt": "London Food! Help me cut this list!",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (33 Broadwick Street)",
+        "url": "https://www.instagram.com/explore/locations/215560669357752/"
       }
     ]
   },
   {
     "id": "london-london-zoo",
-    "matched_place_id": "wd-london-london-zoo",
+    "matched_place_id": null,
     "name": "London Zoo",
     "city_slug": "london",
     "category": "sight",
-    "subtype": "landmark",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
     "neighborhood": "London",
     "price_tier": 1,
     "price_label": "$",
-    "lat": 51.535556,
-    "lon": -0.155833,
-    "buzz_score": 73,
+    "est_cost_usd": 0,
+    "lat": 51.535287,
+    "lon": -0.153435,
+    "buzz_score": 54,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 183,
-    "total_views": 0,
+    "video_count": 157,
+    "total_views": 63000,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Top Attraction favorite among top-tagged spots in local cafes & bakeries.",
-    "guide_match": "Top Attraction",
+    "viral_hook": "Top-tagged Instagram favorite around London bakery.",
     "score_breakdown": {
-      "volume": 33,
-      "reach": 27,
+      "volume": 22,
+      "reach": 19,
       "multi_platform": 3,
       "recency": 10
     },
@@ -691,36 +1793,37 @@
         "handle": "Instagram Places",
         "metric_label": "#15 in London bakery",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in London bakery (Outer Circle, Regent's Park, London NW1 4RY)",
+        "excerpt": "Top-tagged Instagram spot in London bakery (Outer Circle, Regent's Park, London NW1 4RY)",
         "url": "https://www.instagram.com/explore/locations/143443692358764/"
       }
     ]
   },
   {
-    "id": "london-borough-market-london",
+    "id": "london-shuffle-club",
     "matched_place_id": null,
-    "name": "Borough Market London",
+    "name": "Shuffle Club",
     "city_slug": "london",
-    "category": "sight",
-    "subtype": "market",
-    "neighborhood": "Borough Market & Southwark",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.505368,
-    "lon": -0.090815,
-    "buzz_score": 71,
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.523985,
+    "lon": -0.075094,
+    "buzz_score": 54,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 141,
-    "total_views": 0,
+    "video_count": 157,
+    "total_views": 63000,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Shoreditch.",
     "score_breakdown": {
-      "volume": 31,
-      "reach": 27,
+      "volume": 22,
+      "reach": 19,
       "multi_platform": 3,
       "recency": 10
     },
@@ -728,10 +1831,370 @@
       {
         "platform": "instagram",
         "handle": "Instagram Places",
-        "metric_label": "#18 in Borough Market & Southwark",
+        "metric_label": "#15 in Shoreditch",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark",
-        "url": "https://www.instagram.com/explore/locations/379136185439921/"
+        "excerpt": "Top-tagged Instagram spot in Shoreditch (19 Bethnal Grn Rd)",
+        "url": "https://www.instagram.com/explore/locations/899195403544826/"
+      }
+    ]
+  },
+  {
+    "id": "london-the-ivy-london",
+    "matched_place_id": null,
+    "name": "The Ivy London",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.513662,
+    "lon": -0.13561,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Soho & Covent Garden.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden",
+        "url": "https://www.instagram.com/explore/locations/101539997895995/"
+      }
+    ]
+  },
+  {
+    "id": "london-aesop",
+    "matched_place_id": null,
+    "name": "Aesop",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.524282,
+    "lon": -0.074255,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Shoreditch.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Shoreditch",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shoreditch (9 Club Row)",
+        "url": "https://www.instagram.com/explore/locations/123578791130958/"
+      }
+    ]
+  },
+  {
+    "id": "london-le-marche-du-quartier",
+    "matched_place_id": null,
+    "name": "Le Marché Du Quartier",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.505468,
+    "lon": -0.091086,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Borough Market & Southwark.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (7 Stoney Street)",
+        "url": "https://www.instagram.com/explore/locations/710361109086129/"
+      }
+    ]
+  },
+  {
+    "id": "london-ovo-shop",
+    "matched_place_id": null,
+    "name": "Ovo Shop",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.513609,
+    "lon": -0.136202,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Soho & Covent Garden.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (1c Poland Street)",
+        "url": "https://www.instagram.com/explore/locations/907046842789694/"
+      }
+    ]
+  },
+  {
+    "id": "london-black-blue",
+    "matched_place_id": null,
+    "name": "Black & Blue",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.505817,
+    "lon": -0.0915,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Borough Market & Southwark.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (1-2 Rochester Walk)",
+        "url": "https://www.instagram.com/explore/locations/155085447842603/"
+      }
+    ]
+  },
+  {
+    "id": "london-mother-london",
+    "matched_place_id": null,
+    "name": "Mother London",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.524317,
+    "lon": -0.076093,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Shoreditch.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Shoreditch",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shoreditch (10 Redchurch St)",
+        "url": "https://www.instagram.com/explore/locations/132402170144511/"
+      }
+    ]
+  },
+  {
+    "id": "london-sai-dal-1923-uk",
+    "matched_place_id": null,
+    "name": "Sai dal 1923 UK",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.513172,
+    "lon": -0.13674,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Soho & Covent Garden.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (41 Broadwick Street)",
+        "url": "https://www.instagram.com/explore/locations/1389627731285431/"
+      }
+    ]
+  },
+  {
+    "id": "london-leon-soho",
+    "matched_place_id": null,
+    "name": "Leon Soho",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.513476,
+    "lon": -0.136298,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Soho & Covent Garden.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 16,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden",
+        "url": "https://www.instagram.com/explore/locations/252798864836759/"
+      }
+    ]
+  },
+  {
+    "id": "london-albion",
+    "matched_place_id": null,
+    "name": "Albion",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.524527,
+    "lon": -0.076405,
+    "buzz_score": 45,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Shoreditch.",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 16,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Shoreditch",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shoreditch (2-4 Boundary St)",
+        "url": "https://www.instagram.com/explore/locations/486791331467775/"
       }
     ]
   },
@@ -741,25 +2204,26 @@
     "name": "The Ivy Soho Brasserie",
     "city_slug": "london",
     "category": "dining",
+    "sub_category": "restaurants",
     "subtype": "bistro",
     "neighborhood": "Soho & Covent Garden",
     "price_tier": 2,
     "price_label": "$$",
+    "est_cost_usd": 48,
     "lat": 51.513742,
     "lon": -0.135758,
-    "buzz_score": 69,
+    "buzz_score": 45,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 113,
-    "total_views": 0,
+    "video_count": 97,
+    "total_views": 42000,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Soho & Covent Garden.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Soho & Covent Garden.",
     "score_breakdown": {
-      "volume": 30,
-      "reach": 26,
+      "volume": 16,
+      "reach": 16,
       "multi_platform": 3,
       "recency": 10
     },
@@ -769,7 +2233,7 @@
         "handle": "Instagram Places",
         "metric_label": "#20 in Soho & Covent Garden",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Soho & Covent Garden (26-28 Broadwick St)",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (26-28 Broadwick St)",
         "url": "https://www.instagram.com/explore/locations/122943751642544/"
       }
     ]
@@ -780,25 +2244,26 @@
     "name": "The Market Porter",
     "city_slug": "london",
     "category": "sight",
+    "sub_category": "things_to_do",
     "subtype": "market",
     "neighborhood": "Borough Market & Southwark",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 0,
     "lat": 51.505245,
     "lon": -0.09113,
-    "buzz_score": 69,
+    "buzz_score": 45,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 113,
-    "total_views": 0,
+    "video_count": 97,
+    "total_views": 42000,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Borough Market & Southwark.",
     "score_breakdown": {
-      "volume": 30,
-      "reach": 26,
+      "volume": 16,
+      "reach": 16,
       "multi_platform": 3,
       "recency": 10
     },
@@ -808,8 +2273,88 @@
         "handle": "Instagram Places",
         "metric_label": "#20 in Borough Market & Southwark",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (9 Stoney St)",
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (9 Stoney St)",
         "url": "https://www.instagram.com/explore/locations/127281513991013/"
+      }
+    ]
+  },
+  {
+    "id": "london-bob-bob-ricard",
+    "matched_place_id": null,
+    "name": "Bob Bob Ricard",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.512323,
+    "lon": -0.13732,
+    "buzz_score": 44,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Soho & Covent Garden.",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 15,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Soho & Covent Garden",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (1 Upper James St)",
+        "url": "https://www.instagram.com/explore/locations/196600890365557/"
+      }
+    ]
+  },
+  {
+    "id": "london-murdock-london",
+    "matched_place_id": null,
+    "name": "Murdock London",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.524385,
+    "lon": -0.07488,
+    "buzz_score": 44,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Shoreditch.",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 15,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Shoreditch",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shoreditch (46 Redchurch St)",
+        "url": "https://www.instagram.com/explore/locations/108235548528369/"
       }
     ]
   },
@@ -819,25 +2364,26 @@
     "name": "The Ginger Pig",
     "city_slug": "london",
     "category": "sight",
-    "subtype": "landmark",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
     "neighborhood": "Borough Market & Southwark",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 0,
     "lat": 51.505569,
     "lon": -0.091233,
-    "buzz_score": 68,
+    "buzz_score": 44,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 99,
-    "total_views": 0,
+    "video_count": 85,
+    "total_views": 37800,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Borough Market & Southwark.",
     "score_breakdown": {
-      "volume": 29,
-      "reach": 26,
+      "volume": 16,
+      "reach": 15,
       "multi_platform": 3,
       "recency": 10
     },
@@ -847,8 +2393,88 @@
         "handle": "Instagram Places",
         "metric_label": "#21 in Borough Market & Southwark",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (Borough Market, Borough High St)",
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (Borough Market, Borough High St)",
         "url": "https://www.instagram.com/explore/locations/218470611518571/"
+      }
+    ]
+  },
+  {
+    "id": "london-cecconi-s",
+    "matched_place_id": null,
+    "name": "Cecconi's",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shoreditch",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.524436,
+    "lon": -0.074437,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Shoreditch.",
+    "score_breakdown": {
+      "volume": 14,
+      "reach": 15,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Shoreditch",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shoreditch (58-60 Redchurch St)",
+        "url": "https://www.instagram.com/explore/locations/107636150703946/"
+      }
+    ]
+  },
+  {
+    "id": "london-mei-mei",
+    "matched_place_id": null,
+    "name": "Mei Mei",
+    "city_slug": "london",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Borough Market & Southwark",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 51.505729,
+    "lon": -0.091092,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Borough Market & Southwark.",
+    "score_breakdown": {
+      "volume": 14,
+      "reach": 15,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Borough Market & Southwark",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Borough Market & Southwark (Mei Mei, Unit 52 Rochester Walk)",
+        "url": "https://www.instagram.com/explore/locations/110880137013451/"
       }
     ]
   },
@@ -858,25 +2484,26 @@
     "name": "Savours London Restaurant&cafe",
     "city_slug": "london",
     "category": "dining",
+    "sub_category": "cafes",
     "subtype": "cafe",
     "neighborhood": "London",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 12,
     "lat": 51.41718,
     "lon": -0.15202,
-    "buzz_score": 67,
+    "buzz_score": 42,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 85,
-    "total_views": 0,
+    "video_count": 73,
+    "total_views": 33600,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around London restaurant.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around London restaurant.",
     "score_breakdown": {
-      "volume": 28,
-      "reach": 26,
+      "volume": 14,
+      "reach": 15,
       "multi_platform": 3,
       "recency": 10
     },
@@ -886,153 +2513,37 @@
         "handle": "Instagram Places",
         "metric_label": "#22 in London restaurant",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in London restaurant (192 Streatham Rd, Mitcham)",
+        "excerpt": "Top-tagged Instagram spot in London restaurant (192 Streatham Rd, Mitcham)",
         "url": "https://www.instagram.com/explore/locations/628065760390329/"
       }
     ]
   },
   {
-    "id": "london-behind",
-    "matched_place_id": "mich-london-behind",
-    "name": "Behind",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "sushi",
-    "neighborhood": "London Fields",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 51.539231,
-    "lon": -0.057557,
-    "buzz_score": 67,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "viral_hook": "1 Michelin Star favorite on TikTok: \"Canary Wharf’s newest restaurant / bar - Alto 19 🐆 You will find this on the 19th floor of th…\"",
-    "guide_match": "1 Michelin Star",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 34,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@duodine",
-        "metric_label": "36.9K likes",
-        "age": "4w ago",
-        "excerpt": "Canary Wharf’s newest restaurant / bar - Alto 19 🐆 You will find this on the 19th floor of the Locke London and open until 10pm!…",
-        "url": "https://www.tiktok.com/@duodine/video/7712928101474258198"
-      }
-    ]
-  },
-  {
-    "id": "london-kricket",
-    "matched_place_id": "mich-london-kricket",
-    "name": "Kricket",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Soho",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.510769,
-    "lon": -0.135363,
-    "buzz_score": 67,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "viral_hook": "Bib Gourmand favorite on TikTok: \"Canary Wharf’s newest restaurant / bar - Alto 19 🐆 You will find this on the 19th floor of th…\"",
-    "guide_match": "Bib Gourmand",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 34,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@duodine",
-        "metric_label": "36.9K likes",
-        "age": "4w ago",
-        "excerpt": "Canary Wharf’s newest restaurant / bar - Alto 19 🐆 You will find this on the 19th floor of the Locke London and open until 10pm!…",
-        "url": "https://www.tiktok.com/@duodine/video/7712928101474258198"
-      }
-    ]
-  },
-  {
-    "id": "london-the-wolseley",
-    "matched_place_id": "mich-london-the-wolseley",
-    "name": "The Wolseley",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "St James’s",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 51.50746,
-    "lon": -0.141024,
-    "buzz_score": 66,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "viral_hook": "Michelin Selected favorite on TikTok: \"Taste over gimmicks, always. Here are my top five London spots for hot chocolate purists. Fea…\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 35,
-      "multi_platform": 3,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@sibearita",
-        "metric_label": "90.7K likes",
-        "age": "7w ago",
-        "excerpt": "Taste over gimmicks, always. Here are my top five London spots for hot chocolate purists. Featuring: Pierre Marcolini William Cur…",
-        "url": "https://www.tiktok.com/@sibearita/video/7705881521621748995"
-      }
-    ]
-  },
-  {
-    "id": "london-imperial-war-museum-london",
+    "id": "london-temper",
     "matched_place_id": null,
-    "name": "Imperial War Museum London",
+    "name": "Temper",
     "city_slug": "london",
-    "category": "sight",
-    "subtype": "museum",
-    "neighborhood": "London",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Soho & Covent Garden",
     "price_tier": 2,
     "price_label": "$$",
-    "lat": 51.495964,
-    "lon": -0.108643,
-    "buzz_score": 65,
+    "est_cost_usd": 48,
+    "lat": 51.513546,
+    "lon": -0.135706,
+    "buzz_score": 42,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 71,
-    "total_views": 0,
+    "video_count": 73,
+    "total_views": 33600,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around local cafes & bakeries.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Soho & Covent Garden.",
     "score_breakdown": {
-      "volume": 27,
-      "reach": 25,
+      "volume": 14,
+      "reach": 15,
       "multi_platform": 3,
       "recency": 10
     },
@@ -1040,1141 +2551,10 @@
       {
         "platform": "instagram",
         "handle": "Instagram Places",
-        "metric_label": "#23 in London bakery",
+        "metric_label": "#22 in Soho & Covent Garden",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in London bakery (Lambeth Road)",
-        "url": "https://www.instagram.com/explore/locations/97951440478/"
-      }
-    ]
-  },
-  {
-    "id": "london-tacos-padre",
-    "matched_place_id": null,
-    "name": "Tacos Padre",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "street_food",
-    "neighborhood": "Borough Market & Southwark",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.506163,
-    "lon": -0.090755,
-    "buzz_score": 65,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 57,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 27,
-      "reach": 25,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#24 in Borough Market & Southwark",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (The Borough Market Kitchen Padre, Winchester Walk, Jubilee)",
-        "url": "https://www.instagram.com/explore/locations/101725161333199/"
-      }
-    ]
-  },
-  {
-    "id": "london-charing-cross",
-    "matched_place_id": "wd-london-charing-cross",
-    "name": "Charing Cross",
-    "city_slug": "london",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "London",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.5073,
-    "lon": -0.12755,
-    "buzz_score": 64,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "viral_hook": "Top Attraction favorite on TikTok: \"ad This is Secretly Affordable London, cheap eats around the city where you’d least expect th…\"",
-    "guide_match": "Top Attraction",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 35,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@exploringlondon.uk",
-        "metric_label": "58K likes",
-        "age": "4mo ago",
-        "excerpt": "ad This is Secretly Affordable London, cheap eats around the city where you’d least expect them! This is funkynoodlelondon in Soh…",
-        "url": "https://www.tiktok.com/@exploringlondon.uk/video/7677134961245195552"
-      }
-    ]
-  },
-  {
-    "id": "london-london-borough-market",
-    "matched_place_id": null,
-    "name": "London Borough Market",
-    "city_slug": "london",
-    "category": "sight",
-    "subtype": "market",
-    "neighborhood": "Borough Market & Southwark",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.505591,
-    "lon": -0.089926,
-    "buzz_score": 63,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 43,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 26,
-      "reach": 24,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#25 in Borough Market & Southwark",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark",
-        "url": "https://www.instagram.com/explore/locations/410556805708106/"
-      }
-    ]
-  },
-  {
-    "id": "london-six-senses-london",
-    "matched_place_id": "svami-london-six-senses-london",
-    "name": "Six Senses London",
-    "city_slug": "london",
-    "category": "stay",
-    "subtype": "luxury",
-    "neighborhood": "London",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 51.50958,
-    "lon": -0.13454,
-    "buzz_score": 62,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "viral_hook": "Luxury Guide favorite on TikTok: \"one of london’s most beautiful coffee spots ☕️ tucked inside @sixsenseslondon, this café is s…\"",
-    "guide_match": "Luxury Guide",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 27,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@whereis.tal",
-        "metric_label": "2.3K likes",
-        "age": "3d ago",
-        "excerpt": "one of london’s most beautiful coffee spots ☕️ tucked inside @sixsenseslondon, this café is such a hidden gem in bayswater. the s…",
-        "url": "https://www.tiktok.com/@whereis.tal/video/7722945463988571410"
-      }
-    ]
-  },
-  {
-    "id": "london-battersea-park",
-    "matched_place_id": "wd-london-battersea-park",
-    "name": "Battersea Park",
-    "city_slug": "london",
-    "category": "sight",
-    "subtype": "park",
-    "neighborhood": "London",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.4793,
-    "lon": -0.1573,
-    "buzz_score": 61,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "viral_hook": "Notable Sight favorite on TikTok: \"london’s newest spot for seriously good pastries + coffee 🥐☕️ this cute café recently opened…\"",
-    "guide_match": "Notable Sight",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 26,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@whereis.tal",
-        "metric_label": "1.8K likes",
-        "age": "4d ago",
-        "excerpt": "london’s newest spot for seriously good pastries + coffee 🥐☕️ this cute café recently opened in battersea and is sooo good for a…",
-        "url": "https://www.tiktok.com/@whereis.tal/video/7722425753274486034"
-      }
-    ]
-  },
-  {
-    "id": "london-the-connaught",
-    "matched_place_id": "pearl-london-the-connaught",
-    "name": "The Connaught",
-    "city_slug": "london",
-    "category": "stay",
-    "subtype": "luxury",
-    "neighborhood": "London",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 51.50958,
-    "lon": -0.13454,
-    "buzz_score": 61,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "viral_hook": "3 Michelin Keys favorite on TikTok: \"The prettiest and yummiest London patisserie 🤍 📍Nicolas Rouzaud at The Connaught (Invite)\"",
-    "guide_match": "3 Michelin Keys",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 30,
-      "multi_platform": 3,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@liza_kayyy",
-        "metric_label": "6.4K likes",
-        "age": "2mo ago",
-        "excerpt": "The prettiest and yummiest London patisserie 🤍 📍Nicolas Rouzaud at The Connaught (Invite)",
-        "url": "https://www.tiktok.com/@liza_kayyy/video/7698063093942799648"
-      }
-    ]
-  },
-  {
-    "id": "london-bread-ahead",
-    "matched_place_id": null,
-    "name": "Bread ahead",
-    "city_slug": "london",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "Borough Market & Southwark",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.505951,
-    "lon": -0.090378,
-    "buzz_score": 60,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 29,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 24,
-      "reach": 23,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#26 in Borough Market & Southwark",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (Borough Market, 8 Bedale Street)",
-        "url": "https://www.instagram.com/explore/locations/1555931127992691/"
-      }
-    ]
-  },
-  {
-    "id": "london-layla-bakery",
-    "matched_place_id": null,
-    "name": "Layla Bakery",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bakery",
-    "neighborhood": "Portobello",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.521698,
-    "lon": -0.210542,
-    "buzz_score": 60,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "viral_hook": "Noted on TikTok: \"📍Best Bakeries in LONDON Pastries are my friends, I LOVE them!! I do think the bakery scene a…\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 29,
-      "multi_platform": 3,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@martinisandmunch",
-        "metric_label": "4.7K likes",
-        "age": "3mo ago",
-        "excerpt": "📍Best Bakeries in LONDON Pastries are my friends, I LOVE them!! I do think the bakery scene and queue is getting out of control i…",
-        "url": "https://www.tiktok.com/@martinisandmunch/video/7693984750167395606"
-      }
-    ]
-  },
-  {
-    "id": "london-arabica-borough-market",
-    "matched_place_id": null,
-    "name": "Arabica Borough Market",
-    "city_slug": "london",
-    "category": "sight",
-    "subtype": "market",
-    "neighborhood": "Borough Market & Southwark",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.505759,
-    "lon": -0.09127,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 23,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#29 in Borough Market & Southwark",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (3 Rochester Walk)",
-        "url": "https://www.instagram.com/explore/locations/101238761282380/"
-      }
-    ]
-  },
-  {
-    "id": "london-gelateria-3-bis",
-    "matched_place_id": null,
-    "name": "Gelateria 3 Bis",
-    "city_slug": "london",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "Borough Market & Southwark",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.505448,
-    "lon": -0.091504,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 23,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#27 in Borough Market & Southwark",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (4 Park Street)",
-        "url": "https://www.instagram.com/explore/locations/121139718026466/"
-      }
-    ]
-  },
-  {
-    "id": "london-millennium-bridge",
-    "matched_place_id": null,
-    "name": "Millennium Bridge",
-    "city_slug": "london",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "Borough Market & Southwark",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.509529,
-    "lon": -0.098543,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 23,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#28 in Borough Market & Southwark",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (Thames Embankment)",
-        "url": "https://www.instagram.com/explore/locations/102174279029740/"
-      }
-    ]
-  },
-  {
-    "id": "london-old-st-paul-s-cathedral",
-    "matched_place_id": "wd-london-old-st-paul-s-cathedral",
-    "name": "Old St Paul's Cathedral",
-    "city_slug": "london",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "London",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.5136,
-    "lon": -0.098333,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Top Attraction favorite among top-tagged spots in local cafes & bakeries.",
-    "guide_match": "Top Attraction",
-    "score_breakdown": {
-      "volume": 23,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#29 in London bakery",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in London bakery (st paul's churchyard)",
-        "url": "https://www.instagram.com/explore/locations/78127040067/"
-      }
-    ]
-  },
-  {
-    "id": "london-southwark-cathedral",
-    "matched_place_id": null,
-    "name": "Southwark Cathedral",
-    "city_slug": "london",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "Borough Market & Southwark",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.506108,
-    "lon": -0.089599,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Borough Market & Southwark.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 23,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#30 in Borough Market & Southwark",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Borough Market & Southwark (London Brg)",
-        "url": "https://www.instagram.com/explore/locations/62954914465/"
-      }
-    ]
-  },
-  {
-    "id": "london-tower-bridge",
-    "matched_place_id": null,
-    "name": "Tower Bridge",
-    "city_slug": "london",
-    "category": "sight",
-    "subtype": "viewpoint",
-    "neighborhood": "London",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.505503,
-    "lon": -0.075374,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around local cafes & bakeries.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 23,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#30 in London bakery",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in London bakery (Tower Bridge Road)",
-        "url": "https://www.instagram.com/explore/locations/185921861457603/"
-      }
-    ]
-  },
-  {
-    "id": "london-the-langham-london",
-    "matched_place_id": "pearl-london-the-langham-london",
-    "name": "The Langham, London",
-    "city_slug": "london",
-    "category": "stay",
-    "subtype": "luxury",
-    "neighborhood": "London",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 51.50958,
-    "lon": -0.13454,
-    "buzz_score": 56,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "viral_hook": "2 Michelin Keys favorite on TikTok: \"Italian coastal flavors in the heart of London 🍋🍝✨ 📍Sale e Pepe Mare, The Langham, London, En…\"",
-    "guide_match": "2 Michelin Keys",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 27,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@luxurynsider",
-        "metric_label": "2.7K likes",
-        "age": "6mo ago",
-        "excerpt": "Italian coastal flavors in the heart of London 🍋🍝✨ 📍Sale e Pepe Mare, The Langham, London, England [ Sale e Pepe Mare, The Langha…",
-        "url": "https://www.tiktok.com/@luxurynsider/video/7661354439780928801"
-      }
-    ]
-  },
-  {
-    "id": "london-ambassadors-clubhouse",
-    "matched_place_id": "mich-london-ambassadors-clubhouse",
-    "name": "Ambassadors Clubhouse",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Mayfair",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 51.511207,
-    "lon": -0.139931,
-    "buzz_score": 55,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "1 Michelin Star favorite on Reddit: \"London most upvoted restaurants on a map\"",
-    "guide_match": "1 Michelin Star",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "208 upvotes",
-        "age": "5w ago",
-        "excerpt": "London most upvoted restaurants on a map",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
-      }
-    ]
-  },
-  {
-    "id": "london-berenjak",
-    "matched_place_id": "mich-london-berenjak",
-    "name": "Berenjak",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Soho",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.513031,
-    "lon": -0.130729,
-    "buzz_score": 55,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Bib Gourmand favorite on Reddit: \"London most upvoted restaurants on a map\"",
-    "guide_match": "Bib Gourmand",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "208 upvotes",
-        "age": "5w ago",
-        "excerpt": "London most upvoted restaurants on a map",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
-      }
-    ]
-  },
-  {
-    "id": "london-bocca-di-lupo",
-    "matched_place_id": "mich-london-bocca-di-lupo",
-    "name": "Bocca di Lupo",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Soho",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.511651,
-    "lon": -0.133937,
-    "buzz_score": 55,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Michelin Selected favorite on Reddit: \"London most upvoted restaurants on a map\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "208 upvotes",
-        "age": "5w ago",
-        "excerpt": "London most upvoted restaurants on a map",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
-      }
-    ]
-  },
-  {
-    "id": "london-brigadiers",
-    "matched_place_id": "mich-london-brigadiers",
-    "name": "Brigadiers",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "street_food",
-    "neighborhood": "City of London",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 51.512686,
-    "lon": -0.091956,
-    "buzz_score": 55,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Michelin Selected favorite on Reddit: \"London most upvoted restaurants on a map\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "208 upvotes",
-        "age": "5w ago",
-        "excerpt": "London most upvoted restaurants on a map",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
-      }
-    ]
-  },
-  {
-    "id": "london-brutto",
-    "matched_place_id": "mich-london-brutto",
-    "name": "Brutto",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Clerkenwell",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.519858,
-    "lon": -0.102447,
-    "buzz_score": 55,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Bib Gourmand favorite on Reddit: \"London most upvoted restaurants on a map\"",
-    "guide_match": "Bib Gourmand",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "208 upvotes",
-        "age": "5w ago",
-        "excerpt": "London most upvoted restaurants on a map",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
-      }
-    ]
-  },
-  {
-    "id": "london-bubala",
-    "matched_place_id": "mich-london-bubala",
-    "name": "Bubala",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bar",
-    "neighborhood": "Spitalfields",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.517936,
-    "lon": -0.07421,
-    "buzz_score": 55,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Michelin Selected favorite on Reddit: \"London most upvoted restaurants on a map\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "208 upvotes",
-        "age": "5w ago",
-        "excerpt": "London most upvoted restaurants on a map",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
-      }
-    ]
-  },
-  {
-    "id": "london-dishoom",
-    "matched_place_id": null,
-    "name": "Dishoom",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Shoreditch",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.512427,
-    "lon": -0.126856,
-    "buzz_score": 55,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Noted on Reddit: \"London most upvoted restaurants on a map\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "208 upvotes",
-        "age": "5w ago",
-        "excerpt": "London most upvoted restaurants on a map",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
-      }
-    ]
-  },
-  {
-    "id": "london-fallow",
-    "matched_place_id": "mich-london-fallow",
-    "name": "Fallow",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "St James’s",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 51.509407,
-    "lon": -0.132808,
-    "buzz_score": 55,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Michelin Selected favorite on Reddit: \"My London experience, helped by this sub\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 26,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "1.3K upvotes",
-        "age": "3mo ago",
-        "excerpt": "My London experience, helped by this sub",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1wjxd6e/my_london_experience_helped_by_this_sub/"
-      }
-    ]
-  },
-  {
-    "id": "london-padella",
-    "matched_place_id": "mich-london-padella",
-    "name": "Padella",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Borough Market",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.505121,
-    "lon": -0.08986,
-    "buzz_score": 55,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Bib Gourmand favorite on Reddit: \"London most upvoted restaurants on a map\"",
-    "guide_match": "Bib Gourmand",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "208 upvotes",
-        "age": "5w ago",
-        "excerpt": "London most upvoted restaurants on a map",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
-      }
-    ]
-  },
-  {
-    "id": "london-the-tamil-prince",
-    "matched_place_id": "mich-london-the-tamil-prince",
-    "name": "The Tamil Prince",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Barnsbury",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.540915,
-    "lon": -0.113693,
-    "buzz_score": 55,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Michelin Selected favorite on Reddit: \"London most upvoted restaurants on a map\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "208 upvotes",
-        "age": "5w ago",
-        "excerpt": "London most upvoted restaurants on a map",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
-      }
-    ]
-  },
-  {
-    "id": "london-trullo",
-    "matched_place_id": "mich-london-trullo",
-    "name": "Trullo",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Canonbury",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.546241,
-    "lon": -0.10179,
-    "buzz_score": 55,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Michelin Selected favorite on Reddit: \"London most upvoted restaurants on a map\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "208 upvotes",
-        "age": "5w ago",
-        "excerpt": "London most upvoted restaurants on a map",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
-      }
-    ]
-  },
-  {
-    "id": "london-manteca",
-    "matched_place_id": "mich-london-manteca",
-    "name": "manteca",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Shoreditch",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 51.52404,
-    "lon": -0.080472,
-    "buzz_score": 55,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Bib Gourmand favorite on Reddit: \"London most upvoted restaurants on a map\"",
-    "guide_match": "Bib Gourmand",
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "208 upvotes",
-        "age": "5w ago",
-        "excerpt": "London most upvoted restaurants on a map",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1y4ub6m/london_most_upvoted_restaurants_on_a_map/"
-      }
-    ]
-  },
-  {
-    "id": "london-toad-bakery",
-    "matched_place_id": null,
-    "name": "Toad Bakery",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bakery",
-    "neighborhood": "Camberwell",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.473515,
-    "lon": -0.081122,
-    "buzz_score": 54,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Noted on Reddit: \"The Ultimate London Bakery List: Recommended by Londoners\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 25,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "370 upvotes",
-        "age": "3mo ago",
-        "excerpt": "The Ultimate London Bakery List: Recommended by Londoners",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1wnbpoo/the_ultimate_london_bakery_list_recommended_by/"
-      }
-    ]
-  },
-  {
-    "id": "london-arome-bakery",
-    "matched_place_id": null,
-    "name": "Arôme Bakery",
-    "city_slug": "london",
-    "category": "dining",
-    "subtype": "bakery",
-    "neighborhood": "Covent Garden",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 51.512993,
-    "lon": -0.126142,
-    "buzz_score": 53,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Noted on Reddit: \"London Food! Help me cut this list\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 22,
-      "reach": 24,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/LondonFood",
-        "metric_label": "48 upvotes",
-        "age": "3mo ago",
-        "excerpt": "London Food! Help me cut this list!",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1wps0my/london_food_help_me_cut_this_list/"
+        "excerpt": "Top-tagged Instagram spot in Soho & Covent Garden (25 Broadwick St)",
+        "url": "https://www.instagram.com/explore/locations/1679913915666139/"
       }
     ]
   }

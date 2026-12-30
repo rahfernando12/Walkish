@@ -1,0 +1,2300 @@
+[
+  {
+    "id": "amsterdam-amsterdam-netherlands-2020-2021",
+    "matched_place_id": null,
+    "name": "Amsterdam Netherlands -2020-2021",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Amsterdam",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 52.373157,
+    "lon": 4.893185,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 304,
+    "total_views": 5569047,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Amsterdam Foodie spots to save for your next trip✨🤍\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@ugcvaldivia",
+        "metric_label": "4M views",
+        "age": "4mo ago",
+        "excerpt": "THE VIRAL TRUFFLE FRIES 🍟 I tried the viral fries in Amsterdam and omg, we could barely finish them 🤤 It’s basically for at least…",
+        "url": "https://www.tiktok.com/@ugcvaldivia/video/7684572441347230998"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Spanian",
+        "metric_label": "1.5M views",
+        "age": "4w ago",
+        "excerpt": "Amsterdam is Not What You Think in 2026",
+        "url": "https://www.youtube.com/watch?v=VRngWBIaNdY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@theweetravelguide",
+        "metric_label": "64 likes",
+        "age": "Today",
+        "excerpt": "Amsterdam Foodie spots to save for your next trip✨🤍 #amsterdamfood #amsterdamcoffee #wheretoeat #amsterdamrecommendations",
+        "url": "https://www.instagram.com/p/DhgNE73DZWB/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-albert-cuypmarkt",
+    "matched_place_id": null,
+    "name": "Albert Cuypmarkt",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.355912,
+    "lon": 4.894571,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 304,
+    "total_views": 1464085,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@natalieats_amsterdam",
+        "metric_label": "660.9K views",
+        "age": "4mo ago",
+        "excerpt": "🥐✨ THE BEST CINNAMON BUN IN AMSTERDAM ✨🥐 After spending two years and ranking 41+ buns**, I can confidently say these are the han…",
+        "url": "https://www.tiktok.com/@natalieats_amsterdam/video/7683494963560172833"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TOPJAW",
+        "metric_label": "597.4K views",
+        "age": "2y ago",
+        "excerpt": "Amsterdam’s Best Restaurants & Bars: Where Chefs Eat",
+        "url": "https://www.youtube.com/watch?v=u080kfrJ0G4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.1mi · Albert Cuypstraat)",
+        "url": "https://www.instagram.com/explore/locations/203509279779343/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-amsterdam-centrum",
+    "matched_place_id": null,
+    "name": "Amsterdam Centrum",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.366171,
+    "lon": 4.893046,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 1295900,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"🥐✨ THE BEST CINNAMON BUN IN AMSTERDAM ✨🥐 After spending two years and ranking 41+ buns**, I c…\"",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@natalieats_amsterdam",
+        "metric_label": "660.9K views",
+        "age": "4mo ago",
+        "excerpt": "🥐✨ THE BEST CINNAMON BUN IN AMSTERDAM ✨🥐 After spending two years and ranking 41+ buns**, I can confidently say these are the han…",
+        "url": "https://www.tiktok.com/@natalieats_amsterdam/video/7683494963560172833"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Naick & Kim",
+        "metric_label": "530K views",
+        "age": "1y ago",
+        "excerpt": "Top 10 Dutch Foods You Must Try In AMSTERDAM!",
+        "url": "https://www.youtube.com/watch?v=ivtM-mcacyU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.8mi · Amsterdam Centrum, Noord-Holland, Netherlands)",
+        "url": "https://www.instagram.com/explore/locations/631646164001224/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-jordaan-canals-amsterdam",
+    "matched_place_id": null,
+    "name": "Jordaan Canals Amsterdam",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.365531,
+    "lon": 4.887221,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 942372,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@natalieats_amsterdam",
+        "metric_label": "660.9K views",
+        "age": "4mo ago",
+        "excerpt": "🥐✨ THE BEST CINNAMON BUN IN AMSTERDAM ✨🥐 After spending two years and ranking 41+ buns**, I can confidently say these are the han…",
+        "url": "https://www.tiktok.com/@natalieats_amsterdam/video/7683494963560172833"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Condé Nast Traveler",
+        "metric_label": "180.7K views",
+        "age": "7mo ago",
+        "excerpt": "Yotam Ottolenghi's Favorite Places to Eat in Amsterdam | Where the Chefs Eat | Condé Nast Traveler",
+        "url": "https://www.youtube.com/watch?v=OPoYW0hsysQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.8mi)",
+        "url": "https://www.instagram.com/explore/locations/1160458580768482/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-rijksmuseum",
+    "matched_place_id": null,
+    "name": "Rijksmuseum",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.360011,
+    "lon": 4.885268,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 804810,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@natalieats_amsterdam",
+        "metric_label": "660.9K views",
+        "age": "4mo ago",
+        "excerpt": "🥐✨ THE BEST CINNAMON BUN IN AMSTERDAM ✨🥐 After spending two years and ranking 41+ buns**, I can confidently say these are the han…",
+        "url": "https://www.tiktok.com/@natalieats_amsterdam/video/7683494963560172833"
+      },
+      {
+        "platform": "youtube",
+        "handle": "CoraX",
+        "metric_label": "47.3K views",
+        "age": "4w ago",
+        "excerpt": "AMSTERDAM Full Tourist Guide: From Airport To Coffeeshops To Food To (Smoker Friendly) Bars- Bro Sim",
+        "url": "https://www.youtube.com/watch?v=dr7uAMHd1wM"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.5mi · Museumstraat 1)",
+        "url": "https://www.instagram.com/explore/locations/253769920176/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-heineken-experience",
+    "matched_place_id": null,
+    "name": "Heineken Experience",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.357895,
+    "lon": 4.891765,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 789001,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@natalieats_amsterdam",
+        "metric_label": "660.9K views",
+        "age": "4mo ago",
+        "excerpt": "🥐✨ THE BEST CINNAMON BUN IN AMSTERDAM ✨🥐 After spending two years and ranking 41+ buns**, I can confidently say these are the han…",
+        "url": "https://www.tiktok.com/@natalieats_amsterdam/video/7683494963560172833"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Janica´s Journey",
+        "metric_label": "39.9K views",
+        "age": "1y ago",
+        "excerpt": "Trying and rating Amsterdam viral food spots",
+        "url": "https://www.youtube.com/watch?v=YKgI0-BIg84"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.2mi · Stadhouderskade 78)",
+        "url": "https://www.instagram.com/explore/locations/109148017233703/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-madame-tussauds-amsterdam",
+    "matched_place_id": null,
+    "name": "Madame Tussauds Amsterdam",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centrum & Canal Ring",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.372591,
+    "lon": 4.892643,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 782149,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Centrum & Canal Ring.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@natalieats_amsterdam",
+        "metric_label": "660.9K views",
+        "age": "4mo ago",
+        "excerpt": "🥐✨ THE BEST CINNAMON BUN IN AMSTERDAM ✨🥐 After spending two years and ranking 41+ buns**, I can confidently say these are the han…",
+        "url": "https://www.tiktok.com/@natalieats_amsterdam/video/7683494963560172833"
+      },
+      {
+        "platform": "youtube",
+        "handle": "jamie lee 현주",
+        "metric_label": "28.8K views",
+        "age": "4w ago",
+        "excerpt": "amsterdam in the spring | cozy cafes, famous food spots, where to shop, windmills 🇳🇱",
+        "url": "https://www.youtube.com/watch?v=QwVINNgaY7E"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Centrum & Canal Ring",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centrum & Canal Ring (0.2mi · Dam 20)",
+        "url": "https://www.instagram.com/explore/locations/116473728379158/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-van-gogh-museum",
+    "matched_place_id": null,
+    "name": "Van Gogh Museum",
+    "city_slug": "amsterdam",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 52.358374,
+    "lon": 4.881061,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 756072,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@natalieats_amsterdam",
+        "metric_label": "660.9K views",
+        "age": "4mo ago",
+        "excerpt": "🥐✨ THE BEST CINNAMON BUN IN AMSTERDAM ✨🥐 After spending two years and ranking 41+ buns**, I can confidently say these are the han…",
+        "url": "https://www.tiktok.com/@natalieats_amsterdam/video/7683494963560172833"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Maya Fitzherbert",
+        "metric_label": "11.2K views",
+        "age": "1y ago",
+        "excerpt": "Amsterdam food guide | 10 great places to eat & drink 🥯",
+        "url": "https://www.youtube.com/watch?v=KoZuk2zXojg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.5mi · Museumplein 6)",
+        "url": "https://www.instagram.com/explore/locations/127104175596/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-amsterdam-canals",
+    "matched_place_id": null,
+    "name": "Amsterdam Canals",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.360754,
+    "lon": 4.886968,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 195,
+    "total_views": 747672,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@natalieats_amsterdam",
+        "metric_label": "660.9K views",
+        "age": "4mo ago",
+        "excerpt": "🥐✨ THE BEST CINNAMON BUN IN AMSTERDAM ✨🥐 After spending two years and ranking 41+ buns**, I can confidently say these are the han…",
+        "url": "https://www.tiktok.com/@natalieats_amsterdam/video/7683494963560172833"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Maya Fitzherbert",
+        "metric_label": "11.2K views",
+        "age": "1y ago",
+        "excerpt": "Amsterdam food guide | 10 great places to eat & drink 🥯",
+        "url": "https://www.youtube.com/watch?v=KoZuk2zXojg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.5mi · Weteringschans 26)",
+        "url": "https://www.instagram.com/explore/locations/349759805069122/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-anne-frank-house",
+    "matched_place_id": null,
+    "name": "Anne Frank House",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.375102,
+    "lon": 4.88396,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 536331,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jordaan & Nine Streets.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@ashleighevelynn",
+        "metric_label": "48.5K views",
+        "age": "6mo ago",
+        "excerpt": "📍Hotel Mercia in Jordaan! Beautiful art deco inspired boutique hotel. Amazing location directly on the canal. 3 minute walk to th…",
+        "url": "https://www.tiktok.com/@ashleighevelynn/video/7662747797946371350"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Naick & Kim",
+        "metric_label": "370.2K views",
+        "age": "1y ago",
+        "excerpt": "The PERFECT 2 Days in Amsterdam! Best Things to Do & Eat (Travel Guide)",
+        "url": "https://www.youtube.com/watch?v=RzKPbO_eeT8"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (<0.1mi · Westermarkt 20)",
+        "url": "https://www.instagram.com/explore/locations/139219566716/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-cafe-kalkhoven",
+    "matched_place_id": null,
+    "name": "Café Kalkhoven",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 52.373919,
+    "lon": 4.88359,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 360156,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jordaan & Nine Streets.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@miniatuurmuseumamsterdam",
+        "metric_label": "1.8K views",
+        "age": "2mo ago",
+        "excerpt": "800 years of Amsterdam - but make it tiny 🏘️ Discover Amsterdam like you’ve never seen it before, from its historic streets to th…",
+        "url": "https://www.tiktok.com/@miniatuurmuseumamsterdam/video/7699122029601279254"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jolly Roger",
+        "metric_label": "261.7K views",
+        "age": "4w ago",
+        "excerpt": "The Legendary Coffeeshops of Amsterdam",
+        "url": "https://www.youtube.com/watch?v=ltHwZqOGD4Q"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (<0.1mi · Prinsengracht 283)",
+        "url": "https://www.instagram.com/explore/locations/414149748597655/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-bistro-bij-ons",
+    "matched_place_id": null,
+    "name": "Bistro Bij Ons",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.373791,
+    "lon": 4.883405,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 287126,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jordaan & Nine Streets.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lorenazago_",
+        "metric_label": "100.6K views",
+        "age": "4mo ago",
+        "excerpt": "Top Things to Do in Amsterdam - Fall Edition!! 🍂💖💋 I just love going to museums specially in the fall for the cozy vibes, and @Mo…",
+        "url": "https://www.tiktok.com/@lorenazago_/video/7685692443198639393"
+      },
+      {
+        "platform": "youtube",
+        "handle": "leah watki",
+        "metric_label": "85.7K views",
+        "age": "4w ago",
+        "excerpt": "trying all the VIRAL food spots in amsterdam!!",
+        "url": "https://www.youtube.com/watch?v=zEML6XPF0fQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (<0.1mi · Prinsengracht 287)",
+        "url": "https://www.instagram.com/explore/locations/209628682397370/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-ndsm-werf",
+    "matched_place_id": null,
+    "name": "NDSM Werf",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centrum & Canal Ring",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.370216,
+    "lon": 4.895168,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 218269,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Centrum & Canal Ring.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@ashleighevelynn",
+        "metric_label": "48.5K views",
+        "age": "6mo ago",
+        "excerpt": "📍Hotel Mercia in Jordaan! Beautiful art deco inspired boutique hotel. Amazing location directly on the canal. 3 minute walk to th…",
+        "url": "https://www.tiktok.com/@ashleighevelynn/video/7662747797946371350"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Exotic Things To Do",
+        "metric_label": "60.6K views",
+        "age": "4w ago",
+        "excerpt": "AMSTERDAM Netherlands Travel Guide | 39 Best Things To Do In Amsterdam",
+        "url": "https://www.youtube.com/watch?v=4RiCYs1fvRw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Centrum & Canal Ring",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centrum & Canal Ring (<0.1mi · Amsterdam)",
+        "url": "https://www.instagram.com/explore/locations/314795845650821/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-amsterdam-canal-river",
+    "matched_place_id": null,
+    "name": "Amsterdam Canal River",
+    "city_slug": "amsterdam",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 52.375075,
+    "lon": 4.883821,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 200796,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jordaan & Nine Streets.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@ashleighevelynn",
+        "metric_label": "48.5K views",
+        "age": "6mo ago",
+        "excerpt": "📍Hotel Mercia in Jordaan! Beautiful art deco inspired boutique hotel. Amazing location directly on the canal. 3 minute walk to th…",
+        "url": "https://www.tiktok.com/@ashleighevelynn/video/7662747797946371350"
+      },
+      {
+        "platform": "youtube",
+        "handle": "CoraX",
+        "metric_label": "47.3K views",
+        "age": "4w ago",
+        "excerpt": "AMSTERDAM Full Tourist Guide: From Airport To Coffeeshops To Food To (Smoker Friendly) Bars- Bro Sim",
+        "url": "https://www.youtube.com/watch?v=dr7uAMHd1wM"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/615256395177248/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-dam-square",
+    "matched_place_id": null,
+    "name": "Dam Square",
+    "city_slug": "amsterdam",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 52.373098,
+    "lon": 4.892498,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 178965,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jordaan & Nine Streets.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@miniatuurmuseumamsterdam",
+        "metric_label": "1.8K views",
+        "age": "2mo ago",
+        "excerpt": "800 years of Amsterdam - but make it tiny 🏘️ Discover Amsterdam like you’ve never seen it before, from its historic streets to th…",
+        "url": "https://www.tiktok.com/@miniatuurmuseumamsterdam/video/7699122029601279254"
+      },
+      {
+        "platform": "youtube",
+        "handle": "jamie lee 현주",
+        "metric_label": "67.9K views",
+        "age": "4w ago",
+        "excerpt": "4 days in amsterdam 🌷 | cafes, museums, canals, living my pinterest dream",
+        "url": "https://www.youtube.com/watch?v=o1564JDgBJ8"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (0.4mi · Dam)",
+        "url": "https://www.instagram.com/explore/locations/110056925712679/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-prinsengracht",
+    "matched_place_id": null,
+    "name": "Prinsengracht",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.368776,
+    "lon": 4.88256,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 159,
+    "total_views": 604536,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"🎨 A BEAUTIFUL SHOP TO SAVE IN AMSTERDAM Looking for something different from the usual Amster…\"",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@vivomunditravel",
+        "metric_label": "43K views",
+        "age": "3mo ago",
+        "excerpt": "🎨 A BEAUTIFUL SHOP TO SAVE IN AMSTERDAM Looking for something different from the usual Amsterdam souvenir shops? Save this spot.…",
+        "url": "https://www.tiktok.com/@vivomunditravel/video/7688028348596882721"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Locavore Eats",
+        "metric_label": "498.6K views",
+        "age": "3y ago",
+        "excerpt": "AMSTERDAM FOOD GUIDE | 14 Great Places to Eat!",
+        "url": "https://www.youtube.com/watch?v=NXgBrr58-Ng"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (0.3mi · prinsengracht)",
+        "url": "https://www.instagram.com/explore/locations/161848140508156/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-westerkerk-amsterdam",
+    "matched_place_id": null,
+    "name": "Westerkerk Amsterdam",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.374546,
+    "lon": 4.883726,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 195,
+    "total_views": 186985,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jordaan & Nine Streets.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lorenazago_",
+        "metric_label": "100.6K views",
+        "age": "4mo ago",
+        "excerpt": "Top Things to Do in Amsterdam - Fall Edition!! 🍂💖💋 I just love going to museums specially in the fall for the cozy vibes, and @Mo…",
+        "url": "https://www.tiktok.com/@lorenazago_/video/7685692443198639393"
+      },
+      {
+        "platform": "youtube",
+        "handle": "RestroSpot",
+        "metric_label": "10.8K views",
+        "age": "3y ago",
+        "excerpt": "Top 10 Best Restaurants In Amsterdam, Netherlands",
+        "url": "https://www.youtube.com/watch?v=WRB7l_IJD-o"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (<0.1mi · Prinsengracht 279)",
+        "url": "https://www.instagram.com/explore/locations/246658341873621/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-amsterdam-holanda",
+    "matched_place_id": null,
+    "name": "Amsterdam Holanda",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.373056,
+    "lon": 4.892222,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 118869,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jordaan & Nine Streets.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@miniatuurmuseumamsterdam",
+        "metric_label": "1.8K views",
+        "age": "2mo ago",
+        "excerpt": "800 years of Amsterdam - but make it tiny 🏘️ Discover Amsterdam like you’ve never seen it before, from its historic streets to th…",
+        "url": "https://www.tiktok.com/@miniatuurmuseumamsterdam/video/7699122029601279254"
+      },
+      {
+        "platform": "youtube",
+        "handle": "jamie lee 현주",
+        "metric_label": "28.8K views",
+        "age": "4w ago",
+        "excerpt": "amsterdam in the spring | cozy cafes, famous food spots, where to shop, windmills 🇳🇱",
+        "url": "https://www.youtube.com/watch?v=QwVINNgaY7E"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (0.4mi · Central)",
+        "url": "https://www.instagram.com/explore/locations/548007925574450/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-pulitzer-amsterdam",
+    "matched_place_id": null,
+    "name": "Pulitzer Amsterdam",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.372874,
+    "lon": 4.883599,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 143992,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Jordaan & Nine Streets.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@ashleighevelynn",
+        "metric_label": "48.5K views",
+        "age": "6mo ago",
+        "excerpt": "📍Hotel Mercia in Jordaan! Beautiful art deco inspired boutique hotel. Amazing location directly on the canal. 3 minute walk to th…",
+        "url": "https://www.tiktok.com/@ashleighevelynn/video/7662747797946371350"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Meg Ryan Travels",
+        "metric_label": "11.5K views",
+        "age": "4w ago",
+        "excerpt": "AMSTERDAM IN AUTUMN 🍁| The COZIEST Bars, Best Food & Drinks!",
+        "url": "https://www.youtube.com/watch?v=laq1tZrMQZU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (<0.1mi · Prinsengracht 323)",
+        "url": "https://www.instagram.com/explore/locations/140409835078/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-sofitel-legend-the-grand-amsterdam",
+    "matched_place_id": null,
+    "name": "Sofitel Legend The Grand Amsterdam",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centrum & Canal Ring",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.371029,
+    "lon": 4.89549,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 195,
+    "total_views": 78090,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Centrum & Canal Ring.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@houseofperegrine",
+        "metric_label": "1.8K views",
+        "age": "5d ago",
+        "excerpt": "Clumsy people, be warned‼️😆 Hidden down a basement along the Herengracht, Golden Bend has been around for more than 60 years- and…",
+        "url": "https://www.tiktok.com/@houseofperegrine/video/7722823715028929825"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Lucie Rauschnabel shorts",
+        "metric_label": "728 views",
+        "age": "4w ago",
+        "excerpt": "AMSTERDAM VLOG 🇳🇱🍂 | Best Cafés, Food Spots, Hotels & Things to Do! ✨🥂",
+        "url": "https://www.youtube.com/watch?v=rZb1HUvwH3I"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Centrum & Canal Ring",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centrum & Canal Ring (<0.1mi · Oudezijds Voorburgwal 197)",
+        "url": "https://www.instagram.com/explore/locations/230319380324682/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-amsterdam-oud-zuid",
+    "matched_place_id": null,
+    "name": "Amsterdam Oud-Zuid",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.35194,
+    "lon": 4.87972,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 182,
+    "total_views": 77384,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 27,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Planes and Pixie Dust and EMILY LONDON",
+        "metric_label": "6K views",
+        "age": "2d ago",
+        "excerpt": "Amsterdam: Best Things To Do, Food & Travel Guide [4k]",
+        "url": "https://www.youtube.com/watch?v=1dkg4b4ZJro"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.6mi)",
+        "url": "https://www.instagram.com/explore/locations/136481216374983/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-paradiso-amsterdam",
+    "matched_place_id": null,
+    "name": "Paradiso Amsterdam",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.362245,
+    "lon": 4.883906,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 170,
+    "total_views": 72908,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 27,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "HE COOKS®",
+        "metric_label": "5.7K views",
+        "age": "1y ago",
+        "excerpt": "A Chef's Guide to Amsterdam | Where to Eat & Drink in Amsterdam | Palate Passport™",
+        "url": "https://www.youtube.com/watch?v=W1Y5qh5NkyQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.6mi · Weteringschans 6-8)",
+        "url": "https://www.instagram.com/explore/locations/42503443337/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-canal-view",
+    "matched_place_id": null,
+    "name": "Canal view",
+    "city_slug": "amsterdam",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centrum & Canal Ring",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 52.366839,
+    "lon": 4.894021,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centrum & Canal Ring.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Centrum & Canal Ring",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centrum & Canal Ring (0.2mi · Amstel 10)",
+        "url": "https://www.instagram.com/explore/locations/357382914410567/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-westermarkt",
+    "matched_place_id": null,
+    "name": "Westermarkt",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.37483,
+    "lon": 4.88441,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Jordaan & Nine Streets.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/1435843809984264/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-amsterdam-canal-cruises",
+    "matched_place_id": null,
+    "name": "Amsterdam Canal Cruises",
+    "city_slug": "amsterdam",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "De Pijp",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 52.358132,
+    "lon": 4.89164,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.2mi · Stadhouderskade 550)",
+        "url": "https://www.instagram.com/explore/locations/291883424165435/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-stedelijk-museum-amsterdam",
+    "matched_place_id": null,
+    "name": "Stedelijk Museum Amsterdam",
+    "city_slug": "amsterdam",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 52.358018,
+    "lon": 4.879754,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.6mi · Museumplein 10)",
+        "url": "https://www.instagram.com/explore/locations/103829284658/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-amstel-river",
+    "matched_place_id": null,
+    "name": "Amstel River",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.365276,
+    "lon": 4.901278,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.8mi · Amsterdam, Netherlands)",
+        "url": "https://www.instagram.com/explore/locations/124586540928542/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-cafe-restaurant-de-oude-wester",
+    "matched_place_id": null,
+    "name": "Cafe/restaurant De Oude wester",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 52.374065,
+    "lon": 4.88276,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Jordaan & Nine Streets.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (<0.1mi · rozengracht 2)",
+        "url": "https://www.instagram.com/explore/locations/174526659287165/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-dam-square-amsterdam",
+    "matched_place_id": null,
+    "name": "Dam Square Amsterdam",
+    "city_slug": "amsterdam",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centrum & Canal Ring",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 52.372121,
+    "lon": 4.894881,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centrum & Canal Ring.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Centrum & Canal Ring",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centrum & Canal Ring (0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/148774662131495/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-red-light-area-amsterdam",
+    "matched_place_id": null,
+    "name": "Red Light Area Amsterdam",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centrum & Canal Ring",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.374021,
+    "lon": 4.896169,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centrum & Canal Ring.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Centrum & Canal Ring",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centrum & Canal Ring (0.3mi · De Wallen)",
+        "url": "https://www.instagram.com/explore/locations/1405805742834909/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-sarphatipark",
+    "matched_place_id": null,
+    "name": "Sarphatipark",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.353681,
+    "lon": 4.897084,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.2mi)",
+        "url": "https://www.instagram.com/explore/locations/138667056151828/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-koh-i-noor",
+    "matched_place_id": null,
+    "name": "Koh-i-noor",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.373907,
+    "lon": 4.883675,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Jordaan & Nine Streets.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (<0.1mi · Westermarkt 29)",
+        "url": "https://www.instagram.com/explore/locations/326465504115134/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-cottoncake",
+    "matched_place_id": null,
+    "name": "COTTONCAKE",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.3547,
+    "lon": 4.8926,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp",
+        "url": "https://www.instagram.com/explore/locations/269268116464470/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-sefa",
+    "matched_place_id": null,
+    "name": "Sefa",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.373934,
+    "lon": 4.883813,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Jordaan & Nine Streets.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (<0.1mi · Westermarkt 25)",
+        "url": "https://www.instagram.com/explore/locations/753311768109808/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-bloemenmarkt",
+    "matched_place_id": null,
+    "name": "Bloemenmarkt",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centrum & Canal Ring",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.366922,
+    "lon": 4.890748,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centrum & Canal Ring.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Centrum & Canal Ring",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centrum & Canal Ring (0.3mi · Singel 526)",
+        "url": "https://www.instagram.com/explore/locations/111534865531310/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-gay-pride-prinsengracht",
+    "matched_place_id": null,
+    "name": "Gay Pride @ Prinsengracht",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.372315,
+    "lon": 4.882922,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Jordaan & Nine Streets.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/211218435593920/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-heineken-museum",
+    "matched_place_id": null,
+    "name": "Heineken Museum",
+    "city_slug": "amsterdam",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 52.357882,
+    "lon": 4.891779,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.2mi · Tweede Weteringplantsoen 21)",
+        "url": "https://www.instagram.com/explore/locations/639688719403265/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-moca-choco",
+    "matched_place_id": null,
+    "name": "Moca Choco",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.355822,
+    "lon": 4.89315,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (<0.1mi · Eerste van der Helststraat 27)",
+        "url": "https://www.instagram.com/explore/locations/901726919679760/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-nederlands",
+    "matched_place_id": null,
+    "name": "Nederlands",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Jordaan & Nine Streets",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.37241,
+    "lon": 4.88424,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Jordaan & Nine Streets.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Jordaan & Nine Streets",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Jordaan & Nine Streets (0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/472294716127348/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-amsterdam-vincent-van-gogh-museum",
+    "matched_place_id": null,
+    "name": "Amsterdam. Vincent Van Gogh Museum",
+    "city_slug": "amsterdam",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "De Pijp",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 52.358233,
+    "lon": 4.881051,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 37,
+    "total_views": 21000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#25 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (0.5mi · Paulus Potterstraat 7, Amsterdam, Netherlands)",
+        "url": "https://www.instagram.com/explore/locations/571016626269980/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-royal-palace-on-dam-square",
+    "matched_place_id": null,
+    "name": "Royal Palace on Dam Square",
+    "city_slug": "amsterdam",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centrum & Canal Ring",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 52.373101,
+    "lon": 4.892947,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 25,
+    "total_views": 16800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centrum & Canal Ring.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#26 in Centrum & Canal Ring",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centrum & Canal Ring (0.2mi · Dam)",
+        "url": "https://www.instagram.com/explore/locations/326853004066515/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-l-antica-pizzeria-da-michele",
+    "matched_place_id": null,
+    "name": "L'Antica Pizzeria da Michele",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "street",
+    "neighborhood": "De Pijp",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 52.354892,
+    "lon": 4.893274,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 12600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#27 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (<0.1mi · L'Antica Pizzeria Da Michele - NL)",
+        "url": "https://www.instagram.com/explore/locations/107117235340034/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-cafe-hammy",
+    "matched_place_id": null,
+    "name": "Café Hammy",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "De Pijp",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 52.355188,
+    "lon": 4.893356,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around De Pijp.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#29 in De Pijp",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in De Pijp (<0.1mi · Eerste van der Helststraat 45)",
+        "url": "https://www.instagram.com/explore/locations/219305431428229/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-cheesecake-project",
+    "matched_place_id": null,
+    "name": "Cheesecake Project",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Amsterdam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.371361,
+    "lon": 4.898699,
+    "buzz_score": 48,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"10 best places to eat in Amsterdam 🇳🇱 If you’re looking for the best restaurants in Amsterdam…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@foodfoolamsterdam",
+        "metric_label": "1.4K likes",
+        "age": "3mo ago",
+        "excerpt": "10 best places to eat in Amsterdam 🇳🇱 If you’re looking for the best restaurants in Amsterdam or wondering where to eat in Amster…",
+        "url": "https://www.instagram.com/p/Dd8N3dWDDI4/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-mesa-mesa",
+    "matched_place_id": null,
+    "name": "Mesa Mesa",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Amsterdam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.357382,
+    "lon": 4.891351,
+    "buzz_score": 48,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"10 best places to eat in Amsterdam 🇳🇱 If you’re looking for the best restaurants in Amsterdam…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@foodfoolamsterdam",
+        "metric_label": "1.4K likes",
+        "age": "3mo ago",
+        "excerpt": "10 best places to eat in Amsterdam 🇳🇱 If you’re looking for the best restaurants in Amsterdam or wondering where to eat in Amster…",
+        "url": "https://www.instagram.com/p/Dd8N3dWDDI4/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-vanoost",
+    "matched_place_id": "mich-amsterdam-vanoost",
+    "name": "VanOost",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "1092 AD",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "est_cost_usd": 260,
+    "lat": 52.362172,
+    "lon": 4.919817,
+    "buzz_score": 48,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"10 best places to eat in Amsterdam 🇳🇱 If you’re looking for the best restaurants in Amsterdam…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@foodfoolamsterdam",
+        "metric_label": "1.4K likes",
+        "age": "3mo ago",
+        "excerpt": "10 best places to eat in Amsterdam 🇳🇱 If you’re looking for the best restaurants in Amsterdam or wondering where to eat in Amster…",
+        "url": "https://www.instagram.com/p/Dd8N3dWDDI4/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-williams-farmhouse",
+    "matched_place_id": null,
+    "name": "Williams Farmhouse",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Amsterdam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.347876,
+    "lon": 4.877285,
+    "buzz_score": 48,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"10 best places to eat in Amsterdam 🇳🇱 If you’re looking for the best restaurants in Amsterdam…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@foodfoolamsterdam",
+        "metric_label": "1.4K likes",
+        "age": "3mo ago",
+        "excerpt": "10 best places to eat in Amsterdam 🇳🇱 If you’re looking for the best restaurants in Amsterdam or wondering where to eat in Amster…",
+        "url": "https://www.instagram.com/p/Dd8N3dWDDI4/"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-a-fusion",
+    "matched_place_id": "mich-amsterdam-a-fusion",
+    "name": "A-Fusion",
+    "city_slug": "amsterdam",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "1012 BC",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 52.373188,
+    "lon": 4.900192,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"Where to eat in Amsterdam 🍴 A little round-up of some of my favorite food spots from my trip…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 14,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@staywithtam",
+        "metric_label": "66 likes",
+        "age": "4w ago",
+        "excerpt": "Where to eat in Amsterdam 🍴 A little round-up of some of my favorite food spots from my trip to Amsterdam. From viral sweet treat…",
+        "url": "https://www.instagram.com/p/DgfTTm_CNEx/"
+      }
+    ]
+  }
+]

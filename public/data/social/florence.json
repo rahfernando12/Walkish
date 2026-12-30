@@ -1,0 +1,2579 @@
+[
+  {
+    "id": "florence-piazza-della-signoria",
+    "matched_place_id": null,
+    "name": "Piazza della Signoria",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Santa Croce & Sant'Ambrogio",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.769668,
+    "lon": 11.255751,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 184,
+    "total_views": 495819,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"One of the most beatiful things to see in Florence🇮🇹 Most people walk through Piazza della Si…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@two.and.a.half.poodles",
+        "metric_label": "93.4K views",
+        "age": "4mo ago",
+        "excerpt": "One of the most beatiful things to see in Florence🇮🇹 Most people walk through Piazza della Signoria and never realize you can ste…",
+        "url": "https://www.tiktok.com/@two.and.a.half.poodles/video/7681043595402415382"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Food Tour",
+        "metric_label": "261.6K views",
+        "age": "7mo ago",
+        "excerpt": "Inside Florence's Most Popular Food Market",
+        "url": "https://www.youtube.com/watch?v=RlJGr7hJ0Nw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Santa Croce & Sant'Ambrogio",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Santa Croce & Sant'Ambrogio (0.4mi · Piazza della Signoria)",
+        "url": "https://www.instagram.com/explore/locations/269487246754927/"
+      }
+    ]
+  },
+  {
+    "id": "florence-cathedral-of-santa-maria-del-fiore",
+    "matched_place_id": null,
+    "name": "Cathedral of Santa Maria del Fiore",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.773125,
+    "lon": 11.25587,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 245,
+    "total_views": 269256,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 44,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@awakenedbyadventure",
+        "metric_label": "29K views",
+        "age": "6d ago",
+        "excerpt": "‼️Tiramisu hot chocolate in Florence, Italy‼️ This just might be the newest winter trend in Florence, Italy, that you NEED to try…",
+        "url": "https://www.tiktok.com/@awakenedbyadventure/video/7722798155179314465"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rithu The Explorer",
+        "metric_label": "861 views",
+        "age": "4w ago",
+        "excerpt": "Florence, Italy 🇮🇹 | Top Things to Do, Duomo, Ponte Vecchio & Hidden Gems - Ep 8",
+        "url": "https://www.youtube.com/watch?v=OA1uU0_Am8Q"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/102888799753151/"
+      }
+    ]
+  },
+  {
+    "id": "florence-historic-centre-of-florence",
+    "matched_place_id": null,
+    "name": "Historic centre of Florence",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.77306,
+    "lon": 11.256111,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 181092,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@pasquale_monda",
+        "metric_label": "69.4K views",
+        "age": "3mo ago",
+        "excerpt": "5 places you shouldn’t miss in Florence: - Cinema Teatro Odeon. A beautiful historic cinema and one of the city’s hidden architec…",
+        "url": "https://www.tiktok.com/@pasquale_monda/video/7691600272782576928"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mapping It",
+        "metric_label": "2.5K views",
+        "age": "4w ago",
+        "excerpt": "What to do in Oltrarno Florence: Wine, Art, and Views (Hidden Gems + Best Paninis)",
+        "url": "https://www.youtube.com/watch?v=K1M44Gp5wD4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/107863249236931/"
+      }
+    ]
+  },
+  {
+    "id": "florence-ponte-vecchio",
+    "matched_place_id": null,
+    "name": "Ponte Vecchio",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Oltrarno & Santo Spirito",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.767925,
+    "lon": 11.253144,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 328,
+    "total_views": 178315,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Florence, Italy 🇮🇹 | Top Things to Do, Duomo, Ponte Vecchio & Hidden Gems - Ep 8\"",
+    "score_breakdown": {
+      "volume": 44,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@kayakqueen929",
+        "metric_label": "22.1K views",
+        "age": "5mo ago",
+        "excerpt": "Florence's most underrated rooftop 🇮🇹✨ 📍 Loggia Roof Bar, Piazza Santo Spirito 9, Florence (Hotel Palazzo Guadagni, Oltrarno side…",
+        "url": "https://www.tiktok.com/@kayakqueen929/video/7665911586908802317"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rithu The Explorer",
+        "metric_label": "861 views",
+        "age": "4w ago",
+        "excerpt": "Florence, Italy 🇮🇹 | Top Things to Do, Duomo, Ponte Vecchio & Hidden Gems - Ep 8",
+        "url": "https://www.youtube.com/watch?v=OA1uU0_Am8Q"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Oltrarno & Santo Spirito",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Oltrarno & Santo Spirito (0.2mi · Ponte Vecchio, 47 Florence, Province of Florence)",
+        "url": "https://www.instagram.com/explore/locations/190704714337822/"
+      }
+    ]
+  },
+  {
+    "id": "florence-tuscany-countryside",
+    "matched_place_id": null,
+    "name": "Tuscany Countryside",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.771925,
+    "lon": 11.255622,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 172692,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@pasquale_monda",
+        "metric_label": "69.4K views",
+        "age": "3mo ago",
+        "excerpt": "5 places you shouldn’t miss in Florence: - Cinema Teatro Odeon. A beautiful historic cinema and one of the city’s hidden architec…",
+        "url": "https://www.tiktok.com/@pasquale_monda/video/7691600272782576928"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mapping It",
+        "metric_label": "2.5K views",
+        "age": "4w ago",
+        "excerpt": "What to do in Oltrarno Florence: Wine, Art, and Views (Hidden Gems + Best Paninis)",
+        "url": "https://www.youtube.com/watch?v=K1M44Gp5wD4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi · Firenze)",
+        "url": "https://www.instagram.com/explore/locations/847398725275483/"
+      }
+    ]
+  },
+  {
+    "id": "florence-via-dell-agnolo",
+    "matched_place_id": null,
+    "name": "Via Dell' Agnolo",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Santa Croce & Sant'Ambrogio",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.770409,
+    "lon": 11.263769,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 146046,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Santa Croce & Sant'Ambrogio.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@cleared2travel",
+        "metric_label": "37.1K views",
+        "age": "4mo ago",
+        "excerpt": "Everyone goes to Vivoli for the famous affogato… but we found another spot just a few minutes away. 🇮🇹☕🍨 Caffè Mario, right acros…",
+        "url": "https://www.tiktok.com/@cleared2travel/video/7685051996071677214"
+      },
+      {
+        "platform": "youtube",
+        "handle": "the tour guy",
+        "metric_label": "8.1K views",
+        "age": "4w ago",
+        "excerpt": "Chianti Wine Tours vs City Food Tours: Florence Edition",
+        "url": "https://www.youtube.com/watch?v=rPY-qfdkoC4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Santa Croce & Sant'Ambrogio",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Santa Croce & Sant'Ambrogio (<0.1mi · Firenze, Italy)",
+        "url": "https://www.instagram.com/explore/locations/199880400033157/"
+      }
+    ]
+  },
+  {
+    "id": "florence-piazza-della-repubblica",
+    "matched_place_id": null,
+    "name": "Piazza della Repubblica",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.771433,
+    "lon": 11.253984,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 115963,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lifebeyondtheitinerary",
+        "metric_label": "8.5K views",
+        "age": "6d ago",
+        "excerpt": "Visiting the Duomo in Florence? 🇮🇹 Don’t miss these three hidden gems that are often overlooked! From secret rooftop terraces to…",
+        "url": "https://www.tiktok.com/@lifebeyondtheitinerary/video/7722641970518166797"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mapping It",
+        "metric_label": "2.5K views",
+        "age": "4w ago",
+        "excerpt": "What to do in Oltrarno Florence: Wine, Art, and Views (Hidden Gems + Best Paninis)",
+        "url": "https://www.youtube.com/watch?v=K1M44Gp5wD4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/105624985094827/"
+      }
+    ]
+  },
+  {
+    "id": "florence-centro-di-firenze",
+    "matched_place_id": null,
+    "name": "Centro di Firenze",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.77306,
+    "lon": 11.256111,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 114613,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@postalesvivas_",
+        "metric_label": "352 views",
+        "age": "2mo ago",
+        "excerpt": "📍Cosimo Rooftop Bar (The Westin Excelsior, Florencia) 📌Anota este point para tu próximo viaje a Italia ✈️. Este es el Cosimo Roof…",
+        "url": "https://www.tiktok.com/@postalesvivas_/video/7707382579694947602"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rithu The Explorer",
+        "metric_label": "861 views",
+        "age": "4w ago",
+        "excerpt": "Florence, Italy 🇮🇹 | Top Things to Do, Duomo, Ponte Vecchio & Hidden Gems - Ep 8",
+        "url": "https://www.youtube.com/watch?v=OA1uU0_Am8Q"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/108540985844746/"
+      }
+    ]
+  },
+  {
+    "id": "florence-gustapizza",
+    "matched_place_id": null,
+    "name": "Gustapizza",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "street",
+    "neighborhood": "Oltrarno & Santo Spirito",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 43.766489,
+    "lon": 11.24874,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 172,
+    "total_views": 113944,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"🍝 15 FLORENCE FOOD SPOTS YOU NEED ON YOUR BUCKET LIST! 🇮🇹 Florence is a paradise for food lov…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@kayakqueen929",
+        "metric_label": "22.1K views",
+        "age": "5mo ago",
+        "excerpt": "Florence's most underrated rooftop 🇮🇹✨ 📍 Loggia Roof Bar, Piazza Santo Spirito 9, Florence (Hotel Palazzo Guadagni, Oltrarno side…",
+        "url": "https://www.tiktok.com/@kayakqueen929/video/7665911586908802317"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Travels with Matteo & Micha",
+        "metric_label": "24.7K views",
+        "age": "4w ago",
+        "excerpt": "Walking Through Florence's Most Famous Sights 🇮🇹",
+        "url": "https://www.youtube.com/watch?v=LgCjecOP_qo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@the_imperfect_tourist",
+        "metric_label": "394 likes",
+        "age": "4w ago",
+        "excerpt": "🍝 15 FLORENCE FOOD SPOTS YOU NEED ON YOUR BUCKET LIST! 🇮🇹 Florence is a paradise for food lovers! From enormous Tuscan sandwiches…",
+        "url": "https://www.instagram.com/p/DgahTeEIMRE/"
+      }
+    ]
+  },
+  {
+    "id": "florence-basilica-di-santo-spirito-firenze",
+    "matched_place_id": null,
+    "name": "Basilica di Santo Spirito Firenze",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Oltrarno & Santo Spirito",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.767092,
+    "lon": 11.248036,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 112237,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Oltrarno & Santo Spirito.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@chasing.dolcevita",
+        "metric_label": "540 views",
+        "age": "2mo ago",
+        "excerpt": "Set on the top floor of the historical Hotel Palazzo Guadagni, discover Loggia Roof Bar, a hidden gem overlooking Piazza Santo Sp…",
+        "url": "https://www.tiktok.com/@chasing.dolcevita/video/7700150357430635809"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mapping It",
+        "metric_label": "2.5K views",
+        "age": "4w ago",
+        "excerpt": "What to do in Oltrarno Florence: Wine, Art, and Views (Hidden Gems + Best Paninis)",
+        "url": "https://www.youtube.com/watch?v=K1M44Gp5wD4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Oltrarno & Santo Spirito",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Oltrarno & Santo Spirito (<0.1mi · Piazza Santo Spirito 30)",
+        "url": "https://www.instagram.com/explore/locations/318709058140111/"
+      }
+    ]
+  },
+  {
+    "id": "florence-piazza-di-santo-spirito",
+    "matched_place_id": null,
+    "name": "Piazza Di Santo Spirito",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Oltrarno & Santo Spirito",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.766557,
+    "lon": 11.247265,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 108037,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Oltrarno & Santo Spirito.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@chasing.dolcevita",
+        "metric_label": "540 views",
+        "age": "2mo ago",
+        "excerpt": "Set on the top floor of the historical Hotel Palazzo Guadagni, discover Loggia Roof Bar, a hidden gem overlooking Piazza Santo Sp…",
+        "url": "https://www.tiktok.com/@chasing.dolcevita/video/7700150357430635809"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mapping It",
+        "metric_label": "2.5K views",
+        "age": "4w ago",
+        "excerpt": "What to do in Oltrarno Florence: Wine, Art, and Views (Hidden Gems + Best Paninis)",
+        "url": "https://www.youtube.com/watch?v=K1M44Gp5wD4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Oltrarno & Santo Spirito",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Oltrarno & Santo Spirito (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/137757287078577/"
+      }
+    ]
+  },
+  {
+    "id": "florence-florence-cathedral",
+    "matched_place_id": null,
+    "name": "Florence Cathedral",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.773135,
+    "lon": 11.256486,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 107563,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lifebeyondtheitinerary",
+        "metric_label": "8.5K views",
+        "age": "6d ago",
+        "excerpt": "Visiting the Duomo in Florence? 🇮🇹 Don’t miss these three hidden gems that are often overlooked! From secret rooftop terraces to…",
+        "url": "https://www.tiktok.com/@lifebeyondtheitinerary/video/7722641970518166797"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mapping It",
+        "metric_label": "2.5K views",
+        "age": "4w ago",
+        "excerpt": "What to do in Oltrarno Florence: Wine, Art, and Views (Hidden Gems + Best Paninis)",
+        "url": "https://www.youtube.com/watch?v=K1M44Gp5wD4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi · Piazza Duomo)",
+        "url": "https://www.instagram.com/explore/locations/102908649751457/"
+      }
+    ]
+  },
+  {
+    "id": "florence-gallerie-degli-uffizi",
+    "matched_place_id": null,
+    "name": "Gallerie degli Uffizi",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Santa Croce & Sant'Ambrogio",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.768439,
+    "lon": 11.2559,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 96897,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Santa Croce & Sant'Ambrogio.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@chasing.dolcevita",
+        "metric_label": "540 views",
+        "age": "2mo ago",
+        "excerpt": "Set on the top floor of the historical Hotel Palazzo Guadagni, discover Loggia Roof Bar, a hidden gem overlooking Piazza Santo Sp…",
+        "url": "https://www.tiktok.com/@chasing.dolcevita/video/7700150357430635809"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Alice Taylor",
+        "metric_label": "4K views",
+        "age": "7mo ago",
+        "excerpt": "Best Places to Eat in FLORENCE | ALICE TAYLOR EATS IN ITALY EP. 2",
+        "url": "https://www.youtube.com/watch?v=VGgY4Fr999g"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Santa Croce & Sant'Ambrogio",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Santa Croce & Sant'Ambrogio (0.5mi · Piazzale degli Uffizi 6)",
+        "url": "https://www.instagram.com/explore/locations/107172910903804/"
+      }
+    ]
+  },
+  {
+    "id": "florence-boboli-gardens",
+    "matched_place_id": null,
+    "name": "Boboli Gardens",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Oltrarno & Santo Spirito",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.762476,
+    "lon": 11.248561,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 183,
+    "total_views": 95951,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Florence's most underrated rooftop 🇮🇹✨ 📍 Loggia Roof Bar, Piazza Santo Spirito 9, Florence (H…\"",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@kayakqueen929",
+        "metric_label": "22.1K views",
+        "age": "5mo ago",
+        "excerpt": "Florence's most underrated rooftop 🇮🇹✨ 📍 Loggia Roof Bar, Piazza Santo Spirito 9, Florence (Hotel Palazzo Guadagni, Oltrarno side…",
+        "url": "https://www.tiktok.com/@kayakqueen929/video/7665911586908802317"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mapping It",
+        "metric_label": "2.5K views",
+        "age": "4w ago",
+        "excerpt": "What to do in Oltrarno Florence: Wine, Art, and Views (Hidden Gems + Best Paninis)",
+        "url": "https://www.youtube.com/watch?v=K1M44Gp5wD4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Oltrarno & Santo Spirito",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Oltrarno & Santo Spirito (0.3mi · via romana 34)",
+        "url": "https://www.instagram.com/explore/locations/113407425336785/"
+      }
+    ]
+  },
+  {
+    "id": "florence-piazza-santa-croce",
+    "matched_place_id": null,
+    "name": "Piazza Santa Croce",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Santa Croce & Sant'Ambrogio",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.768945,
+    "lon": 11.261294,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 230,
+    "total_views": 180292,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Santa Croce & Sant'Ambrogio.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 31,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Cleared 2 Travel",
+        "metric_label": "92.1K views",
+        "age": "4w ago",
+        "excerpt": "Florence Italy: What Nobody Tells You Before You Visit",
+        "url": "https://www.youtube.com/watch?v=-9c-h89pQ-4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Santa Croce & Sant'Ambrogio",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Santa Croce & Sant'Ambrogio (0.2mi · Piazza Santa Croce)",
+        "url": "https://www.instagram.com/explore/locations/107133970886274/"
+      }
+    ]
+  },
+  {
+    "id": "florence-piazza-piattellina",
+    "matched_place_id": null,
+    "name": "Piazza Piattellina",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Florence",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.768497,
+    "lon": 11.243115,
+    "buzz_score": 86,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 4,
+    "total_views": 307691,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "High creator activity and recent mentions on Instagram & TikTok & YouTube.",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@cleared2travel",
+        "metric_label": "37.1K views",
+        "age": "4mo ago",
+        "excerpt": "Everyone goes to Vivoli for the famous affogato… but we found another spot just a few minutes away. 🇮🇹☕🍨 Caffè Mario, right acros…",
+        "url": "https://www.tiktok.com/@cleared2travel/video/7685051996071677214"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Cleared 2 Travel",
+        "metric_label": "92.1K views",
+        "age": "4w ago",
+        "excerpt": "Florence Italy: What Nobody Tells You Before You Visit",
+        "url": "https://www.youtube.com/watch?v=-9c-h89pQ-4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@foodietravellersguide",
+        "metric_label": "178.5K views",
+        "age": "7mo ago",
+        "excerpt": "Where locals eat in Florence 🇮🇹 Part 2 | Save this for your Florence food list 📌 If you want proper Florentine food, these are 3…",
+        "url": "https://www.instagram.com/reel/DZk7Cf-OuDR/"
+      }
+    ]
+  },
+  {
+    "id": "florence-palazzo-vecchio",
+    "matched_place_id": null,
+    "name": "Palazzo Vecchio",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Santa Croce & Sant'Ambrogio",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.769366,
+    "lon": 11.256166,
+    "buzz_score": 86,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 15,
+    "total_views": 151860,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"One of the most beatiful things to see in Florence🇮🇹 Most people walk through Piazza della Si…\"",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@two.and.a.half.poodles",
+        "metric_label": "93.4K views",
+        "age": "4mo ago",
+        "excerpt": "One of the most beatiful things to see in Florence🇮🇹 Most people walk through Piazza della Signoria and never realize you can ste…",
+        "url": "https://www.tiktok.com/@two.and.a.half.poodles/video/7681043595402415382"
+      },
+      {
+        "platform": "youtube",
+        "handle": "The Road Less Traveled",
+        "metric_label": "50K views",
+        "age": "2y ago",
+        "excerpt": "Guide to Top 4 Florence Restaurants! #food #italy #travel #travelvlog",
+        "url": "https://www.youtube.com/watch?v=n1MmwgNOZTI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#30 in Santa Croce & Sant'Ambrogio",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Santa Croce & Sant'Ambrogio (0.4mi · P.za della Signoria)",
+        "url": "https://www.instagram.com/explore/locations/228181220384461/"
+      }
+    ]
+  },
+  {
+    "id": "florence-florencia",
+    "matched_place_id": null,
+    "name": "Florencia",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Santa Croce & Sant'Ambrogio",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.768911,
+    "lon": 11.257166,
+    "buzz_score": 86,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 75,
+    "total_views": 143090,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"📍Cosimo Rooftop Bar (The Westin Excelsior, Florencia) 📌Anota este point para tu próximo viaje…\"",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@postalesvivas_",
+        "metric_label": "352 views",
+        "age": "2mo ago",
+        "excerpt": "📍Cosimo Rooftop Bar (The Westin Excelsior, Florencia) 📌Anota este point para tu próximo viaje a Italia ✈️. Este es el Cosimo Roof…",
+        "url": "https://www.tiktok.com/@postalesvivas_/video/7707382579694947602"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mike Chen Clips & BEST Eats",
+        "metric_label": "109.1K views",
+        "age": "4mo ago",
+        "excerpt": "BEST Sandwich EVER!? Top 5 Best Eats in Florence Italy",
+        "url": "https://www.youtube.com/watch?v=K7_7r9fh4vY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Santa Croce & Sant'Ambrogio",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Santa Croce & Sant'Ambrogio (0.4mi)",
+        "url": "https://www.instagram.com/explore/locations/328757584632959/"
+      }
+    ]
+  },
+  {
+    "id": "florence-pitti-palace",
+    "matched_place_id": null,
+    "name": "Pitti Palace",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Oltrarno & Santo Spirito",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.76576,
+    "lon": 11.250152,
+    "buzz_score": 86,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 218,
+    "total_views": 86497,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Oltrarno & Santo Spirito.",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 30,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Mapping It",
+        "metric_label": "2.5K views",
+        "age": "4w ago",
+        "excerpt": "What to do in Oltrarno Florence: Wine, Art, and Views (Hidden Gems + Best Paninis)",
+        "url": "https://www.youtube.com/watch?v=K1M44Gp5wD4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Oltrarno & Santo Spirito",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Oltrarno & Santo Spirito (0.1mi · Piazza de Pitti, 1, Florence, Italy)",
+        "url": "https://www.instagram.com/explore/locations/196640603788783/"
+      }
+    ]
+  },
+  {
+    "id": "florence-via-pisana",
+    "matched_place_id": null,
+    "name": "Via Pisana",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Florence",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.767247,
+    "lon": 11.18934,
+    "buzz_score": 83,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 4,
+    "total_views": 342952,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "High creator activity and recent mentions on Instagram & TikTok & YouTube.",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@bribakesskitchen",
+        "metric_label": "55.3K views",
+        "age": "4mo ago",
+        "excerpt": "BEST cinnamon rolls Melaleuca Bakery in Florence #florencerestaurant #eurosummer #florenceitaly #florencecinnamonbun #fyp",
+        "url": "https://www.tiktok.com/@bribakesskitchen/video/7684414212373810452"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mike Chen Clips & BEST Eats",
+        "metric_label": "109.1K views",
+        "age": "4mo ago",
+        "excerpt": "BEST Sandwich EVER!? Top 5 Best Eats in Florence Italy",
+        "url": "https://www.youtube.com/watch?v=K7_7r9fh4vY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@foodietravellersguide",
+        "metric_label": "178.5K views",
+        "age": "7mo ago",
+        "excerpt": "Where locals eat in Florence 🇮🇹 Part 2 | Save this for your Florence food list 📌 If you want proper Florentine food, these are 3…",
+        "url": "https://www.instagram.com/reel/DZk7Cf-OuDR/"
+      }
+    ]
+  },
+  {
+    "id": "florence-borgo-ognissanti",
+    "matched_place_id": null,
+    "name": "Borgo Ognissanti",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Florence",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.771696,
+    "lon": 11.246754,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 4,
+    "total_views": 291375,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "High creator activity and recent mentions on Instagram & TikTok & YouTube.",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@arianasadventuresabroad",
+        "metric_label": "35.1K views",
+        "age": "4mo ago",
+        "excerpt": "The best 5€ to spend in Florence. Anytime I visit Florence, the one place on my itinerary I won’t miss is Melaleuca. They serious…",
+        "url": "https://www.tiktok.com/@arianasadventuresabroad/video/7677555468683808008"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Food Tour",
+        "metric_label": "77.8K views",
+        "age": "7mo ago",
+        "excerpt": "Florence Has AMAZING Street Food Spots",
+        "url": "https://www.youtube.com/watch?v=dBcfbseFqqA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@foodietravellersguide",
+        "metric_label": "178.5K views",
+        "age": "7mo ago",
+        "excerpt": "Where locals eat in Florence 🇮🇹 Part 2 | Save this for your Florence food list 📌 If you want proper Florentine food, these are 3…",
+        "url": "https://www.instagram.com/reel/DZk7Cf-OuDR/"
+      }
+    ]
+  },
+  {
+    "id": "florence-loggia-roof-bar",
+    "matched_place_id": null,
+    "name": "Loggia Roof Bar",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Florence",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.766278,
+    "lon": 11.247414,
+    "buzz_score": 79,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 98644,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"Florence's most underrated rooftop 🇮🇹✨ 📍 Loggia Roof Bar, Piazza Santo Spirito 9, Florence (H…\"",
+    "score_breakdown": {
+      "volume": 34,
+      "reach": 29,
+      "multi_platform": 8,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@kayakqueen929",
+        "metric_label": "22.1K views",
+        "age": "5mo ago",
+        "excerpt": "Florence's most underrated rooftop 🇮🇹✨ 📍 Loggia Roof Bar, Piazza Santo Spirito 9, Florence (Hotel Palazzo Guadagni, Oltrarno side…",
+        "url": "https://www.tiktok.com/@kayakqueen929/video/7665911586908802317"
+      },
+      {
+        "platform": "youtube",
+        "handle": "The Traveler’s Atlas",
+        "metric_label": "76K views",
+        "age": "4w ago",
+        "excerpt": "10 Things You Must Do in Florence, Italy – First Timers Travel Guide",
+        "url": "https://www.youtube.com/watch?v=N1UuNpb6eAk"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@chasing.dolcevita",
+        "metric_label": "540 views",
+        "age": "2mo ago",
+        "excerpt": "Set on the top floor of the historical Hotel Palazzo Guadagni, discover Loggia Roof Bar, a hidden gem overlooking Piazza Santo Sp…",
+        "url": "https://www.tiktok.com/@chasing.dolcevita/video/7700150357430635809"
+      }
+    ]
+  },
+  {
+    "id": "florence-basilica-di-santa-croce",
+    "matched_place_id": null,
+    "name": "Basilica di Santa Croce",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Santa Croce & Sant'Ambrogio",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.768566,
+    "lon": 11.262211,
+    "buzz_score": 76,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Santa Croce & Sant'Ambrogio.",
+    "score_breakdown": {
+      "volume": 34,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Santa Croce & Sant'Ambrogio",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Santa Croce & Sant'Ambrogio (0.1mi · 16 Piazza di Santa Croce)",
+        "url": "https://www.instagram.com/explore/locations/569957803030541/"
+      }
+    ]
+  },
+  {
+    "id": "florence-palazzo-pitti",
+    "matched_place_id": null,
+    "name": "Palazzo Pitti",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Oltrarno & Santo Spirito",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.765,
+    "lon": 11.25,
+    "buzz_score": 75,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Oltrarno & Santo Spirito.",
+    "score_breakdown": {
+      "volume": 33,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Oltrarno & Santo Spirito",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Oltrarno & Santo Spirito (0.2mi · 14 Piazza dei Pitti)",
+        "url": "https://www.instagram.com/explore/locations/112361128932098/"
+      }
+    ]
+  },
+  {
+    "id": "florence-piazza-del-duomo",
+    "matched_place_id": null,
+    "name": "Piazza del Duomo",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.773096,
+    "lon": 11.255465,
+    "buzz_score": 75,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 33,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi · Piazza Duomo, 17 - 50122 Florence)",
+        "url": "https://www.instagram.com/explore/locations/164486286898042/"
+      }
+    ]
+  },
+  {
+    "id": "florence-giotto-s-campanile",
+    "matched_place_id": null,
+    "name": "Giotto's Campanile",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.772906,
+    "lon": 11.255752,
+    "buzz_score": 75,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 33,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/140358902656702/"
+      }
+    ]
+  },
+  {
+    "id": "florence-piazzale-michelangelo",
+    "matched_place_id": null,
+    "name": "Piazzale Michelangelo",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Santa Croce & Sant'Ambrogio",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.76291,
+    "lon": 11.26501,
+    "buzz_score": 74,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Santa Croce & Sant'Ambrogio.",
+    "score_breakdown": {
+      "volume": 32,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Santa Croce & Sant'Ambrogio",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Santa Croce & Sant'Ambrogio (0.5mi · Piazzale Michelangelo)",
+        "url": "https://www.instagram.com/explore/locations/162862820464780/"
+      }
+    ]
+  },
+  {
+    "id": "florence-casa-buonarroti-firenze",
+    "matched_place_id": null,
+    "name": "Casa Buonarroti Firenze",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Santa Croce & Sant'Ambrogio",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.769878,
+    "lon": 11.263598,
+    "buzz_score": 74,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Santa Croce & Sant'Ambrogio.",
+    "score_breakdown": {
+      "volume": 32,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Santa Croce & Sant'Ambrogio",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Santa Croce & Sant'Ambrogio (<0.1mi · Via Ghibellina 70)",
+        "url": "https://www.instagram.com/explore/locations/268266374016604/"
+      }
+    ]
+  },
+  {
+    "id": "florence-grom",
+    "matched_place_id": null,
+    "name": "GROM",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.772268,
+    "lon": 11.255823,
+    "buzz_score": 74,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 32,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi · Via del campanile 2)",
+        "url": "https://www.instagram.com/explore/locations/1038654089678044/"
+      }
+    ]
+  },
+  {
+    "id": "florence-brunelleschi-hotel",
+    "matched_place_id": null,
+    "name": "Brunelleschi Hotel",
+    "city_slug": "florence",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 43.771685,
+    "lon": 11.255836,
+    "buzz_score": 73,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi · Piazza Sant'Elisabetta 3)",
+        "url": "https://www.instagram.com/explore/locations/126274834051088/"
+      }
+    ]
+  },
+  {
+    "id": "florence-istituto-de-bardi",
+    "matched_place_id": null,
+    "name": "Istituto de' Bardi",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Oltrarno & Santo Spirito",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.766677,
+    "lon": 11.248524,
+    "buzz_score": 73,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Oltrarno & Santo Spirito.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Oltrarno & Santo Spirito",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Oltrarno & Santo Spirito (<0.1mi · Via de' michelozzi 2)",
+        "url": "https://www.instagram.com/explore/locations/946463528819359/"
+      }
+    ]
+  },
+  {
+    "id": "florence-inferno",
+    "matched_place_id": null,
+    "name": "Inferno",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Santa Croce & Sant'Ambrogio",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.77341,
+    "lon": 11.25537,
+    "buzz_score": 72,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Santa Croce & Sant'Ambrogio.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Santa Croce & Sant'Ambrogio",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Santa Croce & Sant'Ambrogio (0.5mi · Firenze)",
+        "url": "https://www.instagram.com/explore/locations/674347392618343/"
+      }
+    ]
+  },
+  {
+    "id": "florence-ponte-santa-trinita",
+    "matched_place_id": null,
+    "name": "Ponte Santa Trinita",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Oltrarno & Santo Spirito",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.76898,
+    "lon": 11.250301,
+    "buzz_score": 72,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Oltrarno & Santo Spirito.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Oltrarno & Santo Spirito",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Oltrarno & Santo Spirito (0.2mi)",
+        "url": "https://www.instagram.com/explore/locations/143862798958450/"
+      }
+    ]
+  },
+  {
+    "id": "florence-ristorante-dante-e-beatrice",
+    "matched_place_id": null,
+    "name": "Ristorante Dante e Beatrice",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.772209,
+    "lon": 11.255434,
+    "buzz_score": 72,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi · Via delle oche 15)",
+        "url": "https://www.instagram.com/explore/locations/107140040760395/"
+      }
+    ]
+  },
+  {
+    "id": "florence-pisa-tower",
+    "matched_place_id": null,
+    "name": "Pisa Tower",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Oltrarno & Santo Spirito",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 43.766082,
+    "lon": 11.246973,
+    "buzz_score": 71,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Oltrarno & Santo Spirito.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Oltrarno & Santo Spirito",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Oltrarno & Santo Spirito (0.1mi · Piazza del Duomo, Florence, Italy)",
+        "url": "https://www.instagram.com/explore/locations/277829942323826/"
+      }
+    ]
+  },
+  {
+    "id": "florence-cupola-del-brunelleschi",
+    "matched_place_id": null,
+    "name": "Cupola del Brunelleschi",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.773333,
+    "lon": 11.257294,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/151467754893767/"
+      }
+    ]
+  },
+  {
+    "id": "florence-duomo-di-firenze",
+    "matched_place_id": null,
+    "name": "Duomo Di Firenze",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.773083,
+    "lon": 11.255704,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi · Piazza Duomo, 17, Firenze, Italy)",
+        "url": "https://www.instagram.com/explore/locations/151308728259230/"
+      }
+    ]
+  },
+  {
+    "id": "florence-flirenz",
+    "matched_place_id": null,
+    "name": "Flirenz",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Santa Croce & Sant'Ambrogio",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.772008,
+    "lon": 11.264202,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Santa Croce & Sant'Ambrogio.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Santa Croce & Sant'Ambrogio",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Santa Croce & Sant'Ambrogio (0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/425962740757167/"
+      }
+    ]
+  },
+  {
+    "id": "florence-via-maggio",
+    "matched_place_id": null,
+    "name": "Via Maggio",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Oltrarno & Santo Spirito",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.766953,
+    "lon": 11.249033,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Oltrarno & Santo Spirito.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Oltrarno & Santo Spirito",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Oltrarno & Santo Spirito (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/104517178110949/"
+      }
+    ]
+  },
+  {
+    "id": "florence-duomo-and-bell-tower",
+    "matched_place_id": null,
+    "name": "Duomo and Bell Tower",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 43.77296,
+    "lon": 11.256024,
+    "buzz_score": 69,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi · Via delle Oche 9)",
+        "url": "https://www.instagram.com/explore/locations/1624482177799354/"
+      }
+    ]
+  },
+  {
+    "id": "florence-virtual-uffizi-gallery",
+    "matched_place_id": null,
+    "name": "Virtual Uffizi Gallery",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "Oltrarno & Santo Spirito",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 43.769013,
+    "lon": 11.255604,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 61,
+    "total_views": 29400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Oltrarno & Santo Spirito.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#23 in Oltrarno & Santo Spirito",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Oltrarno & Santo Spirito (0.4mi · Piazzale degli Uffizi 2)",
+        "url": "https://www.instagram.com/explore/locations/203436116506379/"
+      }
+    ]
+  },
+  {
+    "id": "florence-ristorante-santa-elisabetta",
+    "matched_place_id": null,
+    "name": "Ristorante Santa Elisabetta",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.771818,
+    "lon": 11.255864,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 49,
+    "total_views": 25200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#24 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi · piazza Santa Elisabetta)",
+        "url": "https://www.instagram.com/explore/locations/132781006849048/"
+      }
+    ]
+  },
+  {
+    "id": "florence-basilica-of-st-mary-of-the-flower",
+    "matched_place_id": null,
+    "name": "Basilica of St Mary of the Flower",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.773962,
+    "lon": 11.256315,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 37,
+    "total_views": 21000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#25 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (0.1mi · FIRENZE)",
+        "url": "https://www.instagram.com/explore/locations/1473425896255687/"
+      }
+    ]
+  },
+  {
+    "id": "florence-palazzo-strozzi",
+    "matched_place_id": null,
+    "name": "Palazzo Strozzi",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Oltrarno & Santo Spirito",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.77133,
+    "lon": 11.251932,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 37,
+    "total_views": 21000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Oltrarno & Santo Spirito.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#25 in Oltrarno & Santo Spirito",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Oltrarno & Santo Spirito (0.3mi · Piazza Strozzi, s.n.c.)",
+        "url": "https://www.instagram.com/explore/locations/324053044058/"
+      }
+    ]
+  },
+  {
+    "id": "florence-giunti-odeon",
+    "matched_place_id": null,
+    "name": "Giunti Odeon",
+    "city_slug": "florence",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Florence",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 43.770997,
+    "lon": 11.252562,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 82590,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"One of my favorite FREE places to do work here in Florence!! It’s so beautiful here always 🤍…\"",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 31,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@izziemicguire",
+        "metric_label": "82.6K views",
+        "age": "6w ago",
+        "excerpt": "One of my favorite FREE places to do work here in Florence!! It’s so beautiful here always 🤍 📍Giunti Odeon, Piazza Strozzi 50123…",
+        "url": "https://www.tiktok.com/@izziemicguire/video/7708800525046746381"
+      }
+    ]
+  },
+  {
+    "id": "florence-gelateria-badiani",
+    "matched_place_id": null,
+    "name": "Gelateria Badiani",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Florence",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 43.782277,
+    "lon": 11.276817,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 28995,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"‼️Tiramisu hot chocolate in Florence, Italy‼️ This just might be the newest winter trend in F…\"",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@awakenedbyadventure",
+        "metric_label": "29K views",
+        "age": "6d ago",
+        "excerpt": "‼️Tiramisu hot chocolate in Florence, Italy‼️ This just might be the newest winter trend in Florence, Italy, that you NEED to try…",
+        "url": "https://www.tiktok.com/@awakenedbyadventure/video/7722798155179314465"
+      }
+    ]
+  },
+  {
+    "id": "florence-hotel-villani-florence",
+    "matched_place_id": null,
+    "name": "Hotel Villani Florence",
+    "city_slug": "florence",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Centro & Duomo",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 43.772201,
+    "lon": 11.255794,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Centro & Duomo.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#28 in Centro & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Centro & Duomo (<0.1mi · Via dell'Oche 11)",
+        "url": "https://www.instagram.com/explore/locations/242524589108133/"
+      }
+    ]
+  },
+  {
+    "id": "florence-trattoria-la-casalinga",
+    "matched_place_id": null,
+    "name": "Trattoria La Casalinga",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Oltrarno & Santo Spirito",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.766644,
+    "lon": 11.248475,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Oltrarno & Santo Spirito.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#28 in Oltrarno & Santo Spirito",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Oltrarno & Santo Spirito (<0.1mi · Via dei Michelozzi 9r)",
+        "url": "https://www.instagram.com/explore/locations/322998291692819/"
+      }
+    ]
+  },
+  {
+    "id": "florence-i-dolci-di-patrizio-cosi",
+    "matched_place_id": null,
+    "name": "I dolci di Patrizio così",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Florence",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 43.771419,
+    "lon": 11.261814,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 64516,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"9€ bakery burgers ! Who would have thought ?? Also they do a burger and a drink for 16€ !! 📍I…\"",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 30,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@annainflorence",
+        "metric_label": "64.5K views",
+        "age": "3mo ago",
+        "excerpt": "9€ bakery burgers ! Who would have thought ?? Also they do a burger and a drink for 16€ !! 📍I dolci di Patrizio così #Florencerec…",
+        "url": "https://www.tiktok.com/@annainflorence/video/7686949135580269837"
+      }
+    ]
+  },
+  {
+    "id": "florence-caffe-mario",
+    "matched_place_id": null,
+    "name": "Caffè Mario",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Florence",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 43.769009,
+    "lon": 11.260459,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 37131,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Everyone goes to Vivoli for the famous affogato… but we found another spot just a few minutes…\"",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@cleared2travel",
+        "metric_label": "37.1K views",
+        "age": "4mo ago",
+        "excerpt": "Everyone goes to Vivoli for the famous affogato… but we found another spot just a few minutes away. 🇮🇹☕🍨 Caffè Mario, right acros…",
+        "url": "https://www.tiktok.com/@cleared2travel/video/7685051996071677214"
+      }
+    ]
+  },
+  {
+    "id": "florence-konnubio",
+    "matched_place_id": "mich-florence-konnubio",
+    "name": "Konnubio",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Italy",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 43.774688,
+    "lon": 11.252933,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 7576,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"Where to eat in Florence ✨ Just a few steps from the Duomo, you’ll find this restaurant calle…\"",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@iamsophiasanchez",
+        "metric_label": "7.6K views",
+        "age": "2mo ago",
+        "excerpt": "Where to eat in Florence ✨ Just a few steps from the Duomo, you’ll find this restaurant called @osteriakonnubio . They serve clas…",
+        "url": "https://www.instagram.com/reel/DfFvV4FI3_2/"
+      }
+    ]
+  },
+  {
+    "id": "florence-cibreo",
+    "matched_place_id": "mich-florence-cibreo",
+    "name": "Cibrèo",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Italy",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 125,
+    "lat": 43.771119,
+    "lon": 11.26644,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"🍝 15 FLORENCE FOOD SPOTS YOU NEED ON YOUR BUCKET LIST! 🇮🇹 Florence is a paradise for food lov…\"",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@the_imperfect_tourist",
+        "metric_label": "394 likes",
+        "age": "4w ago",
+        "excerpt": "🍝 15 FLORENCE FOOD SPOTS YOU NEED ON YOUR BUCKET LIST! 🇮🇹 Florence is a paradise for food lovers! From enormous Tuscan sandwiches…",
+        "url": "https://www.instagram.com/p/DgahTeEIMRE/"
+      }
+    ]
+  },
+  {
+    "id": "florence-gelateria-la-carraia",
+    "matched_place_id": null,
+    "name": "Gelateria La Carraia",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Oltrarno",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 43.769623,
+    "lon": 11.246712,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"🍝 15 FLORENCE FOOD SPOTS YOU NEED ON YOUR BUCKET LIST! 🇮🇹 Florence is a paradise for food lov…\"",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@the_imperfect_tourist",
+        "metric_label": "394 likes",
+        "age": "4w ago",
+        "excerpt": "🍝 15 FLORENCE FOOD SPOTS YOU NEED ON YOUR BUCKET LIST! 🇮🇹 Florence is a paradise for food lovers! From enormous Tuscan sandwiches…",
+        "url": "https://www.instagram.com/p/DgahTeEIMRE/"
+      }
+    ]
+  },
+  {
+    "id": "florence-the-excelsior-a-luxury-collection-hotel-florence",
+    "matched_place_id": "svami-florence-the-excelsior-a-luxury-collection-hotel-florence",
+    "name": "The Excelsior, a Luxury Collection Hotel, Florence",
+    "city_slug": "florence",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Italy",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 43.77074,
+    "lon": 11.2519,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 650,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"The best rooftop bar in Florence Italy. Your welcome 📍 Cosimo Rooftop Bar, The Excelsior, a L…\"",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@alexandria.wilson_",
+        "metric_label": "650 views",
+        "age": "2w ago",
+        "excerpt": "The best rooftop bar in Florence Italy. Your welcome 📍 Cosimo Rooftop Bar, The Excelsior, a Luxury Collection Hotel, Florence #ro…",
+        "url": "https://www.tiktok.com/@alexandria.wilson_/video/7718988948831292690"
+      }
+    ]
+  },
+  {
+    "id": "florence-trattoria-dall-oste",
+    "matched_place_id": null,
+    "name": "Trattoria Dall'Oste",
+    "city_slug": "florence",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Centro",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 125,
+    "lat": 43.77673,
+    "lon": 11.245951,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 0,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"If you’re wondering “Where should I eat in Florence?” here are some food spots I tried during…\"",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 15,
+      "multi_platform": 3,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@livewithalya",
+        "metric_label": "0 likes",
+        "age": "7mo ago",
+        "excerpt": "If you’re wondering “Where should I eat in Florence?” here are some food spots I tried during my Florence trip: (1) Rivoire (2) T…",
+        "url": "https://www.instagram.com/p/DY99uzzAndU/"
+      }
+    ]
+  }
+]

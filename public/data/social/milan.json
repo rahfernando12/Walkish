@@ -1,0 +1,2580 @@
+[
+  {
+    "id": "milan-milano-navigli",
+    "matched_place_id": null,
+    "name": "Milano Navigli",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.451535,
+    "lon": 9.174356,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 292,
+    "total_views": 1318030,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "689.5K views",
+        "age": "3mo ago",
+        "excerpt": "If you’re planning a trip to Milan 🇮🇹✨, these are 12 of the best things to do in Milan that deserve a spot on your itinerary! Sta…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7693477485333204246"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Great Big Story",
+        "metric_label": "422.7K views",
+        "age": "4w ago",
+        "excerpt": "8 Milan Restaurants You Can’t Miss (Full Guide)",
+        "url": "https://www.youtube.com/watch?v=Cu1lcRqOA_w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (<0.1mi · Via Ripa Ticinese 15)",
+        "url": "https://www.instagram.com/explore/locations/264882886952598/"
+      }
+    ]
+  },
+  {
+    "id": "milan-alzaia-naviglio-grande",
+    "matched_place_id": null,
+    "name": "Alzaia Naviglio Grande",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.451801,
+    "lon": 9.17551,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 244,
+    "total_views": 973150,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Authentic Food Spots in Milan 🇮🇹 Here are some of our Favorite Food Spots to eat like a local…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "689.5K views",
+        "age": "3mo ago",
+        "excerpt": "If you’re planning a trip to Milan 🇮🇹✨, these are 12 of the best things to do in Milan that deserve a spot on your itinerary! Sta…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7693477485333204246"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Condé Nast Traveler",
+        "metric_label": "191.2K views",
+        "age": "4w ago",
+        "excerpt": "Carlo Cracco's Favorite Places to Eat in Milan | Where the Chefs Eat | Condé Nast Traveler",
+        "url": "https://www.youtube.com/watch?v=7Oz7aTAeqgk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@worldwidevisitz",
+        "metric_label": "0 likes",
+        "age": "1y ago",
+        "excerpt": "Authentic Food Spots in Milan 🇮🇹 Here are some of our Favorite Food Spots to eat like a local in Milan👇🏽 📍Osteria Afrodite: Via D…",
+        "url": "https://www.instagram.com/reel/DUoDiYcAnFi/"
+      }
+    ]
+  },
+  {
+    "id": "milan-duomo",
+    "matched_place_id": null,
+    "name": "Duomo",
+    "city_slug": "milan",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 45.464614,
+    "lon": 9.190465,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 9,
+    "video_count": 129,
+    "total_views": 849583,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"If you’re planning a trip to Milan 🇮🇹✨, these are 12 of the best things to do in Milan that d…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "689.5K views",
+        "age": "3mo ago",
+        "excerpt": "If you’re planning a trip to Milan 🇮🇹✨, these are 12 of the best things to do in Milan that deserve a spot on your itinerary! Sta…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7693477485333204246"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Undercover Jetsetter",
+        "metric_label": "9.4K views",
+        "age": "4w ago",
+        "excerpt": "Milan Like a Local: Duomo, Food Finds & Where to Stay",
+        "url": "https://www.youtube.com/watch?v=capW21I437s"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@tableeforone",
+        "metric_label": "941 likes",
+        "age": "5mo ago",
+        "excerpt": "Everything we ate in Italy 🇮🇹🍕🍝🍨 Probably one of the easiest countries to eat your way through 😂 Here’s everything we tried and h…",
+        "url": "https://www.instagram.com/p/Db2vhaXDbh-/"
+      }
+    ]
+  },
+  {
+    "id": "milan-duomo-di-milano",
+    "matched_place_id": null,
+    "name": "Duomo di Milano",
+    "city_slug": "milan",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Centro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 45.464167,
+    "lon": 9.191612,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 989950,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"If you’re planning a trip to Milan 🇮🇹✨, these are 12 of the best things to do in Milan that d…\"",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "689.5K views",
+        "age": "3mo ago",
+        "excerpt": "If you’re planning a trip to Milan 🇮🇹✨, these are 12 of the best things to do in Milan that deserve a spot on your itinerary! Sta…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7693477485333204246"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Condé Nast Traveler",
+        "metric_label": "191.2K views",
+        "age": "4w ago",
+        "excerpt": "Carlo Cracco's Favorite Places to Eat in Milan | Where the Chefs Eat | Condé Nast Traveler",
+        "url": "https://www.youtube.com/watch?v=7Oz7aTAeqgk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (1mi · Piazza Duomo, 1)",
+        "url": "https://www.instagram.com/explore/locations/345483388889753/"
+      }
+    ]
+  },
+  {
+    "id": "milan-manhattan-navigli",
+    "matched_place_id": null,
+    "name": "Manhattan Navigli",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.451922,
+    "lon": 9.176273,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 858715,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "689.5K views",
+        "age": "3mo ago",
+        "excerpt": "If you’re planning a trip to Milan 🇮🇹✨, these are 12 of the best things to do in Milan that deserve a spot on your itinerary! Sta…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7693477485333204246"
+      },
+      {
+        "platform": "youtube",
+        "handle": "ED KUZMIN | THE BEETLE",
+        "metric_label": "51.6K views",
+        "age": "1y ago",
+        "excerpt": "The Ultimate Food Tour Guide of Milan, Italy",
+        "url": "https://www.youtube.com/watch?v=6fFXRwr20Yk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (<0.1mi · Ripa di Porta Ticinese 13)",
+        "url": "https://www.instagram.com/explore/locations/169682433094835/"
+      }
+    ]
+  },
+  {
+    "id": "milan-pinacoteca-di-brera",
+    "matched_place_id": null,
+    "name": "Pinacoteca di Brera",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.471877,
+    "lon": 9.188542,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 807362,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "689.5K views",
+        "age": "3mo ago",
+        "excerpt": "If you’re planning a trip to Milan 🇮🇹✨, these are 12 of the best things to do in Milan that deserve a spot on your itinerary! Sta…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7693477485333204246"
+      },
+      {
+        "platform": "youtube",
+        "handle": "RomDaiz Vlog",
+        "metric_label": "254 views",
+        "age": "4w ago",
+        "excerpt": "Exploring Milan Italy trying their local coffee shops and restaurants and more....",
+        "url": "https://www.youtube.com/watch?v=pOfqrUWfV_4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (<0.1mi · Via Brera 28)",
+        "url": "https://www.instagram.com/explore/locations/231696100306592/"
+      }
+    ]
+  },
+  {
+    "id": "milan-darsena",
+    "matched_place_id": null,
+    "name": "Darsena",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.452976,
+    "lon": 9.176519,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 817249,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "689.5K views",
+        "age": "3mo ago",
+        "excerpt": "If you’re planning a trip to Milan 🇮🇹✨, these are 12 of the best things to do in Milan that deserve a spot on your itinerary! Sta…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7693477485333204246"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Me’s & Mine’s",
+        "metric_label": "26.9K views",
+        "age": "4w ago",
+        "excerpt": "Perfect Weekend in Milan | Everything to See, Do & Eat",
+        "url": "https://www.youtube.com/watch?v=H6wDexD8Msk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/106663882729997/"
+      }
+    ]
+  },
+  {
+    "id": "milan-navigli-darsena",
+    "matched_place_id": null,
+    "name": "Navigli Darsena",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.452699,
+    "lon": 9.176905,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 777611,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "689.5K views",
+        "age": "3mo ago",
+        "excerpt": "If you’re planning a trip to Milan 🇮🇹✨, these are 12 of the best things to do in Milan that deserve a spot on your itinerary! Sta…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7693477485333204246"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Budget Experience Maker",
+        "metric_label": "4.1K views",
+        "age": "1y ago",
+        "excerpt": "Milan's MOST Delicious Cheap Eats to Try. || Milan Walking Tour And A Stop At Luini Panzerotti",
+        "url": "https://www.youtube.com/watch?v=ybG78HVI7KI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (<0.1mi · Alzaia Naviglio Grande)",
+        "url": "https://www.instagram.com/explore/locations/1440880406224892/"
+      }
+    ]
+  },
+  {
+    "id": "milan-navigli-milano",
+    "matched_place_id": null,
+    "name": "Navigli- Milano",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.451126,
+    "lon": 9.171714,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 496720,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"LA NUOVA BAKERY NORDICA SUI NAVIGLI Ha aperto da circa un mese @owen.milano, un nuovo indiriz…\"",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@taccuinovisivo_",
+        "metric_label": "45.9K views",
+        "age": "6w ago",
+        "excerpt": "LA NUOVA BAKERY NORDICA SUI NAVIGLI Ha aperto da circa un mese @owen.milano, un nuovo indirizzo a Milano con una proposta che va…",
+        "url": "https://www.tiktok.com/@taccuinovisivo_/video/7708441543983582497"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Action Bronson",
+        "metric_label": "345.9K views",
+        "age": "2y ago",
+        "excerpt": "HANGING OUT AT MILAN’S BEST-KEPT FOOD SECRET | FTD EUROPEAN TOUR",
+        "url": "https://www.youtube.com/watch?v=8LfDqD4OoQE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (0.2mi · Alzaia Naviglio Grande, Alzaia Naviglio Pavese, Milan, Italy)",
+        "url": "https://www.instagram.com/explore/locations/254003014706439/"
+      }
+    ]
+  },
+  {
+    "id": "milan-milano-porta-venezia",
+    "matched_place_id": null,
+    "name": "Milano Porta Venezia",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.474495,
+    "lon": 9.204794,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 229662,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@beatricefelici_",
+        "metric_label": "70.7K views",
+        "age": "2mo ago",
+        "excerpt": "Copenhagen bakery vibes, now in Milan 🥐🇩🇰🇮🇹 Your next breakfast spot in Milan is all about buttery pastries, freshly baked bread…",
+        "url": "https://www.tiktok.com/@beatricefelici_/video/7700554670292372769"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TODAY Food and TODAY",
+        "metric_label": "45.6K views",
+        "age": "10mo ago",
+        "excerpt": "Take a Tour of Milan’s Pre-Dinner Ritual: Aperitivo",
+        "url": "https://www.youtube.com/watch?v=BFNwMg0aK7M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (<0.1mi · Porta Venezia)",
+        "url": "https://www.instagram.com/explore/locations/152814342071014/"
+      }
+    ]
+  },
+  {
+    "id": "milan-piazza-guglielmo-oberdan",
+    "matched_place_id": null,
+    "name": "Piazza Guglielmo Oberdan",
+    "city_slug": "milan",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 45.475025,
+    "lon": 9.206355,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 154542,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@taccuinovisivo_",
+        "metric_label": "45.9K views",
+        "age": "6w ago",
+        "excerpt": "LA NUOVA BAKERY NORDICA SUI NAVIGLI Ha aperto da circa un mese @owen.milano, un nuovo indirizzo a Milano con una proposta che va…",
+        "url": "https://www.tiktok.com/@taccuinovisivo_/video/7708441543983582497"
+      },
+      {
+        "platform": "youtube",
+        "handle": "alex",
+        "metric_label": "3.7K views",
+        "age": "4w ago",
+        "excerpt": "milan cafes you should visit | a specialty coffee guide",
+        "url": "https://www.youtube.com/watch?v=Z0FsdAkJRb0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/158815440876988/"
+      }
+    ]
+  },
+  {
+    "id": "milan-sega",
+    "matched_place_id": null,
+    "name": "Sega",
+    "city_slug": "milan",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 45.474776,
+    "lon": 9.205551,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 159139,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@beatricefelici_",
+        "metric_label": "70.7K views",
+        "age": "2mo ago",
+        "excerpt": "Copenhagen bakery vibes, now in Milan 🥐🇩🇰🇮🇹 Your next breakfast spot in Milan is all about buttery pastries, freshly baked bread…",
+        "url": "https://www.tiktok.com/@beatricefelici_/video/7700554670292372769"
+      },
+      {
+        "platform": "youtube",
+        "handle": "RomDaiz Vlog",
+        "metric_label": "254 views",
+        "age": "4w ago",
+        "excerpt": "Exploring Milan Italy trying their local coffee shops and restaurants and more....",
+        "url": "https://www.youtube.com/watch?v=pOfqrUWfV_4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (<0.1mi · Piazza Guglielmo Oberdan 12, Milano, Lombardia)",
+        "url": "https://www.instagram.com/explore/locations/130957836953401/"
+      }
+    ]
+  },
+  {
+    "id": "milan-porta-venezia-metropolitana-di-milano",
+    "matched_place_id": null,
+    "name": "Porta Venezia (metropolitana di Milano)",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.475238,
+    "lon": 9.205577,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 147612,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@taccuinovisivo_",
+        "metric_label": "45.9K views",
+        "age": "6w ago",
+        "excerpt": "LA NUOVA BAKERY NORDICA SUI NAVIGLI Ha aperto da circa un mese @owen.milano, un nuovo indirizzo a Milano con una proposta che va…",
+        "url": "https://www.tiktok.com/@taccuinovisivo_/video/7708441543983582497"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Undercover Jetsetter",
+        "metric_label": "9.4K views",
+        "age": "4w ago",
+        "excerpt": "Milan Like a Local: Duomo, Food Finds & Where to Stay",
+        "url": "https://www.youtube.com/watch?v=capW21I437s"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/219260134759558/"
+      }
+    ]
+  },
+  {
+    "id": "milan-piazza-oberdan",
+    "matched_place_id": null,
+    "name": "Piazza Oberdan",
+    "city_slug": "milan",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 45.474792,
+    "lon": 9.205765,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 147115,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@taccuinovisivo_",
+        "metric_label": "45.9K views",
+        "age": "6w ago",
+        "excerpt": "LA NUOVA BAKERY NORDICA SUI NAVIGLI Ha aperto da circa un mese @owen.milano, un nuovo indirizzo a Milano con una proposta che va…",
+        "url": "https://www.tiktok.com/@taccuinovisivo_/video/7708441543983582497"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TripsLab",
+        "metric_label": "465 views",
+        "age": "4w ago",
+        "excerpt": "Where to Eat in Milan: 10 Best Restaurants | Travel Guide",
+        "url": "https://www.youtube.com/watch?v=ebXBmJmQ1DA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (<0.1mi · Piazza Guglielmo Oberdan, Milano, Italy)",
+        "url": "https://www.instagram.com/explore/locations/193172067379315/"
+      }
+    ]
+  },
+  {
+    "id": "milan-galleria-vittorio-emanuele",
+    "matched_place_id": null,
+    "name": "Galleria Vittorio Emanuele",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.465538,
+    "lon": 9.190056,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 87,
+    "total_views": 819424,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"If you’re planning a trip to Milan 🇮🇹✨, these are 12 of the best things to do in Milan that d…\"",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lizeandtom",
+        "metric_label": "689.5K views",
+        "age": "3mo ago",
+        "excerpt": "If you’re planning a trip to Milan 🇮🇹✨, these are 12 of the best things to do in Milan that deserve a spot on your itinerary! Sta…",
+        "url": "https://www.tiktok.com/@lizeandtom/video/7693477485333204246"
+      },
+      {
+        "platform": "youtube",
+        "handle": "The Italian Way",
+        "metric_label": "92.1K views",
+        "age": "2y ago",
+        "excerpt": "TOP 7 Places Where to Eat in Milan - Selected by Locals 🇮🇹 (+ starred breakfast ☕️)",
+        "url": "https://www.youtube.com/watch?v=xRCEo1xCgtI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (1mi · Via Silvio Pellico 2)",
+        "url": "https://www.instagram.com/explore/locations/132136276836231/"
+      }
+    ]
+  },
+  {
+    "id": "milan-giardini-pubblici-indro-montanelli",
+    "matched_place_id": null,
+    "name": "Giardini Pubblici Indro Montanelli",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.474,
+    "lon": 9.2,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 133077,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@taccuinovisivo_",
+        "metric_label": "45.9K views",
+        "age": "6w ago",
+        "excerpt": "LA NUOVA BAKERY NORDICA SUI NAVIGLI Ha aperto da circa un mese @owen.milano, un nuovo indirizzo a Milano con una proposta che va…",
+        "url": "https://www.tiktok.com/@taccuinovisivo_/video/7708441543983582497"
+      },
+      {
+        "platform": "youtube",
+        "handle": "DiscoverVision",
+        "metric_label": "3.2K views",
+        "age": "4w ago",
+        "excerpt": "One Day in MILAN: What to See & Do in 24 Hours (4K)",
+        "url": "https://www.youtube.com/watch?v=xalyfWk_16w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (0.3mi)",
+        "url": "https://www.instagram.com/explore/locations/107704059377470/"
+      }
+    ]
+  },
+  {
+    "id": "milan-palazzo-brera",
+    "matched_place_id": null,
+    "name": "Palazzo Brera",
+    "city_slug": "milan",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 45.471829,
+    "lon": 9.18774,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 113166,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lifewithjamesbb",
+        "metric_label": "7.2K views",
+        "age": "2w ago",
+        "excerpt": "pov: you go upstairs in Zara and find this view 🇮🇹 One of those unexpected travel discoveries that makes exploring a new city so…",
+        "url": "https://www.tiktok.com/@lifewithjamesbb/video/7720550808789732628"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Undercover Jetsetter",
+        "metric_label": "9.4K views",
+        "age": "4w ago",
+        "excerpt": "Milan Like a Local: Duomo, Food Finds & Where to Stay",
+        "url": "https://www.youtube.com/watch?v=capW21I437s"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/111099345585916/"
+      }
+    ]
+  },
+  {
+    "id": "milan-biblioteca-nazionale-braidense",
+    "matched_place_id": null,
+    "name": "Biblioteca Nazionale Braidense",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.4719,
+    "lon": 9.187747,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 95658,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lifewithjamesbb",
+        "metric_label": "7.2K views",
+        "age": "2w ago",
+        "excerpt": "pov: you go upstairs in Zara and find this view 🇮🇹 One of those unexpected travel discoveries that makes exploring a new city so…",
+        "url": "https://www.tiktok.com/@lifewithjamesbb/video/7720550808789732628"
+      },
+      {
+        "platform": "youtube",
+        "handle": "RomDaiz Vlog",
+        "metric_label": "254 views",
+        "age": "4w ago",
+        "excerpt": "Exploring Milan Italy trying their local coffee shops and restaurants and more....",
+        "url": "https://www.youtube.com/watch?v=pOfqrUWfV_4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (<0.1mi · Via Brera 28)",
+        "url": "https://www.instagram.com/explore/locations/323019651239664/"
+      }
+    ]
+  },
+  {
+    "id": "milan-via-fiori-chiari",
+    "matched_place_id": null,
+    "name": "Via Fiori Chiari",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.472528,
+    "lon": 9.186609,
+    "buzz_score": 86,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 184,
+    "total_views": 133458,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lifewithjamesbb",
+        "metric_label": "7.2K views",
+        "age": "2w ago",
+        "excerpt": "pov: you go upstairs in Zara and find this view 🇮🇹 One of those unexpected travel discoveries that makes exploring a new city so…",
+        "url": "https://www.tiktok.com/@lifewithjamesbb/video/7720550808789732628"
+      },
+      {
+        "platform": "youtube",
+        "handle": "RomDaiz Vlog",
+        "metric_label": "254 views",
+        "age": "4w ago",
+        "excerpt": "Exploring Milan Italy trying their local coffee shops and restaurants and more....",
+        "url": "https://www.youtube.com/watch?v=pOfqrUWfV_4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/386386408107982/"
+      }
+    ]
+  },
+  {
+    "id": "milan-spontini",
+    "matched_place_id": null,
+    "name": "Spontini",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "street",
+    "neighborhood": "Duomo",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 45.465694,
+    "lon": 9.191145,
+    "buzz_score": 79,
+    "is_hot": false,
+    "creator_count": 4,
+    "video_count": 4,
+    "total_views": 93109,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Everything we ate in Italy 🇮🇹🍕🍝🍨 Probably one of the easiest countries to eat your way throug…\"",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 26,
+      "multi_platform": 10,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@francescabaldisserotto",
+        "metric_label": "92.9K views",
+        "age": "3mo ago",
+        "excerpt": "EP. 3 | Roof-tour Milano: The Dome Rooftop Restaurant & Bar 🌆🍸 📍 Via Giuseppe Mazzini, 2 - ODSweet Duomo Milano Hotel Tagga nei c…",
+        "url": "https://www.tiktok.com/@francescabaldisserotto/video/7693241314137214240"
+      },
+      {
+        "platform": "youtube",
+        "handle": "RomDaiz Vlog",
+        "metric_label": "254 views",
+        "age": "4w ago",
+        "excerpt": "Exploring Milan Italy trying their local coffee shops and restaurants and more....",
+        "url": "https://www.youtube.com/watch?v=pOfqrUWfV_4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@tableeforone",
+        "metric_label": "941 likes",
+        "age": "5mo ago",
+        "excerpt": "Everything we ate in Italy 🇮🇹🍕🍝🍨 Probably one of the easiest countries to eat your way through 😂 Here’s everything we tried and h…",
+        "url": "https://www.instagram.com/p/Db2vhaXDbh-/"
+      }
+    ]
+  },
+  {
+    "id": "milan-ehi-che-corsi",
+    "matched_place_id": null,
+    "name": "EHI che corsi",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.451984,
+    "lon": 9.176593,
+    "buzz_score": 77,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 206,
+    "total_views": 82243,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 34,
+      "reach": 25,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Miraj Abu hanif",
+        "metric_label": "2.4K views",
+        "age": "4y ago",
+        "excerpt": "Dining in Milan Best Seafood Restaurant | Andry Restaurant Milan Italy",
+        "url": "https://www.youtube.com/watch?v=OwWimgxrqzM"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (<0.1mi · Ripa di Porta Ticinese 13)",
+        "url": "https://www.instagram.com/explore/locations/699283593568595/"
+      }
+    ]
+  },
+  {
+    "id": "milan-caselli-daziari-di-porta-venezia",
+    "matched_place_id": null,
+    "name": "Caselli Daziari Di Porta Venezia",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.475143,
+    "lon": 9.204847,
+    "buzz_score": 77,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 206,
+    "total_views": 81735,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 34,
+      "reach": 25,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Bites of Italy",
+        "metric_label": "1.9K views",
+        "age": "1y ago",
+        "excerpt": "Milan's Best Budget Food Spots - You Don't Have To Be Rich To Eat Well",
+        "url": "https://www.youtube.com/watch?v=WAV8e2PdmT8"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (<0.1mi · Corso Venezia 63)",
+        "url": "https://www.instagram.com/explore/locations/275856932445418/"
+      }
+    ]
+  },
+  {
+    "id": "milan-accademia-delle-arti",
+    "matched_place_id": null,
+    "name": "Accademia delle Arti",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.472302,
+    "lon": 9.187107,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (<0.1mi · Via Fiori Chiari, 8)",
+        "url": "https://www.instagram.com/explore/locations/2133936503554606/"
+      }
+    ]
+  },
+  {
+    "id": "milan-accademia-di-belle-arti-di-brera",
+    "matched_place_id": null,
+    "name": "Accademia di Belle Arti di Brera",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.472222,
+    "lon": 9.188889,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (<0.1mi · Via Brera 28)",
+        "url": "https://www.instagram.com/explore/locations/202150836498555/"
+      }
+    ]
+  },
+  {
+    "id": "milan-nuova-darsena-milano",
+    "matched_place_id": null,
+    "name": "Nuova Darsena Milano",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.453141,
+    "lon": 9.176829,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (0.1mi · viale gorizia)",
+        "url": "https://www.instagram.com/explore/locations/1632291477015802/"
+      }
+    ]
+  },
+  {
+    "id": "milan-piazza-arcole",
+    "matched_place_id": null,
+    "name": "Piazza Arcole",
+    "city_slug": "milan",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Navigli",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 45.45165,
+    "lon": 9.1764,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (<0.1mi · MILANO)",
+        "url": "https://www.instagram.com/explore/locations/750217454988262/"
+      }
+    ]
+  },
+  {
+    "id": "milan-porta-venezia-milano",
+    "matched_place_id": null,
+    "name": "Porta Venezia Milano",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.477259,
+    "lon": 9.199829,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (0.3mi · Porta Venezia)",
+        "url": "https://www.instagram.com/explore/locations/1129327057229935/"
+      }
+    ]
+  },
+  {
+    "id": "milan-12oz-coffee-joint",
+    "matched_place_id": null,
+    "name": "12oz Coffee Joint",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 45.474821,
+    "lon": 9.205722,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (<0.1mi · Piazza Oberdan 12)",
+        "url": "https://www.instagram.com/explore/locations/1482207938478137/"
+      }
+    ]
+  },
+  {
+    "id": "milan-castello-sforzesco-di-milano",
+    "matched_place_id": null,
+    "name": "Castello Sforzesco di Milano",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.469506,
+    "lon": 9.180729,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (0.4mi · Castello Sforzesco)",
+        "url": "https://www.instagram.com/explore/locations/250493698478688/"
+      }
+    ]
+  },
+  {
+    "id": "milan-darsena-naviglio",
+    "matched_place_id": null,
+    "name": "Darsena Naviglio",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.452956,
+    "lon": 9.176982,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (<0.1mi · Alzaia Naviglio Grande, Milano)",
+        "url": "https://www.instagram.com/explore/locations/1411359272418795/"
+      }
+    ]
+  },
+  {
+    "id": "milan-darsena-naviglio-grande-milano",
+    "matched_place_id": null,
+    "name": "Darsena Naviglio Grande Milano",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.453715,
+    "lon": 9.176693,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/1758289927740356/"
+      }
+    ]
+  },
+  {
+    "id": "milan-gelateria-yogurteria-venezia",
+    "matched_place_id": null,
+    "name": "Gelateria Yogurteria Venezia",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 45.474805,
+    "lon": 9.205631,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (<0.1mi · Piazza Guglielmo Oberdan, 12)",
+        "url": "https://www.instagram.com/explore/locations/355756607822361/"
+      }
+    ]
+  },
+  {
+    "id": "milan-via-brera",
+    "matched_place_id": null,
+    "name": "Via Brera",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.470878,
+    "lon": 9.187686,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (<0.1mi · Milan, Italy)",
+        "url": "https://www.instagram.com/explore/locations/108623215866594/"
+      }
+    ]
+  },
+  {
+    "id": "milan-milano-brera",
+    "matched_place_id": null,
+    "name": "Milano Brera",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.471894,
+    "lon": 9.185743,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (0.1mi · Via Brera)",
+        "url": "https://www.instagram.com/explore/locations/598771670222868/"
+      }
+    ]
+  },
+  {
+    "id": "milan-naviglio-grande-porta-genova",
+    "matched_place_id": null,
+    "name": "Naviglio Grande Porta Genova",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.453049,
+    "lon": 9.169776,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (0.3mi)",
+        "url": "https://www.instagram.com/explore/locations/693698074118705/"
+      }
+    ]
+  },
+  {
+    "id": "milan-porta-venezia-in-design",
+    "matched_place_id": null,
+    "name": "Porta Venezia in Design",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.474327,
+    "lon": 9.205221,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (<0.1mi · Porta Venezia)",
+        "url": "https://www.instagram.com/explore/locations/333789176662223/"
+      }
+    ]
+  },
+  {
+    "id": "milan-ristorante-bugande",
+    "matched_place_id": null,
+    "name": "Ristorante Bugandé",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.452105,
+    "lon": 9.17581,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (<0.1mi · Via Alzaia Naviglio Grande 8)",
+        "url": "https://www.instagram.com/explore/locations/104618272008305/"
+      }
+    ]
+  },
+  {
+    "id": "milan-kartodromo-rozzano",
+    "matched_place_id": null,
+    "name": "Kartodromo Rozzano",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.474853,
+    "lon": 9.205555,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (<0.1mi · MILANO)",
+        "url": "https://www.instagram.com/explore/locations/195423480613059/"
+      }
+    ]
+  },
+  {
+    "id": "milan-posto-di-conversazione",
+    "matched_place_id": null,
+    "name": "Posto di Conversazione",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.452223,
+    "lon": 9.176261,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (<0.1mi · Via Alzaia Naviglio Grande, 6)",
+        "url": "https://www.instagram.com/explore/locations/287289991373602/"
+      }
+    ]
+  },
+  {
+    "id": "milan-albergo-diurno-metropolitano-venezia",
+    "matched_place_id": null,
+    "name": "Albergo Diurno Metropolitano \"venezia\"",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.474834,
+    "lon": 9.205282,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (<0.1mi · MILANO)",
+        "url": "https://www.instagram.com/explore/locations/1411388305786236/"
+      }
+    ]
+  },
+  {
+    "id": "milan-porta-genova",
+    "matched_place_id": null,
+    "name": "Porta Genova",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.455811,
+    "lon": 9.173219,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (0.3mi · Naviglio Grande, Porta Genova)",
+        "url": "https://www.instagram.com/explore/locations/238129922881063/"
+      }
+    ]
+  },
+  {
+    "id": "milan-caffe-fernanda",
+    "matched_place_id": null,
+    "name": "Caffè Fernanda",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.472066,
+    "lon": 9.188145,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (<0.1mi · Via Brera, 28)",
+        "url": "https://www.instagram.com/explore/locations/1277236615765279/"
+      }
+    ]
+  },
+  {
+    "id": "milan-spritz-navigli-milano",
+    "matched_place_id": null,
+    "name": "Spritz Navigli Milano",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.452161,
+    "lon": 9.176642,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (<0.1mi · Ripa di porta ticinese 9)",
+        "url": "https://www.instagram.com/explore/locations/631487916985624/"
+      }
+    ]
+  },
+  {
+    "id": "milan-vesta",
+    "matched_place_id": null,
+    "name": "Vesta",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.472142,
+    "lon": 9.186963,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (0.6mi · Via Fiori Chiari, 1A)",
+        "url": "https://www.instagram.com/explore/locations/100903408882883/"
+      }
+    ]
+  },
+  {
+    "id": "milan-vicolo-dei-lavandai",
+    "matched_place_id": null,
+    "name": "Vicolo dei Lavandai",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Navigli",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.452095,
+    "lon": 9.174835,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (<0.1mi · Alzaia Naviglio Grande 14)",
+        "url": "https://www.instagram.com/explore/locations/124074654405225/"
+      }
+    ]
+  },
+  {
+    "id": "milan-jamaica-bar",
+    "matched_place_id": null,
+    "name": "Jamaica Bar",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.472635,
+    "lon": 9.187536,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (<0.1mi · via brera 32)",
+        "url": "https://www.instagram.com/explore/locations/182960908446415/"
+      }
+    ]
+  },
+  {
+    "id": "milan-mercure-milano-centro",
+    "matched_place_id": null,
+    "name": "Mercure Milano Centro",
+    "city_slug": "milan",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 45.474587,
+    "lon": 9.205703,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (<0.1mi · Piazza Oberdan 12)",
+        "url": "https://www.instagram.com/explore/locations/196086870483376/"
+      }
+    ]
+  },
+  {
+    "id": "milan-milano-navigli-darsena",
+    "matched_place_id": null,
+    "name": "Milano Navigli Darsena",
+    "city_slug": "milan",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Navigli",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 45.452904,
+    "lon": 9.180566,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (0.2mi · Piazza XXIV Maggio)",
+        "url": "https://www.instagram.com/explore/locations/108919850896328/"
+      }
+    ]
+  },
+  {
+    "id": "milan-bar-brera",
+    "matched_place_id": null,
+    "name": "Bar Brera",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.472295,
+    "lon": 9.18746,
+    "buzz_score": 50,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 61,
+    "total_views": 29400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#23 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/143078642541590/"
+      }
+    ]
+  },
+  {
+    "id": "milan-sofa-cafe",
+    "matched_place_id": null,
+    "name": "Sofa Cafe",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Navigli",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 45.452153,
+    "lon": 9.176938,
+    "buzz_score": 48,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 49,
+    "total_views": 25200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Navigli.",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#24 in Navigli",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Navigli (<0.1mi · Ripa di Porta Ticinese 7)",
+        "url": "https://www.instagram.com/explore/locations/295098007227232/"
+      }
+    ]
+  },
+  {
+    "id": "milan-palazzo-citterio",
+    "matched_place_id": null,
+    "name": "Palazzo Citterio",
+    "city_slug": "milan",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 45.470549,
+    "lon": 9.18778,
+    "buzz_score": 46,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 37,
+    "total_views": 21000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#25 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (0.1mi · Via Brera 12/14)",
+        "url": "https://www.instagram.com/explore/locations/441774592501973/"
+      }
+    ]
+  },
+  {
+    "id": "milan-corso-buenos-aires-milano",
+    "matched_place_id": null,
+    "name": "Corso buenos aires. Milano",
+    "city_slug": "milan",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Porta Venezia",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 45.475263,
+    "lon": 9.205599,
+    "buzz_score": 43,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 25,
+    "total_views": 16800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Porta Venezia.",
+    "score_breakdown": {
+      "volume": 14,
+      "reach": 16,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#26 in Porta Venezia",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Porta Venezia (<0.1mi · Hado Spa)",
+        "url": "https://www.instagram.com/explore/locations/536114393090688/"
+      }
+    ]
+  },
+  {
+    "id": "milan-ristorante-fiori-oscuri",
+    "matched_place_id": null,
+    "name": "Ristorante Fiori Oscuri",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Brera & Duomo",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.472503,
+    "lon": 9.188075,
+    "buzz_score": 43,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 25,
+    "total_views": 16800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Brera & Duomo.",
+    "score_breakdown": {
+      "volume": 14,
+      "reach": 16,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#26 in Brera & Duomo",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Brera & Duomo (<0.1mi · 3, V. Fiori Oscuri)",
+        "url": "https://www.instagram.com/explore/locations/526160514210318/"
+      }
+    ]
+  },
+  {
+    "id": "milan-aroma-napoletano",
+    "matched_place_id": null,
+    "name": "Aroma Napoletano",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Milan",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 45.489884,
+    "lon": 9.189939,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 227439,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"if you love a sweet treat these cornettos / croissants are for you!! the nutella and pistachi…\"",
+    "score_breakdown": {
+      "volume": 12,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mikaeladroira",
+        "metric_label": "227.4K views",
+        "age": "3mo ago",
+        "excerpt": "if you love a sweet treat these cornettos / croissants are for you!! the nutella and pistachio 😮‍💨 #milan #milano #dolce #dessert…",
+        "url": "https://www.tiktok.com/@mikaeladroira/video/7687570289508551957"
+      }
+    ]
+  },
+  {
+    "id": "milan-via-giuseppe-mazzini",
+    "matched_place_id": null,
+    "name": "Via Giuseppe Mazzini",
+    "city_slug": "milan",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Milan",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 45.46349,
+    "lon": 9.188519,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 92855,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"EP. 3 | Roof-tour Milano: The Dome Rooftop Restaurant & Bar 🌆🍸 📍 Via Giuseppe Mazzini, 2 - OD…\"",
+    "score_breakdown": {
+      "volume": 12,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@francescabaldisserotto",
+        "metric_label": "92.9K views",
+        "age": "3mo ago",
+        "excerpt": "EP. 3 | Roof-tour Milano: The Dome Rooftop Restaurant & Bar 🌆🍸 📍 Via Giuseppe Mazzini, 2 - ODSweet Duomo Milano Hotel Tagga nei c…",
+        "url": "https://www.tiktok.com/@francescabaldisserotto/video/7693241314137214240"
+      }
+    ]
+  }
+]

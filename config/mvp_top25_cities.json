@@ -1,0 +1,377 @@
+[
+  {
+    "slug": "tokyo",
+    "name": "Tokyo",
+    "country": "Japan",
+    "region": "East Asia",
+    "lat": 35.6762,
+    "lon": 139.6503,
+    "aliases": ["Tokyo", "Shibuya", "Shinjuku", "Ginza", "Harajuku", "Asakusa"],
+    "ig_hashtag": "tokyofood",
+    "ig_hubs": [
+      { "name": "Shibuya & Harajuku", "lat": 35.6595, "lon": 139.7004 },
+      { "name": "Shinjuku", "lat": 35.6909, "lon": 139.7003 },
+      { "name": "Ginza & Tsukiji", "lat": 35.6717, "lon": 139.7650 }
+    ]
+  },
+  {
+    "slug": "london",
+    "name": "London",
+    "country": "UK",
+    "region": "Europe",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "aliases": ["London", "Soho", "Shoreditch", "Covent Garden", "Notting Hill", "Borough Market"],
+    "ig_hashtag": "londonfood",
+    "ig_hubs": [
+      { "name": "Soho & Covent Garden", "lat": 51.5136, "lon": -0.1365 },
+      { "name": "Shoreditch", "lat": 51.5246, "lon": -0.0754 },
+      { "name": "Borough Market & Southwark", "lat": 51.5055, "lon": -0.0910 }
+    ]
+  },
+  {
+    "slug": "new-york",
+    "name": "New York",
+    "country": "USA",
+    "region": "Americas",
+    "lat": 40.7128,
+    "lon": -74.0060,
+    "aliases": ["New York", "NYC", "Manhattan", "Brooklyn", "SoHo", "West Village", "Williamsburg"],
+    "ig_hashtag": "nycfood",
+    "ig_hubs": [
+      { "name": "SoHo & West Village", "lat": 40.7282, "lon": -74.0005 },
+      { "name": "East Village & LES", "lat": 40.7243, "lon": -73.9875 },
+      { "name": "Williamsburg", "lat": 40.7145, "lon": -73.9565 }
+    ]
+  },
+  {
+    "slug": "paris",
+    "name": "Paris",
+    "country": "France",
+    "region": "Europe",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "aliases": ["Paris", "Le Marais", "Saint-Germain", "Montmartre", "Canal Saint-Martin"],
+    "ig_hashtag": "parisfood",
+    "ig_hubs": [
+      { "name": "Le Marais", "lat": 48.8575, "lon": 2.3584 },
+      { "name": "Saint-Germain", "lat": 48.8539, "lon": 2.3333 },
+      { "name": "Pigalle & Montmartre", "lat": 48.8824, "lon": 2.3372 }
+    ]
+  },
+  {
+    "slug": "seoul",
+    "name": "Seoul",
+    "country": "South Korea",
+    "region": "East Asia",
+    "lat": 37.5665,
+    "lon": 126.9780,
+    "aliases": ["Seoul", "Seongsu", "Hongdae", "Myeongdong", "Itaewon", "Ikseon-dong", "Gangnam"],
+    "ig_hashtag": "seoulfood",
+    "ig_hubs": [
+      { "name": "Seongsu-dong", "lat": 37.5445, "lon": 127.0560 },
+      { "name": "Ikseon-dong & Anguk", "lat": 37.5744, "lon": 126.9896 },
+      { "name": "Hongdae & Yeonnam", "lat": 37.5575, "lon": 126.9245 }
+    ]
+  },
+  {
+    "slug": "bangkok",
+    "name": "Bangkok",
+    "country": "Thailand",
+    "region": "SE Asia",
+    "lat": 13.7563,
+    "lon": 100.5018,
+    "aliases": ["Bangkok", "Siam", "Thonglor", "Yaowarat", "Banthat Thong", "Ari"],
+    "ig_hashtag": "bangkokfood",
+    "ig_hubs": [
+      { "name": "Banthat Thong & Siam", "lat": 13.7438, "lon": 100.5227 },
+      { "name": "Thonglor & Ekkamai", "lat": 13.7324, "lon": 100.5831 },
+      { "name": "Talat Noi & Yaowarat", "lat": 13.7393, "lon": 100.5117 }
+    ]
+  },
+  {
+    "slug": "kyoto",
+    "name": "Kyoto",
+    "country": "Japan",
+    "region": "East Asia",
+    "lat": 35.0116,
+    "lon": 135.7681,
+    "aliases": ["Kyoto", "Gion", "Arashiyama", "Nishiki", "Higashiyama", "Pontocho"],
+    "ig_hashtag": "kyotofood",
+    "ig_hubs": [
+      { "name": "Gion & Higashiyama", "lat": 35.0037, "lon": 135.7785 },
+      { "name": "Kawaramachi & Nishiki", "lat": 35.0050, "lon": 135.7649 },
+      { "name": "Arashiyama", "lat": 35.0142, "lon": 135.6777 }
+    ]
+  },
+  {
+    "slug": "lisbon",
+    "name": "Lisbon",
+    "country": "Portugal",
+    "region": "Europe",
+    "lat": 38.7223,
+    "lon": -9.1393,
+    "aliases": ["Lisbon", "Lisboa", "Chiado", "Alfama", "Baixa", "Bairro Alto", "Príncipe Real"],
+    "ig_hashtag": "lisbonfood",
+    "ig_hubs": [
+      { "name": "Chiado & Baixa", "lat": 38.7107, "lon": -9.1422 },
+      { "name": "Príncipe Real", "lat": 38.7163, "lon": -9.1489 },
+      { "name": "Belém", "lat": 38.6976, "lon": -9.2032 }
+    ]
+  },
+  {
+    "slug": "rome",
+    "name": "Rome",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "aliases": ["Rome", "Roma", "Trastevere", "Monti", "Centro Storico", "Testaccio", "Prati"],
+    "ig_hashtag": "romefood",
+    "ig_hubs": [
+      { "name": "Trastevere", "lat": 41.8894, "lon": 12.4694 },
+      { "name": "Centro Storico & Pantheon", "lat": 41.8986, "lon": 12.4769 },
+      { "name": "Monti", "lat": 41.8950, "lon": 12.4902 }
+    ]
+  },
+  {
+    "slug": "barcelona",
+    "name": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "lat": 41.3874,
+    "lon": 2.1686,
+    "aliases": ["Barcelona", "El Born", "Eixample", "Gothic Quarter", "Gràcia", "Barceloneta"],
+    "ig_hashtag": "barcelonafood",
+    "ig_hubs": [
+      { "name": "El Born & Gothic Quarter", "lat": 41.3845, "lon": 2.1820 },
+      { "name": "Eixample", "lat": 41.3917, "lon": 2.1649 },
+      { "name": "Gràcia", "lat": 41.4036, "lon": 2.1566 }
+    ]
+  },
+  {
+    "slug": "dubai",
+    "name": "Dubai",
+    "country": "UAE",
+    "region": "Middle East",
+    "lat": 25.2048,
+    "lon": 55.2708,
+    "aliases": ["Dubai", "Downtown Dubai", "Dubai Marina", "DIFC", "Jumeirah", "Alserkal"],
+    "ig_hashtag": "dubaifood",
+    "ig_hubs": [
+      { "name": "Downtown Dubai & DIFC", "lat": 25.2048, "lon": 55.2780 },
+      { "name": "Jumeirah & City Walk", "lat": 25.2073, "lon": 55.2618 },
+      { "name": "Dubai Marina & JBR", "lat": 25.0805, "lon": 55.1403 }
+    ]
+  },
+  {
+    "slug": "singapore",
+    "name": "Singapore",
+    "country": "Singapore",
+    "region": "SE Asia",
+    "lat": 1.3521,
+    "lon": 103.8198,
+    "aliases": ["Singapore", "Chinatown", "Tiong Bahru", "Kampong Glam", "Marina Bay", "Joo Chiat"],
+    "ig_hashtag": "singaporefood",
+    "ig_hubs": [
+      { "name": "Chinatown & Maxwell", "lat": 1.2816, "lon": 103.8448 },
+      { "name": "Kampong Glam & Haji Lane", "lat": 1.3009, "lon": 103.8592 },
+      { "name": "Tiong Bahru", "lat": 1.2852, "lon": 103.8330 }
+    ]
+  },
+  {
+    "slug": "hong-kong",
+    "name": "Hong Kong",
+    "country": "Hong Kong",
+    "region": "East Asia",
+    "lat": 22.3193,
+    "lon": 114.1694,
+    "aliases": ["Hong Kong", "Central", "Sheung Wan", "Tsim Sha Tsui", "Causeway Bay", "Mong Kok"],
+    "ig_hashtag": "hongkongfood",
+    "ig_hubs": [
+      { "name": "Central & Sheung Wan", "lat": 22.2830, "lon": 114.1536 },
+      { "name": "Tsim Sha Tsui", "lat": 22.2988, "lon": 114.1722 },
+      { "name": "Causeway Bay & Wan Chai", "lat": 22.2797, "lon": 114.1825 }
+    ]
+  },
+  {
+    "slug": "bali",
+    "name": "Bali (Canggu & Ubud)",
+    "country": "Indonesia",
+    "region": "SE Asia",
+    "lat": -8.6478,
+    "lon": 115.1385,
+    "aliases": ["Bali", "Canggu", "Ubud", "Seminyak", "Uluwatu", "Pererenan"],
+    "ig_hashtag": "balifood",
+    "ig_hubs": [
+      { "name": "Canggu & Berawa", "lat": -8.6536, "lon": 115.1342 },
+      { "name": "Seminyak", "lat": -8.6913, "lon": 115.1682 },
+      { "name": "Ubud Center", "lat": -8.5069, "lon": 115.2625 }
+    ]
+  },
+  {
+    "slug": "istanbul",
+    "name": "Istanbul",
+    "country": "Turkey",
+    "region": "Europe",
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "aliases": ["Istanbul", "Karaköy", "Kadıköy", "Galata", "Sultanahmet", "Beyoğlu", "Balat"],
+    "ig_hashtag": "istanbulfood",
+    "ig_hubs": [
+      { "name": "Karaköy & Galata", "lat": 41.0256, "lon": 28.9744 },
+      { "name": "Kadıköy & Moda", "lat": 40.9879, "lon": 29.0267 },
+      { "name": "Sultanahmet & Eminönü", "lat": 41.0086, "lon": 28.9760 }
+    ]
+  },
+  {
+    "slug": "amsterdam",
+    "name": "Amsterdam",
+    "country": "Netherlands",
+    "region": "Europe",
+    "lat": 52.3676,
+    "lon": 4.9041,
+    "aliases": ["Amsterdam", "Jordaan", "De Pijp", "Nine Streets", "Negen Straatjes", "Oud-West"],
+    "ig_hashtag": "amsterdamfood",
+    "ig_hubs": [
+      { "name": "Jordaan & Nine Streets", "lat": 52.3738, "lon": 4.8835 },
+      { "name": "De Pijp", "lat": 52.3547, "lon": 4.8926 },
+      { "name": "Centrum & Canal Ring", "lat": 52.3702, "lon": 4.8952 }
+    ]
+  },
+  {
+    "slug": "milan",
+    "name": "Milan",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 45.4642,
+    "lon": 9.1900,
+    "aliases": ["Milan", "Milano", "Brera", "Navigli", "Porta Venezia", "Isola"],
+    "ig_hashtag": "milanfood",
+    "ig_hubs": [
+      { "name": "Brera & Duomo", "lat": 45.4722, "lon": 9.1878 },
+      { "name": "Navigli", "lat": 45.4517, "lon": 9.1764 },
+      { "name": "Porta Venezia", "lat": 45.4748, "lon": 9.2055 }
+    ]
+  },
+  {
+    "slug": "madrid",
+    "name": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "lat": 40.4168,
+    "lon": -3.7038,
+    "aliases": ["Madrid", "Malasaña", "Chueca", "La Latina", "Chamberí", "Salamanca"],
+    "ig_hashtag": "madridfood",
+    "ig_hubs": [
+      { "name": "Malasaña & Chueca", "lat": 40.4250, "lon": -3.7018 },
+      { "name": "La Latina & Sol", "lat": 40.4126, "lon": -3.7094 },
+      { "name": "Salamanca & Retiro", "lat": 40.4240, "lon": -3.6838 }
+    ]
+  },
+  {
+    "slug": "los-angeles",
+    "name": "Los Angeles",
+    "country": "USA",
+    "region": "Americas",
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "aliases": ["Los Angeles", "LA", "Silver Lake", "West Hollywood", "Koreatown", "Santa Monica", "Venice", "Arts District"],
+    "ig_hashtag": "lafood",
+    "ig_hubs": [
+      { "name": "Silver Lake & Echo Park", "lat": 34.0869, "lon": -118.2702 },
+      { "name": "West Hollywood & Fairfax", "lat": 34.0836, "lon": -118.3617 },
+      { "name": "Arts District & DTLA", "lat": 34.0407, "lon": -118.2345 }
+    ]
+  },
+  {
+    "slug": "mexico-city",
+    "name": "Mexico City",
+    "country": "Mexico",
+    "region": "Americas",
+    "lat": 19.4326,
+    "lon": -99.1332,
+    "aliases": ["Mexico City", "CDMX", "Roma Norte", "Condesa", "Polanco", "Coyoacán", "Juárez"],
+    "ig_hashtag": "cdmxfood",
+    "ig_hubs": [
+      { "name": "Roma Norte", "lat": 19.4195, "lon": -99.1627 },
+      { "name": "Condesa", "lat": 19.4111, "lon": -99.1745 },
+      { "name": "Polanco & Juárez", "lat": 19.4319, "lon": -99.1945 }
+    ]
+  },
+  {
+    "slug": "sydney",
+    "name": "Sydney",
+    "country": "Australia",
+    "region": "Oceania",
+    "lat": -33.8688,
+    "lon": 151.2093,
+    "aliases": ["Sydney", "Surry Hills", "Bondi", "Newtown", "Circular Quay", "Paddington", "Barangaroo"],
+    "ig_hashtag": "sydneyfood",
+    "ig_hubs": [
+      { "name": "Surry Hills & CBD", "lat": -33.8842, "lon": 151.2111 },
+      { "name": "Bondi Beach", "lat": -33.8915, "lon": 151.2767 },
+      { "name": "Circular Quay & The Rocks", "lat": -33.8599, "lon": 151.2090 }
+    ]
+  },
+  {
+    "slug": "taipei",
+    "name": "Taipei",
+    "country": "Taiwan",
+    "region": "East Asia",
+    "lat": 25.0330,
+    "lon": 121.5654,
+    "aliases": ["Taipei", "Ximending", "Da'an", "Yongkang", "Zhongshan", "Shilin", "Raohe"],
+    "ig_hashtag": "taipeifood",
+    "ig_hubs": [
+      { "name": "Da'an & Yongkang", "lat": 25.0336, "lon": 121.5297 },
+      { "name": "Zhongshan & Dihua", "lat": 25.0528, "lon": 121.5204 },
+      { "name": "Xinyi & Raohe", "lat": 25.0375, "lon": 121.5637 }
+    ]
+  },
+  {
+    "slug": "osaka",
+    "name": "Osaka",
+    "country": "Japan",
+    "region": "East Asia",
+    "lat": 34.6937,
+    "lon": 135.5023,
+    "aliases": ["Osaka", "Dotonbori", "Namba", "Umeda", "Shinsekai", "Kuromon", "Nakazakicho"],
+    "ig_hashtag": "osakafood",
+    "ig_hubs": [
+      { "name": "Dotonbori & Namba", "lat": 34.6687, "lon": 135.5013 },
+      { "name": "Umeda & Nakazakicho", "lat": 34.7055, "lon": 135.5035 },
+      { "name": "Shinsaibashi & Horie", "lat": 34.6751, "lon": 135.4970 }
+    ]
+  },
+  {
+    "slug": "florence",
+    "name": "Florence",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 43.7696,
+    "lon": 11.2558,
+    "aliases": ["Florence", "Firenze", "Oltrarno", "Santo Spirito", "Santa Croce", "San Lorenzo"],
+    "ig_hashtag": "florencefood",
+    "ig_hubs": [
+      { "name": "Centro & Duomo", "lat": 43.7720, "lon": 11.2558 },
+      { "name": "Oltrarno & Santo Spirito", "lat": 43.7672, "lon": 11.2484 },
+      { "name": "Santa Croce & Sant'Ambrogio", "lat": 43.7702, "lon": 11.2640 }
+    ]
+  },
+  {
+    "slug": "athens",
+    "name": "Athens",
+    "country": "Greece",
+    "region": "Europe",
+    "lat": 37.9838,
+    "lon": 23.7275,
+    "aliases": ["Athens", "Plaka", "Psyrri", "Monastiraki", "Koukaki", "Kolonaki", "Exarchia"],
+    "ig_hashtag": "athensfood",
+    "ig_hubs": [
+      { "name": "Psyrri & Monastiraki", "lat": 37.9776, "lon": 23.7254 },
+      { "name": "Plaka & Syntagma", "lat": 37.9730, "lon": 23.7310 },
+      { "name": "Koukaki & Kolonaki", "lat": 37.9660, "lon": 23.7235 }
+    ]
+  }
+]

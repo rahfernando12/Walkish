@@ -5,101 +5,1122 @@
     "name": "Jeh O Chula",
     "city_slug": "bangkok",
     "category": "dining",
-    "subtype": "ramen",
+    "sub_category": "restaurants",
+    "subtype": "street",
     "neighborhood": "Banthat Thong",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 18,
     "lat": 13.742543,
     "lon": 100.522507,
-    "buzz_score": 95,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 5,
+    "video_count": 174,
+    "total_views": 2721136,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Record Breaking Tom Yum Noodles in Bangkok! 🇹🇭 📍 Jeh O Chula\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@chopstick.travel",
+        "metric_label": "711.3K views",
+        "age": "5mo ago",
+        "excerpt": "Record Breaking Tom Yum Noodles in Bangkok! 🇹🇭 📍 Jeh O Chula #streetfood #bangkok #bangkokstreetfood",
+        "url": "https://www.tiktok.com/@chopstick.travel/video/7674578613487930631"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Condé Nast Traveler",
+        "metric_label": "1.6M views",
+        "age": "1y ago",
+        "excerpt": "Where You Should Eat in Bangkok According to a Pro Chef | Where the Chefs Eat | Condé Nast Traveler",
+        "url": "https://www.youtube.com/watch?v=O_8xi8geTl0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@itskatandalex",
+        "metric_label": "100.8K views",
+        "age": "2mo ago",
+        "excerpt": "30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls to put on your food list…",
+        "url": "https://www.instagram.com/reel/DfoXzEXhIvV/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-muileng",
+    "matched_place_id": null,
+    "name": "muileng",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Talat Noi & Yaowarat",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.73929,
+    "lon": 100.511773,
+    "buzz_score": 96,
     "is_hot": true,
     "creator_count": 3,
-    "video_count": 4,
-    "total_views": 159903,
+    "video_count": 291,
+    "total_views": 716887,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Talat Noi & Yaowarat.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lisanguyen",
+        "metric_label": "470.2K views",
+        "age": "4mo ago",
+        "excerpt": "I thought this was a crab rangoon 📍 Street cart on Charoen Krung Rd near Saphan Phithaya Sathian, Talat Noi, Bangkok",
+        "url": "https://www.tiktok.com/@lisanguyen/video/7683579188275694862"
+      },
+      {
+        "platform": "youtube",
+        "handle": "estelleinaday",
+        "metric_label": "137.4K views",
+        "age": "4w ago",
+        "excerpt": "solo days in Bangkok (coffee, local eats & old town walks)",
+        "url": "https://www.youtube.com/watch?v=Wx6lryPks7c"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Talat Noi & Yaowarat",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Talat Noi & Yaowarat (509 ถ.เยาวราช)",
+        "url": "https://www.instagram.com/explore/locations/106958572235800/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-major-development",
+    "matched_place_id": null,
+    "name": "Major Development",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.732188,
+    "lon": 100.583055,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 517544,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Thonglor & Ekkamai.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@itskatandalex",
+        "metric_label": "225.7K views",
+        "age": "3mo ago",
+        "excerpt": "The Bangkok food street that tourists don't know about! 🇹🇭 This is a must visit foodie spot that your average tourist walks strai…",
+        "url": "https://www.tiktok.com/@itskatandalex/video/7687202159355596053"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Retired Working For You",
+        "metric_label": "170K views",
+        "age": "6mo ago",
+        "excerpt": "5 Bangkok Restaurants I Can't Live Without",
+        "url": "https://www.youtube.com/watch?v=6b4E-18AMug"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (10 สุขุมวิท 55)",
+        "url": "https://www.instagram.com/explore/locations/1551215341760435/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-heyyyy-bangkok",
+    "matched_place_id": null,
+    "name": "Heyyyy Bangkok",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.735922,
+    "lon": 100.639442,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 417208,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Bangkok cafe.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@paula.nrose",
+        "metric_label": "162.2K views",
+        "age": "3w ago",
+        "excerpt": "Dining on the 56th floor, with Bangkok at our feet. ✨🌃 #ledukaan #bangkok #rooftoprestaurant",
+        "url": "https://www.tiktok.com/@paula.nrose/video/7717335637317242145"
+      },
+      {
+        "platform": "youtube",
+        "handle": "estelleinaday",
+        "metric_label": "137.4K views",
+        "age": "4w ago",
+        "excerpt": "solo days in Bangkok (coffee, local eats & old town walks)",
+        "url": "https://www.youtube.com/watch?v=Wx6lryPks7c"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Bangkok cafe",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bangkok cafe (Heyyyy Bangkok 2485 Phatthanakan Rd. Phatthanakan 49 Suanluang)",
+        "url": "https://www.instagram.com/explore/locations/360806137640666/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-rajamangala-national-stadium",
+    "matched_place_id": null,
+    "name": "Rajamangala National Stadium",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.755334,
+    "lon": 100.622258,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 444400,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Bangkok cafe.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@xy.so",
+        "metric_label": "232.9K views",
+        "age": "6mo ago",
+        "excerpt": "a broth that’s been simmering in the same pot for OVER 50 years??!! - sounds crazy but it’s a MUST try food experience in Bangkok…",
+        "url": "https://www.tiktok.com/@xy.so/video/7661243442047028502"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Sophie Nadeau",
+        "metric_label": "98.1K views",
+        "age": "4w ago",
+        "excerpt": "First Time in Bangkok? Watch This!",
+        "url": "https://www.youtube.com/watch?v=udR5K8L6K2Y"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Bangkok cafe",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bangkok cafe (Bang Kapi)",
+        "url": "https://www.instagram.com/explore/locations/741165216079274/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-lhong-tou-cafe",
+    "matched_place_id": null,
+    "name": "Lhong Tou Cafe",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Talat Noi & Yaowarat",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 13.739256,
+    "lon": 100.511575,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 264253,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Talat Noi & Yaowarat.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@itskatandalex",
+        "metric_label": "5K views",
+        "age": "3mo ago",
+        "excerpt": "Boutique hotel in Bangkok Chinatown for under $70 a night 🇹🇭 This place is smack bang in the middle of Chinatown, a short walk fr…",
+        "url": "https://www.tiktok.com/@itskatandalex/video/7687196853632388373"
+      },
+      {
+        "platform": "youtube",
+        "handle": "estelleinaday",
+        "metric_label": "137.4K views",
+        "age": "4w ago",
+        "excerpt": "solo days in Bangkok (coffee, local eats & old town walks)",
+        "url": "https://www.youtube.com/watch?v=Wx6lryPks7c"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Talat Noi & Yaowarat",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Talat Noi & Yaowarat (538 Yaowarat Rd)",
+        "url": "https://www.instagram.com/explore/locations/103421208256061/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-statusthonglor",
+    "matched_place_id": null,
+    "name": "StatusThonglor",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.7323,
+    "lon": 100.582713,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 346291,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Thonglor & Ekkamai.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@baldbound",
+        "metric_label": "145.8K views",
+        "age": "5mo ago",
+        "excerpt": "In episode 9, @bewithbams brings me to a hidden local joint selling stir-fried chicken noodles called Kuay Teow Kua Gai. It’s rig…",
+        "url": "https://www.tiktok.com/@baldbound/video/7668664845432016149"
+      },
+      {
+        "platform": "youtube",
+        "handle": "JoeyP",
+        "metric_label": "87.1K views",
+        "age": "4mo ago",
+        "excerpt": "I Ate Everything At Bangkok's Michelin Shopping Mall Food Court",
+        "url": "https://www.youtube.com/watch?v=YJ3CCNh53Qk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (StatusThonglor 139 Soi Sukhumvit 63)",
+        "url": "https://www.instagram.com/explore/locations/100181499393096/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-tuay-tung-ice-cream",
+    "matched_place_id": null,
+    "name": "Tuay Tung Ice-cream",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Banthat Thong & Siam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.743723,
+    "lon": 100.523259,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 340464,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Banthat Thong & Siam.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@bangkok.secret",
+        "metric_label": "102.6K views",
+        "age": "5mo ago",
+        "excerpt": "Save this famous local Tom Yum noodle spots in Bangkok! 🇹🇭 ⠀ 📍Piranya@Siam Bangkok ⠀ Located right the heart of Bangkok - Siam Sq…",
+        "url": "https://www.tiktok.com/@bangkok.secret/video/7665383987845598471"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Opal's Story",
+        "metric_label": "120.3K views",
+        "age": "4w ago",
+        "excerpt": "Bangkok Most Local Morning Market | Yummy Street Food!",
+        "url": "https://www.youtube.com/watch?v=3OK61vAyz2w"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Banthat Thong & Siam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Banthat Thong & Siam (961 ถนน บรรทัดทอง)",
+        "url": "https://www.instagram.com/explore/locations/113896683398366/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-kemuri",
+    "matched_place_id": null,
+    "name": "Kemuri",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Banthat Thong & Siam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.744142,
+    "lon": 100.523089,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 285684,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Banthat Thong & Siam.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@bangkok.secret",
+        "metric_label": "102.6K views",
+        "age": "5mo ago",
+        "excerpt": "Save this famous local Tom Yum noodle spots in Bangkok! 🇹🇭 ⠀ 📍Piranya@Siam Bangkok ⠀ Located right the heart of Bangkok - Siam Sq…",
+        "url": "https://www.tiktok.com/@bangkok.secret/video/7665383987845598471"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Opal's Story",
+        "metric_label": "69.7K views",
+        "age": "5mo ago",
+        "excerpt": "Best Street Food You MUST Try! | Bangkok Chinatown Breakfast Food Tour 🇹🇭",
+        "url": "https://www.youtube.com/watch?v=gHjRuwYG4dI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Banthat Thong & Siam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Banthat Thong & Siam (1372 Rama VI Rd)",
+        "url": "https://www.instagram.com/explore/locations/109453438796856/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-terra-social-club",
+    "matched_place_id": null,
+    "name": "TERRA Social Club",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.732194,
+    "lon": 100.582457,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 256819,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Thonglor & Ekkamai.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@bangkok.secret",
+        "metric_label": "93.6K views",
+        "age": "2mo ago",
+        "excerpt": "Save this for your next Bangkok trip! 🍸🌃 Here are my Top 5 Rooftop Bars in Bangkok that you need to add to your bucket list! ✨ SI…",
+        "url": "https://www.tiktok.com/@bangkok.secret/video/7706942213028138258"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Gary Butler - The Roaming Cook",
+        "metric_label": "54.1K views",
+        "age": "4w ago",
+        "excerpt": "24 HOURS EATING at Bangkok’s BEST Food Markets 🇹🇭",
+        "url": "https://www.youtube.com/watch?v=hb-IsTIbNnw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (308 สุขุมวิท 55)",
+        "url": "https://www.instagram.com/explore/locations/100513292476738/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-bangkok-cafe",
+    "matched_place_id": null,
+    "name": "Bangkok Cafe",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Bangkok",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 13.692433,
+    "lon": 100.746436,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 8,
+    "video_count": 129,
+    "total_views": 159496,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"one of my new fav places in bangkok for all things matcha and japanese desserts 😩🫶🏼 @homu 📍ho…\"",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@punchita_s",
+        "metric_label": "56.7K views",
+        "age": "4mo ago",
+        "excerpt": "I love 🍡🍡 #maja #matcha #bangkok #PlacesToVisit #bangkokcafe",
+        "url": "https://www.tiktok.com/@punchita_s/video/7680554966246804756"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Bachipoko's World",
+        "metric_label": "1.7K views",
+        "age": "4w ago",
+        "excerpt": "Perfect Guide to the BEST Cafes✨in Central Bangkok🇹🇭| Reviews, Ratings & Prices Revealed!😳",
+        "url": "https://www.youtube.com/watch?v=YAYAvwNU8JY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Bangkok cafe",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bangkok cafe (Suvarnabhumi Airport, Bangkok, Thailand)",
+        "url": "https://www.instagram.com/explore/locations/2262790017333486/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-ginger-bowl",
+    "matched_place_id": null,
+    "name": "Ginger Bowl",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Banthat Thong & Siam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.743466,
+    "lon": 100.523158,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 146380,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Banthat Thong & Siam.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sambodyhelp",
+        "metric_label": "4.7K views",
+        "age": "6mo ago",
+        "excerpt": "one of the best matcha tiramisu EVER… fr fr 🍵 📍James Boulangerie เจมส์ บูลองเจอรี (3 locations gaysorn amarin, siam paragon, bang…",
+        "url": "https://www.tiktok.com/@sambodyhelp/video/7662647925192854815"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Gary Butler - The Roaming Cook",
+        "metric_label": "36.7K views",
+        "age": "8mo ago",
+        "excerpt": "Bangkok’s 7 BEST Food Courts 2026 🇹🇭 (20 Must-Try Thai Dishes)",
+        "url": "https://www.youtube.com/watch?v=qkE9wpq35KE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Banthat Thong & Siam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Banthat Thong & Siam (975 977 Banthat Thong Rd)",
+        "url": "https://www.instagram.com/explore/locations/105388784637032/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-beast-butter",
+    "matched_place_id": null,
+    "name": "Beast & Butter",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.732115,
+    "lon": 100.582862,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 170096,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Thonglor & Ekkamai.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@saffronsharpe_",
+        "metric_label": "34.2K views",
+        "age": "4mo ago",
+        "excerpt": "so good especially after a run 🏃 #bangkok #streetfood",
+        "url": "https://www.tiktok.com/@saffronsharpe_/video/7674963251150507282"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ted Aroi",
+        "metric_label": "35.1K views",
+        "age": "4w ago",
+        "excerpt": "Sukhumvit Road Full Guide 🇹🇭 Best Food, Cafes & Markets by BTS!",
+        "url": "https://www.youtube.com/watch?v=HYQMzvuIP0s"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (270 Thong Lo)",
+        "url": "https://www.instagram.com/explore/locations/114194776627234/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-the-commons-thonglor",
+    "matched_place_id": null,
+    "name": "The Commons Thonglor",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.735002,
+    "lon": 100.582206,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 149419,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Thonglor & Ekkamai.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@foodietravellersguide",
+        "metric_label": "18.9K views",
+        "age": "7d ago",
+        "excerpt": "Part 2 | Where To Eat in Bangkok 🇹🇭 Sukhumvit Food Guide 🍜 If you’re staying in Sukhumvit, Bangkok, you need to save this list! A…",
+        "url": "https://www.tiktok.com/@foodietravellersguide/video/7722226892740234518"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Puri and Sue",
+        "metric_label": "33.9K views",
+        "age": "7mo ago",
+        "excerpt": "72 Hours in Bangkok: The Ultimate 2026 Food Guide",
+        "url": "https://www.youtube.com/watch?v=7_8jYD_AuGE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (335 ทองหล่อ 17)",
+        "url": "https://www.instagram.com/explore/locations/1061589960532899/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-garlic",
+    "matched_place_id": "mich-bangkok-garlic",
+    "name": "Garlic",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bang Sue",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.816952,
+    "lon": 100.537258,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 5,
+    "total_views": 1811964,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"🇹🇭 Michelin Bib Gourmand Crabmeat Heaven Nong Rim Klong is simply CRABtivating! 🦀 A local fav…\"",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sofiaescapes",
+        "metric_label": "1M views",
+        "age": "5mo ago",
+        "excerpt": "📍Le Du Kaan, Bangkok #bangkok #rooftop #traveltok #fyp #explorer",
+        "url": "https://www.tiktok.com/@sofiaescapes/video/7669410821000432898"
+      },
+      {
+        "platform": "youtube",
+        "handle": "STREET FOOD KING",
+        "metric_label": "790.7K views",
+        "age": "1y ago",
+        "excerpt": "BEST 10 BANGKOK MICHELIN STREET FOOD & Price Guide / Thailand Michelin Guide",
+        "url": "https://www.youtube.com/watch?v=se9y1q1C1qw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@whatsoeva",
+        "metric_label": "221 likes",
+        "age": "2mo ago",
+        "excerpt": "#BangkokEats 🇹🇭 Michelin Bib Gourmand Crabmeat Heaven Nong Rim Klong is simply CRABtivating! 🦀 A local favourite in Bangkok, this…",
+        "url": "https://www.instagram.com/p/De9jC5djxSM/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-chinatown-bangkok",
+    "matched_place_id": null,
+    "name": "Chinatown Bangkok",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Talat Noi & Yaowarat",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.739686,
+    "lon": 100.511172,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 99,
+    "total_views": 219537,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Stumbled upon this street food vendor in Chinatown serving up crispy, golden fried dough with…\"",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelwithjordy",
+        "metric_label": "40.1K views",
+        "age": "2mo ago",
+        "excerpt": "Stumbled upon this street food vendor in Chinatown serving up crispy, golden fried dough with Michelin recognition! ⭐ Who says yo…",
+        "url": "https://www.tiktok.com/@travelwithjordy/video/7705843920143453453"
+      },
+      {
+        "platform": "youtube",
+        "handle": "estelleinaday",
+        "metric_label": "137.4K views",
+        "age": "4w ago",
+        "excerpt": "solo days in Bangkok (coffee, local eats & old town walks)",
+        "url": "https://www.youtube.com/watch?v=Wx6lryPks7c"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Talat Noi & Yaowarat",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Talat Noi & Yaowarat (Chinatown Bangkok)",
+        "url": "https://www.instagram.com/explore/locations/511336605576114/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-gaze-cocktail-bar",
+    "matched_place_id": null,
+    "name": "Gaze Cocktail Bar",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.732189,
+    "lon": 100.583059,
+    "buzz_score": 81,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 278,
+    "total_views": 111971,
     "platforms": [
       "instagram",
       "tiktok"
     ],
-    "viral_hook": "Noted on Instagram & TikTok: \"The Bangkok food street that tourists don't know about! 🇹🇭 This is a must visit foodie spot t…\"",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram & TikTok favorite around Thonglor & Ekkamai.",
     "score_breakdown": {
-      "volume": 42,
-      "reach": 35,
+      "volume": 37,
+      "reach": 26,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@worldpitou",
+        "metric_label": "7K views",
+        "age": "3w ago",
+        "excerpt": "Ok, stop searching the best rooftop in Bangkok, I found it for you! Perched on the 44th floor of Dusit Central Park, AETHER BKK b…",
+        "url": "https://www.tiktok.com/@worldpitou/video/7715789246115695878"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (10 Thong Lo Road)",
+        "url": "https://www.instagram.com/explore/locations/119938897769605/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-yoko-donut-and-john-s-lemon",
+    "matched_place_id": null,
+    "name": "Yoko Donut and John's Lemon",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Banthat Thong & Siam",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 13.743661,
+    "lon": 100.523157,
+    "buzz_score": 79,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 242,
+    "total_views": 127508,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Banthat Thong & Siam.",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 26,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Ted Aroi",
+        "metric_label": "35.1K views",
+        "age": "4w ago",
+        "excerpt": "Sukhumvit Road Full Guide 🇹🇭 Best Food, Cafes & Markets by BTS!",
+        "url": "https://www.youtube.com/watch?v=HYQMzvuIP0s"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Banthat Thong & Siam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Banthat Thong & Siam (969 ซอยจุฬา12)",
+        "url": "https://www.instagram.com/explore/locations/102653984560768/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-taboola-thailand",
+    "matched_place_id": null,
+    "name": "Taboola Thailand",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.732266,
+    "lon": 100.582982,
+    "buzz_score": 79,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 242,
+    "total_views": 123934,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Thonglor & Ekkamai.",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 26,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "JoeyP",
+        "metric_label": "31.5K views",
+        "age": "4w ago",
+        "excerpt": "First Time in Bangkok 🇹🇭 Top Things To Do, See & Eat",
+        "url": "https://www.youtube.com/watch?v=j0yBRfd5VFw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai",
+        "url": "https://www.instagram.com/explore/locations/752695204851565/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-banthat-thong-road",
+    "matched_place_id": null,
+    "name": "Banthat Thong Road",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "ramen",
+    "neighborhood": "Bangkok",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 13.752366,
+    "lon": 100.525892,
+    "buzz_score": 76,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 468121,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"The Bangkok food street that tourists don't know about! 🇹🇭 This is a must visit foodie spot t…\"",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 28,
       "multi_platform": 10,
       "recency": 8
     },
     "top_mentions": [
       {
         "platform": "tiktok",
-        "handle": "@chopstick.travel",
-        "metric_label": "49.6K likes",
-        "age": "4mo ago",
-        "excerpt": "Record Breaking Tom Yum Noodles in Bangkok! 🇹🇭 📍 Jeh O Chula",
-        "url": "https://www.tiktok.com/@chopstick.travel/video/7674578613487930631"
-      },
-      {
-        "platform": "instagram",
         "handle": "@itskatandalex",
-        "metric_label": "100.8K views",
-        "age": "6w ago",
-        "excerpt": "30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls to put on your food list…",
-        "url": "https://www.instagram.com/reel/DfoXzEXhIvV/"
-      },
-      {
-        "platform": "tiktok",
-        "handle": "@itskatandalex",
-        "metric_label": "8.8K likes",
-        "age": "3mo ago",
-        "excerpt": "The Bangkok food street that tourists don't know about! 🇹🇭 This is a must visit foodie spot that your average tourist walks strai…",
-        "url": "https://www.tiktok.com/@itskatandalex/video/7687202159355596053"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-banthat-thong-night-market",
-    "matched_place_id": null,
-    "name": "Banthat Thong Night Market",
-    "city_slug": "bangkok",
-    "category": "sight",
-    "subtype": "market",
-    "neighborhood": "Banthat Thong",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.7438,
-    "lon": 100.5227,
-    "buzz_score": 94,
-    "is_hot": true,
-    "creator_count": 3,
-    "video_count": 4,
-    "total_views": 190603,
-    "platforms": [
-      "instagram",
-      "tiktok"
-    ],
-    "viral_hook": "Noted on Instagram & TikTok: \"BANGKOK FOOD GUIDE 🇹🇭 Where To Eat on Banthat Thong Road – save this foodie list! 📌 One of Ba…\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 42,
-      "reach": 35,
-      "multi_platform": 9,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@itskatandalex",
-        "metric_label": "8.8K likes",
+        "metric_label": "225.7K views",
         "age": "3mo ago",
         "excerpt": "The Bangkok food street that tourists don't know about! 🇹🇭 This is a must visit foodie spot that your average tourist walks strai…",
         "url": "https://www.tiktok.com/@itskatandalex/video/7687202159355596053"
       },
       {
-        "platform": "instagram",
-        "handle": "@itskatandalex",
-        "metric_label": "100.8K views",
-        "age": "6w ago",
-        "excerpt": "30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls to put on your food list…",
-        "url": "https://www.instagram.com/reel/DfoXzEXhIvV/"
+        "platform": "youtube",
+        "handle": "Sol Life",
+        "metric_label": "183.3K views",
+        "age": "4w ago",
+        "excerpt": "5 days in Bangkok Thailand 🇹🇭 | Cafes hopping, Vintage Shops, Temples & Street Food | Travel Vlog",
+        "url": "https://www.youtube.com/watch?v=afehAI0dyNw"
       },
       {
         "platform": "instagram",
@@ -112,80 +1133,60 @@
     ]
   },
   {
-    "id": "bangkok-lhong-tou-cafe",
-    "matched_place_id": null,
-    "name": "Lhong Tou Cafe",
+    "id": "bangkok-signature",
+    "matched_place_id": "mich-bangkok-signature",
+    "name": "Signature",
     "city_slug": "bangkok",
     "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Talat Noi & Yaowarat",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.739256,
-    "lon": 100.511575,
-    "buzz_score": 91,
-    "is_hot": true,
-    "creator_count": 1,
-    "video_count": 379,
-    "total_views": 0,
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "117/39-40 Phayathai Road",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "est_cost_usd": 260,
+    "lat": 13.750541,
+    "lon": 100.531967,
+    "buzz_score": 75,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 4,
+    "total_views": 54226,
     "platforms": [
-      "instagram"
+      "instagram",
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "High social check-in activity around Talat Noi & Yaowarat.",
-    "guide_match": null,
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"🇹🇭 where local Thai ingredients meet French bistro flair! Housed in a beautifully restored wo…\"",
     "score_breakdown": {
-      "volume": 45,
-      "reach": 33,
-      "multi_platform": 3,
+      "volume": 32,
+      "reach": 23,
+      "multi_platform": 10,
       "recency": 10
     },
     "top_mentions": [
       {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#1 in Talat Noi & Yaowarat",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Talat Noi & Yaowarat (538 Yaowarat Rd)",
-        "url": "https://www.instagram.com/explore/locations/103421208256061/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-gaze-cocktail-bar",
-    "matched_place_id": null,
-    "name": "Gaze Cocktail Bar",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "bar",
-    "neighborhood": "Thonglor & Ekkamai",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 13.732189,
-    "lon": 100.583059,
-    "buzz_score": 90,
-    "is_hot": true,
-    "creator_count": 1,
-    "video_count": 323,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Thonglor & Ekkamai.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 44,
-      "reach": 33,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
+        "platform": "tiktok",
+        "handle": "@foodietravellersguide",
+        "metric_label": "18.9K views",
+        "age": "7d ago",
+        "excerpt": "Part 2 | Where To Eat in Bangkok 🇹🇭 Sukhumvit Food Guide 🍜 If you’re staying in Sukhumvit, Bangkok, you need to save this list! A…",
+        "url": "https://www.tiktok.com/@foodietravellersguide/video/7722226892740234518"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ted Aroi",
+        "metric_label": "35.1K views",
+        "age": "4w ago",
+        "excerpt": "Sukhumvit Road Full Guide 🇹🇭 Best Food, Cafes & Markets by BTS!",
+        "url": "https://www.youtube.com/watch?v=HYQMzvuIP0s"
+      },
       {
         "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#5 in Thonglor & Ekkamai",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Thonglor & Ekkamai (10 Thong Lo Road)",
-        "url": "https://www.instagram.com/explore/locations/119938897769605/"
+        "handle": "@whatsoeva",
+        "metric_label": "241 views",
+        "age": "3mo ago",
+        "excerpt": "#BangkokEats 🇹🇭 where local Thai ingredients meet French bistro flair! Housed in a beautifully restored wooden home, VIVIN Suk 22…",
+        "url": "https://www.instagram.com/reel/DeZhQHyvj8F/"
       }
     ]
   },
@@ -195,33 +1196,34 @@
     "name": "Tichuca Rooftop Bar",
     "city_slug": "bangkok",
     "category": "dining",
+    "sub_category": "nightlife",
     "subtype": "bar",
     "neighborhood": "Thonglor",
     "price_tier": 3,
     "price_label": "$$$",
+    "est_cost_usd": 95,
     "lat": 13.72208,
     "lon": 100.580442,
-    "buzz_score": 90,
-    "is_hot": true,
+    "buzz_score": 70,
+    "is_hot": false,
     "creator_count": 3,
     "video_count": 3,
-    "total_views": 0,
+    "total_views": 692815,
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Noted on TikTok: \"5 Bangkok rooftops you can’t miss after dark 🌃✨ One of them is so close to the BTS, you can w…\"",
-    "guide_match": null,
+    "viral_hook": "Trending on TikTok: \"Save this 10 must visit rooftop bars in Bangkok 🇹🇭 ⠀ What is your favorite rooftop, share in…\"",
     "score_breakdown": {
-      "volume": 40,
-      "reach": 35,
-      "multi_platform": 5,
+      "volume": 29,
+      "reach": 28,
+      "multi_platform": 3,
       "recency": 10
     },
     "top_mentions": [
       {
         "platform": "tiktok",
         "handle": "@thailandist",
-        "metric_label": "23.7K likes",
+        "metric_label": "593.9K views",
         "age": "6mo ago",
         "excerpt": "Save this 10 must visit rooftop bars in Bangkok 🇹🇭 ⠀ What is your favorite rooftop, share in the comments 😍⠀ 📍Akara Sky Hanuman 📍…",
         "url": "https://www.tiktok.com/@thailandist/video/7661655533836848392"
@@ -229,46 +1231,47 @@
       {
         "platform": "tiktok",
         "handle": "@bangkok.secret",
-        "metric_label": "2.6K likes",
-        "age": "7w ago",
+        "metric_label": "93.6K views",
+        "age": "2mo ago",
         "excerpt": "Save this for your next Bangkok trip! 🍸🌃 Here are my Top 5 Rooftop Bars in Bangkok that you need to add to your bucket list! ✨ SI…",
         "url": "https://www.tiktok.com/@bangkok.secret/video/7706942213028138258"
       },
       {
         "platform": "tiktok",
         "handle": "@gianaarmellini",
-        "metric_label": "149 likes",
-        "age": "12d ago",
+        "metric_label": "5.4K views",
+        "age": "2w ago",
         "excerpt": "5 Bangkok rooftops you can’t miss after dark 🌃✨ One of them is so close to the BTS, you can watch the train roll past your table.…",
         "url": "https://www.tiktok.com/@gianaarmellini/video/7719723892738215201"
       }
     ]
   },
   {
-    "id": "bangkok-yoko-donut-and-john-s-lemon",
+    "id": "bangkok-let-s-relax-onsen-and-spa-thonglor",
     "matched_place_id": null,
-    "name": "Yoko Donut and John's Lemon",
+    "name": "Let's Relax Onsen and Spa Thonglor",
     "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "bakery",
-    "neighborhood": "Banthat Thong & Siam",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Thonglor & Ekkamai",
     "price_tier": 1,
     "price_label": "$",
-    "lat": 13.743661,
-    "lon": 100.523157,
-    "buzz_score": 87,
-    "is_hot": true,
+    "est_cost_usd": 0,
+    "lat": 13.731844,
+    "lon": 100.582184,
+    "buzz_score": 66,
+    "is_hot": false,
     "creator_count": 1,
-    "video_count": 281,
-    "total_views": 0,
+    "video_count": 229,
+    "total_views": 88200,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Banthat Thong & Siam.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Thonglor & Ekkamai.",
     "score_breakdown": {
-      "volume": 42,
-      "reach": 32,
+      "volume": 29,
+      "reach": 24,
       "multi_platform": 3,
       "recency": 10
     },
@@ -276,134 +1279,79 @@
       {
         "platform": "instagram",
         "handle": "Instagram Places",
-        "metric_label": "#8 in Banthat Thong & Siam",
+        "metric_label": "#9 in Thonglor & Ekkamai",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Banthat Thong & Siam (969 ซอยจุฬา12)",
-        "url": "https://www.instagram.com/explore/locations/102653984560768/"
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (300 Thong Lo)",
+        "url": "https://www.instagram.com/explore/locations/452008048647843/"
       }
     ]
   },
   {
-    "id": "bangkok-iconsiam",
+    "id": "bangkok-grande-centre-point-sukhumvit-55-bangkok",
     "matched_place_id": null,
-    "name": "ICONSIAM",
-    "city_slug": "bangkok",
-    "category": "sight",
-    "subtype": "market",
-    "neighborhood": "Riverside",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 13.726823,
-    "lon": 100.510294,
-    "buzz_score": 86,
-    "is_hot": true,
-    "creator_count": 2,
-    "video_count": 2,
-    "total_views": 100778,
-    "platforms": [
-      "instagram",
-      "reddit"
-    ],
-    "viral_hook": "Noted on Instagram & Reddit: \"Extremely Disappointed in Bangkok\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 36,
-      "reach": 34,
-      "multi_platform": 8,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@itskatandalex",
-        "metric_label": "100.8K views",
-        "age": "6w ago",
-        "excerpt": "30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls to put on your food list…",
-        "url": "https://www.instagram.com/reel/DfoXzEXhIvV/"
-      },
-      {
-        "platform": "reddit",
-        "handle": "r/ThailandTourism",
-        "metric_label": "82 comments",
-        "age": "2w ago",
-        "excerpt": "Extremely Disappointed in Bangkok",
-        "url": "https://www.reddit.com/r/ThailandTourism/comments/1yi2jkx/extremely_disappointed_in_bangkok/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-phed-mark",
-    "matched_place_id": null,
-    "name": "Phed Mark",
+    "name": "Grande Centre Point Sukhumvit 55 Bangkok",
     "city_slug": "bangkok",
     "category": "dining",
-    "subtype": "street_food",
-    "neighborhood": "Ekkamai",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.720303,
-    "lon": 100.583861,
-    "buzz_score": 86,
-    "is_hot": true,
-    "creator_count": 2,
-    "video_count": 2,
-    "total_views": 45871,
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.731297,
+    "lon": 100.581901,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 217,
+    "total_views": 84000,
     "platforms": [
-      "instagram",
-      "tiktok"
+      "instagram"
     ],
-    "viral_hook": "Active recent mentions across Instagram & TikTok.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Thonglor & Ekkamai.",
     "score_breakdown": {
-      "volume": 36,
-      "reach": 32,
-      "multi_platform": 8,
+      "volume": 28,
+      "reach": 23,
+      "multi_platform": 3,
       "recency": 10
     },
     "top_mentions": [
       {
-        "platform": "tiktok",
-        "handle": "@foodietravellersguide",
-        "metric_label": "619 likes",
-        "age": "5d ago",
-        "excerpt": "Part 2 | Where To Eat in Bangkok 🇹🇭 Sukhumvit Food Guide 🍜 If you’re staying in Sukhumvit, Bangkok, you need to save this list! A…",
-        "url": "https://www.tiktok.com/@foodietravellersguide/video/7722226892740234518"
-      },
-      {
         "platform": "instagram",
-        "handle": "@foodietravellersguide",
-        "metric_label": "45.9K views",
-        "age": "2w ago",
-        "excerpt": "Part 2 | Where To Eat in Bangkok 🇹🇭 Sukhumvit Food Guide 🍜 If you’re staying in Sukhumvit, Bangkok, you need to save this list! A…",
-        "url": "https://www.instagram.com/reel/Dg21nKzoj9C/"
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai",
+        "url": "https://www.instagram.com/explore/locations/101921010216603/"
       }
     ]
   },
   {
     "id": "bangkok-kk-thai-dessert",
     "matched_place_id": null,
-    "name": "KK Thai Dessert แก้วกล้า ขนมหวานกะทิสด",
+    "name": "KK Thai Dessert",
     "city_slug": "bangkok",
     "category": "dining",
+    "sub_category": "cafes",
     "subtype": "cafe",
     "neighborhood": "Banthat Thong & Siam",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 12,
     "lat": 13.74378,
     "lon": 100.52276,
-    "buzz_score": 86,
-    "is_hot": true,
+    "buzz_score": 63,
+    "is_hot": false,
     "creator_count": 1,
-    "video_count": 239,
-    "total_views": 0,
+    "video_count": 205,
+    "total_views": 79800,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Banthat Thong & Siam.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Banthat Thong & Siam.",
     "score_breakdown": {
-      "volume": 41,
-      "reach": 32,
+      "volume": 28,
+      "reach": 22,
       "multi_platform": 3,
       "recency": 10
     },
@@ -413,7 +1361,7 @@
         "handle": "Instagram Places",
         "metric_label": "#11 in Banthat Thong & Siam",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Banthat Thong & Siam (100 ซอย จุฬาฯ 26)",
+        "excerpt": "Top-tagged Instagram spot in Banthat Thong & Siam (100 ซอย จุฬาฯ 26)",
         "url": "https://www.instagram.com/explore/locations/226504347370341/"
       }
     ]
@@ -424,25 +1372,26 @@
     "name": "Siam Kempinski Hotel Bangkok",
     "city_slug": "bangkok",
     "category": "stay",
+    "sub_category": "stays",
     "subtype": "boutique",
     "neighborhood": "Bangkok",
     "price_tier": 3,
     "price_label": "$$$",
+    "est_cost_usd": 390,
     "lat": 13.748562,
     "lon": 100.535001,
-    "buzz_score": 86,
-    "is_hot": true,
+    "buzz_score": 63,
+    "is_hot": false,
     "creator_count": 1,
-    "video_count": 239,
-    "total_views": 0,
+    "video_count": 205,
+    "total_views": 79800,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around local cafes & bakeries.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Bangkok cafe.",
     "score_breakdown": {
-      "volume": 41,
-      "reach": 32,
+      "volume": 28,
+      "reach": 22,
       "multi_platform": 3,
       "recency": 10
     },
@@ -452,7 +1401,7 @@
         "handle": "Instagram Places",
         "metric_label": "#11 in Bangkok cafe",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Bangkok cafe (991/9 Rama 1 Road, Pathumwan, Pathumwan)",
+        "excerpt": "Top-tagged Instagram spot in Bangkok cafe (991/9 Rama 1 Road, Pathumwan, Pathumwan)",
         "url": "https://www.instagram.com/explore/locations/228880973982315/"
       }
     ]
@@ -460,28 +1409,29 @@
   {
     "id": "bangkok-bangkok-cafe-all-seasons-place-bkk",
     "matched_place_id": null,
-    "name": "Bangkok Cafe'  All seasons Place BKK",
+    "name": "Bangkok Cafe' All seasons Place BKK",
     "city_slug": "bangkok",
     "category": "dining",
+    "sub_category": "cafes",
     "subtype": "cafe",
     "neighborhood": "Bangkok",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 12,
     "lat": 13.739722,
     "lon": 100.516644,
-    "buzz_score": 86,
-    "is_hot": true,
+    "buzz_score": 61,
+    "is_hot": false,
     "creator_count": 1,
-    "video_count": 225,
-    "total_views": 0,
+    "video_count": 193,
+    "total_views": 75600,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around local cafes & bakeries.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Bangkok cafe.",
     "score_breakdown": {
-      "volume": 41,
-      "reach": 32,
+      "volume": 26,
+      "reach": 22,
       "multi_platform": 3,
       "recency": 10
     },
@@ -491,56 +1441,248 @@
         "handle": "Instagram Places",
         "metric_label": "#12 in Bangkok cafe",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Bangkok cafe (wireless)",
+        "excerpt": "Top-tagged Instagram spot in Bangkok cafe (wireless)",
         "url": "https://www.instagram.com/explore/locations/749337608739973/"
       }
     ]
   },
   {
-    "id": "bangkok-chinatown-yaowarat",
+    "id": "bangkok-phakhao",
     "matched_place_id": null,
-    "name": "Chinatown Yaowarat",
+    "name": "Phakhao",
     "city_slug": "bangkok",
-    "category": "sight",
-    "subtype": "market",
-    "neighborhood": "Yaowarat",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.739494,
-    "lon": 100.509213,
-    "buzz_score": 84,
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Banthat Thong & Siam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.744021,
+    "lon": 100.523069,
+    "buzz_score": 61,
     "is_hot": false,
-    "creator_count": 2,
-    "video_count": 2,
-    "total_views": 100778,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
     "platforms": [
-      "instagram",
-      "tiktok"
+      "instagram"
     ],
-    "viral_hook": "Noted on Instagram & TikTok: \"What Nic said 🤌🏼You cannot miss Yaowarat Street Food Market in Bangkok! 👀🇹🇭\"",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Banthat Thong & Siam.",
     "score_breakdown": {
-      "volume": 36,
-      "reach": 34,
-      "multi_platform": 8,
-      "recency": 6
+      "volume": 26,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
     },
     "top_mentions": [
       {
-        "platform": "tiktok",
-        "handle": "@globalworkandtravel",
-        "metric_label": "198 likes",
-        "age": "3mo ago",
-        "excerpt": "What Nic said 🤌🏼You cannot miss Yaowarat Street Food Market in Bangkok! 👀🇹🇭",
-        "url": "https://www.tiktok.com/@globalworkandtravel/video/7693338825317289234"
-      },
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Banthat Thong & Siam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Banthat Thong & Siam (1378, 1380 Rama VI Rd)",
+        "url": "https://www.instagram.com/explore/locations/122632937492228/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-zaab-eli",
+    "matched_place_id": null,
+    "name": "Zaab Eli",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.732341,
+    "lon": 100.583189,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Thonglor & Ekkamai.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
       {
         "platform": "instagram",
-        "handle": "@itskatandalex",
-        "metric_label": "100.8K views",
-        "age": "6w ago",
-        "excerpt": "30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls to put on your food list…",
-        "url": "https://www.instagram.com/reel/DfoXzEXhIvV/"
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (225/11 ซอยทองหล่อ 10 ถนนสุขุมวิท 55)",
+        "url": "https://www.instagram.com/explore/locations/1622497237963815/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-kimpo",
+    "matched_place_id": null,
+    "name": "Kimpo",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Banthat Thong & Siam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.743408,
+    "lon": 100.523062,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Banthat Thong & Siam.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Banthat Thong & Siam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Banthat Thong & Siam (983 985 Banthat Thong Rd)",
+        "url": "https://www.instagram.com/explore/locations/631620394122693/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-tichuca-bkk",
+    "matched_place_id": null,
+    "name": "Tichuca.bkk",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.722234,
+    "lon": 100.580434,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Thonglor & Ekkamai.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (8 ซอย สุขุมวิท 40)",
+        "url": "https://www.instagram.com/explore/locations/102447038426296/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-terra",
+    "matched_place_id": null,
+    "name": "TERRA",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.73213,
+    "lon": 100.58236,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Thonglor & Ekkamai.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (308 สุขุมวิท 55)",
+        "url": "https://www.instagram.com/explore/locations/100901262876970/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-blablablabangkok",
+    "matched_place_id": null,
+    "name": "Blablablabangkok",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.706963,
+    "lon": 100.607262,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Bangkok cafe.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Bangkok cafe",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Bangkok cafe (859 สุขุมวิท 81 สวนหลวง สวนหลวง)",
+        "url": "https://www.instagram.com/explore/locations/117325988057492/"
       }
     ]
   },
@@ -550,25 +1692,26 @@
     "name": "LAVA Fire Grill",
     "city_slug": "bangkok",
     "category": "dining",
+    "sub_category": "restaurants",
     "subtype": "bistro",
     "neighborhood": "Thonglor & Ekkamai",
     "price_tier": 2,
     "price_label": "$$",
+    "est_cost_usd": 48,
     "lat": 13.732446,
     "lon": 100.582464,
-    "buzz_score": 83,
+    "buzz_score": 60,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 183,
-    "total_views": 0,
+    "video_count": 157,
+    "total_views": 63000,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Thonglor & Ekkamai.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Thonglor & Ekkamai.",
     "score_breakdown": {
-      "volume": 39,
-      "reach": 31,
+      "volume": 25,
+      "reach": 22,
       "multi_platform": 3,
       "recency": 10
     },
@@ -578,36 +1721,37 @@
         "handle": "Instagram Places",
         "metric_label": "#15 in Thonglor & Ekkamai",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Thonglor & Ekkamai (137/1 Soi Thong Lo 10)",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (137/1 Soi Thong Lo 10)",
         "url": "https://www.instagram.com/explore/locations/109086365098098/"
       }
     ]
   },
   {
-    "id": "bangkok-bangkok-cafe",
+    "id": "bangkok-monowheel-bike",
     "matched_place_id": null,
-    "name": "Bangkok Cafe",
+    "name": "MONOWHEEL.bike",
     "city_slug": "bangkok",
     "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Bangkok",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.692433,
-    "lon": 100.746436,
-    "buzz_score": 81,
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Banthat Thong & Siam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.74378,
+    "lon": 100.52276,
+    "buzz_score": 60,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 141,
-    "total_views": 0,
+    "video_count": 157,
+    "total_views": 63000,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around local cafes & bakeries.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Banthat Thong & Siam.",
     "score_breakdown": {
-      "volume": 37,
-      "reach": 31,
+      "volume": 25,
+      "reach": 22,
       "multi_platform": 3,
       "recency": 10
     },
@@ -615,10 +1759,130 @@
       {
         "platform": "instagram",
         "handle": "Instagram Places",
-        "metric_label": "#18 in Bangkok cafe",
+        "metric_label": "#15 in Banthat Thong & Siam",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Bangkok cafe (Suvarnabhumi Airport, Bangkok, Thailand)",
-        "url": "https://www.instagram.com/explore/locations/2262790017333486/"
+        "excerpt": "Top-tagged Instagram spot in Banthat Thong & Siam (31 ถนน บรรทัดทอง)",
+        "url": "https://www.instagram.com/explore/locations/109764444262130/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-atmos-thonglor-10",
+    "matched_place_id": null,
+    "name": "ATMOS Thonglor 10",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.732246,
+    "lon": 100.582386,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Thonglor & Ekkamai.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (ซอย 5 308, สุขุมวิท)",
+        "url": "https://www.instagram.com/explore/locations/1029180433791904/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-after-you",
+    "matched_place_id": null,
+    "name": "After You",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Talat Noi & Yaowarat",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.740256,
+    "lon": 100.510302,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Talat Noi & Yaowarat.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Talat Noi & Yaowarat",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Talat Noi & Yaowarat (9 ถนน ผดุงด้าว)",
+        "url": "https://www.instagram.com/explore/locations/236944923085299/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-maya-club-thonglor",
+    "matched_place_id": null,
+    "name": "MaYa Club Thonglor",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.732349,
+    "lon": 100.582684,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Thonglor & Ekkamai.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (139, 10 Thong Lo)",
+        "url": "https://www.instagram.com/explore/locations/107962888900046/"
       }
     ]
   },
@@ -628,25 +1892,26 @@
     "name": "Boyy Café",
     "city_slug": "bangkok",
     "category": "dining",
+    "sub_category": "cafes",
     "subtype": "cafe",
     "neighborhood": "Thonglor & Ekkamai",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 12,
     "lat": 13.732869,
     "lon": 100.582504,
-    "buzz_score": 81,
+    "buzz_score": 55,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 141,
-    "total_views": 0,
+    "video_count": 121,
+    "total_views": 50400,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Thonglor & Ekkamai.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Thonglor & Ekkamai.",
     "score_breakdown": {
-      "volume": 37,
-      "reach": 31,
+      "volume": 22,
+      "reach": 20,
       "multi_platform": 3,
       "recency": 10
     },
@@ -656,63 +1921,328 @@
         "handle": "Instagram Places",
         "metric_label": "#18 in Thonglor & Ekkamai",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Thonglor & Ekkamai",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai",
         "url": "https://www.instagram.com/explore/locations/595185013848465/"
       }
     ]
   },
   {
-    "id": "bangkok-garlic",
-    "matched_place_id": "mich-bangkok-garlic",
-    "name": "Garlic",
+    "id": "bangkok-dragon-town",
+    "matched_place_id": null,
+    "name": "Dragon Town",
     "city_slug": "bangkok",
     "category": "dining",
-    "subtype": "sushi",
-    "neighborhood": "Bang Sue",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Banthat Thong & Siam",
     "price_tier": 2,
     "price_label": "$$",
-    "lat": 13.816952,
-    "lon": 100.537258,
-    "buzz_score": 78,
+    "est_cost_usd": 48,
+    "lat": 13.740928,
+    "lon": 100.524473,
+    "buzz_score": 55,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 3,
-    "total_views": 0,
+    "video_count": 121,
+    "total_views": 50400,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "Michelin Selected favorite on Instagram: \"🇹🇭 PAD KRA PAO ผัดกะเพรา & TOM YUM GOONG ต้มยำกุ้ง Late-night Thai food fix post concert! 🌶️…\"",
-    "guide_match": "Michelin Selected",
+    "viral_hook": "Top-tagged Instagram favorite around Banthat Thong & Siam.",
     "score_breakdown": {
-      "volume": 35,
-      "reach": 30,
+      "volume": 22,
+      "reach": 20,
       "multi_platform": 3,
       "recency": 10
     },
     "top_mentions": [
       {
         "platform": "instagram",
-        "handle": "@whatsoeva",
-        "metric_label": "221 likes",
-        "age": "2mo ago",
-        "excerpt": "🇹🇭 Michelin Bib Gourmand Crabmeat Heaven Nong Rim Klong is simply CRABtivating! 🦀 A local favourite in Bangkok, this spot went fr…",
-        "url": "https://www.instagram.com/p/De9jC5djxSM/"
-      },
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Banthat Thong & Siam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Banthat Thong & Siam (74 จุฬาฯ 5)",
+        "url": "https://www.instagram.com/explore/locations/651177142063628/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-shanghai-mansion-bangkok",
+    "matched_place_id": null,
+    "name": "Shanghai Mansion Bangkok",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Talat Noi & Yaowarat",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.739711,
+    "lon": 100.511206,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Talat Noi & Yaowarat.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
       {
         "platform": "instagram",
-        "handle": "@whatsoeva",
-        "metric_label": "147 likes",
-        "age": "3w ago",
-        "excerpt": "🇹🇭 BBQ meets Hotpot Hoi Kraeng Luak (หอยแครงลวก) — Thai Blanched Cockles First up, a little side dish we had with our Mookata. Th…",
-        "url": "https://www.instagram.com/p/DgwGKlKEzXl/"
-      },
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Talat Noi & Yaowarat",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Talat Noi & Yaowarat (479, 481 Yaowarat Rd)",
+        "url": "https://www.instagram.com/explore/locations/116773472495/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-china-town-thailand",
+    "matched_place_id": null,
+    "name": "China Town Thailand",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Talat Noi & Yaowarat",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.740037,
+    "lon": 100.510753,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Talat Noi & Yaowarat.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
       {
         "platform": "instagram",
-        "handle": "@whatsoeva",
-        "metric_label": "100 likes",
-        "age": "7d ago",
-        "excerpt": "🇹🇭 PAD KRA PAO ผัดกะเพรา & TOM YUM GOONG ต้มยำกุ้ง Late-night Thai food fix post concert! 🌶️ Anan's Kitchen was conveniently clos…",
-        "url": "https://www.instagram.com/p/DhLcG4an3MI/"
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Talat Noi & Yaowarat",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Talat Noi & Yaowarat",
+        "url": "https://www.instagram.com/explore/locations/190140237772717/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-glam",
+    "matched_place_id": null,
+    "name": "Glam",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.732336,
+    "lon": 100.582761,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Thonglor & Ekkamai.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (139 The Opus Building, 2nd Fl., Thonglor Bangkok, Thailand, Soi Kasem Samran 10)",
+        "url": "https://www.instagram.com/explore/locations/738436279542778/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-cheonman",
+    "matched_place_id": null,
+    "name": "Cheonman",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Banthat Thong & Siam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.743529,
+    "lon": 100.52425,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Banthat Thong & Siam.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Banthat Thong & Siam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Banthat Thong & Siam (จุฬาซอย5)",
+        "url": "https://www.instagram.com/explore/locations/447997729386918/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-thonglor-soi-8",
+    "matched_place_id": null,
+    "name": "Thonglor Soi 8",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Thonglor & Ekkamai",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.732353,
+    "lon": 100.583283,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Thonglor & Ekkamai.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Thonglor & Ekkamai",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai",
+        "url": "https://www.instagram.com/explore/locations/121746304576472/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-yijia-hot-pot",
+    "matched_place_id": null,
+    "name": "Yijia Hot Pot",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Banthat Thong & Siam",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.743777,
+    "lon": 100.523142,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Banthat Thong & Siam.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Banthat Thong & Siam",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Banthat Thong & Siam (1390 ถนน บรรทัดทอง)",
+        "url": "https://www.instagram.com/explore/locations/112028011544725/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-bangkok-univesity",
+    "matched_place_id": null,
+    "name": "มหาวิทยาลัยกรุงเทพ (Bangkok Univesity)",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Talat Noi & Yaowarat",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.739004,
+    "lon": 100.512561,
+    "buzz_score": 49,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Talat Noi & Yaowarat.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Talat Noi & Yaowarat",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Talat Noi & Yaowarat (119 ถนน พระรามที่ 4)",
+        "url": "https://www.instagram.com/explore/locations/182099138579756/"
       }
     ]
   },
@@ -722,25 +2252,26 @@
     "name": "Major Tower",
     "city_slug": "bangkok",
     "category": "sight",
+    "sub_category": "things_to_do",
     "subtype": "viewpoint",
     "neighborhood": "Thonglor & Ekkamai",
     "price_tier": 2,
     "price_label": "$$",
+    "est_cost_usd": 20,
     "lat": 13.732272,
     "lon": 100.582841,
-    "buzz_score": 75,
+    "buzz_score": 45,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 57,
-    "total_views": 0,
+    "video_count": 49,
+    "total_views": 25200,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Thonglor & Ekkamai.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Thonglor & Ekkamai.",
     "score_breakdown": {
-      "volume": 33,
-      "reach": 29,
+      "volume": 16,
+      "reach": 16,
       "multi_platform": 3,
       "recency": 10
     },
@@ -750,7 +2281,7 @@
         "handle": "Instagram Places",
         "metric_label": "#24 in Thonglor & Ekkamai",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Thonglor & Ekkamai (141 Major Tower Thonglor, Soi Thonglor10)",
+        "excerpt": "Top-tagged Instagram spot in Thonglor & Ekkamai (141 Major Tower Thonglor, Soi Thonglor10)",
         "url": "https://www.instagram.com/explore/locations/733795070151439/"
       }
     ]
@@ -761,1136 +2292,277 @@
     "name": "Le Du",
     "city_slug": "bangkok",
     "category": "dining",
-    "subtype": "fine_dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
     "neighborhood": "Si Lom",
     "price_tier": 4,
     "price_label": "$$$$",
+    "est_cost_usd": 260,
     "lat": 13.725042,
     "lon": 100.529359,
-    "buzz_score": 74,
+    "buzz_score": 43,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
-    "total_views": 0,
+    "total_views": 1021260,
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "1 Michelin Star spot seeing strong recent mentions on TikTok.",
-    "guide_match": "1 Michelin Star",
+    "viral_hook": "Trending on TikTok: \"📍Le Du Kaan, Bangkok\"",
     "score_breakdown": {
-      "volume": 28,
-      "reach": 35,
-      "multi_platform": 7,
+      "volume": 11,
+      "reach": 25,
+      "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
       {
         "platform": "tiktok",
         "handle": "@sofiaescapes",
-        "metric_label": "52.8K likes",
+        "metric_label": "1M views",
         "age": "5mo ago",
-        "excerpt": "📍Le Du Kaan, Bangkok",
+        "excerpt": "📍Le Du Kaan, Bangkok #bangkok #rooftop #traveltok #fyp #explorer",
         "url": "https://www.tiktok.com/@sofiaescapes/video/7669410821000432898"
       }
     ]
   },
   {
-    "id": "bangkok-signature",
-    "matched_place_id": "mich-bangkok-signature",
-    "name": "Signature",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "fine_dining",
-    "neighborhood": "117/39-40 Phayathai Road",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 13.750541,
-    "lon": 100.531967,
-    "buzz_score": 72,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 2,
-    "total_views": 241,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "1 Michelin Star favorite on Instagram: \"🇹🇭 where local Thai ingredients meet French bistro flair! Housed in a beautifully restored wo…\"",
-    "guide_match": "1 Michelin Star",
-    "score_breakdown": {
-      "volume": 32,
-      "reach": 29,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@whatsoeva",
-        "metric_label": "241 views",
-        "age": "3mo ago",
-        "excerpt": "🇹🇭 where local Thai ingredients meet French bistro flair! Housed in a beautifully restored wooden home, VIVIN Suk 22 gives reclai…",
-        "url": "https://www.instagram.com/reel/DeZhQHyvj8F/"
-      },
-      {
-        "platform": "instagram",
-        "handle": "@whatsoeva",
-        "metric_label": "163 likes",
-        "age": "3w ago",
-        "excerpt": "🇹🇭 Back again at Thong Smith, and this visit actually changed my mind about it a little. I really enjoyed it the first time I vis…",
-        "url": "https://www.instagram.com/p/Dgrm2yEE6Xc/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-k-panich",
-    "matched_place_id": "mich-bangkok-k-panich",
-    "name": "K. Panich",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "street_food",
-    "neighborhood": "Sao Chingcha",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.752091,
-    "lon": 100.498363,
-    "buzz_score": 71,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 100778,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Bib Gourmand spot seeing strong recent mentions on Instagram.",
-    "guide_match": "Bib Gourmand",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 34,
-      "multi_platform": 3,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@itskatandalex",
-        "metric_label": "100.8K views",
-        "age": "6w ago",
-        "excerpt": "30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls to put on your food list…",
-        "url": "https://www.instagram.com/reel/DfoXzEXhIvV/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-polo-fried-chicken",
+    "id": "bangkok-le-du-kaan",
     "matched_place_id": null,
-    "name": "Polo Fried Chicken",
+    "name": "Le Du Kaan",
     "city_slug": "bangkok",
     "category": "dining",
-    "subtype": "street_food",
-    "neighborhood": "Lumphini",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.732278,
-    "lon": 100.546054,
-    "buzz_score": 71,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 100778,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Active recent mentions across Instagram.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 34,
-      "multi_platform": 3,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@itskatandalex",
-        "metric_label": "100.8K views",
-        "age": "6w ago",
-        "excerpt": "30 places to eat in Bangkok 🍜🇹🇭 Part 2 Here are some Bangkok restaurants, cafes and street food stalls to put on your food list…",
-        "url": "https://www.instagram.com/reel/DfoXzEXhIvV/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-chu-grill-shabu",
-    "matched_place_id": null,
-    "name": "Chu Grill Shabu",
-    "city_slug": "bangkok",
-    "category": "dining",
+    "sub_category": "restaurants",
     "subtype": "bistro",
-    "neighborhood": "Banthat Thong & Siam",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 13.743632,
-    "lon": 100.523191,
-    "buzz_score": 70,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 29,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Banthat Thong & Siam.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 30,
-      "reach": 27,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#26 in Banthat Thong & Siam",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Banthat Thong & Siam (นายธนาคาร, 459 ถนน พระราม 4)",
-        "url": "https://www.instagram.com/explore/locations/102128175352166/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-sushi-yorokobu-bkk",
-    "matched_place_id": null,
-    "name": "Sushi Yorokobu Bkk",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "sushi",
-    "neighborhood": "Thonglor & Ekkamai",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 13.732347,
-    "lon": 100.582634,
-    "buzz_score": 70,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 29,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Thonglor & Ekkamai.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 30,
-      "reach": 27,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#26 in Thonglor & Ekkamai",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Thonglor & Ekkamai (10 Thong Lo)",
-        "url": "https://www.instagram.com/explore/locations/105351820997539/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-wallflowers-cafe",
-    "matched_place_id": null,
-    "name": "Wallflowers Cafe",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "cafe",
     "neighborhood": "Bangkok",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.73975,
-    "lon": 100.51429,
-    "buzz_score": 69,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 470,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Noted on Instagram: \"🇹🇭 A little secret garden tucked away in Bangkok's Chinatown~ Housed in a century-old buildin…\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 28,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@whatsoeva",
-        "metric_label": "470 views",
-        "age": "12d ago",
-        "excerpt": "🇹🇭 A little secret garden tucked away in Bangkok's Chinatown~ Housed in a century-old building, Wallflowers Café is where vintage…",
-        "url": "https://www.instagram.com/reel/Dg_xclXTvlB/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-cafe-prince-bangkok",
-    "matched_place_id": null,
-    "name": "Cafe Prince Bangkok",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Bangkok",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.745956,
-    "lon": 100.52991,
-    "buzz_score": 68,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around local cafes & bakeries.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 29,
-      "reach": 26,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#30 in Bangkok cafe",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Bangkok cafe (7F 444 Phaya Thai Rd, Wang Mai, Pathum Wan, Bangkok 10330)",
-        "url": "https://www.instagram.com/explore/locations/398819086651496/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-pa-tong-go-grill",
-    "matched_place_id": null,
-    "name": "Pa Tong Go (Grill)",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Talat Noi & Yaowarat",
     "price_tier": 2,
     "price_label": "$$",
-    "lat": 13.739657,
-    "lon": 100.511443,
-    "buzz_score": 68,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Talat Noi & Yaowarat.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 29,
-      "reach": 26,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#28 in Talat Noi & Yaowarat",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Talat Noi & Yaowarat (489 แยกทรงสวัสดิ์ ถนนเยาวราช)",
-        "url": "https://www.instagram.com/explore/locations/149403271793579/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-rewind-bangkok-cafe",
-    "matched_place_id": null,
-    "name": "Rewind Bangkok Cafe•ดื่มได้ดื่มดี",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Bangkok",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.726682,
-    "lon": 100.538523,
-    "buzz_score": 68,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around local cafes & bakeries.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 29,
-      "reach": 26,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#27 in Bangkok cafe",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Bangkok cafe",
-        "url": "https://www.instagram.com/explore/locations/112778447069018/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-warm-wood-cafe",
-    "matched_place_id": null,
-    "name": "Warm Wood Cafe",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Thonglor & Ekkamai",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.732324,
-    "lon": 100.582755,
-    "buzz_score": 68,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Thonglor & Ekkamai.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 29,
-      "reach": 26,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#30 in Thonglor & Ekkamai",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Thonglor & Ekkamai (141 Soi Thong Lo 10)",
-        "url": "https://www.instagram.com/explore/locations/1040168889359152/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-100-mahaseth",
-    "matched_place_id": "mich-bangkok-100-mahaseth",
-    "name": "100 Mahaseth",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Si Phraya",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 13.729045,
-    "lon": 100.518321,
-    "buzz_score": 68,
+    "est_cost_usd": 48,
+    "lat": 13.720504,
+    "lon": 100.530344,
+    "buzz_score": 43,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Michelin Selected favorite on Instagram: \"My Bangkok food diaries! 🇹🇭 The food in Bangkok was insaneeee! I had way too many bowls of To…\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 29,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@theonaedit",
-        "metric_label": "670 likes",
-        "age": "3w ago",
-        "excerpt": "My Bangkok food diaries! 🇹🇭 The food in Bangkok was insaneeee! I had way too many bowls of Tom yum soup and I don’t regret it! Ho…",
-        "url": "https://www.instagram.com/p/DguC3jajgvm/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-somboon-seafood-bang-rak",
-    "matched_place_id": "mich-bangkok-somboon-seafood-bang-rak",
-    "name": "Somboon Seafood (Bang Rak)",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "sushi",
-    "neighborhood": "169/7-12 Surawong Road",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 13.728326,
-    "lon": 100.52668,
-    "buzz_score": 68,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Michelin Selected favorite on Instagram: \"My Bangkok food diaries! 🇹🇭 The food in Bangkok was insaneeee! I had way too many bowls of To…\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 29,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@theonaedit",
-        "metric_label": "670 likes",
-        "age": "3w ago",
-        "excerpt": "My Bangkok food diaries! 🇹🇭 The food in Bangkok was insaneeee! I had way too many bowls of Tom yum soup and I don’t regret it! Ho…",
-        "url": "https://www.instagram.com/p/DguC3jajgvm/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-wattana-panich",
-    "matched_place_id": null,
-    "name": "Wattana Panich",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "ramen",
-    "neighborhood": "Ekkamai",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.734174,
-    "lon": 100.587722,
-    "buzz_score": 68,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
+    "total_views": 1021260,
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Noted on TikTok: \"a broth that’s been simmering in the same pot for OVER 50 years??!! - sounds crazy but it’s a…\"",
-    "guide_match": null,
+    "viral_hook": "Trending on TikTok: \"📍Le Du Kaan, Bangkok\"",
     "score_breakdown": {
-      "volume": 28,
-      "reach": 33,
+      "volume": 11,
+      "reach": 25,
       "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
       {
         "platform": "tiktok",
-        "handle": "@xy.so",
-        "metric_label": "6.3K likes",
+        "handle": "@sofiaescapes",
+        "metric_label": "1M views",
+        "age": "5mo ago",
+        "excerpt": "📍Le Du Kaan, Bangkok #bangkok #rooftop #traveltok #fyp #explorer",
+        "url": "https://www.tiktok.com/@sofiaescapes/video/7669410821000432898"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-above-eleven",
+    "matched_place_id": null,
+    "name": "Above Eleven",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.745534,
+    "lon": 100.556444,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 593895,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Save this 10 must visit rooftop bars in Bangkok 🇹🇭 ⠀ What is your favorite rooftop, share in…\"",
+    "score_breakdown": {
+      "volume": 11,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thailandist",
+        "metric_label": "593.9K views",
         "age": "6mo ago",
-        "excerpt": "a broth that’s been simmering in the same pot for OVER 50 years??!! - sounds crazy but it’s a MUST try food experience in Bangkok…",
-        "url": "https://www.tiktok.com/@xy.so/video/7661243442047028502"
+        "excerpt": "Save this 10 must visit rooftop bars in Bangkok 🇹🇭 ⠀ What is your favorite rooftop, share in the comments 😍⠀ 📍Akara Sky Hanuman 📍…",
+        "url": "https://www.tiktok.com/@thailandist/video/7661655533836848392"
       }
     ]
   },
   {
-    "id": "bangkok-anans-kitchen-shukumvit22",
+    "id": "bangkok-akara-sky-hanuman",
     "matched_place_id": null,
-    "name": "Anan’s Kitchen shukumvit22",
-    "city_slug": "bangkok",
-    "category": "stay",
-    "subtype": "boutique",
-    "neighborhood": "Bangkok",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 13.72345,
-    "lon": 100.56484,
-    "buzz_score": 67,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Noted on Instagram: \"🇹🇭 PAD KRA PAO ผัดกะเพรา & TOM YUM GOONG ต้มยำกุ้ง Late-night Thai food fix post concert! 🌶️…\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 26,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@whatsoeva",
-        "metric_label": "100 likes",
-        "age": "7d ago",
-        "excerpt": "🇹🇭 PAD KRA PAO ผัดกะเพรา & TOM YUM GOONG ต้มยำกุ้ง Late-night Thai food fix post concert! 🌶️ Anan's Kitchen was conveniently clos…",
-        "url": "https://www.instagram.com/p/DhLcG4an3MI/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-phra-nakhon",
-    "matched_place_id": "mich-bangkok-phra-nakhon",
-    "name": "Phra Nakhon",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Capella Bangkok",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 13.713079,
-    "lon": 100.510654,
-    "buzz_score": 67,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "viral_hook": "Michelin Selected favorite on TikTok: \"30 years of perfecting what might be the BEST fried chicken I have eaten in Bangkok! 🍗 Tucked…\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 32,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@talmagemitchell",
-        "metric_label": "3.7K likes",
-        "age": "4mo ago",
-        "excerpt": "30 years of perfecting what might be the BEST fried chicken I have eaten in Bangkok! 🍗 Tucked away in Bangkok's Chinatown, J Poon…",
-        "url": "https://www.tiktok.com/@talmagemitchell/video/7674198228580961566"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-songwat-lane",
-    "matched_place_id": null,
-    "name": "Songwat Lane",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Bangkok",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.73826,
-    "lon": 100.50699,
-    "buzz_score": 67,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Noted on Instagram: \"🇹🇭 Thai's most MANGOficent dessert MANGO STICKY RICE ข้าวเหนียวมะม่วง Khao Niao Mamuang One o…\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 28,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@whatsoeva",
-        "metric_label": "172 likes",
-        "age": "2w ago",
-        "excerpt": "🇹🇭 Thai's most MANGOficent dessert MANGO STICKY RICE ข้าวเหนียวมะม่วง Khao Niao Mamuang One of Thailand's best-loved desserts, ma…",
-        "url": "https://www.instagram.com/p/Dg3-jvwEzmU/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-the-secret-mookrata-sukhumvit-22",
-    "matched_place_id": null,
-    "name": "The Secret Mookrata Sukhumvit 22",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "street_food",
-    "neighborhood": "Bangkok",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.72749,
-    "lon": 100.56401,
-    "buzz_score": 67,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Noted on Instagram: \"🇹🇭 BBQ meets Hotpot Hoi Kraeng Luak (หอยแครงลวก) — Thai Blanched Cockles First up, a little s…\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 28,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@whatsoeva",
-        "metric_label": "147 likes",
-        "age": "3w ago",
-        "excerpt": "🇹🇭 BBQ meets Hotpot Hoi Kraeng Luak (หอยแครงลวก) — Thai Blanched Cockles First up, a little side dish we had with our Mookata. Th…",
-        "url": "https://www.instagram.com/p/DgwGKlKEzXl/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-thongsmith-terminal21-asok",
-    "matched_place_id": null,
-    "name": "ทองสมิทธ์ ThongSmith Terminal21 Asok",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "ramen",
-    "neighborhood": "Bangkok",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.737697,
-    "lon": 100.560426,
-    "buzz_score": 67,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Noted on Instagram: \"🇹🇭 Back again at Thong Smith, and this visit actually changed my mind about it a little. I re…\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 28,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@whatsoeva",
-        "metric_label": "163 likes",
-        "age": "3w ago",
-        "excerpt": "🇹🇭 Back again at Thong Smith, and this visit actually changed my mind about it a little. I really enjoyed it the first time I vis…",
-        "url": "https://www.instagram.com/p/Dgrm2yEE6Xc/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-banthat-thong-estate",
-    "matched_place_id": null,
-    "name": "บรรทัดทอง เอสเตท Banthat Thong Estate",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "ramen",
-    "neighborhood": "Bangkok",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.743142,
-    "lon": 100.524272,
-    "buzz_score": 67,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 59125,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Active recent mentions across Instagram.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 32,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@itskatandalex",
-        "metric_label": "59.1K views",
-        "age": "3mo ago",
-        "excerpt": "The Bangkok food street that tourists don’t know about! Follow @thefoodinbox for all things FOOD, to your inbox 🍜🇹🇭 This is a mus…",
-        "url": "https://www.instagram.com/reel/DdnO6o1TpJg/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-nong-rimkhlong",
-    "matched_place_id": null,
-    "name": "Nong Rimkhlong",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "sushi",
-    "neighborhood": "Bangkok",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 13.738654,
-    "lon": 100.588131,
-    "buzz_score": 66,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Noted on Instagram: \"🇹🇭 Michelin Bib Gourmand Crabmeat Heaven Nong Rim Klong is simply CRABtivating! 🦀 A local fav…\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 29,
-      "multi_platform": 3,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@whatsoeva",
-        "metric_label": "221 likes",
-        "age": "2mo ago",
-        "excerpt": "🇹🇭 Michelin Bib Gourmand Crabmeat Heaven Nong Rim Klong is simply CRABtivating! 🦀 A local favourite in Bangkok, this spot went fr…",
-        "url": "https://www.instagram.com/p/De9jC5djxSM/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-rung-rueang-pork-noodle-26",
-    "matched_place_id": null,
-    "name": "Rung Rueang Pork Noodle-รุ่งเรืองตั๋ง ห้องมุม-ก๋วยเตี๋ยวหมูสุขุมวิท26",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "ramen",
-    "neighborhood": "Bangkok",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.72835,
-    "lon": 100.57039,
-    "buzz_score": 66,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Noted on Instagram: \"🇹🇭 Michelin Bib Gourmand Pork Noodles 🍜 It totally worth the hype! Rung Rueang Pork Noodle wa…\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 29,
-      "multi_platform": 3,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@whatsoeva",
-        "metric_label": "242 likes",
-        "age": "2mo ago",
-        "excerpt": "🇹🇭 Michelin Bib Gourmand Pork Noodles 🍜 It totally worth the hype! Rung Rueang Pork Noodle was a must-stop on our Bangkok food cr…",
-        "url": "https://www.instagram.com/p/De3qwHWD_pf/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-china-town-bangkok",
-    "matched_place_id": null,
-    "name": "China Town Bangkok",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Bangkok",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 13.725176,
-    "lon": 100.524652,
-    "buzz_score": 62,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Noted on Instagram: \"scallops jedzenie podróże Thailand foodlover\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 21,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@izabbeelll",
-        "metric_label": "24 likes",
-        "age": "2d ago",
-        "excerpt": "scallops jedzenie podróże Thailand foodlover",
-        "url": "https://www.instagram.com/p/DhZXHDhDvGz/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-the-local",
-    "matched_place_id": "mich-bangkok-the-local",
-    "name": "The Local",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Sukhumvit Road",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 13.740922,
-    "lon": 100.5635,
-    "buzz_score": 61,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Michelin Selected favorite on Reddit: \"Food recommendations in Bangkok\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 22,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/ThailandTourism",
-        "metric_label": "1 upvotes",
-        "age": "4w ago",
-        "excerpt": "Food recommendations in Bangkok?",
-        "url": "https://www.reddit.com/r/ThailandTourism/comments/1y8bktb/food_recommendations_in_bangkok/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-80-20",
-    "matched_place_id": "mich-bangkok-80-20",
-    "name": "80/20",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "street_food",
-    "neighborhood": "Bang Rak",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 13.731112,
-    "lon": 100.515497,
-    "buzz_score": 60,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "1 Michelin Star favorite on Reddit: \"Non-starred hidden gems in Bangkok\"",
-    "guide_match": "1 Michelin Star",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 25,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/finedining",
-        "metric_label": "7 upvotes",
-        "age": "5mo ago",
-        "excerpt": "Non-starred hidden gems in Bangkok?",
-        "url": "https://www.reddit.com/r/finedining/comments/1uy3b08/nonstarred_hidden_gems_in_bangkok/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-baan-tepa",
-    "matched_place_id": "mich-bangkok-baan-tepa",
-    "name": "Baan Tepa",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "fine_dining",
-    "neighborhood": "Hua Mak",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 13.760827,
-    "lon": 100.626351,
-    "buzz_score": 60,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "2 Michelin Stars favorite on Reddit: \"Non-starred hidden gems in Bangkok\"",
-    "guide_match": "2 Michelin Stars",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 25,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/finedining",
-        "metric_label": "7 upvotes",
-        "age": "5mo ago",
-        "excerpt": "Non-starred hidden gems in Bangkok?",
-        "url": "https://www.reddit.com/r/finedining/comments/1uy3b08/nonstarred_hidden_gems_in_bangkok/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-samrub-samrub-thai",
-    "matched_place_id": "mich-bangkok-samrub-samrub-thai",
-    "name": "Samrub Samrub Thai",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "fine_dining",
-    "neighborhood": "Si Lom",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 13.726894,
-    "lon": 100.537382,
-    "buzz_score": 60,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "1 Michelin Star favorite on Reddit: \"Non-starred hidden gems in Bangkok\"",
-    "guide_match": "1 Michelin Star",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 25,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/finedining",
-        "metric_label": "7 upvotes",
-        "age": "5mo ago",
-        "excerpt": "Non-starred hidden gems in Bangkok?",
-        "url": "https://www.reddit.com/r/finedining/comments/1uy3b08/nonstarred_hidden_gems_in_bangkok/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-wana-yook",
-    "matched_place_id": "mich-bangkok-wana-yook",
-    "name": "Wana Yook",
-    "city_slug": "bangkok",
-    "category": "dining",
-    "subtype": "fine_dining",
-    "neighborhood": "Thanon Phaya Thai",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 13.763206,
-    "lon": 100.537689,
-    "buzz_score": 60,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "1 Michelin Star favorite on Reddit: \"Non-starred hidden gems in Bangkok\"",
-    "guide_match": "1 Michelin Star",
-    "score_breakdown": {
-      "volume": 28,
-      "reach": 25,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/finedining",
-        "metric_label": "7 upvotes",
-        "age": "5mo ago",
-        "excerpt": "Non-starred hidden gems in Bangkok?",
-        "url": "https://www.reddit.com/r/finedining/comments/1uy3b08/nonstarred_hidden_gems_in_bangkok/"
-      }
-    ]
-  },
-  {
-    "id": "bangkok-grand-palace",
-    "matched_place_id": "wd-bangkok-grand-palace",
-    "name": "Grand Palace",
+    "name": "Akara Sky Hanuman",
     "city_slug": "bangkok",
     "category": "sight",
-    "subtype": "landmark",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
     "neighborhood": "Bangkok",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 13.750139,
-    "lon": 100.492028,
-    "buzz_score": 58,
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 13.742075,
+    "lon": 100.546361,
+    "buzz_score": 42,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
-    "total_views": 0,
+    "total_views": 593895,
     "platforms": [
-      "reddit"
+      "tiktok"
     ],
-    "viral_hook": "Iconic Landmark favorite on Reddit: \"🇹🇭 Zero interest in tourist traps: What’s actually good in Bangkok? (28M/F)\"",
-    "guide_match": "Iconic Landmark",
+    "viral_hook": "Trending on TikTok: \"Save this 10 must visit rooftop bars in Bangkok 🇹🇭 ⠀ What is your favorite rooftop, share in…\"",
     "score_breakdown": {
-      "volume": 28,
-      "reach": 21,
+      "volume": 11,
+      "reach": 24,
       "multi_platform": 3,
-      "recency": 6
+      "recency": 4
     },
     "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/InfoTravelThailand",
-        "metric_label": "7 comments",
-        "age": "3mo ago",
-        "excerpt": "🇹🇭 Zero interest in tourist traps: What’s actually good in Bangkok? (28M/F)",
-        "url": "https://www.reddit.com/r/InfoTravelThailand/comments/1wxjdq4/zero_interest_in_tourist_traps_whats_actually/"
+        "platform": "tiktok",
+        "handle": "@thailandist",
+        "metric_label": "593.9K views",
+        "age": "6mo ago",
+        "excerpt": "Save this 10 must visit rooftop bars in Bangkok 🇹🇭 ⠀ What is your favorite rooftop, share in the comments 😍⠀ 📍Akara Sky Hanuman 📍…",
+        "url": "https://www.tiktok.com/@thailandist/video/7661655533836848392"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-belga-bangkok",
+    "matched_place_id": null,
+    "name": "Belga Bangkok",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.739417,
+    "lon": 100.557769,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 593895,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Save this 10 must visit rooftop bars in Bangkok 🇹🇭 ⠀ What is your favorite rooftop, share in…\"",
+    "score_breakdown": {
+      "volume": 11,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thailandist",
+        "metric_label": "593.9K views",
+        "age": "6mo ago",
+        "excerpt": "Save this 10 must visit rooftop bars in Bangkok 🇹🇭 ⠀ What is your favorite rooftop, share in the comments 😍⠀ 📍Akara Sky Hanuman 📍…",
+        "url": "https://www.tiktok.com/@thailandist/video/7661655533836848392"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-red-sky",
+    "matched_place_id": null,
+    "name": "Red Sky",
+    "city_slug": "bangkok",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 13.747711,
+    "lon": 100.538624,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 593895,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Save this 10 must visit rooftop bars in Bangkok 🇹🇭 ⠀ What is your favorite rooftop, share in…\"",
+    "score_breakdown": {
+      "volume": 11,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thailandist",
+        "metric_label": "593.9K views",
+        "age": "6mo ago",
+        "excerpt": "Save this 10 must visit rooftop bars in Bangkok 🇹🇭 ⠀ What is your favorite rooftop, share in the comments 😍⠀ 📍Akara Sky Hanuman 📍…",
+        "url": "https://www.tiktok.com/@thailandist/video/7661655533836848392"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-sin-bangkok",
+    "matched_place_id": null,
+    "name": "SIN Bangkok",
+    "city_slug": "bangkok",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Bangkok",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 13.619318,
+    "lon": 100.426903,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 593895,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Save this 10 must visit rooftop bars in Bangkok 🇹🇭 ⠀ What is your favorite rooftop, share in…\"",
+    "score_breakdown": {
+      "volume": 11,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thailandist",
+        "metric_label": "593.9K views",
+        "age": "6mo ago",
+        "excerpt": "Save this 10 must visit rooftop bars in Bangkok 🇹🇭 ⠀ What is your favorite rooftop, share in the comments 😍⠀ 📍Akara Sky Hanuman 📍…",
+        "url": "https://www.tiktok.com/@thailandist/video/7661655533836848392"
       }
     ]
   }

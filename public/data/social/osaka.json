@@ -1,0 +1,1690 @@
+[
+  {
+    "id": "osaka-glico",
+    "matched_place_id": null,
+    "name": "Glico",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shinsaibashi & Horie",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.668899,
+    "lon": 135.501064,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 5,
+    "video_count": 233,
+    "total_views": 2246738,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"9 unmissable things to do in Osaka 👇🇯🇵 We had so much fun exploring Osaka and we believe the…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@snoezelsontheroad",
+        "metric_label": "1.3M views",
+        "age": "2mo ago",
+        "excerpt": "9 unmissable things to do in Osaka 👇🇯🇵 We had so much fun exploring Osaka and we believe the vibe is really cool, giving us a bit…",
+        "url": "https://www.tiktok.com/@snoezelsontheroad/video/7705729716082281761"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TIFFYCOOKS",
+        "metric_label": "559.6K views",
+        "age": "4w ago",
+        "excerpt": "5 DAY OSAKA FOODIE GUIDE *must-try spots* | takoyaki, omakase, dessert heaven & best curry ever 🍛",
+        "url": "https://www.youtube.com/watch?v=uI924myXLus"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Shinsaibashi & Horie",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shinsaibashi & Horie (0.5mi · 中央区道頓堀1丁目)",
+        "url": "https://www.instagram.com/explore/locations/211441468874292/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-shinsaibashi",
+    "matched_place_id": null,
+    "name": "Shinsaibashi",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shinsaibashi & Horie",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.672568,
+    "lon": 135.499987,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 7,
+    "video_count": 224,
+    "total_views": 2011467,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Day 1 of 3 from my Osaka Japan itinerary. These are must-do things to visit in Osaka. Here’s…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@filmthattv",
+        "metric_label": "247.9K views",
+        "age": "4mo ago",
+        "excerpt": "Day 1 of 3 from my Osaka Japan itinerary. These are must-do things to visit in Osaka. Here’s the full list: 1. Shinsaibashi-Su ji…",
+        "url": "https://www.tiktok.com/@filmthattv/video/7681060604664220942"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Abroad in Japan",
+        "metric_label": "1M views",
+        "age": "4w ago",
+        "excerpt": "5 Must Try Japanese Foods in Osaka 🇯🇵",
+        "url": "https://www.youtube.com/watch?v=K2T2QJ-VaLk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Shinsaibashi & Horie",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shinsaibashi & Horie (0.2mi)",
+        "url": "https://www.instagram.com/explore/locations/103793712992279/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-bar-trotro",
+    "matched_place_id": null,
+    "name": "Bar Trotro",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Umeda & Nakazakicho",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.705528,
+    "lon": 135.503361,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 4260312,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Umeda & Nakazakicho.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@space_tamnik",
+        "metric_label": "4.1M views",
+        "age": "4mo ago",
+        "excerpt": "Layers of crispy, flaky pastry are generously filled with rich custard cream⭐️ Each one is finished to order by piping in chilled…",
+        "url": "https://www.tiktok.com/@space_tamnik/video/7678680536100949249"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rin Life in Japan (Takarazuka)",
+        "metric_label": "85.3K views",
+        "age": "4w ago",
+        "excerpt": "How Would You Spend Extra Cash? Money in Japan 🇯🇵 | Solo Yakiniku in Osaka & Instant Curry at Home",
+        "url": "https://www.youtube.com/watch?v=QJ3DYiKZt-A"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Umeda & Nakazakicho",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Umeda & Nakazakicho (<0.1mi · 北区中崎西2-1-4)",
+        "url": "https://www.instagram.com/explore/locations/447347868791220/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-hannoc",
+    "matched_place_id": null,
+    "name": "hannoc",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Umeda & Nakazakicho",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.705723,
+    "lon": 135.50431,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 4251912,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Umeda & Nakazakicho.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@space_tamnik",
+        "metric_label": "4.1M views",
+        "age": "4mo ago",
+        "excerpt": "Layers of crispy, flaky pastry are generously filled with rich custard cream⭐️ Each one is finished to order by piping in chilled…",
+        "url": "https://www.tiktok.com/@space_tamnik/video/7678680536100949249"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rin Life in Japan (Takarazuka)",
+        "metric_label": "85.3K views",
+        "age": "4w ago",
+        "excerpt": "How Would You Spend Extra Cash? Money in Japan 🇯🇵 | Solo Yakiniku in Osaka & Instant Curry at Home",
+        "url": "https://www.youtube.com/watch?v=QJ3DYiKZt-A"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Umeda & Nakazakicho",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Umeda & Nakazakicho (<0.1mi · 北区万歳町4-12)",
+        "url": "https://www.instagram.com/explore/locations/188721752678779/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-tsutaya-ebisubashi",
+    "matched_place_id": null,
+    "name": "Tsutaya Ebisubashi",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dotonbori & Namba",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.668517,
+    "lon": 135.50146,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 1674775,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Dotonbori & Namba.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@snoezelsontheroad",
+        "metric_label": "1.3M views",
+        "age": "2mo ago",
+        "excerpt": "9 unmissable things to do in Osaka 👇🇯🇵 We had so much fun exploring Osaka and we believe the vibe is really cool, giving us a bit…",
+        "url": "https://www.tiktok.com/@snoezelsontheroad/video/7705729716082281761"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Dig Dig JAPAN",
+        "metric_label": "232K views",
+        "age": "4mo ago",
+        "excerpt": "10 Unique Street Foods in Osaka 🍙🐙 | Dotonbori 2026",
+        "url": "https://www.youtube.com/watch?v=iifm9z_j2EE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Dotonbori & Namba",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dotonbori & Namba (1 Chome-8-19 Dotonbori)",
+        "url": "https://www.instagram.com/explore/locations/630678383954828/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-hep-five",
+    "matched_place_id": null,
+    "name": "HEP FIVE",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Umeda & Nakazakicho",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.704045,
+    "lon": 135.500288,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 4243512,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Umeda & Nakazakicho.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@space_tamnik",
+        "metric_label": "4.1M views",
+        "age": "4mo ago",
+        "excerpt": "Layers of crispy, flaky pastry are generously filled with rich custard cream⭐️ Each one is finished to order by piping in chilled…",
+        "url": "https://www.tiktok.com/@space_tamnik/video/7678680536100949249"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rin Life in Japan (Takarazuka)",
+        "metric_label": "85.3K views",
+        "age": "4w ago",
+        "excerpt": "How Would You Spend Extra Cash? Money in Japan 🇯🇵 | Solo Yakiniku in Osaka & Instant Curry at Home",
+        "url": "https://www.youtube.com/watch?v=QJ3DYiKZt-A"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Umeda & Nakazakicho",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Umeda & Nakazakicho (0.2mi · 北区角田町5-15)",
+        "url": "https://www.instagram.com/explore/locations/515372438526382/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-ibis-budget",
+    "matched_place_id": null,
+    "name": "ibis budget",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Umeda & Nakazakicho",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.705367,
+    "lon": 135.503836,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 195,
+    "total_views": 4149626,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Umeda & Nakazakicho.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@space_tamnik",
+        "metric_label": "4.1M views",
+        "age": "4mo ago",
+        "excerpt": "Layers of crispy, flaky pastry are generously filled with rich custard cream⭐️ Each one is finished to order by piping in chilled…",
+        "url": "https://www.tiktok.com/@space_tamnik/video/7678680536100949249"
+      },
+      {
+        "platform": "youtube",
+        "handle": "chonkyABG",
+        "metric_label": "12.4K views",
+        "age": "4w ago",
+        "excerpt": "I Ate Everything at Osaka’s Hidden Cafe Street (Nakazakicho)",
+        "url": "https://www.youtube.com/watch?v=fExyI5Dp2yQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Umeda & Nakazakicho",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Umeda & Nakazakicho (<0.1mi · 北区万歳町3-25)",
+        "url": "https://www.instagram.com/explore/locations/246841936008218/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-osaka-shochikuza-theatre",
+    "matched_place_id": null,
+    "name": "Osaka Shochikuza Theatre",
+    "city_slug": "osaka",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Dotonbori & Namba",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.668669,
+    "lon": 135.500891,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 576548,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Dotonbori & Namba.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@filmthattv",
+        "metric_label": "247.9K views",
+        "age": "4mo ago",
+        "excerpt": "Day 1 of 3 from my Osaka Japan itinerary. These are must-do things to visit in Osaka. Here’s the full list: 1. Shinsaibashi-Su ji…",
+        "url": "https://www.tiktok.com/@filmthattv/video/7681060604664220942"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Dig Dig JAPAN",
+        "metric_label": "232K views",
+        "age": "4mo ago",
+        "excerpt": "10 Unique Street Foods in Osaka 🍙🐙 | Dotonbori 2026",
+        "url": "https://www.youtube.com/watch?v=iifm9z_j2EE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Dotonbori & Namba",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dotonbori & Namba (大阪府大阪市中央区道頓堀１丁目９−１９)",
+        "url": "https://www.instagram.com/explore/locations/186045204860412/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-ebisu-bridge",
+    "matched_place_id": null,
+    "name": "Ebisu Bridge",
+    "city_slug": "osaka",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Dotonbori & Namba",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 34.669044,
+    "lon": 135.501293,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 572348,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Day 1 of 3 from my Osaka Japan itinerary. These are must-do things to visit in Osaka. Here’s…\"",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@filmthattv",
+        "metric_label": "247.9K views",
+        "age": "4mo ago",
+        "excerpt": "Day 1 of 3 from my Osaka Japan itinerary. These are must-do things to visit in Osaka. Here’s the full list: 1. Shinsaibashi-Su ji…",
+        "url": "https://www.tiktok.com/@filmthattv/video/7681060604664220942"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Dig Dig JAPAN",
+        "metric_label": "232K views",
+        "age": "4mo ago",
+        "excerpt": "10 Unique Street Foods in Osaka 🍙🐙 | Dotonbori 2026",
+        "url": "https://www.youtube.com/watch?v=iifm9z_j2EE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Dotonbori & Namba",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dotonbori & Namba (中央区道頓堀1)",
+        "url": "https://www.instagram.com/explore/locations/1515525405338513/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-glico-man",
+    "matched_place_id": null,
+    "name": "Glico Man",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dotonbori & Namba",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.668939,
+    "lon": 135.501085,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 482000,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Dotonbori & Namba.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@japan_tour.3",
+        "metric_label": "132.4K views",
+        "age": "6mo ago",
+        "excerpt": "Skip the crowds and discover a different side of Osaka. 🍺✨ Dotonbori is famous for its cyberpunk-like neon lights, but if you’re…",
+        "url": "https://www.tiktok.com/@japan_tour.3/video/7658221533793357064"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Dig Dig JAPAN",
+        "metric_label": "232K views",
+        "age": "4mo ago",
+        "excerpt": "10 Unique Street Foods in Osaka 🍙🐙 | Dotonbori 2026",
+        "url": "https://www.youtube.com/watch?v=iifm9z_j2EE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Dotonbori & Namba",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dotonbori & Namba (1 Chome-10-3 Dotonbori)",
+        "url": "https://www.instagram.com/explore/locations/103818417788913/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-dotombori-pantallas",
+    "matched_place_id": null,
+    "name": "Dotombori pantallas",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dotonbori & Namba",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.668708,
+    "lon": 135.501302,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 183,
+    "total_views": 976364,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Dotonbori & Namba.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@tabi_japanfood",
+        "metric_label": "672.9K views",
+        "age": "4mo ago",
+        "excerpt": "If you’re craving fluffy pancakes in Namba, this place is definitely worth saving 🥞🍓🍫 CAFE ANNON is a popular café in Osaka known…",
+        "url": "https://www.tiktok.com/@tabi_japanfood/video/7681265118273113351"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Dig Dig JAPAN",
+        "metric_label": "232K views",
+        "age": "4mo ago",
+        "excerpt": "10 Unique Street Foods in Osaka 🍙🐙 | Dotonbori 2026",
+        "url": "https://www.youtube.com/watch?v=iifm9z_j2EE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Dotonbori & Namba",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dotonbori & Namba (浪速道頓堀ビル Japón, 1 Chome-8-8 Dotonbori)",
+        "url": "https://www.instagram.com/explore/locations/305507086816503/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-kani-doraku",
+    "matched_place_id": null,
+    "name": "Kani Doraku",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dotonbori & Namba",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.668778,
+    "lon": 135.501498,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 441515,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Dotonbori & Namba.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@asukunavi.osaka_food",
+        "metric_label": "121.3K views",
+        "age": "6w ago",
+        "excerpt": "📍 Location B-lab Shinsaibashi / Namba, Osaka 🕒 Hours Open 24 hours 💰Budget ¥1,000-2,000 ($6.2-$12.5) #dotonbori #breakfast #frenc…",
+        "url": "https://www.tiktok.com/@asukunavi.osaka_food/video/7708359583797988626"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Dig Dig JAPAN",
+        "metric_label": "232K views",
+        "age": "4mo ago",
+        "excerpt": "10 Unique Street Foods in Osaka 🍙🐙 | Dotonbori 2026",
+        "url": "https://www.youtube.com/watch?v=iifm9z_j2EE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Dotonbori & Namba",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dotonbori & Namba (中央区道頓堀1丁目6-18)",
+        "url": "https://www.instagram.com/explore/locations/1517834218517072/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-dotonbori-glico-sign",
+    "matched_place_id": null,
+    "name": "Dotonbori Glico Sign",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dotonbori & Namba",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.668899,
+    "lon": 135.501064,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 362831,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Dotonbori & Namba.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@ungatekept.travel",
+        "metric_label": "17.4K views",
+        "age": "2mo ago",
+        "excerpt": "Did I miss any? 🇯🇵 Send this to whoever's planning Osaka. Skip the Glico bridge crowd. Hōzenji Yokochō: lantern-lit stone alley +…",
+        "url": "https://www.tiktok.com/@ungatekept.travel/video/7703816747308125460"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Dig Dig JAPAN",
+        "metric_label": "232K views",
+        "age": "4mo ago",
+        "excerpt": "10 Unique Street Foods in Osaka 🍙🐙 | Dotonbori 2026",
+        "url": "https://www.youtube.com/watch?v=iifm9z_j2EE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Dotonbori & Namba",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dotonbori & Namba (中央区道頓堀1丁目10-2)",
+        "url": "https://www.instagram.com/explore/locations/211441468874292/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-kitahorie",
+    "matched_place_id": null,
+    "name": "Kitahorie",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shinsaibashi & Horie",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.672488,
+    "lon": 135.488494,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 123,
+    "total_views": 1653330,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"One of Osaka’s fluffiest brûlée pancakes 🥞🔥✨ Toichi Pancake Kitahorie is known for serving in…\"",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@japan.food.map",
+        "metric_label": "1.2M views",
+        "age": "6mo ago",
+        "excerpt": "One of Osaka’s fluffiest brûlée pancakes 🥞🔥✨ Toichi Pancake Kitahorie is known for serving incredibly fluffy pancakes that attrac…",
+        "url": "https://www.tiktok.com/@japan.food.map/video/7663084338690510087"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "386.8K views",
+        "age": "4w ago",
+        "excerpt": "3 Days in Osaka Japan 🇯🇵 Best Food, Cafes, Shopping & Things to Do | Osaka Travel Guide 2026",
+        "url": "https://www.youtube.com/watch?v=Kc7DcALdx0Q"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Shinsaibashi & Horie",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shinsaibashi & Horie (0.5mi · Kitahorie, Nishi-ku)",
+        "url": "https://www.instagram.com/explore/locations/2260349027555970/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-nara-park",
+    "matched_place_id": null,
+    "name": "Nara Park",
+    "city_slug": "osaka",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Shinsaibashi & Horie",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.671865,
+    "lon": 135.500408,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 195,
+    "total_views": 520104,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Shinsaibashi & Horie.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@japan_tourism.1",
+        "metric_label": "207.6K views",
+        "age": "3mo ago",
+        "excerpt": "OSAKA【BASEMENT coffee&sandwiches】 📍 Shinsaibashi BIGSTEP B2F 1-6-14 Nishishinsaibashi, Chuo-ku, Osaka 🚉 About 3 min walk from Shi…",
+        "url": "https://www.tiktok.com/@japan_tourism.1/video/7686353122440088849"
+      },
+      {
+        "platform": "youtube",
+        "handle": "World Wild Hearts",
+        "metric_label": "236.9K views",
+        "age": "4w ago",
+        "excerpt": "OSAKA, JAPAN (2026) | 10 Awesome Things To Do In & Around Osaka (+ Travel Tips)",
+        "url": "https://www.youtube.com/watch?v=92OFkoyEMk0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Shinsaibashi & Horie",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shinsaibashi & Horie (0.3mi · Nara, Nara)",
+        "url": "https://www.instagram.com/explore/locations/184146974976869/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-shinsaibashi-suji",
+    "matched_place_id": null,
+    "name": "Shinsaibashi-suji",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dotonbori & Namba",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.669421,
+    "lon": 135.501285,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 448400,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Dotonbori & Namba.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@japan_tour.3",
+        "metric_label": "132.4K views",
+        "age": "6mo ago",
+        "excerpt": "Skip the crowds and discover a different side of Osaka. 🍺✨ Dotonbori is famous for its cyberpunk-like neon lights, but if you’re…",
+        "url": "https://www.tiktok.com/@japan_tour.3/video/7658221533793357064"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Dig Dig JAPAN",
+        "metric_label": "232K views",
+        "age": "4mo ago",
+        "excerpt": "10 Unique Street Foods in Osaka 🍙🐙 | Dotonbori 2026",
+        "url": "https://www.youtube.com/watch?v=iifm9z_j2EE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Dotonbori & Namba",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dotonbori & Namba (中央区心斎橋筋2丁目2-22)",
+        "url": "https://www.instagram.com/explore/locations/194251550616617/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-saturdays-nyc",
+    "matched_place_id": null,
+    "name": "Saturdays NYC",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shinsaibashi & Horie",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.675592,
+    "lon": 135.497927,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 267207,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Shinsaibashi & Horie.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@512cafe_and_osaka",
+        "metric_label": "108.2K views",
+        "age": "2mo ago",
+        "excerpt": "These fluffy Japanese pancakes are a must-try in Osaka! 🥞🇯🇵✨ Located in Amerikamura, Osaka, 512 CAFE & BAR is a stylish café know…",
+        "url": "https://www.tiktok.com/@512cafe_and_osaka/video/7703459322117836052"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Moribyan",
+        "metric_label": "66.6K views",
+        "age": "4w ago",
+        "excerpt": "everything I ate in KYOTO & OSAKA | must try cafes, best restaurants, universal studios japan vlog",
+        "url": "https://www.youtube.com/watch?v=PGyRbJXkSeU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Shinsaibashi & Horie",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shinsaibashi & Horie (<0.1mi · 4-13-22 Minami Senba)",
+        "url": "https://www.instagram.com/explore/locations/216592422165560/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-dotonburi-osaka-japan",
+    "matched_place_id": null,
+    "name": "Dotonburi Osaka Japan",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dotonbori & Namba",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.668858,
+    "lon": 135.501552,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 207,
+    "total_views": 329231,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Dotonbori & Namba.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@ungatekept.travel",
+        "metric_label": "17.4K views",
+        "age": "2mo ago",
+        "excerpt": "Did I miss any? 🇯🇵 Send this to whoever's planning Osaka. Skip the Glico bridge crowd. Hōzenji Yokochō: lantern-lit stone alley +…",
+        "url": "https://www.tiktok.com/@ungatekept.travel/video/7703816747308125460"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Dig Dig JAPAN",
+        "metric_label": "232K views",
+        "age": "4mo ago",
+        "excerpt": "10 Unique Street Foods in Osaka 🍙🐙 | Dotonbori 2026",
+        "url": "https://www.youtube.com/watch?v=iifm9z_j2EE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Dotonbori & Namba",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dotonbori & Namba",
+        "url": "https://www.instagram.com/explore/locations/300812633895567/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-dotonboriramengoryu",
+    "matched_place_id": null,
+    "name": "Dotonboriramengoryu",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "ramen",
+    "neighborhood": "Dotonbori & Namba",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 34.66892,
+    "lon": 135.501455,
+    "buzz_score": 84,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 170,
+    "total_views": 299221,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Dotonbori & Namba.",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 30,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Dig Dig JAPAN",
+        "metric_label": "232K views",
+        "age": "4mo ago",
+        "excerpt": "10 Unique Street Foods in Osaka 🍙🐙 | Dotonbori 2026",
+        "url": "https://www.youtube.com/watch?v=iifm9z_j2EE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Dotonbori & Namba",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dotonbori & Namba (7-7 Soemoncho)",
+        "url": "https://www.instagram.com/explore/locations/295351940817729/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-osaka-castle",
+    "matched_place_id": null,
+    "name": "Osaka Castle",
+    "city_slug": "osaka",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Chuo",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.687183,
+    "lon": 135.525396,
+    "buzz_score": 83,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 1613429,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"9 unmissable things to do in Osaka 👇🇯🇵 We had so much fun exploring Osaka and we believe the…\"",
+    "score_breakdown": {
+      "volume": 33,
+      "reach": 34,
+      "multi_platform": 8,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@snoezelsontheroad",
+        "metric_label": "1.3M views",
+        "age": "2mo ago",
+        "excerpt": "9 unmissable things to do in Osaka 👇🇯🇵 We had so much fun exploring Osaka and we believe the vibe is really cool, giving us a bit…",
+        "url": "https://www.tiktok.com/@snoezelsontheroad/video/7705729716082281761"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "226.8K views",
+        "age": "4w ago",
+        "excerpt": "3 Days in Kyoto Japan 🇯🇵 Best Food, Cafes, Places to Visit & Things to Do | Kyoto Travel Guide 2026",
+        "url": "https://www.youtube.com/watch?v=R2-zdXxGqk0"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@tokyolittletraveler",
+        "metric_label": "53.1K views",
+        "age": "5mo ago",
+        "excerpt": "Many tourists visiting Osaka make their way to Osaka Castle. However, I wonder how many people know about this rooftop restaurant…",
+        "url": "https://www.tiktok.com/@tokyolittletraveler/video/7667935591845219591"
+      }
+    ]
+  },
+  {
+    "id": "osaka-big-cat",
+    "matched_place_id": null,
+    "name": "BIG CAT",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shinsaibashi & Horie",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.67249,
+    "lon": 135.498767,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 170,
+    "total_views": 70478,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Shinsaibashi & Horie.",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 28,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Dustin & Marie",
+        "metric_label": "3.3K views",
+        "age": "4w ago",
+        "excerpt": "10 BEST OSAKA Spots YOU Need to Try 🇯🇵 Japan Food Guide 2027",
+        "url": "https://www.youtube.com/watch?v=TNTOd_q6j0Y"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Shinsaibashi & Horie",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shinsaibashi & Horie (0.2mi · 中央区西心斎橋1-6-14)",
+        "url": "https://www.instagram.com/explore/locations/1794068900886004/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-universal-studios-japan",
+    "matched_place_id": "wd-osaka-universal-studios-japan",
+    "name": "Universal Studios Japan",
+    "city_slug": "osaka",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Japan",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.6647,
+    "lon": 135.433,
+    "buzz_score": 76,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 2,
+    "total_views": 314502,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"Day 1 of 3 from my Osaka Japan itinerary. These are must-do things to visit in Osaka. Here’s…\"",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 32,
+      "multi_platform": 8,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@filmthattv",
+        "metric_label": "247.9K views",
+        "age": "4mo ago",
+        "excerpt": "Day 1 of 3 from my Osaka Japan itinerary. These are must-do things to visit in Osaka. Here’s the full list: 1. Shinsaibashi-Su ji…",
+        "url": "https://www.tiktok.com/@filmthattv/video/7681060604664220942"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Moribyan",
+        "metric_label": "66.6K views",
+        "age": "4w ago",
+        "excerpt": "everything I ate in KYOTO & OSAKA | must try cafes, best restaurants, universal studios japan vlog",
+        "url": "https://www.youtube.com/watch?v=PGyRbJXkSeU"
+      }
+    ]
+  },
+  {
+    "id": "osaka-nks405",
+    "matched_place_id": null,
+    "name": "Nks405",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shinsaibashi & Horie",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.675211,
+    "lon": 135.496483,
+    "buzz_score": 72,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Shinsaibashi & Horie.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Shinsaibashi & Horie",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shinsaibashi & Horie (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/152537601518474/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-nakazakinishi",
+    "matched_place_id": null,
+    "name": "Nakazakinishi",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Umeda & Nakazakicho",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.707249,
+    "lon": 135.503162,
+    "buzz_score": 71,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Umeda & Nakazakicho.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Umeda & Nakazakicho",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Umeda & Nakazakicho (0.1mi · Nakazakinishi, Kita-ku)",
+        "url": "https://www.instagram.com/explore/locations/288806838675158/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-noodle-fishtons",
+    "matched_place_id": null,
+    "name": "いかれたnoodle Fishtons",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "ramen",
+    "neighborhood": "Shinsaibashi & Horie",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 34.67632,
+    "lon": 135.495064,
+    "buzz_score": 71,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Shinsaibashi & Horie.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 28,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Shinsaibashi & Horie",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shinsaibashi & Horie (0.1mi · 西区新町1-25-18)",
+        "url": "https://www.instagram.com/explore/locations/180361865916727/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-disk-union",
+    "matched_place_id": null,
+    "name": "Disk Union",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Umeda & Nakazakicho",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.704464,
+    "lon": 135.503225,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Umeda & Nakazakicho.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Umeda & Nakazakicho",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Umeda & Nakazakicho (<0.1mi · 〒530-0027 大阪府大阪市北区堂山町15-17 ACTⅢ 1F)",
+        "url": "https://www.instagram.com/explore/locations/210588683127728/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-noon",
+    "matched_place_id": null,
+    "name": "Noon",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Umeda & Nakazakicho",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.707036,
+    "lon": 135.501537,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Umeda & Nakazakicho.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Umeda & Nakazakicho",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Umeda & Nakazakicho (0.2mi · 北区中崎西3-3-8)",
+        "url": "https://www.instagram.com/explore/locations/172942466071292/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-dontonburi",
+    "matched_place_id": null,
+    "name": "Dontonburi",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Dotonbori & Namba",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.6688,
+    "lon": 135.50186,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Dotonbori & Namba.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Dotonbori & Namba",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Dotonbori & Namba",
+        "url": "https://www.instagram.com/explore/locations/270959026284852/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-umeda-trad",
+    "matched_place_id": null,
+    "name": "Umeda TRAD",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Umeda & Nakazakicho",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.703834,
+    "lon": 135.503176,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Umeda & Nakazakicho.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Umeda & Nakazakicho",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Umeda & Nakazakicho (0.1mi · 北区堂山町16-3)",
+        "url": "https://www.instagram.com/explore/locations/153446904708904/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-rich-garden",
+    "matched_place_id": null,
+    "name": "Rich Garden",
+    "city_slug": "osaka",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Umeda & Nakazakicho",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.705743,
+    "lon": 135.502539,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Umeda & Nakazakicho.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Umeda & Nakazakicho",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Umeda & Nakazakicho (<0.1mi · 2-3-14,koeiBldg)",
+        "url": "https://www.instagram.com/explore/locations/337399943050905/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-parco",
+    "matched_place_id": null,
+    "name": "心斎橋parco",
+    "city_slug": "osaka",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shinsaibashi & Horie",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.673871,
+    "lon": 135.500915,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Shinsaibashi & Horie.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Shinsaibashi & Horie",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Shinsaibashi & Horie (0.2mi)",
+        "url": "https://www.instagram.com/explore/locations/110977034162873/"
+      }
+    ]
+  },
+  {
+    "id": "osaka-hirakata-park",
+    "matched_place_id": null,
+    "name": "Hirakata Park",
+    "city_slug": "osaka",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Osaka",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.806182,
+    "lon": 135.638899,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 1002993,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"I discover a space-themed aquarium hidden inside an amusement park in Osaka. 🪼🚀✨ This is Plan…\"",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 34,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@marutravelsjapan",
+        "metric_label": "1M views",
+        "age": "5mo ago",
+        "excerpt": "I discover a space-themed aquarium hidden inside an amusement park in Osaka. 🪼🚀✨ This is Planet Aqua Port at Hirakata Park! You d…",
+        "url": "https://www.tiktok.com/@marutravelsjapan/video/7664446102967569696"
+      }
+    ]
+  },
+  {
+    "id": "osaka-centara-grand-hotel-osaka",
+    "matched_place_id": "stay-overture-osaka-centara-grand-hotel-osaka",
+    "name": "Centara Grand Hotel Osaka",
+    "city_slug": "osaka",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Osaka",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 34.660223,
+    "lon": 135.502203,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 261,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Osaka's Newest 5-Star Hotel! Unbeatable Value & Rooftop Views 🌃 Stepped away from the AI expe…\"",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 13,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@catherinehuang07",
+        "metric_label": "261 views",
+        "age": "2mo ago",
+        "excerpt": "Osaka's Newest 5-Star Hotel! Unbeatable Value & Rooftop Views 🌃 Stepped away from the AI experiments to share one of my absolute…",
+        "url": "https://www.tiktok.com/@catherinehuang07/video/7705612824206216468"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2580 @@
+[
+  {
+    "id": "mexico-city-ciudad-de-mexico",
+    "matched_place_id": null,
+    "name": "Ciudad de México",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.43208,
+    "lon": -99.19418,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 6,
+    "video_count": 174,
+    "total_views": 2408337,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"This is everything I ate in 72 hours in Mexico City!🇲🇽👀 The spots👇🏻 🍳🇲🇽@madre_cocinamexicana…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lesliediazeats",
+        "metric_label": "2M views",
+        "age": "6mo ago",
+        "excerpt": "This is everything I ate in 72 hours in Mexico City!🇲🇽👀 The spots👇🏻 🍳🇲🇽@madre_cocinamexicana 🐟 @micompachava 🌮 @tacoslaoncemil 🫘🍳…",
+        "url": "https://www.tiktok.com/@lesliediazeats/video/7663123408665709855"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Eatinerary Travels",
+        "metric_label": "8K views",
+        "age": "4w ago",
+        "excerpt": "First Time in Mexico City🇲🇽 | Where to Eat, Stay, Explore & Best Coffee Shops | Day 0–1 in Polanco",
+        "url": "https://www.youtube.com/watch?v=2OxesIk-RtU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@jackmlak",
+        "metric_label": "0 likes",
+        "age": "4mo ago",
+        "excerpt": "sorry, i am about to make your mouth water we ate SO well in cdmx, street food, sit down meals, fruits, sweets, coffee… they do i…",
+        "url": "https://www.instagram.com/p/DdOv0kPEWyC/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-lila-masaryk",
+    "matched_place_id": null,
+    "name": "Lila Masaryk",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.431657,
+    "lon": -99.194579,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 256,
+    "total_views": 735788,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@tylerregantravels",
+        "metric_label": "540.3K views",
+        "age": "2mo ago",
+        "excerpt": "10/10. Definitely check this place out 🇲🇽 #cdmx #mexicocity #travel #food #restaurant",
+        "url": "https://www.tiktok.com/@tylerregantravels/video/7705865209554029838"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Travel with Javi",
+        "metric_label": "6.5K views",
+        "age": "4w ago",
+        "excerpt": "I Ate My Way Through Mexico City 🌮🔥 (Roma Norte & Polanco)",
+        "url": "https://www.youtube.com/watch?v=GxqB6PSMjro"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (<0.1mi · Masaryk 321, Polanco)",
+        "url": "https://www.instagram.com/explore/locations/1944180452527482/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-pujol",
+    "matched_place_id": null,
+    "name": "Pujol",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.432511,
+    "lon": -99.194856,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 432709,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@samm.young",
+        "metric_label": "302.9K views",
+        "age": "4mo ago",
+        "excerpt": "buttery syrupy goodness 🥞🧈 #bobosburger #breakfastcdmx #bestbreakfastcdmx #mexicocityfood #pancakescdmx",
+        "url": "https://www.tiktok.com/@samm.young/video/7685369689614159134"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Eatinerary Travels",
+        "metric_label": "8K views",
+        "age": "4w ago",
+        "excerpt": "First Time in Mexico City🇲🇽 | Where to Eat, Stay, Explore & Best Coffee Shops | Day 0–1 in Polanco",
+        "url": "https://www.youtube.com/watch?v=2OxesIk-RtU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (<0.1mi · Calle Tennyson 133, Polanco IV Sección)",
+        "url": "https://www.instagram.com/explore/locations/108720954824167/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-i-am-in-polanco-mexico-city",
+    "matched_place_id": null,
+    "name": "I Am In Polanco México City",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.433333,
+    "lon": -99.2,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 636375,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@tylerregantravels",
+        "metric_label": "540.3K views",
+        "age": "2mo ago",
+        "excerpt": "10/10. Definitely check this place out 🇲🇽 #cdmx #mexicocity #travel #food #restaurant",
+        "url": "https://www.tiktok.com/@tylerregantravels/video/7705865209554029838"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Living in Latin America",
+        "metric_label": "7.9K views",
+        "age": "4w ago",
+        "excerpt": "Mexico City Bars Restaurants and Cafes | Roma Condesa & Juarez",
+        "url": "https://www.youtube.com/watch?v=YOf3lkL0zzg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (0.4mi)",
+        "url": "https://www.instagram.com/explore/locations/177512835685131/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-casa-telehit",
+    "matched_place_id": null,
+    "name": "Casa Telehit",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.419346,
+    "lon": -99.162679,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 175598,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@susantime",
+        "metric_label": "49.7K views",
+        "age": "2mo ago",
+        "excerpt": "They have multiple locations in Mexico City so here is my experience on the one in Roma Norte. 📍 Hello Kitty Cafe Cibeles Durango…",
+        "url": "https://www.tiktok.com/@susantime/video/7697634816556141838"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mooch Travels",
+        "metric_label": "4.1K views",
+        "age": "4w ago",
+        "excerpt": "Why Everyone Visits Roma Norte in Mexico City 🇲🇽",
+        "url": "https://www.youtube.com/watch?v=TXwgBk65DPY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (<0.1mi · 235 Calle Colima)",
+        "url": "https://www.instagram.com/explore/locations/2188927198054678/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-supra-rooftop",
+    "matched_place_id": null,
+    "name": "Supra Rooftop",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.418268,
+    "lon": -99.161749,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 434205,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@susantime",
+        "metric_label": "49.7K views",
+        "age": "2mo ago",
+        "excerpt": "They have multiple locations in Mexico City so here is my experience on the one in Roma Norte. 📍 Hello Kitty Cafe Cibeles Durango…",
+        "url": "https://www.tiktok.com/@susantime/video/7697634816556141838"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Dave Arredondo",
+        "metric_label": "287.9K views",
+        "age": "4w ago",
+        "excerpt": "The Coolest Neighborhood in Mexico City: ROMA NORTE",
+        "url": "https://www.youtube.com/watch?v=q6zDq3o20LE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (0.1mi · Alvaro Obregon 151, Mexico City, Mexico)",
+        "url": "https://www.instagram.com/explore/locations/109653020450079/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-nomadttt",
+    "matched_place_id": null,
+    "name": "Nomadttt",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.419339,
+    "lon": -99.162266,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 196250,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@susantime",
+        "metric_label": "49.7K views",
+        "age": "2mo ago",
+        "excerpt": "They have multiple locations in Mexico City so here is my experience on the one in Roma Norte. 📍 Hello Kitty Cafe Cibeles Durango…",
+        "url": "https://www.tiktok.com/@susantime/video/7697634816556141838"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Living in Latin America",
+        "metric_label": "37.4K views",
+        "age": "4w ago",
+        "excerpt": "Roma Norte Mexico City 4K | Tree-Lined Streets & Best Restaurants",
+        "url": "https://www.youtube.com/watch?v=EsMs6Eg1lmI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/100227978041301/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-la-cerveceria",
+    "matched_place_id": null,
+    "name": "La Cervecería",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.41104,
+    "lon": -99.174491,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 129548,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@michpita",
+        "metric_label": "3.5K views",
+        "age": "2w ago",
+        "excerpt": "🌴🍸 ¿Un rooftop con vista increíble en la Condesa? Tienes que conocer Cabuya Rooftop. Un lugar con súper buen ambiente, DJ, drinks…",
+        "url": "https://www.tiktok.com/@michpita/video/7719711328264359188"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Patrick Colangelo",
+        "metric_label": "4.2K views",
+        "age": "4w ago",
+        "excerpt": "10 Restaurants You NEED to Try in Condesa, Mexico City 2026",
+        "url": "https://www.youtube.com/watch?v=vB-phyOVqTE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (<0.1mi · Avenida Vicente Suárez, Hipódromo, Ciudad de México)",
+        "url": "https://www.instagram.com/explore/locations/602116940164589/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-parque-rio-de-janeiro-colonia-roma",
+    "matched_place_id": null,
+    "name": "Parque Rio De Janeiro Colonia Roma",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.421309,
+    "lon": -99.160499,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 162552,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@susantime",
+        "metric_label": "49.7K views",
+        "age": "2mo ago",
+        "excerpt": "They have multiple locations in Mexico City so here is my experience on the one in Roma Norte. 📍 Hello Kitty Cafe Cibeles Durango…",
+        "url": "https://www.tiktok.com/@susantime/video/7697634816556141838"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Alla and Leo",
+        "metric_label": "20.5K views",
+        "age": "4w ago",
+        "excerpt": "Roma Norte vs Condesa 🇲🇽 | Where to Stay in Mexico City",
+        "url": "https://www.youtube.com/watch?v=Jiyck3cvIXg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (0.2mi · Colonia Roma)",
+        "url": "https://www.instagram.com/explore/locations/1060868610711250/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-avenida-presidente-masaryk",
+    "matched_place_id": null,
+    "name": "Avenida Presidente Masaryk",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.4316,
+    "lon": -99.1966,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 132501,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thunielaa",
+        "metric_label": "23K views",
+        "age": "6mo ago",
+        "excerpt": "They had live music, and I will never forget how the affogato coffee taste 📍Maque #cdmx #coffee #cafe #brunch #food",
+        "url": "https://www.tiktok.com/@thunielaa/video/7660744734326951181"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mexico Vibes",
+        "metric_label": "323 views",
+        "age": "4w ago",
+        "excerpt": "Best Restaurants Around Lincoln Park in Polanco | Mexico City #restaurant #walking #food #mexico",
+        "url": "https://www.youtube.com/watch?v=X6HP2rOYNZ0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/138908466128293/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-mi-colonia-condesa",
+    "matched_place_id": null,
+    "name": "Mi Colonia Condesa",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.41193,
+    "lon": -99.172965,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 129605,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@aracelistimeoff",
+        "metric_label": "16.7K views",
+        "age": "2mo ago",
+        "excerpt": "bobo burgers and cafe was sooooo good! we tried their bobo pancake, and it was like a mix between a cake and a pancake. super flu…",
+        "url": "https://www.tiktok.com/@aracelistimeoff/video/7703422750194421006"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Living in Latin America",
+        "metric_label": "7.9K views",
+        "age": "4w ago",
+        "excerpt": "Mexico City Bars Restaurants and Cafes | Roma Condesa & Juarez",
+        "url": "https://www.youtube.com/watch?v=YOf3lkL0zzg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (0.1mi · Montes de Oca 24 , Ciudad de México, Ciudad de México)",
+        "url": "https://www.instagram.com/explore/locations/1100579196673481/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-panaderia-rosetta",
+    "matched_place_id": null,
+    "name": "Panadería Rosetta",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Roma Norte",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 19.42153,
+    "lon": -99.167209,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 4,
+    "video_count": 4,
+    "total_views": 2432000,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"This is everything I ate in 72 hours in Mexico City!🇲🇽👀 The spots👇🏻 🍳🇲🇽@madre_cocinamexicana…\"",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lesliediazeats",
+        "metric_label": "2M views",
+        "age": "6mo ago",
+        "excerpt": "This is everything I ate in 72 hours in Mexico City!🇲🇽👀 The spots👇🏻 🍳🇲🇽@madre_cocinamexicana 🐟 @micompachava 🌮 @tacoslaoncemil 🫘🍳…",
+        "url": "https://www.tiktok.com/@lesliediazeats/video/7663123408665709855"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Living in Latin America",
+        "metric_label": "37.4K views",
+        "age": "4w ago",
+        "excerpt": "Roma Norte Mexico City 4K | Tree-Lined Streets & Best Restaurants",
+        "url": "https://www.youtube.com/watch?v=EsMs6Eg1lmI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@thedishonhealthy",
+        "metric_label": "945 views",
+        "age": "5mo ago",
+        "excerpt": "CDMX food scene is magical 🌮🍭🫔☕️🐚🍮🍓 I’d go back in a heartbeat! If I can recommend 5 eating places you can’t possibly miss, here…",
+        "url": "https://www.instagram.com/reel/DbEHpliqg_Y/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-asian-bay-wok-lounge-bar",
+    "matched_place_id": null,
+    "name": "Asian Bay; wok & lounge-bar",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.410854,
+    "lon": -99.174757,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 138003,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@aracelistimeoff",
+        "metric_label": "16.7K views",
+        "age": "2mo ago",
+        "excerpt": "bobo burgers and cafe was sooooo good! we tried their bobo pancake, and it was like a mix between a cake and a pancake. super flu…",
+        "url": "https://www.tiktok.com/@aracelistimeoff/video/7703422750194421006"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Alla and Leo",
+        "metric_label": "20.5K views",
+        "age": "4w ago",
+        "excerpt": "Roma Norte vs Condesa 🇲🇽 | Where to Stay in Mexico City",
+        "url": "https://www.youtube.com/watch?v=Jiyck3cvIXg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (<0.1mi · Tamaulipas 95. Col. Condesa)",
+        "url": "https://www.instagram.com/explore/locations/408031126585178/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-auditorio-nacional",
+    "matched_place_id": null,
+    "name": "Auditorio Nacional",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.424891,
+    "lon": -99.19503,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 127131,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@meghannatasha",
+        "metric_label": "14.2K views",
+        "age": "5mo ago",
+        "excerpt": "Wanna know Mexico City’s hidden gem? The Audioramas, sound gardens. While everyone rushes to the next attraction, these spaces of…",
+        "url": "https://www.tiktok.com/@meghannatasha/video/7671326835208244511"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Living in Latin America",
+        "metric_label": "7.9K views",
+        "age": "4w ago",
+        "excerpt": "Mexico City Bars Restaurants and Cafes | Roma Condesa & Juarez",
+        "url": "https://www.youtube.com/watch?v=YOf3lkL0zzg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (0.4mi · Paseo de la Reforma 50 Col. Polanco V Sección, Del. Miguel Hidalgo)",
+        "url": "https://www.instagram.com/explore/locations/342720886379/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-colima220",
+    "matched_place_id": null,
+    "name": "Colima220",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.419302,
+    "lon": -99.162336,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 114833,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@madsterssssssss",
+        "metric_label": "1.9K views",
+        "age": "4w ago",
+        "excerpt": "the rooftop no one tells you about 🤫🌿 you'd never guess it's hiding up these stairs in roma norte 📍 balmori roofbar, mexico city…",
+        "url": "https://www.tiktok.com/@madsterssssssss/video/7715548038520933645"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Living in Latin America",
+        "metric_label": "7.9K views",
+        "age": "4w ago",
+        "excerpt": "Mexico City Bars Restaurants and Cafes | Roma Condesa & Juarez",
+        "url": "https://www.youtube.com/watch?v=YOf3lkL0zzg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (<0.1mi ·  Colima 220Roma Nte., 06700 Ciudad de México, CDMX)",
+        "url": "https://www.instagram.com/explore/locations/2247698858630898/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-shalala-restaurante-japones",
+    "matched_place_id": null,
+    "name": "Shalala. Restaurante Japonés",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.410275,
+    "lon": -99.175185,
+    "buzz_score": 86,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 125403,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@aracelistimeoff",
+        "metric_label": "16.7K views",
+        "age": "2mo ago",
+        "excerpt": "bobo burgers and cafe was sooooo good! we tried their bobo pancake, and it was like a mix between a cake and a pancake. super flu…",
+        "url": "https://www.tiktok.com/@aracelistimeoff/video/7703422750194421006"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Alla and Leo",
+        "metric_label": "20.5K views",
+        "age": "4w ago",
+        "excerpt": "Roma Norte vs Condesa 🇲🇽 | Where to Stay in Mexico City",
+        "url": "https://www.youtube.com/watch?v=Jiyck3cvIXg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (<0.1mi · Tamaulipas 93, Hipódromo, Hipódromo Condesa, Cuauhtémoc, D.f.)",
+        "url": "https://www.instagram.com/explore/locations/613421308727159/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-la-condesa",
+    "matched_place_id": null,
+    "name": "La Condesa",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.41293,
+    "lon": -99.17304,
+    "buzz_score": 86,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 120608,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"🌴🍸 ¿Un rooftop con vista increíble en la Condesa? Tienes que conocer Cabuya Rooftop. Un lugar…\"",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@michpita",
+        "metric_label": "3.5K views",
+        "age": "2w ago",
+        "excerpt": "🌴🍸 ¿Un rooftop con vista increíble en la Condesa? Tienes que conocer Cabuya Rooftop. Un lugar con súper buen ambiente, DJ, drinks…",
+        "url": "https://www.tiktok.com/@michpita/video/7719711328264359188"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Alla and Leo",
+        "metric_label": "20.5K views",
+        "age": "4w ago",
+        "excerpt": "Roma Norte vs Condesa 🇲🇽 | Where to Stay in Mexico City",
+        "url": "https://www.youtube.com/watch?v=Jiyck3cvIXg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (0.2mi)",
+        "url": "https://www.instagram.com/explore/locations/127752797434663/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-tienda-panam-condesa",
+    "matched_place_id": null,
+    "name": "Tienda Panam Condesa",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.411112,
+    "lon": -99.174638,
+    "buzz_score": 86,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 116408,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@michpita",
+        "metric_label": "3.5K views",
+        "age": "2w ago",
+        "excerpt": "🌴🍸 ¿Un rooftop con vista increíble en la Condesa? Tienes que conocer Cabuya Rooftop. Un lugar con súper buen ambiente, DJ, drinks…",
+        "url": "https://www.tiktok.com/@michpita/video/7719711328264359188"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Alla and Leo",
+        "metric_label": "20.5K views",
+        "age": "4w ago",
+        "excerpt": "Roma Norte vs Condesa 🇲🇽 | Where to Stay in Mexico City",
+        "url": "https://www.youtube.com/watch?v=Jiyck3cvIXg"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (<0.1mi · Avenida Vicente Suárez 38)",
+        "url": "https://www.instagram.com/explore/locations/664841520227087/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-nima-urban-spa",
+    "matched_place_id": null,
+    "name": "Nima Urban Spa",
+    "city_slug": "mexico-city",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Roma Norte",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 19.419334,
+    "lon": -99.161893,
+    "buzz_score": 86,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 106877,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@madsterssssssss",
+        "metric_label": "1.9K views",
+        "age": "4w ago",
+        "excerpt": "the rooftop no one tells you about 🤫🌿 you'd never guess it's hiding up these stairs in roma norte 📍 balmori roofbar, mexico city…",
+        "url": "https://www.tiktok.com/@madsterssssssss/video/7715548038520933645"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mooch Travels",
+        "metric_label": "4.1K views",
+        "age": "4w ago",
+        "excerpt": "Why Everyone Visits Roma Norte in Mexico City 🇲🇽",
+        "url": "https://www.youtube.com/watch?v=TXwgBk65DPY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (<0.1mi · Colima 212 Col Roma Norte Mexico City DF)",
+        "url": "https://www.instagram.com/explore/locations/117989619598165/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-col-roma-norte",
+    "matched_place_id": null,
+    "name": "Col. Roma Norte",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.41868,
+    "lon": -99.163559,
+    "buzz_score": 86,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 96646,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@madsterssssssss",
+        "metric_label": "1.9K views",
+        "age": "4w ago",
+        "excerpt": "the rooftop no one tells you about 🤫🌿 you'd never guess it's hiding up these stairs in roma norte 📍 balmori roofbar, mexico city…",
+        "url": "https://www.tiktok.com/@madsterssssssss/video/7715548038520933645"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Travel with Javi",
+        "metric_label": "6.5K views",
+        "age": "4w ago",
+        "excerpt": "I Ate My Way Through Mexico City 🌮🔥 (Roma Norte & Polanco)",
+        "url": "https://www.youtube.com/watch?v=GxqB6PSMjro"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/392437860856378/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-muca-roma",
+    "matched_place_id": null,
+    "name": "muca Roma",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.419056,
+    "lon": -99.162994,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 218,
+    "total_views": 371945,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 34,
+      "reach": 28,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Dave Arredondo",
+        "metric_label": "287.9K views",
+        "age": "4w ago",
+        "excerpt": "The Coolest Neighborhood in Mexico City: ROMA NORTE",
+        "url": "https://www.youtube.com/watch?v=q6zDq3o20LE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/70057251104/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-rest-puyol",
+    "matched_place_id": null,
+    "name": "Rest Puyol",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.431967,
+    "lon": -99.194953,
+    "buzz_score": 77,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 218,
+    "total_views": 91977,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 34,
+      "reach": 25,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Eatinerary Travels",
+        "metric_label": "8K views",
+        "age": "4w ago",
+        "excerpt": "First Time in Mexico City🇲🇽 | Where to Eat, Stay, Explore & Best Coffee Shops | Day 0–1 in Polanco",
+        "url": "https://www.youtube.com/watch?v=2OxesIk-RtU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (<0.1mi · 133 Calle Alfred Tennyson, Mexico City, Mexico)",
+        "url": "https://www.instagram.com/explore/locations/153002738879395/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-cerveceria-de-barrio-condesa",
+    "matched_place_id": null,
+    "name": "Cerveceria De Barrio Condesa",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.410723,
+    "lon": -99.17458,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/251723924951419/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-cuerno-masaryk",
+    "matched_place_id": null,
+    "name": "Cuerno Masaryk",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.43177,
+    "lon": -99.193659,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (<0.1mi · Aristóteles 124)",
+        "url": "https://www.instagram.com/explore/locations/315967768807848/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-pulqueria-insurgentes",
+    "matched_place_id": null,
+    "name": "Pulqueria Insurgentes",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.419328,
+    "lon": -99.164093,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (<0.1mi · Insurgentes sur #226, Colonia Roma)",
+        "url": "https://www.instagram.com/explore/locations/272417602770345/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-colonia-roma",
+    "matched_place_id": null,
+    "name": "Colonia Roma",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.416493,
+    "lon": -99.161713,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (0.2mi · Mexico City, Mexico)",
+        "url": "https://www.instagram.com/explore/locations/148988281782338/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-lust-mexico",
+    "matched_place_id": null,
+    "name": "Lust México",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.431423,
+    "lon": -99.194823,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (<0.1mi · Av. Pdte. Masaryk 311, Polanco, Polanco IV Secc, Miguel Hidalgo, 11510 Ciudad de México, CDMX)",
+        "url": "https://www.instagram.com/explore/locations/109717507556471/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-wings-army-condesa",
+    "matched_place_id": null,
+    "name": "Wings Army Condesa",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.411194,
+    "lon": -99.174699,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (<0.1mi · Vicente Suárez 38 Loc.1 Hipódromo)",
+        "url": "https://www.instagram.com/explore/locations/653532521780824/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-casa-turrent-oficial",
+    "matched_place_id": null,
+    "name": "Casa Turrent Oficial",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.431641,
+    "lon": -99.194466,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (<0.1mi · Av. Pdte. Masaryk 317, Polanco, Polanco IV Secc. Miguel Hidalgo, 11550, Ciudad de México. CDMX)",
+        "url": "https://www.instagram.com/explore/locations/110980838529520/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-hipodromo-condesa",
+    "matched_place_id": null,
+    "name": "Hipódromo Condesa",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.412525,
+    "lon": -99.169422,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (0.3mi · Hipódromo Condesa)",
+        "url": "https://www.instagram.com/explore/locations/208873639443680/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-zona-rosa",
+    "matched_place_id": null,
+    "name": "Zona Rosa",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.425778,
+    "lon": -99.164139,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (0.4mi · Zona Rosa, Zona Rosa, Mexico City)",
+        "url": "https://www.instagram.com/explore/locations/108358595854704/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-madre-cafe",
+    "matched_place_id": null,
+    "name": "Madre Café",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Roma Norte",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 19.417152,
+    "lon": -99.159658,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (0.3mi ·  Orizaba 131, Roma Norte)",
+        "url": "https://www.instagram.com/explore/locations/679130149195194/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-mercado-michoacan",
+    "matched_place_id": null,
+    "name": "Mercado Michoacan",
+    "city_slug": "mexico-city",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "market",
+    "neighborhood": "Condesa",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 19.411347,
+    "lon": -99.174399,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (<0.1mi · Michoacán y Tamaulipas)",
+        "url": "https://www.instagram.com/explore/locations/114245586080946/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-la-condesa-en-ciudad-de-mexico",
+    "matched_place_id": null,
+    "name": "La Condesa en Ciudad de Mexico",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.411221,
+    "lon": -99.176106,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/214471568656442/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-la-buena-barra",
+    "matched_place_id": null,
+    "name": "La buena barra",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.431805,
+    "lon": -99.193666,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (<0.1mi · Aristóteles 124 5to piso Col. Polanco, 11550 Ciudad de México)",
+        "url": "https://www.instagram.com/explore/locations/393882857747650/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-mora-mora",
+    "matched_place_id": null,
+    "name": "Mora Mora",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.419437,
+    "lon": -99.16254,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (<0.1mi · Colima 227)",
+        "url": "https://www.instagram.com/explore/locations/261080987092211/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-cafe-toscano",
+    "matched_place_id": null,
+    "name": "Cafe Toscano",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Condesa",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 19.411322,
+    "lon": -99.17467,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (<0.1mi · La Condesa)",
+        "url": "https://www.instagram.com/explore/locations/118127305518414/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-onix-mx-estudio-tatuaje-piercing",
+    "matched_place_id": null,
+    "name": "Ónix MX Estudio Tatuaje Piercing",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.41934,
+    "lon": -99.16225,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (0.9mi · Colima 220 int-408, Roma Norte,Cuauhtemoc)",
+        "url": "https://www.instagram.com/explore/locations/179978545934007/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-almanegra-cafe",
+    "matched_place_id": null,
+    "name": "Almanegra Café",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Roma Norte",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 19.415164,
+    "lon": -99.162451,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (0.3mi · Zacatecas 180)",
+        "url": "https://www.instagram.com/explore/locations/302788956769320/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-el-japones-del-barrio",
+    "matched_place_id": null,
+    "name": "El Japonés Del Barrio",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.410902,
+    "lon": -99.174486,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (<0.1mi · Mexico City, Mexico)",
+        "url": "https://www.instagram.com/explore/locations/1384721471553552/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-el-cortes",
+    "matched_place_id": null,
+    "name": "El Cortés",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.41938,
+    "lon": -99.16279,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (<0.1mi · Calle Colima 235, Roma Norte, Cuauhtémoc)",
+        "url": "https://www.instagram.com/explore/locations/799318653254661/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-la-condesa-mexico-d-f",
+    "matched_place_id": null,
+    "name": "La Condesa Mexico D.F.",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.410626,
+    "lon": -99.17466,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (<0.1mi · Mexico City, Mexico)",
+        "url": "https://www.instagram.com/explore/locations/221967637974746/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-polanco-iv-seccion",
+    "matched_place_id": null,
+    "name": "Polanco IV Sección",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.432213,
+    "lon": -99.193698,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (<0.1mi · Polanco IV Sección, Miguel Hidalgo)",
+        "url": "https://www.instagram.com/explore/locations/339577200005096/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-destructible",
+    "matched_place_id": null,
+    "name": ".DESTRUCTIBLE.",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.419103,
+    "lon": -99.163189,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (<0.1mi · COLIMA 244 ROMA NORTE)",
+        "url": "https://www.instagram.com/explore/locations/45506814684/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-caprice-polanco",
+    "matched_place_id": null,
+    "name": "Caprice Polanco",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.4319,
+    "lon": -99.194065,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (<0.1mi · Avenida Presidente Mazaryk 311 Polanco IV sección, Alcaldía Miguel Hidalgo)",
+        "url": "https://www.instagram.com/explore/locations/109676701857537/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-sumo-buffet-condesa",
+    "matched_place_id": null,
+    "name": "Sumo Buffet Condesa",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.410711,
+    "lon": -99.174833,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (<0.1mi · Av. Tamaulipas #99 Colonia Hipódromo Condesa.)",
+        "url": "https://www.instagram.com/explore/locations/104407104877227/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-astrid-gaston",
+    "matched_place_id": null,
+    "name": "Astrid & Gaston",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.432119,
+    "lon": -99.198732,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (0.3mi · Mexico City, Mexico)",
+        "url": "https://www.instagram.com/explore/locations/568813579827096/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-garufa-bistro",
+    "matched_place_id": null,
+    "name": "Garufa Bistró",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.411863,
+    "lon": -99.174731,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (<0.1mi · Avenida Michoacán, 93)",
+        "url": "https://www.instagram.com/explore/locations/317251838557/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-monte-alban-oaxaca",
+    "matched_place_id": null,
+    "name": "Monte Alban Oaxaca",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.421845,
+    "lon": -99.162585,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (0.2mi)",
+        "url": "https://www.instagram.com/explore/locations/260287094049834/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-en-uno-de-mis-lugares-felices",
+    "matched_place_id": null,
+    "name": "En Uno De Mis Lugares Felices",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.419938,
+    "lon": -99.162539,
+    "buzz_score": 50,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/245829252105207/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-the-food-box",
+    "matched_place_id": null,
+    "name": "The Food Box",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.431892,
+    "lon": -99.194064,
+    "buzz_score": 50,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (<0.1mi · Av. Psdte Masaryk 311, Polanco IV Secc)",
+        "url": "https://www.instagram.com/explore/locations/103527362265348/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-goethe-institut-mexiko",
+    "matched_place_id": null,
+    "name": "Goethe-Institut Mexiko",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Roma Norte",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.419888,
+    "lon": -99.163271,
+    "buzz_score": 48,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Roma Norte.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Roma Norte",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Roma Norte (<0.1mi · Tonalá 43)",
+        "url": "https://www.instagram.com/explore/locations/86720916621/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-nuhair-mexico",
+    "matched_place_id": null,
+    "name": "Nuhair México",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Polanco & Juárez",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.431872,
+    "lon": -99.194296,
+    "buzz_score": 48,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Polanco & Juárez.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Polanco & Juárez",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Polanco & Juárez (<0.1mi · Masaryk 317)",
+        "url": "https://www.instagram.com/explore/locations/413461575846970/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-tasca-condechi",
+    "matched_place_id": null,
+    "name": "Tasca Condechi",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Condesa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 19.411155,
+    "lon": -99.174749,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 61,
+    "total_views": 29400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Condesa.",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#23 in Condesa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Condesa (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/619033461291756/"
+      }
+    ]
+  },
+  {
+    "id": "mexico-city-churreria-el-moro",
+    "matched_place_id": null,
+    "name": "Churrería El Moro",
+    "city_slug": "mexico-city",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Centro",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 19.43139,
+    "lon": -99.141135,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 2013547,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"This is everything I ate in 72 hours in Mexico City!🇲🇽👀 The spots👇🏻 🍳🇲🇽@madre_cocinamexicana…\"",
+    "score_breakdown": {
+      "volume": 11,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lesliediazeats",
+        "metric_label": "2M views",
+        "age": "6mo ago",
+        "excerpt": "This is everything I ate in 72 hours in Mexico City!🇲🇽👀 The spots👇🏻 🍳🇲🇽@madre_cocinamexicana 🐟 @micompachava 🌮 @tacoslaoncemil 🫘🍳…",
+        "url": "https://www.tiktok.com/@lesliediazeats/video/7663123408665709855"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2499 @@
+[
+  {
+    "id": "los-angeles-hollywood",
+    "matched_place_id": null,
+    "name": "Hollywood",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.101429,
+    "lon": -118.331509,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 5,
+    "video_count": 269,
+    "total_views": 576580,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Please follow me for all things LA, hidden gems, restaurants & more! 🌴✨ Here is the list ⬇️📍…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@elisolanotravels",
+        "metric_label": "276.7K views",
+        "age": "2mo ago",
+        "excerpt": "Please follow me for all things LA, hidden gems, restaurants & more! 🌴✨ Here is the list ⬇️📍: 1. Cara — Los Feliz 📍1730 N Western…",
+        "url": "https://www.tiktok.com/@elisolanotravels/video/7700303879048678669"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Giselle Loves Design",
+        "metric_label": "187 views",
+        "age": "4w ago",
+        "excerpt": "☕️The Best Cafe’s and Coffee Shops | 🍂 The Fall Edition #2 | Hollywood & Eagle Rock + Erewhon",
+        "url": "https://www.youtube.com/watch?v=JMfJ2tMY_Kc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (3.6mi)",
+        "url": "https://www.instagram.com/explore/locations/101620914789440/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-melrose",
+    "matched_place_id": null,
+    "name": "Melrose",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "West Hollywood & Fairfax",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.083473,
+    "lon": -118.35084,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 6,
+    "video_count": 199,
+    "total_views": 547705,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Please follow me for all things LA, hidden gems, restaurants & more! 🌴✨ Here is the list ⬇️📍…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@elisolanotravels",
+        "metric_label": "276.7K views",
+        "age": "2mo ago",
+        "excerpt": "Please follow me for all things LA, hidden gems, restaurants & more! 🌴✨ Here is the list ⬇️📍: 1. Cara — Los Feliz 📍1730 N Western…",
+        "url": "https://www.tiktok.com/@elisolanotravels/video/7700303879048678669"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Giselle Loves Design",
+        "metric_label": "187 views",
+        "age": "4w ago",
+        "excerpt": "☕️The Best Cafe’s and Coffee Shops | 🍂 The Fall Edition #2 | Hollywood & Eagle Rock + Erewhon",
+        "url": "https://www.youtube.com/watch?v=JMfJ2tMY_Kc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@sobunehla",
+        "metric_label": "15K views",
+        "age": "3mo ago",
+        "excerpt": "THIS FRIDAYYYYY !!!! #lafood #lafoodie #sobuneh #melrose #caviar",
+        "url": "https://www.instagram.com/reel/DdXUcIjh4bx/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-beverly-hills",
+    "matched_place_id": null,
+    "name": "Beverly Hills",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "West Hollywood & Fairfax",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.07347,
+    "lon": -118.40033,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 5,
+    "video_count": 293,
+    "total_views": 539922,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Please follow me for all things LA, hidden gems, restaurants & more! 🌴✨ Here is the list ⬇️📍…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@elisolanotravels",
+        "metric_label": "276.7K views",
+        "age": "2mo ago",
+        "excerpt": "Please follow me for all things LA, hidden gems, restaurants & more! 🌴✨ Here is the list ⬇️📍: 1. Cara — Los Feliz 📍1730 N Western…",
+        "url": "https://www.tiktok.com/@elisolanotravels/video/7700303879048678669"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Giselle Loves Design",
+        "metric_label": "187 views",
+        "age": "4w ago",
+        "excerpt": "☕️The Best Cafe’s and Coffee Shops | 🍂 The Fall Edition #2 | Hollywood & Eagle Rock + Erewhon",
+        "url": "https://www.youtube.com/watch?v=JMfJ2tMY_Kc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in West Hollywood & Fairfax",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in West Hollywood & Fairfax (2.3mi)",
+        "url": "https://www.instagram.com/explore/locations/112456468765632/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-crumbs-whiskers",
+    "matched_place_id": null,
+    "name": "Crumbs & Whiskers",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "West Hollywood & Fairfax",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.08367,
+    "lon": -118.36239,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 369275,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around West Hollywood & Fairfax.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@elisolanotravels",
+        "metric_label": "276.7K views",
+        "age": "2mo ago",
+        "excerpt": "Please follow me for all things LA, hidden gems, restaurants & more! 🌴✨ Here is the list ⬇️📍: 1. Cara — Los Feliz 📍1730 N Western…",
+        "url": "https://www.tiktok.com/@elisolanotravels/video/7700303879048678669"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Giselle Loves Design",
+        "metric_label": "187 views",
+        "age": "4w ago",
+        "excerpt": "☕️The Best Cafe’s and Coffee Shops | 🍂 The Fall Edition #2 | Hollywood & Eagle Rock + Erewhon",
+        "url": "https://www.youtube.com/watch?v=JMfJ2tMY_Kc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in West Hollywood & Fairfax",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in West Hollywood & Fairfax (<0.1mi · 7924 Melrose Ave)",
+        "url": "https://www.instagram.com/explore/locations/342744682728339/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-universal-studios-hollywood",
+    "matched_place_id": null,
+    "name": "Universal Studios Hollywood",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.136702,
+    "lon": -118.355722,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 360166,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Silver Lake & Echo Park.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lianturnbo",
+        "metric_label": "171K views",
+        "age": "5mo ago",
+        "excerpt": "If you’re looking for the best free museums in Los Angeles, these are some of the top choices: 📍 Getty Villa - Free admission; pa…",
+        "url": "https://www.tiktok.com/@lianturnbo/video/7664341243723255070"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jordan Bentley Eats",
+        "metric_label": "84.1K views",
+        "age": "4w ago",
+        "excerpt": "Trying LA's Viral Pop Up Street Food Stands",
+        "url": "https://www.youtube.com/watch?v=HTGIwdoNuNs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (6mi · 100 Universal City Plz, Universal City, California)",
+        "url": "https://www.instagram.com/explore/locations/61784580148/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-the-grove",
+    "matched_place_id": null,
+    "name": "The Grove",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "West Hollywood & Fairfax",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.071941,
+    "lon": -118.357518,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 347651,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"A little piece of magic in the heart of Los Angeles! ✨🌴❤️ The Grove is one of those places wh…\"",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hiddengemslosangeles",
+        "metric_label": "259.3K views",
+        "age": "2mo ago",
+        "excerpt": "A little piece of magic in the heart of Los Angeles! ✨🌴❤️ The Grove is one of those places where you can grab a coffee, wander ar…",
+        "url": "https://www.tiktok.com/@hiddengemslosangeles/video/7697231087080049934"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Giselle Loves Design",
+        "metric_label": "187 views",
+        "age": "4w ago",
+        "excerpt": "☕️The Best Cafe’s and Coffee Shops | 🍂 The Fall Edition #2 | Hollywood & Eagle Rock + Erewhon",
+        "url": "https://www.youtube.com/watch?v=JMfJ2tMY_Kc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in West Hollywood & Fairfax",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in West Hollywood & Fairfax (0.8mi · 189 The Grove Dr)",
+        "url": "https://www.instagram.com/explore/locations/23581133517/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-urth-caffe",
+    "matched_place_id": null,
+    "name": "Urth Caffe",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arts District & DTLA",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.041892,
+    "lon": -118.235398,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 316693,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Arts District & DTLA.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@afrenchincalifornia",
+        "metric_label": "212.1K views",
+        "age": "4w ago",
+        "excerpt": "Cozy coffee spot in DTLA with beautifully made drinks and a menu that has something for everyone. Coffee, matcha, and unique Asia…",
+        "url": "https://www.tiktok.com/@afrenchincalifornia/video/7714907712001150238"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rockstar Eater",
+        "metric_label": "12.2K views",
+        "age": "8mo ago",
+        "excerpt": "Los Angeles Food Tour (2026): DTLA's Best Restaurants Revealed!",
+        "url": "https://www.youtube.com/watch?v=9bXho4t9vwQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Arts District & DTLA",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arts District & DTLA (<0.1mi · 451 South Hewitt St)",
+        "url": "https://www.instagram.com/explore/locations/448630295333218/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-echo-park-lake",
+    "matched_place_id": null,
+    "name": "Echo Park Lake",
+    "city_slug": "los-angeles",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.073816,
+    "lon": -118.259528,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 343366,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Silver Lake & Echo Park.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lianturnbo",
+        "metric_label": "171K views",
+        "age": "5mo ago",
+        "excerpt": "If you’re looking for the best free museums in Los Angeles, these are some of the top choices: 📍 Getty Villa - Free admission; pa…",
+        "url": "https://www.tiktok.com/@lianturnbo/video/7664341243723255070"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jordan Bentley Eats",
+        "metric_label": "84.1K views",
+        "age": "4w ago",
+        "excerpt": "Trying LA's Viral Pop Up Street Food Stands",
+        "url": "https://www.youtube.com/watch?v=HTGIwdoNuNs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (1.1mi · 751 Echo Park Ave)",
+        "url": "https://www.instagram.com/explore/locations/2020399531544696/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-crypto-com-arena",
+    "matched_place_id": null,
+    "name": "Crypto.com Arena",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.043092,
+    "lon": -118.26719,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 298096,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Silver Lake & Echo Park.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lianturnbo",
+        "metric_label": "121.5K views",
+        "age": "4mo ago",
+        "excerpt": "Los Angeles is full of unique places you might not expect ✨ From hidden gardens and historic landmarks to colorful art and iconic…",
+        "url": "https://www.tiktok.com/@lianturnbo/video/7675963454896786719"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jordan Bentley Eats",
+        "metric_label": "84.1K views",
+        "age": "4w ago",
+        "excerpt": "Trying LA's Viral Pop Up Street Food Stands",
+        "url": "https://www.youtube.com/watch?v=HTGIwdoNuNs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (3mi · 1111 S Figueroa St)",
+        "url": "https://www.instagram.com/explore/locations/21466446456/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-melrose-trading-post",
+    "matched_place_id": null,
+    "name": "Melrose Trading Post",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "West Hollywood & Fairfax",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.083392,
+    "lon": -118.3595,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 277474,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around West Hollywood & Fairfax.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@savedyouaplace",
+        "metric_label": "176.5K views",
+        "age": "5mo ago",
+        "excerpt": "🎀 Sporty & Rich Cafe — West Hollywood, Los Angeles CA This is LA’s hottest new cafe. They have smoothies, matcha, soft serve, lun…",
+        "url": "https://www.tiktok.com/@savedyouaplace/video/7663997133351111966"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Giselle Loves Design",
+        "metric_label": "187 views",
+        "age": "4w ago",
+        "excerpt": "☕️The Best Cafe’s and Coffee Shops | 🍂 The Fall Edition #2 | Hollywood & Eagle Rock + Erewhon",
+        "url": "https://www.youtube.com/watch?v=JMfJ2tMY_Kc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in West Hollywood & Fairfax",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in West Hollywood & Fairfax (0.1mi · 7850 Melrose Ave)",
+        "url": "https://www.instagram.com/explore/locations/69899855933/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-the-satellite",
+    "matched_place_id": null,
+    "name": "The Satellite",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.089868,
+    "lon": -118.268292,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 289696,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Silver Lake & Echo Park.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lianturnbo",
+        "metric_label": "121.5K views",
+        "age": "4mo ago",
+        "excerpt": "Los Angeles is full of unique places you might not expect ✨ From hidden gardens and historic landmarks to colorful art and iconic…",
+        "url": "https://www.tiktok.com/@lianturnbo/video/7675963454896786719"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jordan Bentley Eats",
+        "metric_label": "84.1K views",
+        "age": "4w ago",
+        "excerpt": "Trying LA's Viral Pop Up Street Food Stands",
+        "url": "https://www.youtube.com/watch?v=HTGIwdoNuNs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (0.2mi · 1717 Silver Lake Blvd)",
+        "url": "https://www.instagram.com/explore/locations/159527444085551/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-united-states-america",
+    "matched_place_id": null,
+    "name": "United States America",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.05255,
+    "lon": -118.23858,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 204056,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Silver Lake & Echo Park.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@corliz2",
+        "metric_label": "23.3K views",
+        "age": "4mo ago",
+        "excerpt": "church turned boutique hotel 📍Hotel Lucile is SO charming- perfect rooftop, pool and restaurant! So excited for this new property…",
+        "url": "https://www.tiktok.com/@corliz2/video/7684429428356697357"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jordan Bentley Eats",
+        "metric_label": "84.1K views",
+        "age": "4w ago",
+        "excerpt": "Trying LA's Viral Pop Up Street Food Stands",
+        "url": "https://www.youtube.com/watch?v=HTGIwdoNuNs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (3mi · United States)",
+        "url": "https://www.instagram.com/explore/locations/115174333362242/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-barker-block",
+    "matched_place_id": null,
+    "name": "Barker Block",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arts District & DTLA",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.041225,
+    "lon": -118.234628,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 136855,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Arts District & DTLA.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@verde_nyc",
+        "metric_label": "28K views",
+        "age": "4mo ago",
+        "excerpt": "Beautiful city + mountain views in DTLA ✨ 📍Cara Cara at Proper Hotel DTLA #Tiktokgofallgetaway #CaraCara #RooftopViews #LosAngele…",
+        "url": "https://www.tiktok.com/@verde_nyc/video/7683756758782741773"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rockstar Eater",
+        "metric_label": "12.2K views",
+        "age": "8mo ago",
+        "excerpt": "Los Angeles Food Tour (2026): DTLA's Best Restaurants Revealed!",
+        "url": "https://www.youtube.com/watch?v=9bXho4t9vwQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Arts District & DTLA",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arts District & DTLA (<0.1mi · 519 S Hewitt St)",
+        "url": "https://www.instagram.com/explore/locations/176122092033/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-melrose-fairfax-flea-market",
+    "matched_place_id": null,
+    "name": "Melrose & Fairfax Flea Market",
+    "city_slug": "los-angeles",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "market",
+    "neighborhood": "West Hollywood & Fairfax",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.082301,
+    "lon": -118.361575,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 119205,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around West Hollywood & Fairfax.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@verde_nyc",
+        "metric_label": "22.4K views",
+        "age": "5mo ago",
+        "excerpt": "My go-to rooftop in LA 😍🥂 @editionhotels | Drinks + views and I’m in love Valet is $22 when validated 📍West Hollywood #tiktokgoto…",
+        "url": "https://www.tiktok.com/@verde_nyc/video/7674649583108099341"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Giselle Loves Design",
+        "metric_label": "187 views",
+        "age": "4w ago",
+        "excerpt": "☕️The Best Cafe’s and Coffee Shops | 🍂 The Fall Edition #2 | Hollywood & Eagle Rock + Erewhon",
+        "url": "https://www.youtube.com/watch?v=JMfJ2tMY_Kc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in West Hollywood & Fairfax",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in West Hollywood & Fairfax (<0.1mi · Melrose Ave & N Fairfax Ave)",
+        "url": "https://www.instagram.com/explore/locations/181565311886023/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-griffith-observatory",
+    "matched_place_id": null,
+    "name": "Griffith Observatory",
+    "city_slug": "los-angeles",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Los Feliz",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.118219,
+    "lon": -118.300293,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 147,
+    "total_views": 280961,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"If you’re looking for the best free museums in Los Angeles, these are some of the top choices…\"",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lianturnbo",
+        "metric_label": "171K views",
+        "age": "5mo ago",
+        "excerpt": "If you’re looking for the best free museums in Los Angeles, these are some of the top choices: 📍 Getty Villa - Free admission; pa…",
+        "url": "https://www.tiktok.com/@lianturnbo/video/7664341243723255070"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jaycation",
+        "metric_label": "51.1K views",
+        "age": "3mo ago",
+        "excerpt": "Top Foods to Eat in LOS ANGELES California | 2026 LA Food Guide",
+        "url": "https://www.youtube.com/watch?v=aSUK5PcB7SY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (2.8mi · 2800 East Observatory Road)",
+        "url": "https://www.instagram.com/explore/locations/116459771702203/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-venice-beach",
+    "matched_place_id": null,
+    "name": "Venice Beach",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 33.987024,
+    "lon": -118.475248,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 135,
+    "total_views": 179075,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Los Angeles is full of unique places you might not expect ✨ From hidden gardens and historic…\"",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lianturnbo",
+        "metric_label": "121.5K views",
+        "age": "4mo ago",
+        "excerpt": "Los Angeles is full of unique places you might not expect ✨ From hidden gardens and historic landmarks to colorful art and iconic…",
+        "url": "https://www.tiktok.com/@lianturnbo/video/7675963454896786719"
+      },
+      {
+        "platform": "youtube",
+        "handle": "I Travel 4 Coffee",
+        "metric_label": "2.9K views",
+        "age": "4w ago",
+        "excerpt": "Best Coffee in Venice Beach, California",
+        "url": "https://www.youtube.com/watch?v=lqrFzOC7wS8"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (13.6mi · 1800 Ocean Front Walk)",
+        "url": "https://www.instagram.com/explore/locations/1392765777665984/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-spotify-los-angeles",
+    "matched_place_id": null,
+    "name": "Spotify Los Angeles",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arts District & DTLA",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.039539,
+    "lon": -118.233238,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 101419,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Arts District & DTLA.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@themrlazysunday",
+        "metric_label": "5.2K views",
+        "age": "3d ago",
+        "excerpt": "Spire 73 | Downtown LA’s 73rd-Floor Rooftop Bar I thought the 70th-floor lounge was the view. Then I got back in the elevator. Co…",
+        "url": "https://www.tiktok.com/@themrlazysunday/video/7723833873511025933"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rockstar Eater",
+        "metric_label": "12.2K views",
+        "age": "8mo ago",
+        "excerpt": "Los Angeles Food Tour (2026): DTLA's Best Restaurants Revealed!",
+        "url": "https://www.youtube.com/watch?v=9bXho4t9vwQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Arts District & DTLA",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arts District & DTLA (0.1mi · Los Angeles, California)",
+        "url": "https://www.instagram.com/explore/locations/101655471346396/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-the-broad",
+    "matched_place_id": "wd-los-angeles-the-broad",
+    "name": "The Broad",
+    "city_slug": "los-angeles",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "USA",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.054444,
+    "lon": -118.250556,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 111,
+    "total_views": 245012,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"If you’re looking for the best free museums in Los Angeles, these are some of the top choices…\"",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lianturnbo",
+        "metric_label": "171K views",
+        "age": "5mo ago",
+        "excerpt": "If you’re looking for the best free museums in Los Angeles, these are some of the top choices: 📍 Getty Villa - Free admission; pa…",
+        "url": "https://www.tiktok.com/@lianturnbo/video/7664341243723255070"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Vic and Jeff",
+        "metric_label": "27.8K views",
+        "age": "4w ago",
+        "excerpt": "LA's 10 Best Pastry Spots (And Why They're Worth It)",
+        "url": "https://www.youtube.com/watch?v=tHH1mZ7K3Ik"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (2.5mi · 221 S Grand Ave)",
+        "url": "https://www.instagram.com/explore/locations/191917614161326/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-downtown-la",
+    "matched_place_id": null,
+    "name": "Downtown LA",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.044262,
+    "lon": -118.253867,
+    "buzz_score": 83,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 75,
+    "total_views": 122959,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Spire 73 | Downtown LA’s 73rd-Floor Rooftop Bar I thought the 70th-floor lounge was the view.…\"",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@themrlazysunday",
+        "metric_label": "5.2K views",
+        "age": "3d ago",
+        "excerpt": "Spire 73 | Downtown LA’s 73rd-Floor Rooftop Bar I thought the 70th-floor lounge was the view. Then I got back in the elevator. Co…",
+        "url": "https://www.tiktok.com/@themrlazysunday/video/7723833873511025933"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jordan Bentley Eats",
+        "metric_label": "84.1K views",
+        "age": "4w ago",
+        "excerpt": "Trying LA's Viral Pop Up Street Food Stands",
+        "url": "https://www.youtube.com/watch?v=HTGIwdoNuNs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (3.1mi · hill st, CA)",
+        "url": "https://www.instagram.com/explore/locations/1865514327051885/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-girl-the-goat-los-angeles",
+    "matched_place_id": null,
+    "name": "Girl & the Goat Los Angeles",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arts District & DTLA",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.040242,
+    "lon": -118.233108,
+    "buzz_score": 83,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 206,
+    "total_views": 92007,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Arts District & DTLA.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 28,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Rockstar Eater",
+        "metric_label": "12.2K views",
+        "age": "8mo ago",
+        "excerpt": "Los Angeles Food Tour (2026): DTLA's Best Restaurants Revealed!",
+        "url": "https://www.youtube.com/watch?v=9bXho4t9vwQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Arts District & DTLA",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arts District & DTLA (0.3mi · 555-3 Mateo Street)",
+        "url": "https://www.instagram.com/explore/locations/104865838495885/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-hollywood-improv",
+    "matched_place_id": null,
+    "name": "Hollywood Improv",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "West Hollywood & Fairfax",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.083578,
+    "lon": -118.367363,
+    "buzz_score": 83,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 218,
+    "total_views": 84187,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around West Hollywood & Fairfax.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 28,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Giselle Loves Design",
+        "metric_label": "187 views",
+        "age": "4w ago",
+        "excerpt": "☕️The Best Cafe’s and Coffee Shops | 🍂 The Fall Edition #2 | Hollywood & Eagle Rock + Erewhon",
+        "url": "https://www.youtube.com/watch?v=JMfJ2tMY_Kc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in West Hollywood & Fairfax",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in West Hollywood & Fairfax (0.3mi · 8162 Melrose Avenue)",
+        "url": "https://www.instagram.com/explore/locations/46597452765/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-getty-villa",
+    "matched_place_id": "wd-los-angeles-getty-villa",
+    "name": "Getty Villa",
+    "city_slug": "los-angeles",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "USA",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.045,
+    "lon": -118.565,
+    "buzz_score": 77,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 3,
+    "total_views": 312294,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"If you’re looking for the best free museums in Los Angeles, these are some of the top choices…\"",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 31,
+      "multi_platform": 8,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lianturnbo",
+        "metric_label": "171K views",
+        "age": "5mo ago",
+        "excerpt": "If you’re looking for the best free museums in Los Angeles, these are some of the top choices: 📍 Getty Villa - Free admission; pa…",
+        "url": "https://www.tiktok.com/@lianturnbo/video/7664341243723255070"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Vic and Jeff",
+        "metric_label": "19.7K views",
+        "age": "4w ago",
+        "excerpt": "A day in Studio City, LA - where to eat (11 spots)",
+        "url": "https://www.youtube.com/watch?v=IzNqsvjJFBQ"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@lianturnbo",
+        "metric_label": "121.5K views",
+        "age": "4mo ago",
+        "excerpt": "Los Angeles is full of unique places you might not expect ✨ From hidden gardens and historic landmarks to colorful art and iconic…",
+        "url": "https://www.tiktok.com/@lianturnbo/video/7675963454896786719"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-hollywood-walk-of-fame",
+    "matched_place_id": null,
+    "name": "Hollywood Walk of Fame",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.0869,
+    "lon": -118.2702,
+    "buzz_score": 72,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Silver Lake & Echo Park.",
+    "score_breakdown": {
+      "volume": 32,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park",
+        "url": "https://www.instagram.com/explore/locations/148391365181925/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-resident",
+    "matched_place_id": null,
+    "name": "Resident",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arts District & DTLA",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.042754,
+    "lon": -118.235033,
+    "buzz_score": 72,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Arts District & DTLA.",
+    "score_breakdown": {
+      "volume": 32,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Arts District & DTLA",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arts District & DTLA (0.1mi · 428 S Hewitt St)",
+        "url": "https://www.instagram.com/explore/locations/1509326069381307/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-all-public",
+    "matched_place_id": null,
+    "name": "All Public",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.09128,
+    "lon": -118.26188,
+    "buzz_score": 72,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Silver Lake & Echo Park.",
+    "score_breakdown": {
+      "volume": 32,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (0.6mi · 1901  Apex Ave, Los Angeles, CA)",
+        "url": "https://www.instagram.com/explore/locations/1453527874948628/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-melrose-psychic",
+    "matched_place_id": null,
+    "name": "Melrose Psychic",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "West Hollywood & Fairfax",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.083884,
+    "lon": -118.361764,
+    "buzz_score": 72,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around West Hollywood & Fairfax.",
+    "score_breakdown": {
+      "volume": 32,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in West Hollywood & Fairfax",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in West Hollywood & Fairfax (<0.1mi · 7905 Melrose Ave)",
+        "url": "https://www.instagram.com/explore/locations/699047126834154/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-los-angeles-gun-club",
+    "matched_place_id": null,
+    "name": "Los Angeles Gun Club",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arts District & DTLA",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.038946,
+    "lon": -118.234138,
+    "buzz_score": 71,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Arts District & DTLA.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Arts District & DTLA",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arts District & DTLA (0.1mi · 1375 E 6th St Ste 7)",
+        "url": "https://www.instagram.com/explore/locations/112250575495939/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-silverlake-hills",
+    "matched_place_id": null,
+    "name": "Silverlake Hills",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.087873,
+    "lon": -118.284142,
+    "buzz_score": 71,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Silver Lake & Echo Park.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (0.8mi · Los Angeles, California)",
+        "url": "https://www.instagram.com/explore/locations/193746500752161/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-little-tokyo-japanese-village",
+    "matched_place_id": null,
+    "name": "Little Tokyo Japanese Village",
+    "city_slug": "los-angeles",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Arts District & DTLA",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.049036,
+    "lon": -118.24031,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Arts District & DTLA.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Arts District & DTLA",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arts District & DTLA (0.7mi · 335 E 2nd St, Los Angeles, CA)",
+        "url": "https://www.instagram.com/explore/locations/1774116282901667/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-mama",
+    "matched_place_id": null,
+    "name": "MAMA",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arts District & DTLA",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.04013,
+    "lon": -118.234284,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Arts District & DTLA.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Arts District & DTLA",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arts District & DTLA (<0.1mi · 1242 Palmetto St)",
+        "url": "https://www.instagram.com/explore/locations/476790769130008/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-heaven",
+    "matched_place_id": null,
+    "name": "Heaven",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arts District & DTLA",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.0407,
+    "lon": -118.2345,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Arts District & DTLA.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Arts District & DTLA",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arts District & DTLA",
+        "url": "https://www.instagram.com/explore/locations/104177084263741/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-holywood-star-walk-of-famous",
+    "matched_place_id": null,
+    "name": "Holywood Star Walk of Famous",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "West Hollywood & Fairfax",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.081717,
+    "lon": -118.361767,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around West Hollywood & Fairfax.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in West Hollywood & Fairfax",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in West Hollywood & Fairfax (0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/294107277412299/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-los-globos",
+    "matched_place_id": null,
+    "name": "Los Globos",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.083938,
+    "lon": -118.27429,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Silver Lake & Echo Park.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (0.3mi · 3040 W Sunset Blvd)",
+        "url": "https://www.instagram.com/explore/locations/208600265862980/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-the-hart-and-the-hunter",
+    "matched_place_id": null,
+    "name": "The Hart and the Hunter",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "West Hollywood & Fairfax",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.083628,
+    "lon": -118.362756,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around West Hollywood & Fairfax.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in West Hollywood & Fairfax",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in West Hollywood & Fairfax (<0.1mi · 7950 Melrose Ave)",
+        "url": "https://www.instagram.com/explore/locations/286691534777952/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-zinc-los-angeles",
+    "matched_place_id": null,
+    "name": "Zinc Los Angeles",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arts District & DTLA",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.039356,
+    "lon": -118.232723,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Arts District & DTLA.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Arts District & DTLA",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arts District & DTLA (0.1mi · 580 Mateo St)",
+        "url": "https://www.instagram.com/explore/locations/114237451934911/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-echo-park",
+    "matched_place_id": null,
+    "name": "Echo Park",
+    "city_slug": "los-angeles",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.10754,
+    "lon": -118.26592,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Silver Lake & Echo Park.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (1.4mi · 2838 Rowena Ave, Echo Park)",
+        "url": "https://www.instagram.com/explore/locations/108116589222493/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-yekim-clothing",
+    "matched_place_id": null,
+    "name": "Yekim Clothing",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "West Hollywood & Fairfax",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.083948,
+    "lon": -118.361805,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around West Hollywood & Fairfax.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in West Hollywood & Fairfax",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in West Hollywood & Fairfax (<0.1mi · 7911 Melrose Ave)",
+        "url": "https://www.instagram.com/explore/locations/1309589849051956/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-bavel-dtla",
+    "matched_place_id": null,
+    "name": "Bavel DTLA",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arts District & DTLA",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.041463,
+    "lon": -118.232948,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Arts District & DTLA.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Arts District & DTLA",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arts District & DTLA (0.1mi · 500 Mateo St)",
+        "url": "https://www.instagram.com/explore/locations/573687789655007/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-culver-city",
+    "matched_place_id": null,
+    "name": "Culver City",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.008056,
+    "lon": -118.401389,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Silver Lake & Echo Park.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (9.3mi)",
+        "url": "https://www.instagram.com/explore/locations/113216112023878/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-lacma-los-angeles-county-museum-of-art",
+    "matched_place_id": null,
+    "name": "LACMA Los Angeles County Museum of Art",
+    "city_slug": "los-angeles",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "West Hollywood & Fairfax",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 34.063455,
+    "lon": -118.35809,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around West Hollywood & Fairfax.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in West Hollywood & Fairfax",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in West Hollywood & Fairfax (1.4mi · 5905 Wilshire Boulevard)",
+        "url": "https://www.instagram.com/explore/locations/34085286565/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-wave-music",
+    "matched_place_id": null,
+    "name": "Wave Music",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arts District & DTLA",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.04087,
+    "lon": -118.234292,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Arts District & DTLA.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Arts District & DTLA",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arts District & DTLA (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/165386316978308/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-fika-fika-coffee",
+    "matched_place_id": null,
+    "name": "Fika Fika Coffee",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Los Angeles",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 34.146182,
+    "lon": -118.114893,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 212086,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Cozy coffee spot in DTLA with beautifully made drinks and a menu that has something for every…\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 31,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@afrenchincalifornia",
+        "metric_label": "212.1K views",
+        "age": "4w ago",
+        "excerpt": "Cozy coffee spot in DTLA with beautifully made drinks and a menu that has something for everyone. Coffee, matcha, and unique Asia…",
+        "url": "https://www.tiktok.com/@afrenchincalifornia/video/7714907712001150238"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-the-grove-189-the-grove-dr",
+    "matched_place_id": null,
+    "name": "The Grove 189 The Grove Dr",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Los Angeles",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 34.071311,
+    "lon": -118.357515,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 259264,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"A little piece of magic in the heart of Los Angeles! ✨🌴❤️ The Grove is one of those places wh…\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 32,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hiddengemslosangeles",
+        "metric_label": "259.3K views",
+        "age": "2mo ago",
+        "excerpt": "A little piece of magic in the heart of Los Angeles! ✨🌴❤️ The Grove is one of those places where you can grab a coffee, wander ar…",
+        "url": "https://www.tiktok.com/@hiddengemslosangeles/video/7697231087080049934"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-elysian-park",
+    "matched_place_id": null,
+    "name": "Elysian Park",
+    "city_slug": "los-angeles",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Silver Lake & Echo Park",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.082778,
+    "lon": -118.238333,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 49,
+    "total_views": 25200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Silver Lake & Echo Park.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#24 in Silver Lake & Echo Park",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Silver Lake & Echo Park (1.8mi · Elysian Park)",
+        "url": "https://www.instagram.com/explore/locations/116856011695738/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-meteora",
+    "matched_place_id": "mich-los-angeles-meteora",
+    "name": "Meteora",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "CA",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "est_cost_usd": 260,
+    "lat": 34.083694,
+    "lon": -118.339832,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 276688,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Please follow me for all things LA, hidden gems, restaurants & more! 🌴✨ Here is the list ⬇️📍…\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 31,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@elisolanotravels",
+        "metric_label": "276.7K views",
+        "age": "2mo ago",
+        "excerpt": "Please follow me for all things LA, hidden gems, restaurants & more! 🌴✨ Here is the list ⬇️📍: 1. Cara — Los Feliz 📍1730 N Western…",
+        "url": "https://www.tiktok.com/@elisolanotravels/video/7700303879048678669"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-republique",
+    "matched_place_id": "mich-los-angeles-republique",
+    "name": "République",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "CA",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "est_cost_usd": 260,
+    "lat": 34.064116,
+    "lon": -118.34381,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 276688,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Please follow me for all things LA, hidden gems, restaurants & more! 🌴✨ Here is the list ⬇️📍…\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 31,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@elisolanotravels",
+        "metric_label": "276.7K views",
+        "age": "2mo ago",
+        "excerpt": "Please follow me for all things LA, hidden gems, restaurants & more! 🌴✨ Here is the list ⬇️📍: 1. Cara — Los Feliz 📍1730 N Western…",
+        "url": "https://www.tiktok.com/@elisolanotravels/video/7700303879048678669"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-the-donut-hole",
+    "matched_place_id": null,
+    "name": "The Donut Hole",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Los Angeles",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 34.037141,
+    "lon": -117.951707,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 239054,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"🍩 The iconic and historic drive-thru donut shop in LA with two GIANT donuts 😲 at📍The Donut Ho…\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 31,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@jenz_losangeles",
+        "metric_label": "239.1K views",
+        "age": "2mo ago",
+        "excerpt": "🍩 The iconic and historic drive-thru donut shop in LA with two GIANT donuts 😲 at📍The Donut Hole #la #recommendation #thingstodo #…",
+        "url": "https://www.tiktok.com/@jenz_losangeles/video/7698796423822855454"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-walt-disney-concert-hall",
+    "matched_place_id": "wd-los-angeles-walt-disney-concert-hall",
+    "name": "Walt Disney Concert Hall",
+    "city_slug": "los-angeles",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "USA",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.055278,
+    "lon": -118.25,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 121549,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Los Angeles is full of unique places you might not expect ✨ From hidden gardens and historic…\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@lianturnbo",
+        "metric_label": "121.5K views",
+        "age": "4mo ago",
+        "excerpt": "Los Angeles is full of unique places you might not expect ✨ From hidden gardens and historic landmarks to colorful art and iconic…",
+        "url": "https://www.tiktok.com/@lianturnbo/video/7675963454896786719"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-funke",
+    "matched_place_id": "mich-beverly-hills-funke",
+    "name": "Funke",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Beverly Hills",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "est_cost_usd": 260,
+    "lat": 34.071784,
+    "lon": -118.401644,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 538604,
+    "platforms": [
+      "youtube"
+    ],
+    "viral_hook": "Trending on YouTube: \"12HRS in LOS ANGELES - A Michelin Chef Shows Us Where He Eats ft. Funke, Bianco, Kato, RVR &…\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 30,
+      "multi_platform": 3,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "S3",
+        "metric_label": "538.6K views",
+        "age": "10mo ago",
+        "excerpt": "12HRS in LOS ANGELES - A Michelin Chef Shows Us Where He Eats ft. Funke, Bianco, Kato, RVR & More",
+        "url": "https://www.youtube.com/watch?v=ebiOEZdlJYg"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-carmel-restaurant",
+    "matched_place_id": null,
+    "name": "Carmel Restaurant",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Los Angeles",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.08371,
+    "lon": -118.35092,
+    "buzz_score": 46,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 2252,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"Your sign to finally cross us off your list💫\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@carmelmelrose",
+        "metric_label": "2.3K views",
+        "age": "2mo ago",
+        "excerpt": "Your sign to finally cross us off your list💫 #larestaurants #laeats #melrose #losangelesfood #wheretoeatla",
+        "url": "https://www.instagram.com/reel/DfSwV07S_UP/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-beverly-center",
+    "matched_place_id": null,
+    "name": "Beverly Center",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Los Angeles",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.07487,
+    "lon": -118.377107,
+    "buzz_score": 44,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 586,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"A flavorful and fun evening at @beverlycenter’s newest restaurant: @dinelittlesister ✨ …\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 16,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@dishingitwithamanda",
+        "metric_label": "586 views",
+        "age": "5w ago",
+        "excerpt": "A flavorful and fun evening at @beverlycenter’s newest restaurant: @dinelittlesister ✨ #lafood #larestaurants #shopatsimon #spons…",
+        "url": "https://www.instagram.com/reel/DgAiVS6uQc_/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-the-smoke-house-restaurant",
+    "matched_place_id": null,
+    "name": "The Smoke House Restaurant",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Los Angeles",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.14535,
+    "lon": -118.34165,
+    "buzz_score": 43,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 1745,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"Leaving the legend behind. 🚗💨 📍 Smoke House Restaurant 🎥: @anthonysciarratta\"",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@smokehouse1946",
+        "metric_label": "1.7K views",
+        "age": "1y ago",
+        "excerpt": "Leaving the legend behind. 🚗💨 📍 Smoke House Restaurant #lafood #dinela #landmark #cocktails 🎥: @anthonysciarratta",
+        "url": "https://www.instagram.com/reel/DUJsqBwkn_f/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles-the-little-door",
+    "matched_place_id": null,
+    "name": "The Little Door",
+    "city_slug": "los-angeles",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Los Angeles",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.0722,
+    "lon": -118.367425,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 661,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "High creator activity and recent mentions on Instagram.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 16,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@thelittledoorla",
+        "metric_label": "661 views",
+        "age": "3mo ago",
+        "excerpt": "Be our guest🥀🕯️✨ . . . . #thelittledoor #romanticrestaurant #larestaurants #lafoodie #lafood",
+        "url": "https://www.instagram.com/reel/DduKZ1fR1Ud/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2060 @@
+[
+  {
+    "id": "athens-acropolis",
+    "matched_place_id": null,
+    "name": "Acropolis",
+    "city_slug": "athens",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Koukaki & Kolonaki",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 37.971428,
+    "lon": 23.725812,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 13,
+    "video_count": 290,
+    "total_views": 508129,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Athens Is Changing in 2026 (Here’s What Tourists Need to Know)\"",
+    "score_breakdown": {
+      "volume": 44,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelyfeapp",
+        "metric_label": "40.9K views",
+        "age": "2mo ago",
+        "excerpt": "10 Places You Must Visit In Athens #athens #acropolis #parthenon #plaka #thingstodoinathens",
+        "url": "https://www.tiktok.com/@travelyfeapp/video/7699159132821146887"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Greece Explained",
+        "metric_label": "215.8K views",
+        "age": "4w ago",
+        "excerpt": "Athens Is Changing in 2026 (Here’s What Tourists Need to Know)",
+        "url": "https://www.youtube.com/watch?v=cVrBggDn-EU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Koukaki & Kolonaki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Koukaki & Kolonaki (Dionisiou Aeropagitou)",
+        "url": "https://www.instagram.com/explore/locations/214646995231314/"
+      }
+    ]
+  },
+  {
+    "id": "athens-acropolis-athens",
+    "matched_place_id": "unesco-athens-acropolis-athens",
+    "name": "Acropolis, Athens",
+    "city_slug": "athens",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Greece",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 37.97087,
+    "lon": 23.72618,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 13,
+    "video_count": 301,
+    "total_views": 436729,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Athens Is Changing in 2026 (Here’s What Tourists Need to Know)\"",
+    "score_breakdown": {
+      "volume": 44,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelyfeapp",
+        "metric_label": "40.9K views",
+        "age": "2mo ago",
+        "excerpt": "10 Places You Must Visit In Athens #athens #acropolis #parthenon #plaka #thingstodoinathens",
+        "url": "https://www.tiktok.com/@travelyfeapp/video/7699159132821146887"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Greece Explained",
+        "metric_label": "215.8K views",
+        "age": "4w ago",
+        "excerpt": "Athens Is Changing in 2026 (Here’s What Tourists Need to Know)",
+        "url": "https://www.youtube.com/watch?v=cVrBggDn-EU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Koukaki & Kolonaki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Koukaki & Kolonaki (Διονυσίου Αρεοπαγίτου 15)",
+        "url": "https://www.instagram.com/explore/locations/105490329484015/"
+      }
+    ]
+  },
+  {
+    "id": "athens-attic-urban-rooftop",
+    "matched_place_id": null,
+    "name": "Attic Urban Rooftop",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.976883,
+    "lon": 23.725393,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 440763,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Psyrri & Monastiraki.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thenationalherald",
+        "metric_label": "331.2K views",
+        "age": "5mo ago",
+        "excerpt": "Disneyland down a random street in Athens ✨🏛️🇬🇷 📍Psyrri, Athens (near Monastiraki Square) Highly recommend going at night to get…",
+        "url": "https://www.tiktok.com/@thenationalherald/video/7663979128638524685"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Greece and Beyond",
+        "metric_label": "8.8K views",
+        "age": "4w ago",
+        "excerpt": "Monastiraki & Psiri Athens Guide: What to See, Eat & Do",
+        "url": "https://www.youtube.com/watch?v=hRp9V6NEnT0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (<0.1mi · ERMOU 86)",
+        "url": "https://www.instagram.com/explore/locations/108716961526619/"
+      }
+    ]
+  },
+  {
+    "id": "athens-little-koo",
+    "matched_place_id": null,
+    "name": "Little KooΚ",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.977661,
+    "lon": 23.724356,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 436563,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Psyrri & Monastiraki.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thenationalherald",
+        "metric_label": "331.2K views",
+        "age": "5mo ago",
+        "excerpt": "Disneyland down a random street in Athens ✨🏛️🇬🇷 📍Psyrri, Athens (near Monastiraki Square) Highly recommend going at night to get…",
+        "url": "https://www.tiktok.com/@thenationalherald/video/7663979128638524685"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Greece and Beyond",
+        "metric_label": "8.8K views",
+        "age": "4w ago",
+        "excerpt": "Monastiraki & Psiri Athens Guide: What to See, Eat & Do",
+        "url": "https://www.youtube.com/watch?v=hRp9V6NEnT0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (<0.1mi · Καραϊσκάκη 17)",
+        "url": "https://www.instagram.com/explore/locations/837553736389114/"
+      }
+    ]
+  },
+  {
+    "id": "athens-psyri-athen",
+    "matched_place_id": null,
+    "name": "Psyri (Athen)",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.977778,
+    "lon": 23.725,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 242322,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Psyrri & Monastiraki.",
+    "score_breakdown": {
+      "volume": 44,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@____helene",
+        "metric_label": "111.7K views",
+        "age": "4mo ago",
+        "excerpt": "Save this spot for later 😍 @thepicky.gr is the perfect brunch spot right in the heart of Athens 🤍✨ If you’re exploring Athens and…",
+        "url": "https://www.tiktok.com/@____helene/video/7676397693236743456"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Greece and Beyond",
+        "metric_label": "8.8K views",
+        "age": "4w ago",
+        "excerpt": "Monastiraki & Psiri Athens Guide: What to See, Eat & Do",
+        "url": "https://www.youtube.com/watch?v=hRp9V6NEnT0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/1450809048576764/"
+      }
+    ]
+  },
+  {
+    "id": "athens-monastiraki-square",
+    "matched_place_id": null,
+    "name": "Monastiraki Square",
+    "city_slug": "athens",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 37.976437,
+    "lon": 23.725877,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 195,
+    "total_views": 415563,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Disneyland down a random street in Athens ✨🏛️🇬🇷 📍Psyrri, Athens (near Monastiraki Square) Hig…\"",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thenationalherald",
+        "metric_label": "331.2K views",
+        "age": "5mo ago",
+        "excerpt": "Disneyland down a random street in Athens ✨🏛️🇬🇷 📍Psyrri, Athens (near Monastiraki Square) Highly recommend going at night to get…",
+        "url": "https://www.tiktok.com/@thenationalherald/video/7663979128638524685"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Greece and Beyond",
+        "metric_label": "8.8K views",
+        "age": "4w ago",
+        "excerpt": "Monastiraki & Psiri Athens Guide: What to See, Eat & Do",
+        "url": "https://www.youtube.com/watch?v=hRp9V6NEnT0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (<0.1mi · Monastiraki)",
+        "url": "https://www.instagram.com/explore/locations/190870680949030/"
+      }
+    ]
+  },
+  {
+    "id": "athens-7-times",
+    "matched_place_id": null,
+    "name": "7 TIMES",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.977574,
+    "lon": 23.725372,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 233922,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Psyrri & Monastiraki.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@____helene",
+        "metric_label": "111.7K views",
+        "age": "4mo ago",
+        "excerpt": "Save this spot for later 😍 @thepicky.gr is the perfect brunch spot right in the heart of Athens 🤍✨ If you’re exploring Athens and…",
+        "url": "https://www.tiktok.com/@____helene/video/7676397693236743456"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Greece and Beyond",
+        "metric_label": "8.8K views",
+        "age": "4w ago",
+        "excerpt": "Monastiraki & Psiri Athens Guide: What to See, Eat & Do",
+        "url": "https://www.youtube.com/watch?v=hRp9V6NEnT0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (<0.1mi · 13 Miaouli Str. - Monastiraki (Μιαούλη 13 - Μοναστηράκι))",
+        "url": "https://www.instagram.com/explore/locations/1417836855128756/"
+      }
+    ]
+  },
+  {
+    "id": "athens-philopappos-monument",
+    "matched_place_id": null,
+    "name": "Philopappos Monument",
+    "city_slug": "athens",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Koukaki & Kolonaki",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 37.967333,
+    "lon": 23.721458,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 207,
+    "total_views": 695423,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Koukaki & Kolonaki.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@feelings.athens",
+        "metric_label": "128.7K views",
+        "age": "4mo ago",
+        "excerpt": "Mornings at Feelings. ☕🥐 Specialty coffee, freshly baked pastries and brunch, every day in Koukaki, Athens. 📍 Odyssea Androutsou…",
+        "url": "https://www.tiktok.com/@feelings.athens/video/7682024186168053014"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Island Hopper TV",
+        "metric_label": "486.9K views",
+        "age": "1y ago",
+        "excerpt": "Best Things To Do in Athens Greece 2026 4K",
+        "url": "https://www.youtube.com/watch?v=xPK4vrPkdrc"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Koukaki & Kolonaki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Koukaki & Kolonaki (Filopappou 41)",
+        "url": "https://www.instagram.com/explore/locations/140070289352437/"
+      }
+    ]
+  },
+  {
+    "id": "athens-tirar-do-ar",
+    "matched_place_id": null,
+    "name": "Tirar do ar",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.977721,
+    "lon": 23.72538,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 208722,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Psyrri & Monastiraki.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@____helene",
+        "metric_label": "111.7K views",
+        "age": "4mo ago",
+        "excerpt": "Save this spot for later 😍 @thepicky.gr is the perfect brunch spot right in the heart of Athens 🤍✨ If you’re exploring Athens and…",
+        "url": "https://www.tiktok.com/@____helene/video/7676397693236743456"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Greece and Beyond",
+        "metric_label": "8.8K views",
+        "age": "4w ago",
+        "excerpt": "Monastiraki & Psiri Athens Guide: What to See, Eat & Do",
+        "url": "https://www.youtube.com/watch?v=hRp9V6NEnT0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/1427663784161527/"
+      }
+    ]
+  },
+  {
+    "id": "athens-filopappou",
+    "matched_place_id": null,
+    "name": "Filopappou",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Koukaki & Kolonaki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.967359,
+    "lon": 23.721502,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 201702,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Koukaki & Kolonaki.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@athensfrow",
+        "metric_label": "20.6K views",
+        "age": "2mo ago",
+        "excerpt": "Have you ever been in a position that you just enter into a place and you just feel somehow well connected to it? That’s my feeli…",
+        "url": "https://www.tiktok.com/@athensfrow/video/7698525319547882754"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Davidsbeenhere",
+        "metric_label": "67.7K views",
+        "age": "2mo ago",
+        "excerpt": "Athens is the Greatest Food City in Greece!! 🇬🇷",
+        "url": "https://www.youtube.com/watch?v=SmEGGnhAApo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Koukaki & Kolonaki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Koukaki & Kolonaki (Μουσών Στην Περιοχή Φιλοπάππου)",
+        "url": "https://www.instagram.com/explore/locations/667557543371191/"
+      }
+    ]
+  },
+  {
+    "id": "athens-taverna-kalokerinos",
+    "matched_place_id": null,
+    "name": "Taverna Kalokerinos",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Plaka & Syntagma",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.97301,
+    "lon": 23.730984,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 162940,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Plaka & Syntagma.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelyfeapp",
+        "metric_label": "40.9K views",
+        "age": "2mo ago",
+        "excerpt": "10 Places You Must Visit In Athens #athens #acropolis #parthenon #plaka #thingstodoinathens",
+        "url": "https://www.tiktok.com/@travelyfeapp/video/7699159132821146887"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Greece and Beyond",
+        "metric_label": "4.5K views",
+        "age": "4w ago",
+        "excerpt": "4 Days in Athens, The Perfect Athens Itinerary (By a Local)",
+        "url": "https://www.youtube.com/watch?v=xJJ4y_y0n-0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Plaka & Syntagma",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Plaka & Syntagma (<0.1mi · KEKROPOS 10 PLAKA, Athens, Greece)",
+        "url": "https://www.instagram.com/explore/locations/205675562785067/"
+      }
+    ]
+  },
+  {
+    "id": "athens-acropolis-parthenon-athens-greece",
+    "matched_place_id": null,
+    "name": "Acropolis Parthenon Athens Greece",
+    "city_slug": "athens",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Koukaki & Kolonaki",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 37.97159,
+    "lon": 23.726494,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 135672,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Koukaki & Kolonaki.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@absoluteleetravel",
+        "metric_label": "405 views",
+        "age": "4mo ago",
+        "excerpt": "We loved this hotel for its location in the Kolonaki neighborhood of Athens and views of the Acropolis and Lycabettus Hill. It’s…",
+        "url": "https://www.tiktok.com/@absoluteleetravel/video/7675904328569195806"
+      },
+      {
+        "platform": "youtube",
+        "handle": "World Wild Hearts",
+        "metric_label": "17.7K views",
+        "age": "4w ago",
+        "excerpt": "ATHENS, GREECE (2026) | 15 Best Things To Do In Athens (+ Travel Tips)",
+        "url": "https://www.youtube.com/watch?v=A_5HojLqCHY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Koukaki & Kolonaki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Koukaki & Kolonaki",
+        "url": "https://www.instagram.com/explore/locations/105666851103365/"
+      }
+    ]
+  },
+  {
+    "id": "athens-atene",
+    "matched_place_id": null,
+    "name": "Atene",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.9667,
+    "lon": 23.7167,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 204522,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Psyrri & Monastiraki.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@____helene",
+        "metric_label": "111.7K views",
+        "age": "4mo ago",
+        "excerpt": "Save this spot for later 😍 @thepicky.gr is the perfect brunch spot right in the heart of Athens 🤍✨ If you’re exploring Athens and…",
+        "url": "https://www.tiktok.com/@____helene/video/7676397693236743456"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Greece and Beyond",
+        "metric_label": "8.8K views",
+        "age": "4w ago",
+        "excerpt": "Monastiraki & Psiri Athens Guide: What to See, Eat & Do",
+        "url": "https://www.youtube.com/watch?v=hRp9V6NEnT0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (0.9mi)",
+        "url": "https://www.instagram.com/explore/locations/307041359791001/"
+      }
+    ]
+  },
+  {
+    "id": "athens-filopappou-hill",
+    "matched_place_id": null,
+    "name": "Filopappou Hill",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Koukaki & Kolonaki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.960527,
+    "lon": 23.725932,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 148094,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Koukaki & Kolonaki.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@athensfrow",
+        "metric_label": "20.6K views",
+        "age": "2mo ago",
+        "excerpt": "Have you ever been in a position that you just enter into a place and you just feel somehow well connected to it? That’s my feeli…",
+        "url": "https://www.tiktok.com/@athensfrow/video/7698525319547882754"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Foodie vibes greece",
+        "metric_label": "30.9K views",
+        "age": "5mo ago",
+        "excerpt": "🔥 Greek Food in Athens 🇬🇷 | Inside a 100-Year-Old Historic Restaurant!",
+        "url": "https://www.youtube.com/watch?v=ncXu1vtdu58"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Koukaki & Kolonaki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Koukaki & Kolonaki",
+        "url": "https://www.instagram.com/explore/locations/1304556939622530/"
+      }
+    ]
+  },
+  {
+    "id": "athens-monastiraki-center",
+    "matched_place_id": null,
+    "name": "Monastiraki Center",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.976342,
+    "lon": 23.725931,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 207,
+    "total_views": 200322,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Psyrri & Monastiraki.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@____helene",
+        "metric_label": "111.7K views",
+        "age": "4mo ago",
+        "excerpt": "Save this spot for later 😍 @thepicky.gr is the perfect brunch spot right in the heart of Athens 🤍✨ If you’re exploring Athens and…",
+        "url": "https://www.tiktok.com/@____helene/video/7676397693236743456"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Greece and Beyond",
+        "metric_label": "8.8K views",
+        "age": "4w ago",
+        "excerpt": "Monastiraki & Psiri Athens Guide: What to See, Eat & Do",
+        "url": "https://www.youtube.com/watch?v=hRp9V6NEnT0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (<0.1mi · Ermou 84 and Miaouli 1, Monastiraki)",
+        "url": "https://www.instagram.com/explore/locations/612078318943552/"
+      }
+    ]
+  },
+  {
+    "id": "athens-temple-of-olympian-zeus",
+    "matched_place_id": null,
+    "name": "Temple of Olympian Zeus",
+    "city_slug": "athens",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Koukaki & Kolonaki",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 37.969235,
+    "lon": 23.733159,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 104636,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Koukaki & Kolonaki.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@athensfrow",
+        "metric_label": "20.6K views",
+        "age": "2mo ago",
+        "excerpt": "Have you ever been in a position that you just enter into a place and you just feel somehow well connected to it? That’s my feeli…",
+        "url": "https://www.tiktok.com/@athensfrow/video/7698525319547882754"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Siesta to Fiesta",
+        "metric_label": "8 views",
+        "age": "4w ago",
+        "excerpt": "Top 10 Things to Do in Athens 2026: The Acropolis at 8am and the Lanes of Anafiotika",
+        "url": "https://www.youtube.com/watch?v=ieYRzO7K6hw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Koukaki & Kolonaki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Koukaki & Kolonaki (Λεωφ. Βασιλίσσης Ολγας)",
+        "url": "https://www.instagram.com/explore/locations/1045563245507634/"
+      }
+    ]
+  },
+  {
+    "id": "athens-syntagma-square",
+    "matched_place_id": null,
+    "name": "Syntagma Square",
+    "city_slug": "athens",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Plaka & Syntagma",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 37.975595,
+    "lon": 23.734788,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 88984,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"33 rooms, one incredible boutique stay in the middle of Athens. Steps from Syntagma Square, a…\"",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@9toflyclub",
+        "metric_label": "501 views",
+        "age": "4mo ago",
+        "excerpt": "33 rooms, one incredible boutique stay in the middle of Athens. Steps from Syntagma Square, a rooftop with a glimpse of the Acrop…",
+        "url": "https://www.tiktok.com/@9toflyclub/video/7682802861100616974"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Greece and Beyond",
+        "metric_label": "4.5K views",
+        "age": "4w ago",
+        "excerpt": "4 Days in Athens, The Perfect Athens Itinerary (By a Local)",
+        "url": "https://www.youtube.com/watch?v=xJJ4y_y0n-0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Plaka & Syntagma",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Plaka & Syntagma (0.3mi · Πλατεία Συντάγματος)",
+        "url": "https://www.instagram.com/explore/locations/112435835434892/"
+      }
+    ]
+  },
+  {
+    "id": "athens-psirri",
+    "matched_place_id": null,
+    "name": "Psirri",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.978462,
+    "lon": 23.724901,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 123,
+    "total_views": 88939,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"4 more must-try bakeries in Athens! 🇬🇷 All under €3.50 🥐 Including another hidden neighbourho…\"",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@foodietravellersguide",
+        "metric_label": "29.7K views",
+        "age": "2mo ago",
+        "excerpt": "4 more must-try bakeries in Athens! 🇬🇷 All under €3.50 🥐 Including another hidden neighbourhood bakery that doesn’t even have a n…",
+        "url": "https://www.tiktok.com/@foodietravellersguide/video/7705896046659996950"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Greece and Beyond",
+        "metric_label": "8.8K views",
+        "age": "4w ago",
+        "excerpt": "Monastiraki & Psiri Athens Guide: What to See, Eat & Do",
+        "url": "https://www.youtube.com/watch?v=hRp9V6NEnT0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (<0.1mi · Athens, Greece)",
+        "url": "https://www.instagram.com/explore/locations/104694204277504/"
+      }
+    ]
+  },
+  {
+    "id": "athens-national-garden",
+    "matched_place_id": null,
+    "name": "National Garden",
+    "city_slug": "athens",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 37.974167,
+    "lon": 23.738333,
+    "buzz_score": 85,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 15,
+    "total_views": 343770,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Top 10 Things to Do in Athens 2026: The Acropolis at 8am and the Lanes of Anafiotika\"",
+    "score_breakdown": {
+      "volume": 34,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thenationalherald",
+        "metric_label": "331.2K views",
+        "age": "5mo ago",
+        "excerpt": "Disneyland down a random street in Athens ✨🏛️🇬🇷 📍Psyrri, Athens (near Monastiraki Square) Highly recommend going at night to get…",
+        "url": "https://www.tiktok.com/@thenationalherald/video/7663979128638524685"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Siesta to Fiesta",
+        "metric_label": "8 views",
+        "age": "4w ago",
+        "excerpt": "Top 10 Things to Do in Athens 2026: The Acropolis at 8am and the Lanes of Anafiotika",
+        "url": "https://www.youtube.com/watch?v=ieYRzO7K6hw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#27 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (0.7mi)",
+        "url": "https://www.instagram.com/explore/locations/140997735926779/"
+      }
+    ]
+  },
+  {
+    "id": "athens-parthenon",
+    "matched_place_id": null,
+    "name": "Parthenon",
+    "city_slug": "athens",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Koukaki & Kolonaki",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 37.971538,
+    "lon": 23.7267,
+    "buzz_score": 84,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 75,
+    "total_views": 135047,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"10 Places You Must Visit In Athens\"",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelyfeapp",
+        "metric_label": "40.9K views",
+        "age": "2mo ago",
+        "excerpt": "10 Places You Must Visit In Athens #athens #acropolis #parthenon #plaka #thingstodoinathens",
+        "url": "https://www.tiktok.com/@travelyfeapp/video/7699159132821146887"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Abby and Gaz",
+        "metric_label": "60.6K views",
+        "age": "4w ago",
+        "excerpt": "Our First Time in Athens 🇬🇷 (The Itinerary We Wish We Had)",
+        "url": "https://www.youtube.com/watch?v=cLlnnrh1P8M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Koukaki & Kolonaki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Koukaki & Kolonaki (Ακρόπολη Αθηνών)",
+        "url": "https://www.instagram.com/explore/locations/2031738283714671/"
+      }
+    ]
+  },
+  {
+    "id": "athens-grecce",
+    "matched_place_id": null,
+    "name": "Grecce",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Plaka & Syntagma",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.97517,
+    "lon": 23.731864,
+    "buzz_score": 83,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 206,
+    "total_views": 84283,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Plaka & Syntagma.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 28,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Greece and Beyond",
+        "metric_label": "4.5K views",
+        "age": "4w ago",
+        "excerpt": "4 Days in Athens, The Perfect Athens Itinerary (By a Local)",
+        "url": "https://www.youtube.com/watch?v=xJJ4y_y0n-0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Plaka & Syntagma",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Plaka & Syntagma (0.2mi · Athens, Greece)",
+        "url": "https://www.instagram.com/explore/locations/258581407589078/"
+      }
+    ]
+  },
+  {
+    "id": "athens-odeon-of-herodes-atticus",
+    "matched_place_id": null,
+    "name": "Odeon of Herodes Atticus",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Koukaki & Kolonaki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.970761,
+    "lon": 23.724609,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 170,
+    "total_views": 73197,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Koukaki & Kolonaki.",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 27,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Unprofessional Travellers",
+        "metric_label": "6K views",
+        "age": "4w ago",
+        "excerpt": "10 Things We Wish We Knew Before Visiting Athens Greece !",
+        "url": "https://www.youtube.com/watch?v=-Bxxf5kqwhU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Koukaki & Kolonaki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Koukaki & Kolonaki (Dionysiou Areopagitou)",
+        "url": "https://www.instagram.com/explore/locations/116554628392116/"
+      }
+    ]
+  },
+  {
+    "id": "athens-psiri-underneath-acropolis",
+    "matched_place_id": null,
+    "name": "Psiri (Underneath Acropolis)",
+    "city_slug": "athens",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 37.978326,
+    "lon": 23.724934,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Psyrri & Monastiraki.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (<0.1mi · Athens, Greece)",
+        "url": "https://www.instagram.com/explore/locations/152671068116906/"
+      }
+    ]
+  },
+  {
+    "id": "athens-acropolis-hill-hotel",
+    "matched_place_id": null,
+    "name": "Acropolis Hill Hotel",
+    "city_slug": "athens",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Koukaki & Kolonaki",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 37.966952,
+    "lon": 23.723314,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Koukaki & Kolonaki.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Koukaki & Kolonaki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Koukaki & Kolonaki (7, Mouson Street)",
+        "url": "https://www.instagram.com/explore/locations/172935416112007/"
+      }
+    ]
+  },
+  {
+    "id": "athens-acropolis-museum",
+    "matched_place_id": null,
+    "name": "Acropolis Museum",
+    "city_slug": "athens",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "Koukaki & Kolonaki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 37.968495,
+    "lon": 23.728498,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Koukaki & Kolonaki.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Koukaki & Kolonaki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Koukaki & Kolonaki (Διονυσίου Αρεοπαγίτου 15)",
+        "url": "https://www.instagram.com/explore/locations/205743572267/"
+      }
+    ]
+  },
+  {
+    "id": "athens-visit-the-parthenon",
+    "matched_place_id": null,
+    "name": "Visit The Parthenon",
+    "city_slug": "athens",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Plaka & Syntagma",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 37.971538,
+    "lon": 23.7267,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Plaka & Syntagma.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Plaka & Syntagma",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Plaka & Syntagma (0.3mi · Acropolis hill)",
+        "url": "https://www.instagram.com/explore/locations/2031738283714671/"
+      }
+    ]
+  },
+  {
+    "id": "athens-funky-panda",
+    "matched_place_id": null,
+    "name": "Funky Panda",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.977702,
+    "lon": 23.72519,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Psyrri & Monastiraki.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (<0.1mi · Οδός Μιαούλη 15Α, Ψυρρή, Αθήνα)",
+        "url": "https://www.instagram.com/explore/locations/100482882614878/"
+      }
+    ]
+  },
+  {
+    "id": "athens-ancient-agora-of-athens",
+    "matched_place_id": null,
+    "name": "Ancient Agora of Athens",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Koukaki & Kolonaki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.974608,
+    "lon": 23.721446,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Koukaki & Kolonaki.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Koukaki & Kolonaki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Koukaki & Kolonaki (Αδριανού)",
+        "url": "https://www.instagram.com/explore/locations/138582939493407/"
+      }
+    ]
+  },
+  {
+    "id": "athens-hyper-astro-bar",
+    "matched_place_id": null,
+    "name": "Hyper Astro Bar",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.976796,
+    "lon": 23.726317,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Psyrri & Monastiraki.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (<0.1mi · Ερμού 78 & Αθηνάς 2)",
+        "url": "https://www.instagram.com/explore/locations/107267838337613/"
+      }
+    ]
+  },
+  {
+    "id": "athens-aforathens",
+    "matched_place_id": null,
+    "name": "AforAthens",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.976853,
+    "lon": 23.725866,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Psyrri & Monastiraki.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (<0.1mi · 2-4, Miaouli Str., Monastiraki)",
+        "url": "https://www.instagram.com/explore/locations/162170583876268/"
+      }
+    ]
+  },
+  {
+    "id": "athens-monastiraki-athens-attiki",
+    "matched_place_id": null,
+    "name": "Monastiraki Athens Attiki-",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Psyrri & Monastiraki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 37.976473,
+    "lon": 23.725978,
+    "buzz_score": 58,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Psyrri & Monastiraki.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Psyrri & Monastiraki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Psyrri & Monastiraki (<0.1mi · Monastiraki)",
+        "url": "https://www.instagram.com/explore/locations/587453078043686/"
+      }
+    ]
+  },
+  {
+    "id": "athens-the-parthenon",
+    "matched_place_id": null,
+    "name": "The Parthenon",
+    "city_slug": "athens",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Plaka & Syntagma",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 37.971714,
+    "lon": 23.730365,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 61,
+    "total_views": 29400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Plaka & Syntagma.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#23 in Plaka & Syntagma",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Plaka & Syntagma (<0.1mi · Διονυσίου Αεροπαγίου 15)",
+        "url": "https://www.instagram.com/explore/locations/459823754041534/"
+      }
+    ]
+  },
+  {
+    "id": "athens-georgiou-stavrou-2",
+    "matched_place_id": null,
+    "name": "Georgiou Stavrou 2",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Athens",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 37.981769,
+    "lon": 23.729588,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 79578,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"🇯🇵 Athens’ new spot for handmade mochi & matcha! 🍵 This Japanese-inspired café near Kotzia Sq…\"",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@athen_food_explorer",
+        "metric_label": "79.6K views",
+        "age": "3w ago",
+        "excerpt": "🇯🇵 Athens’ new spot for handmade mochi & matcha! 🍵 This Japanese-inspired café near Kotzia Square has just opened a few weeks ago…",
+        "url": "https://www.tiktok.com/@athen_food_explorer/video/7717406887997738262"
+      }
+    ]
+  },
+  {
+    "id": "athens-miltiadou-22",
+    "matched_place_id": null,
+    "name": "Miltiadou 22",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Athens",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 38.058163,
+    "lon": 23.8029,
+    "buzz_score": 49,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 269025,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"🍯New food spot in the center of Athens 🆕 The signature dish is crispy filo pastry filled with…\"",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@athen_food_explorer",
+        "metric_label": "269K views",
+        "age": "5mo ago",
+        "excerpt": "🍯New food spot in the center of Athens 🆕 The signature dish is crispy filo pastry filled with feta, topped with Greek honey and s…",
+        "url": "https://www.tiktok.com/@athen_food_explorer/video/7672851062583266582"
+      }
+    ]
+  },
+  {
+    "id": "athens-stadiou-44",
+    "matched_place_id": null,
+    "name": "Stadiou 44",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "street",
+    "neighborhood": "Athens",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 37.981463,
+    "lon": 23.730558,
+    "buzz_score": 49,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 79857,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"A new spot has arrived in the heart of Athens @stoa 🇬🇷 Set inside the historic Arsakeio compl…\"",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@athen_food_explorer",
+        "metric_label": "79.9K views",
+        "age": "3mo ago",
+        "excerpt": "A new spot has arrived in the heart of Athens @stoa 🇬🇷 Set inside the historic Arsakeio complex, once home to a pioneering school…",
+        "url": "https://www.tiktok.com/@athen_food_explorer/video/7694285722320227606"
+      }
+    ]
+  },
+  {
+    "id": "athens-72h-bakery",
+    "matched_place_id": null,
+    "name": "72H bakery",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Athens",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 37.975259,
+    "lon": 23.731251,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 112800,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"my honest opinion on all the tiktok viral spots in athens, greece 🇬🇷 📍tylixto 📍lukumades 📍72H…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelinwithlina",
+        "metric_label": "112.8K views",
+        "age": "3mo ago",
+        "excerpt": "my honest opinion on all the tiktok viral spots in athens, greece 🇬🇷 📍tylixto 📍lukumades 📍72H bakery 📍ekiben kitchen 📍orizontes l…",
+        "url": "https://www.tiktok.com/@travelinwithlina/video/7688811334527438093"
+      }
+    ]
+  },
+  {
+    "id": "athens-o-thanasis",
+    "matched_place_id": null,
+    "name": "O Thanasis",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "street",
+    "neighborhood": "Monastiraki",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 37.976265,
+    "lon": 23.727069,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 112800,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"my honest opinion on all the tiktok viral spots in athens, greece 🇬🇷 📍tylixto 📍lukumades 📍72H…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelinwithlina",
+        "metric_label": "112.8K views",
+        "age": "3mo ago",
+        "excerpt": "my honest opinion on all the tiktok viral spots in athens, greece 🇬🇷 📍tylixto 📍lukumades 📍72H bakery 📍ekiben kitchen 📍orizontes l…",
+        "url": "https://www.tiktok.com/@travelinwithlina/video/7688811334527438093"
+      }
+    ]
+  },
+  {
+    "id": "athens-ekiben-kitchen",
+    "matched_place_id": null,
+    "name": "ekiben kitchen",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Athens",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 37.973834,
+    "lon": 23.732706,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 112800,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"my honest opinion on all the tiktok viral spots in athens, greece 🇬🇷 📍tylixto 📍lukumades 📍72H…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travelinwithlina",
+        "metric_label": "112.8K views",
+        "age": "3mo ago",
+        "excerpt": "my honest opinion on all the tiktok viral spots in athens, greece 🇬🇷 📍tylixto 📍lukumades 📍72H bakery 📍ekiben kitchen 📍orizontes l…",
+        "url": "https://www.tiktok.com/@travelinwithlina/video/7688811334527438093"
+      }
+    ]
+  },
+  {
+    "id": "athens-ioannou-drosopoulou-73",
+    "matched_place_id": null,
+    "name": "Ioánnou Drosopoúlou 73",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Athens",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 38.001143,
+    "lon": 23.734772,
+    "buzz_score": 45,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 57891,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"A new cafe in Athens that’s perfect for studying & creating ☕️ I honestly wanted to gatekeep…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@athen_food_explorer",
+        "metric_label": "57.9K views",
+        "age": "3mo ago",
+        "excerpt": "A new cafe in Athens that’s perfect for studying & creating ☕️ I honestly wanted to gatekeep this place because I already know it…",
+        "url": "https://www.tiktok.com/@athen_food_explorer/video/7690591367327780118"
+      }
+    ]
+  },
+  {
+    "id": "athens-miaouli-27",
+    "matched_place_id": null,
+    "name": "Miaouli 27",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Athens",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 37.976739,
+    "lon": 23.725687,
+    "buzz_score": 45,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 29738,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"4 more must-try bakeries in Athens! 🇬🇷 All under €3.50 🥐 Including another hidden neighbourho…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@foodietravellersguide",
+        "metric_label": "29.7K views",
+        "age": "2mo ago",
+        "excerpt": "4 more must-try bakeries in Athens! 🇬🇷 All under €3.50 🥐 Including another hidden neighbourhood bakery that doesn’t even have a n…",
+        "url": "https://www.tiktok.com/@foodietravellersguide/video/7705896046659996950"
+      }
+    ]
+  },
+  {
+    "id": "athens-pesmazoglou-3",
+    "matched_place_id": null,
+    "name": "Pesmazoglou 3",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Athens",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 37.98086,
+    "lon": 23.73056,
+    "buzz_score": 45,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 29738,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"4 more must-try bakeries in Athens! 🇬🇷 All under €3.50 🥐 Including another hidden neighbourho…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@foodietravellersguide",
+        "metric_label": "29.7K views",
+        "age": "2mo ago",
+        "excerpt": "4 more must-try bakeries in Athens! 🇬🇷 All under €3.50 🥐 Including another hidden neighbourhood bakery that doesn’t even have a n…",
+        "url": "https://www.tiktok.com/@foodietravellersguide/video/7705896046659996950"
+      }
+    ]
+  },
+  {
+    "id": "athens-ithomis-28",
+    "matched_place_id": null,
+    "name": "Ithomis 28",
+    "city_slug": "athens",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Athens",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 37.98646,
+    "lon": 23.667395,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 35518,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"🍞MUST VISIT Bakery in Athens 🥖 One of my favorite bakeries is a bit outside the city center i…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@athen_food_explorer",
+        "metric_label": "35.5K views",
+        "age": "5mo ago",
+        "excerpt": "🍞MUST VISIT Bakery in Athens 🥖 One of my favorite bakeries is a bit outside the city center in Chalandri - and honestly, it feels…",
+        "url": "https://www.tiktok.com/@athen_food_explorer/video/7664951671553871126"
+      }
+    ]
+  }
+]

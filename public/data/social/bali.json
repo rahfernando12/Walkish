@@ -1,0 +1,2580 @@
+[
+  {
+    "id": "bali-ubud-palace",
+    "matched_place_id": null,
+    "name": "Ubud Palace",
+    "city_slug": "bali",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Ubud Center",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -8.506741,
+    "lon": 115.26236,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 341521,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 44,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@jaystravelvlogs",
+        "metric_label": "204K views",
+        "age": "2mo ago",
+        "excerpt": "☕ Poh Gading Cafe Guide from Ubud 🇮🇩 A waterfall café hidden in the greenery of Kemenuh, just outside Ubud. 📍 Where It Is Poh Gad…",
+        "url": "https://www.tiktok.com/@jaystravelvlogs/video/7704737049244355848"
+      },
+      {
+        "platform": "youtube",
+        "handle": "villabuddy",
+        "metric_label": "15.7K views",
+        "age": "8mo ago",
+        "excerpt": "Ubud Bali Food Tour: You Can’t Miss This!",
+        "url": "https://www.youtube.com/watch?v=g1qXpU5KjV0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (<0.1mi · Jalan Raya Ubud)",
+        "url": "https://www.instagram.com/explore/locations/426558154110366/"
+      }
+    ]
+  },
+  {
+    "id": "bali-denpasar",
+    "matched_place_id": null,
+    "name": "Denpasar",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.65,
+    "lon": 115.217,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 232,
+    "total_views": 323948,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"🇮🇩 TRYING TRADITIONAL BALINESE SNACKS… AND THE LAST ONE?! 😂 One of my favourite things about…\"",
+    "score_breakdown": {
+      "volume": 44,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@balihints",
+        "metric_label": "195.9K views",
+        "age": "2mo ago",
+        "excerpt": "20 menitan dari canggu, design bangunannya cakepp bgt! makanan nya juga enak 👌 kita saranin reservasi dulu yaa kalo mau kesini bt…",
+        "url": "https://www.tiktok.com/@balihints/video/7704572197246930197"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jin Travels",
+        "metric_label": "27.8K views",
+        "age": "4w ago",
+        "excerpt": "3 days in Canggu Bali | Cafes, beaches, shops, sound bath and beautiful sunset | Bali vlog",
+        "url": "https://www.youtube.com/watch?v=TCUMLqxq3_M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@chadandmiaofficial",
+        "metric_label": "12K views",
+        "age": "3mo ago",
+        "excerpt": "🇮🇩 TRYING TRADITIONAL BALINESE SNACKS… AND THE LAST ONE?! 😂 One of my favourite things about living in Bali is getting to try all…",
+        "url": "https://www.instagram.com/reel/Dd7tFJxhWum/"
+      }
+    ]
+  },
+  {
+    "id": "bali-pantai-batu-bolong-kuta-utara",
+    "matched_place_id": null,
+    "name": "Pantai Batu Bolong Kuta Utara",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.659482,
+    "lon": 115.130114,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 454483,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Canggu & Berawa.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@balihints",
+        "metric_label": "195.9K views",
+        "age": "2mo ago",
+        "excerpt": "20 menitan dari canggu, design bangunannya cakepp bgt! makanan nya juga enak 👌 kita saranin reservasi dulu yaa kalo mau kesini bt…",
+        "url": "https://www.tiktok.com/@balihints/video/7704572197246930197"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "149.3K views",
+        "age": "4w ago",
+        "excerpt": "3 Days in Bali Vlog 🇮🇩 Best Food, Canggu Cafes, Beaches & Luxury Villa | Bali Travel Guide 2026",
+        "url": "https://www.youtube.com/watch?v=8eM4FZpGJ8s"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (0.5mi · Denpasar, Bali, Indonesia)",
+        "url": "https://www.instagram.com/explore/locations/1269463223078362/"
+      }
+    ]
+  },
+  {
+    "id": "bali-peliatan-royal-palace",
+    "matched_place_id": null,
+    "name": "Peliatan Royal Palace",
+    "city_slug": "bali",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Ubud Center",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -8.506847,
+    "lon": 115.262497,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 405866,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@frameofbali",
+        "metric_label": "181.2K views",
+        "age": "6w ago",
+        "excerpt": "Discover 5 magical places in Bali that will take your breath away! From sacred temples and lush green landscapes to hidden gems s…",
+        "url": "https://www.tiktok.com/@frameofbali/video/7710160175960739080"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Two Roaming Souls - Jake & Emily",
+        "metric_label": "107K views",
+        "age": "4w ago",
+        "excerpt": "Best Things To Do In Ubud, Bali, Indonesia (OUR TOP 10)",
+        "url": "https://www.youtube.com/watch?v=qX81WsSflxQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (<0.1mi · Jalan Raya Ubud, Ubud)",
+        "url": "https://www.instagram.com/explore/locations/1046931825514753/"
+      }
+    ]
+  },
+  {
+    "id": "bali-finns-beach-club",
+    "matched_place_id": null,
+    "name": "Finns Beach Club",
+    "city_slug": "bali",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -8.666821,
+    "lon": 115.139515,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 268,
+    "total_views": 373231,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Canggu & Berawa.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@balihints",
+        "metric_label": "195.9K views",
+        "age": "2mo ago",
+        "excerpt": "20 menitan dari canggu, design bangunannya cakepp bgt! makanan nya juga enak 👌 kita saranin reservasi dulu yaa kalo mau kesini bt…",
+        "url": "https://www.tiktok.com/@balihints/video/7704572197246930197"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Daily Nibbles",
+        "metric_label": "68.1K views",
+        "age": "4w ago",
+        "excerpt": "BALI VLOG 🌴 | café hopping, best food, matcha & coffee, beach clubs, island days, and many more ✨",
+        "url": "https://www.youtube.com/watch?v=ciGde2oZnoQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (1mi · Jalan Pantai Berawa)",
+        "url": "https://www.instagram.com/explore/locations/202215029814214/"
+      }
+    ]
+  },
+  {
+    "id": "bali-warung-babi-guling-ibu-oka",
+    "matched_place_id": null,
+    "name": "Warung Babi Guling Ibu Oka",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "street",
+    "neighborhood": "Ubud",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": -8.505755,
+    "lon": 115.264345,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 5,
+    "video_count": 5,
+    "total_views": 629097,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Ada yang baru di Bali! Coconut affogato bowl yang hype di luar sekarang ada disini✨ Selain so…\"",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@balihints",
+        "metric_label": "477.7K views",
+        "age": "3mo ago",
+        "excerpt": "Ada yang baru di Bali! Coconut affogato bowl yang hype di luar sekarang ada disini✨ Selain sorbet kelapa, bisa pilih gelato vanil…",
+        "url": "https://www.tiktok.com/@balihints/video/7686742433371131156"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Two Roaming Souls - Jake & Emily",
+        "metric_label": "107K views",
+        "age": "4w ago",
+        "excerpt": "Best Things To Do In Ubud, Bali, Indonesia (OUR TOP 10)",
+        "url": "https://www.youtube.com/watch?v=qX81WsSflxQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@cao0o",
+        "metric_label": "276 likes",
+        "age": "4mo ago",
+        "excerpt": "Bali trip = incomplete without a proper babi guling crawl. 🐷🔥🌴 We tried 8 different spots across Bali 😍 from ridiculously crispy…",
+        "url": "https://www.instagram.com/p/Dc9-cctidqV/"
+      }
+    ]
+  },
+  {
+    "id": "bali-this-is-bali",
+    "matched_place_id": null,
+    "name": "This Is Bali",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ubud Center",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.506777,
+    "lon": 115.262526,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 532242,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@frameofbali",
+        "metric_label": "181.2K views",
+        "age": "6w ago",
+        "excerpt": "Discover 5 magical places in Bali that will take your breath away! From sacred temples and lush green landscapes to hidden gems s…",
+        "url": "https://www.tiktok.com/@frameofbali/video/7710160175960739080"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Karyl",
+        "metric_label": "254.4K views",
+        "age": "4w ago",
+        "excerpt": "BALI VLOG 🌴 5 Days in UBUD | Best Places to Visit, Cafes, Hidden Gems & More",
+        "url": "https://www.youtube.com/watch?v=qEdpMwA9wl4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (<0.1mi · Jl. Goutama No.2, Ubud, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571)",
+        "url": "https://www.instagram.com/explore/locations/1275267035671084/"
+      }
+    ]
+  },
+  {
+    "id": "bali-pasar-ubud",
+    "matched_place_id": null,
+    "name": "Pasar Ubud",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ubud Center",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.506771,
+    "lon": 115.262528,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 321931,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@jaystravelvlogs",
+        "metric_label": "204K views",
+        "age": "2mo ago",
+        "excerpt": "☕ Poh Gading Cafe Guide from Ubud 🇮🇩 A waterfall café hidden in the greenery of Kemenuh, just outside Ubud. 📍 Where It Is Poh Gad…",
+        "url": "https://www.tiktok.com/@jaystravelvlogs/video/7704737049244355848"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Bucket List Travellers",
+        "metric_label": "17.1K views",
+        "age": "10mo ago",
+        "excerpt": "Why Ubud is a Foodie Paradise in Bali! | Ubud Food Tour",
+        "url": "https://www.youtube.com/watch?v=s5xSNtV5vjI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (<0.1mi · Jalan Raya Ubud)",
+        "url": "https://www.instagram.com/explore/locations/1414575385426094/"
+      }
+    ]
+  },
+  {
+    "id": "bali-canggu-beach-bali",
+    "matched_place_id": null,
+    "name": "Canggu Beach Bali",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.660991,
+    "lon": 115.13213,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 294494,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Canggu & Berawa.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@balihints",
+        "metric_label": "195.9K views",
+        "age": "2mo ago",
+        "excerpt": "20 menitan dari canggu, design bangunannya cakepp bgt! makanan nya juga enak 👌 kita saranin reservasi dulu yaa kalo mau kesini bt…",
+        "url": "https://www.tiktok.com/@balihints/video/7704572197246930197"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Sara Isabelle Allen",
+        "metric_label": "6.2K views",
+        "age": "4w ago",
+        "excerpt": "What To Do in Bali 🇮🇩 | Canggu Itinerary (Cafés, Spa & Hidden Gems)",
+        "url": "https://www.youtube.com/watch?v=P_mwfE1hJP4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (0.5mi · Jl. Pantai Batu Bolong, Tabanan)",
+        "url": "https://www.instagram.com/explore/locations/244509202278404/"
+      }
+    ]
+  },
+  {
+    "id": "bali-tegalalang-rice-terrace",
+    "matched_place_id": null,
+    "name": "Tegalalang Rice Terrace",
+    "city_slug": "bali",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Ubud Center",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -8.506875,
+    "lon": 115.262358,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 306314,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@jaystravelvlogs",
+        "metric_label": "204K views",
+        "age": "2mo ago",
+        "excerpt": "☕ Poh Gading Cafe Guide from Ubud 🇮🇩 A waterfall café hidden in the greenery of Kemenuh, just outside Ubud. 📍 Where It Is Poh Gad…",
+        "url": "https://www.tiktok.com/@jaystravelvlogs/video/7704737049244355848"
+      },
+      {
+        "platform": "youtube",
+        "handle": "sundays with anna",
+        "metric_label": "18.3K views",
+        "age": "4w ago",
+        "excerpt": "Ultimate Bali Food Tour: 20 Best Cafes in Uluwatu, Canggu & Ubud (2026)",
+        "url": "https://www.youtube.com/watch?v=imJ3kPM6X24"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/1087958164597822/"
+      }
+    ]
+  },
+  {
+    "id": "bali-canguu",
+    "matched_place_id": null,
+    "name": "Canguu",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.659115,
+    "lon": 115.130657,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 280760,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Canggu & Berawa.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@balihints",
+        "metric_label": "195.9K views",
+        "age": "2mo ago",
+        "excerpt": "20 menitan dari canggu, design bangunannya cakepp bgt! makanan nya juga enak 👌 kita saranin reservasi dulu yaa kalo mau kesini bt…",
+        "url": "https://www.tiktok.com/@balihints/video/7704572197246930197"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Island Ride 4K",
+        "metric_label": "821 views",
+        "age": "4w ago",
+        "excerpt": "Top10 Restaurants Canggu Bali 2026 Final",
+        "url": "https://www.youtube.com/watch?v=sGrWo0dZCA0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (0.5mi · Badung, Bali, Indonesia)",
+        "url": "https://www.instagram.com/explore/locations/341036602645853/"
+      }
+    ]
+  },
+  {
+    "id": "bali-kingsway-bali",
+    "matched_place_id": null,
+    "name": "Kingsway Bali",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seminyak",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.690907,
+    "lon": 115.1678,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 225904,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@celinelinarte",
+        "metric_label": "44.4K views",
+        "age": "5mo ago",
+        "excerpt": "My Bali musts for when I’m in town 🤭🇮🇩 Here’s my Bali travel guide- mostly food but also spa! Menega Cafe in Jimbaran • Bodyworks…",
+        "url": "https://www.tiktok.com/@celinelinarte/video/7670232625641950478"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Daily Nibbles",
+        "metric_label": "68.1K views",
+        "age": "4w ago",
+        "excerpt": "BALI VLOG 🌴 | café hopping, best food, matcha & coffee, beach clubs, island days, and many more ✨",
+        "url": "https://www.youtube.com/watch?v=ciGde2oZnoQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (<0.1mi · Jl. Raya Seminyak No. 52)",
+        "url": "https://www.instagram.com/explore/locations/105892395157492/"
+      }
+    ]
+  },
+  {
+    "id": "bali-bali-joe-bar",
+    "matched_place_id": null,
+    "name": "Bali Joe Bar",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Seminyak",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.692526,
+    "lon": 115.159946,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 137158,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@transresortbali",
+        "metric_label": "2.1K views",
+        "age": "5mo ago",
+        "excerpt": "𝙏𝙝𝙚 𝘿𝙧𝙚𝙖𝙢𝙞𝙚𝙨𝙩 𝙃𝙤𝙩𝙚𝙡 𝙍𝙤𝙤𝙛𝙩𝙤𝙥 𝙞𝙣 𝙎𝙚𝙢𝙞𝙣𝙮𝙖𝙠🍸 Crafted for golden sunsets and unforgettable moments #TheTransResortBali #hotelbar #the1…",
+        "url": "https://www.tiktok.com/@transresortbali/video/7665285016876059924"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Bec & Matt Adventures",
+        "metric_label": "17.4K views",
+        "age": "4w ago",
+        "excerpt": "We Review & Rate food places in Legian & Seminyak Bali",
+        "url": "https://www.youtube.com/watch?v=Ei2EqkvNYaE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (0.6mi · Jalan Abimanyu, Denpasar, Bali, Indonesia)",
+        "url": "https://www.instagram.com/explore/locations/1862461573854555/"
+      }
+    ]
+  },
+  {
+    "id": "bali-legian",
+    "matched_place_id": null,
+    "name": "Legian",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seminyak",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.7038,
+    "lon": 115.1689,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 220,
+    "total_views": 111898,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"We Review & Rate food places in Legian & Seminyak Bali\"",
+    "score_breakdown": {
+      "volume": 44,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sunislandbali",
+        "metric_label": "6K views",
+        "age": "3mo ago",
+        "excerpt": "Legian is known for what happens after dark, but the evening starts earlier at Skylight Rooftop Bar. Arrive before sunset, get se…",
+        "url": "https://www.tiktok.com/@sunislandbali/video/7688288240058666261"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Bec & Matt Adventures",
+        "metric_label": "17.4K views",
+        "age": "4w ago",
+        "excerpt": "We Review & Rate food places in Legian & Seminyak Bali",
+        "url": "https://www.youtube.com/watch?v=Ei2EqkvNYaE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (0.9mi · Bali, Indonesia., Legian, Kuta, Badung)",
+        "url": "https://www.instagram.com/explore/locations/204881103041108/"
+      }
+    ]
+  },
+  {
+    "id": "bali-pura-desa-adat-seminyak",
+    "matched_place_id": null,
+    "name": "Pura desa adat Seminyak",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seminyak",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.6911,
+    "lon": 115.167872,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 221313,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@livinglingmanstyle",
+        "metric_label": "115.7K views",
+        "age": "5mo ago",
+        "excerpt": "✨ Bread Yard, Seminyak ✨ Safe to say this place lived up to the hype. 🥐🤍 From the fresh pastries to the delicious meals, every bi…",
+        "url": "https://www.tiktok.com/@livinglingmanstyle/video/7667049360189820167"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Bec & Matt Adventures",
+        "metric_label": "17.4K views",
+        "age": "4w ago",
+        "excerpt": "We Review & Rate food places in Legian & Seminyak Bali",
+        "url": "https://www.youtube.com/watch?v=Ei2EqkvNYaE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (<0.1mi · Badung, Bali, Indonesia)",
+        "url": "https://www.instagram.com/explore/locations/108737966138804/"
+      }
+    ]
+  },
+  {
+    "id": "bali-the-dusty-cafe",
+    "matched_place_id": null,
+    "name": "The Dusty Cafe",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Seminyak",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": -8.691573,
+    "lon": 115.163717,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 158450,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@celinelinarte",
+        "metric_label": "44.4K views",
+        "age": "5mo ago",
+        "excerpt": "My Bali musts for when I’m in town 🤭🇮🇩 Here’s my Bali travel guide- mostly food but also spa! Menega Cafe in Jimbaran • Bodyworks…",
+        "url": "https://www.tiktok.com/@celinelinarte/video/7670232625641950478"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Bec & Matt Adventures",
+        "metric_label": "17.4K views",
+        "age": "4w ago",
+        "excerpt": "We Review & Rate food places in Legian & Seminyak Bali",
+        "url": "https://www.youtube.com/watch?v=Ei2EqkvNYaE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (0.3mi)",
+        "url": "https://www.instagram.com/explore/locations/803658299666204/"
+      }
+    ]
+  },
+  {
+    "id": "bali-pantai-double-six-seminyak-bali",
+    "matched_place_id": null,
+    "name": "Pantai Double Six Seminyak Bali",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seminyak",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.692944,
+    "lon": 115.167945,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 104528,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@transresortbali",
+        "metric_label": "2.1K views",
+        "age": "5mo ago",
+        "excerpt": "𝙏𝙝𝙚 𝘿𝙧𝙚𝙖𝙢𝙞𝙚𝙨𝙩 𝙃𝙤𝙩𝙚𝙡 𝙍𝙤𝙤𝙛𝙩𝙤𝙥 𝙞𝙣 𝙎𝙚𝙢𝙞𝙣𝙮𝙖𝙠🍸 Crafted for golden sunsets and unforgettable moments #TheTransResortBali #hotelbar #the1…",
+        "url": "https://www.tiktok.com/@transresortbali/video/7665285016876059924"
+      },
+      {
+        "platform": "youtube",
+        "handle": "The Curious Travel Couple",
+        "metric_label": "1.6K views",
+        "age": "4w ago",
+        "excerpt": "Bali's Most Instagrammable Cafes 🇮🇩 (Worth the Hype?)",
+        "url": "https://www.youtube.com/watch?v=0lacBhcj4WU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (0.1mi · Seminyak Bali)",
+        "url": "https://www.instagram.com/explore/locations/107244184643144/"
+      }
+    ]
+  },
+  {
+    "id": "bali-jl-seminyak",
+    "matched_place_id": null,
+    "name": "JL. Seminyak",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seminyak",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.690228,
+    "lon": 115.167594,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 207,
+    "total_views": 99358,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@transresortbali",
+        "metric_label": "2.1K views",
+        "age": "5mo ago",
+        "excerpt": "𝙏𝙝𝙚 𝘿𝙧𝙚𝙖𝙢𝙞𝙚𝙨𝙩 𝙃𝙤𝙩𝙚𝙡 𝙍𝙤𝙤𝙛𝙩𝙤𝙥 𝙞𝙣 𝙎𝙚𝙢𝙞𝙣𝙮𝙖𝙠🍸 Crafted for golden sunsets and unforgettable moments #TheTransResortBali #hotelbar #the1…",
+        "url": "https://www.tiktok.com/@transresortbali/video/7665285016876059924"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Bec & Matt Adventures",
+        "metric_label": "17.4K views",
+        "age": "4w ago",
+        "excerpt": "We Review & Rate food places in Legian & Seminyak Bali",
+        "url": "https://www.youtube.com/watch?v=Ei2EqkvNYaE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (<0.1mi · jln raya seminyak no 65)",
+        "url": "https://www.instagram.com/explore/locations/269488886419628/"
+      }
+    ]
+  },
+  {
+    "id": "bali-penny-lane",
+    "matched_place_id": null,
+    "name": "Penny Lane",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Canggu",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.65354,
+    "lon": 115.130582,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 99,
+    "total_views": 239547,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Bali's Most Instagrammable Cafes 🇮🇩 (Worth the Hype?)\"",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@balihints",
+        "metric_label": "195.9K views",
+        "age": "2mo ago",
+        "excerpt": "20 menitan dari canggu, design bangunannya cakepp bgt! makanan nya juga enak 👌 kita saranin reservasi dulu yaa kalo mau kesini bt…",
+        "url": "https://www.tiktok.com/@balihints/video/7704572197246930197"
+      },
+      {
+        "platform": "youtube",
+        "handle": "The Curious Travel Couple",
+        "metric_label": "1.6K views",
+        "age": "4w ago",
+        "excerpt": "Bali's Most Instagrammable Cafes 🇮🇩 (Worth the Hype?)",
+        "url": "https://www.youtube.com/watch?v=0lacBhcj4WU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (0.2mi · Jalan Munduk Catu No.9, Canggu, North Kuta, Badung Regency)",
+        "url": "https://www.instagram.com/explore/locations/111028630254918/"
+      }
+    ]
+  },
+  {
+    "id": "bali-puri-saren-agung-royal-palace",
+    "matched_place_id": null,
+    "name": "Puri Saren Agung Royal Palace",
+    "city_slug": "bali",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Ubud Center",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -8.506747,
+    "lon": 115.263088,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 112,
+    "total_views": 153352,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@shameowww",
+        "metric_label": "46.9K views",
+        "age": "5mo ago",
+        "excerpt": "New hangout spot in Ubud! If you are sesame lover like mine, definitely have to try their onde onde drink🤤 📍 3B, Ubud #bakerbutch…",
+        "url": "https://www.tiktok.com/@shameowww/video/7672998556021869845"
+      },
+      {
+        "platform": "youtube",
+        "handle": "sundays with anna",
+        "metric_label": "18.3K views",
+        "age": "4w ago",
+        "excerpt": "Ultimate Bali Food Tour: 20 Best Cafes in Uluwatu, Canggu & Ubud (2026)",
+        "url": "https://www.youtube.com/watch?v=imJ3kPM6X24"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/166912620551912/"
+      }
+    ]
+  },
+  {
+    "id": "bali-echo-beach-bali",
+    "matched_place_id": null,
+    "name": "Echo Beach Bali",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.655373,
+    "lon": 115.125265,
+    "buzz_score": 83,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 194,
+    "total_views": 103362,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Canggu & Berawa.",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 29,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Jin Travels",
+        "metric_label": "27.8K views",
+        "age": "4w ago",
+        "excerpt": "3 days in Canggu Bali | Cafes, beaches, shops, sound bath and beautiful sunset | Bali vlog",
+        "url": "https://www.youtube.com/watch?v=TCUMLqxq3_M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (0.6mi · Tabanan)",
+        "url": "https://www.instagram.com/explore/locations/104074896385752/"
+      }
+    ]
+  },
+  {
+    "id": "bali-puri-seminyak-art-and-culture",
+    "matched_place_id": null,
+    "name": "Puri Seminyak Art and Culture",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seminyak",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.69176,
+    "lon": 115.168016,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 194,
+    "total_views": 77208,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 28,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "The Curious Travel Couple",
+        "metric_label": "1.6K views",
+        "age": "4w ago",
+        "excerpt": "Bali's Most Instagrammable Cafes 🇮🇩 (Worth the Hype?)",
+        "url": "https://www.youtube.com/watch?v=0lacBhcj4WU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (<0.1mi · Jln Raya Seminyak No.46,Br seminyak)",
+        "url": "https://www.instagram.com/explore/locations/128586367189599/"
+      }
+    ]
+  },
+  {
+    "id": "bali-alternative-beach-canggu",
+    "matched_place_id": null,
+    "name": "Alternative Beach Canggu",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.65995,
+    "lon": 115.13358,
+    "buzz_score": 71,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Canggu & Berawa.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (<0.1mi · Jalan Pantai Batu Bolong no. 78, Canggu)",
+        "url": "https://www.instagram.com/explore/locations/1991982024167282/"
+      }
+    ]
+  },
+  {
+    "id": "bali-blue-karma-secrets",
+    "matched_place_id": null,
+    "name": "Blue Karma Secrets",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seminyak",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.691772,
+    "lon": 115.167384,
+    "buzz_score": 71,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (<0.1mi · Jalan Raya Seminyak, Gg Bima 2)",
+        "url": "https://www.instagram.com/explore/locations/203955989733816/"
+      }
+    ]
+  },
+  {
+    "id": "bali-ubdo",
+    "matched_place_id": null,
+    "name": "Ubdo",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ubud Center",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.507082,
+    "lon": 115.26259,
+    "buzz_score": 71,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/112581005492830/"
+      }
+    ]
+  },
+  {
+    "id": "bali-night-markets-ubud",
+    "matched_place_id": null,
+    "name": "Night Markets ubud",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ubud Center",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.507553,
+    "lon": 115.263291,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/1818920281498132/"
+      }
+    ]
+  },
+  {
+    "id": "bali-pererenan-beach-canggu",
+    "matched_place_id": null,
+    "name": "Pererenan Beach • Canggu",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.651839,
+    "lon": 115.121484,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Canggu & Berawa.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (0.9mi)",
+        "url": "https://www.instagram.com/explore/locations/102599218436810/"
+      }
+    ]
+  },
+  {
+    "id": "bali-warung-ocha",
+    "matched_place_id": null,
+    "name": "Warung Ocha",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "street",
+    "neighborhood": "Seminyak",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": -8.690909,
+    "lon": 115.167792,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (<0.1mi · Jalan Raya Seminyak no 52 kuta badung - denpasar _bali, Badung, Bali, Indonesia)",
+        "url": "https://www.instagram.com/explore/locations/172587189431256/"
+      }
+    ]
+  },
+  {
+    "id": "bali-pantai-seminyak",
+    "matched_place_id": null,
+    "name": "Pantai seminyak",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seminyak",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.6925,
+    "lon": 115.158611,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (0.7mi)",
+        "url": "https://www.instagram.com/explore/locations/136957429797805/"
+      }
+    ]
+  },
+  {
+    "id": "bali-puri-agung-ubud",
+    "matched_place_id": null,
+    "name": "Puri Agung Ubud",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ubud Center",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.506639,
+    "lon": 115.262492,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/544862359295182/"
+      }
+    ]
+  },
+  {
+    "id": "bali-bali-kiss-ink-tattoo",
+    "matched_place_id": null,
+    "name": "Bali Kiss Ink Tattoo",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seminyak",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.691423,
+    "lon": 115.167751,
+    "buzz_score": 69,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/101305979345398/"
+      }
+    ]
+  },
+  {
+    "id": "bali-pantai-berawa-bali",
+    "matched_place_id": null,
+    "name": "Pantai Berawa Bali",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.663776,
+    "lon": 115.135931,
+    "buzz_score": 69,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Canggu & Berawa.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 27,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (0.7mi · Jln Berawa,  Bali, Kuta)",
+        "url": "https://www.instagram.com/explore/locations/1037800729738158/"
+      }
+    ]
+  },
+  {
+    "id": "bali-berawa",
+    "matched_place_id": null,
+    "name": "Berawa",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.655015,
+    "lon": 115.14239,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Canggu & Berawa.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (0.6mi)",
+        "url": "https://www.instagram.com/explore/locations/106654697908148/"
+      }
+    ]
+  },
+  {
+    "id": "bali-catus-pata-ubud",
+    "matched_place_id": null,
+    "name": "Catus Pata Ubud",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Ubud Center",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.506804,
+    "lon": 115.26259,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (<0.1mi · Ubud Four Junktions)",
+        "url": "https://www.instagram.com/explore/locations/109114585910401/"
+      }
+    ]
+  },
+  {
+    "id": "bali-saraswati-temple",
+    "matched_place_id": null,
+    "name": "Saraswati Temple",
+    "city_slug": "bali",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Ubud Center",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -8.506151,
+    "lon": 115.261399,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (<0.1mi · Jl. Kajeng Ubud)",
+        "url": "https://www.instagram.com/explore/locations/242322349795441/"
+      }
+    ]
+  },
+  {
+    "id": "bali-villa-swarna",
+    "matched_place_id": null,
+    "name": "Villa Swarna",
+    "city_slug": "bali",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Seminyak",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": -8.691363,
+    "lon": 115.168172,
+    "buzz_score": 67,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (<0.1mi · Jl. Raya Seminyak Jl. Plawa No.32, Seminyak,)",
+        "url": "https://www.instagram.com/explore/locations/106247999235670/"
+      }
+    ]
+  },
+  {
+    "id": "bali-la-brisa-bali",
+    "matched_place_id": null,
+    "name": "La Brisa Bali",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.654348,
+    "lon": 115.124971,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Canggu & Berawa.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (0.6mi · Jalan Pantai Batu Mejan (Echo Beach))",
+        "url": "https://www.instagram.com/explore/locations/1471627482955446/"
+      }
+    ]
+  },
+  {
+    "id": "bali-the-last-ink-bali",
+    "matched_place_id": null,
+    "name": "The Last Ink Bali",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seminyak",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.688569,
+    "lon": 115.167773,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (0.2mi · Jalan Kunti 1)",
+        "url": "https://www.instagram.com/explore/locations/105140217505783/"
+      }
+    ]
+  },
+  {
+    "id": "bali-ulun-danu-temple",
+    "matched_place_id": null,
+    "name": "Ulun Danu Temple",
+    "city_slug": "bali",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Seminyak",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -8.691411,
+    "lon": 115.162691,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (0.4mi)",
+        "url": "https://www.instagram.com/explore/locations/1484155061821839/"
+      }
+    ]
+  },
+  {
+    "id": "bali-bambu-indah-resort",
+    "matched_place_id": null,
+    "name": "Bambu Indah Resort",
+    "city_slug": "bali",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Ubud Center",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": -8.506775,
+    "lon": 115.262512,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (<0.1mi · Jl. Baung, Sayan, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571, Indonesia)",
+        "url": "https://www.instagram.com/explore/locations/255604727637830/"
+      }
+    ]
+  },
+  {
+    "id": "bali-batubolong-beach",
+    "matched_place_id": null,
+    "name": "Batubolong Beach",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.659505,
+    "lon": 115.130728,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Canggu & Berawa.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (0.5mi · Kediri, Tabanan)",
+        "url": "https://www.instagram.com/explore/locations/149928758387103/"
+      }
+    ]
+  },
+  {
+    "id": "bali-potong-rambut",
+    "matched_place_id": null,
+    "name": "Potong Rambut",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seminyak",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.690869,
+    "lon": 115.168097,
+    "buzz_score": 63,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/130428437041186/"
+      }
+    ]
+  },
+  {
+    "id": "bali-jln-pantai-batu-bolong",
+    "matched_place_id": null,
+    "name": "Jln Pantai Batu Bolong",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.650789,
+    "lon": 115.135238,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Canggu & Berawa.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (0.2mi · Denpasar, Bali, Indonesia)",
+        "url": "https://www.instagram.com/explore/locations/150966808709780/"
+      }
+    ]
+  },
+  {
+    "id": "bali-milk-madu-cafe-ubud",
+    "matched_place_id": null,
+    "name": "Milk & Madu Cafe Ubud",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Ubud Center",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": -8.506151,
+    "lon": 115.262399,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (<0.1mi · 3, Jalan Suweta, Gianyar)",
+        "url": "https://www.instagram.com/explore/locations/108695194015466/"
+      }
+    ]
+  },
+  {
+    "id": "bali-pantai-pandawa-nusa-dua-bali",
+    "matched_place_id": null,
+    "name": "Pantai Pandawa Nusa Dua Bali",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Seminyak",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": -8.685621,
+    "lon": 115.175445,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (0.6mi · Denpasar, Bali, Indonesia)",
+        "url": "https://www.instagram.com/explore/locations/384751701706866/"
+      }
+    ]
+  },
+  {
+    "id": "bali-made-s-warung",
+    "matched_place_id": null,
+    "name": "Made's Warung",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "street",
+    "neighborhood": "Seminyak",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": -8.6913,
+    "lon": 115.1682,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 25,
+    "total_views": 16800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 20,
+      "reach": 22,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#26 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak",
+        "url": "https://www.instagram.com/explore/locations/137843749654062/"
+      }
+    ]
+  },
+  {
+    "id": "bali-sacred-monkey-forest",
+    "matched_place_id": null,
+    "name": "Sacred Monkey Forest",
+    "city_slug": "bali",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Ubud",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -8.518735,
+    "lon": 115.25832,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 218683,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Bakehouse Baru Di Ubud Bau Bau-nya Bakal Rame Sih Ini Tempatnya cakep lokasinya strategis di…\"",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@balinextstop",
+        "metric_label": "218.7K views",
+        "age": "4mo ago",
+        "excerpt": "Bakehouse Baru Di Ubud Bau Bau-nya Bakal Rame Sih Ini Tempatnya cakep lokasinya strategis di pertigaan Jalan Monkey Forest Main m…",
+        "url": "https://www.tiktok.com/@balinextstop/video/7684569914354584840"
+      }
+    ]
+  },
+  {
+    "id": "bali-beach-walk-shoping-arcade",
+    "matched_place_id": null,
+    "name": "Beach Walk Shoping Arcade",
+    "city_slug": "bali",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Seminyak",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -8.691242,
+    "lon": 115.169002,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 12600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#27 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak (<0.1mi · Badung, Bali, Indonesia)",
+        "url": "https://www.instagram.com/explore/locations/2335517770010638/"
+      }
+    ]
+  },
+  {
+    "id": "bali-rama-village",
+    "matched_place_id": null,
+    "name": "Rama Village",
+    "city_slug": "bali",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -8.654202,
+    "lon": 115.135394,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 12600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Canggu & Berawa.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#27 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (<0.1mi · Tabanan)",
+        "url": "https://www.instagram.com/explore/locations/355641564919424/"
+      }
+    ]
+  },
+  {
+    "id": "bali-ubud-traditional-art-market",
+    "matched_place_id": null,
+    "name": "Ubud Traditional Art Market",
+    "city_slug": "bali",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "market",
+    "neighborhood": "Ubud Center",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -8.508373,
+    "lon": 115.262171,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 12600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#27 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (0.1mi · Jalan Karna No 18, Gianyar)",
+        "url": "https://www.instagram.com/explore/locations/245227662643458/"
+      }
+    ]
+  },
+  {
+    "id": "bali-atlas-beach-club",
+    "matched_place_id": null,
+    "name": "Atlas Beach Club",
+    "city_slug": "bali",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Canggu & Berawa",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -8.665489,
+    "lon": 115.138287,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Canggu & Berawa.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#30 in Canggu & Berawa",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Canggu & Berawa (0.9mi · Jl. Pantai Berawa No 88, Canggu, Bali, Kabupaten Badung, Bali 80361)",
+        "url": "https://www.instagram.com/explore/locations/109285138510538/"
+      }
+    ]
+  },
+  {
+    "id": "bali-nalu-gelato",
+    "matched_place_id": null,
+    "name": "Nalu Gelato",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Seminyak",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": -8.6913,
+    "lon": 115.1682,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Seminyak.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#28 in Seminyak",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Seminyak",
+        "url": "https://www.instagram.com/explore/locations/1556355757960619/"
+      }
+    ]
+  },
+  {
+    "id": "bali-ubud-market",
+    "matched_place_id": null,
+    "name": "Ubud Market",
+    "city_slug": "bali",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "market",
+    "neighborhood": "Ubud Center",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": -8.511589,
+    "lon": 115.260906,
+    "buzz_score": 53,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Ubud Center.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#30 in Ubud Center",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Ubud Center (0.3mi · Jalan Wanara Wana Ubud Gianyar, Gianyar, Bali)",
+        "url": "https://www.instagram.com/explore/locations/1737697283108555/"
+      }
+    ]
+  },
+  {
+    "id": "bali-the-french-crepe-bali",
+    "matched_place_id": null,
+    "name": "The French Crepe Bali",
+    "city_slug": "bali",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Bali (Canggu & Ubud)",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": -8.50748,
+    "lon": 115.2642,
+    "buzz_score": 48,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 19882,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"It all starts with a perfect swirl. 🥞 Freshly made. Always irresistible. …\"",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@thefrenchcrepe_bali",
+        "metric_label": "19.9K views",
+        "age": "6w ago",
+        "excerpt": "It all starts with a perfect swirl. 🥞 Freshly made. Always irresistible. #balifood #dessertbali #crepesbali #balifoodie #balifood…",
+        "url": "https://www.instagram.com/reel/Df6RAtkTift/"
+      }
+    ]
+  },
+  {
+    "id": "bali-sun-island-hotel-spa-legian",
+    "matched_place_id": null,
+    "name": "Sun Island Hotel & Spa Legian",
+    "city_slug": "bali",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Bali (Canggu & Ubud)",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": -8.71324,
+    "lon": 115.173366,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 5963,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Legian is known for what happens after dark, but the evening starts earlier at Skylight Rooft…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sunislandbali",
+        "metric_label": "6K views",
+        "age": "3mo ago",
+        "excerpt": "Legian is known for what happens after dark, but the evening starts earlier at Skylight Rooftop Bar. Arrive before sunset, get se…",
+        "url": "https://www.tiktok.com/@sunislandbali/video/7688288240058666261"
+      }
+    ]
+  }
+]

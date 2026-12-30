@@ -1,0 +1,2580 @@
+[
+  {
+    "id": "madrid-gran-via",
+    "matched_place_id": null,
+    "name": "Gran Via",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Malasaña & Chueca",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.419981,
+    "lon": -3.701683,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 5,
+    "video_count": 233,
+    "total_views": 5726629,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Did you know this rooftop in Madrid? ✨🇪🇸 📍Circulo de Bellas Artes | Enjoy amazing views over…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@diana_travels_europe",
+        "metric_label": "162.4K views",
+        "age": "2mo ago",
+        "excerpt": "Did you know this rooftop in Madrid? ✨🇪🇸 📍Circulo de Bellas Artes | Enjoy amazing views over Gran Via, Plaza de Cibeles and Retir…",
+        "url": "https://www.tiktok.com/@diana_travels_europe/video/7700177094398987542"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Mark Wiens",
+        "metric_label": "5.4M views",
+        "age": "4y ago",
+        "excerpt": "Spanish Food Tour - ULTIMATE FOOD TOUR in Madrid!! Best Restaurants + Tapas in Spain!!",
+        "url": "https://www.youtube.com/watch?v=wLQFtcqSL0k"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca (0.3mi · C. Gran Vía, 26)",
+        "url": "https://www.instagram.com/explore/locations/105407191066582/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-mercado-de-san-miguel",
+    "matched_place_id": null,
+    "name": "Mercado de San Miguel",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "market",
+    "neighborhood": "Centro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 40.415374,
+    "lon": -3.709015,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 256,
+    "total_views": 555845,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Madrid is one of the greatest food cities in the world. Here are the 7 spots you need to know…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@meriendamadrid",
+        "metric_label": "421.2K views",
+        "age": "3mo ago",
+        "excerpt": "¡Venid a visitarnos, no os arrepentiréis! 🫶🏻🇰🇷💗 Os esperamos en nuestra cafetería coreana, donde podréis disfrutar de deliciosa c…",
+        "url": "https://www.tiktok.com/@meriendamadrid/video/7694632739047214358"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Lifestyle Hal",
+        "metric_label": "32.4K views",
+        "age": "4w ago",
+        "excerpt": "Madrid Bucket List | 12 Places You Have to See in Spain 🇪🇸",
+        "url": "https://www.youtube.com/watch?v=toagQr2iQyw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@arisgoldberg",
+        "metric_label": "5.7K views",
+        "age": "8mo ago",
+        "excerpt": "Madrid is one of the greatest food cities in the world. Here are the 7 spots you need to know ranked: 7. Sala de Despiece. Blowto…",
+        "url": "https://www.instagram.com/reel/DXfiBhyxG7O/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-malasana-market",
+    "matched_place_id": null,
+    "name": "Malasaña Market",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "market",
+    "neighborhood": "Malasaña & Chueca",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 40.421403,
+    "lon": -3.705204,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 721010,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Malasaña & Chueca.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@planesbrutales",
+        "metric_label": "606.7K views",
+        "age": "6w ago",
+        "excerpt": "😱 Acaba de llegar a Madrid el postre más viral del mundo 👉 Se llama scoop: masa recién horneada servida a cucharadas, como una bo…",
+        "url": "https://www.tiktok.com/@planesbrutales/video/7709976648434683158"
+      },
+      {
+        "platform": "youtube",
+        "handle": "WalksDevour",
+        "metric_label": "909 views",
+        "age": "4w ago",
+        "excerpt": "Best Coffee in Madrid ☕ 3 Coffee Spots You Need to Try",
+        "url": "https://www.youtube.com/watch?v=jcwsoTtXZDw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca (0.3mi)",
+        "url": "https://www.instagram.com/explore/locations/1443426595926747/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-alegrias",
+    "matched_place_id": null,
+    "name": "Alegrias",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Malasaña & Chueca",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.424861,
+    "lon": -3.701968,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 716400,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Malasaña & Chueca.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@planesbrutales",
+        "metric_label": "606.7K views",
+        "age": "6w ago",
+        "excerpt": "😱 Acaba de llegar a Madrid el postre más viral del mundo 👉 Se llama scoop: masa recién horneada servida a cucharadas, como una bo…",
+        "url": "https://www.tiktok.com/@planesbrutales/video/7709976648434683158"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Gaz Wright Travel",
+        "metric_label": "499 views",
+        "age": "5mo ago",
+        "excerpt": "I Tested Viral TikTok Food in Madrid",
+        "url": "https://www.youtube.com/watch?v=DUVl1f9pt1Q"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca (<0.1mi · Corredera Alta de San Pablo 6)",
+        "url": "https://www.instagram.com/explore/locations/2655446447802696/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-el-retiro",
+    "matched_place_id": null,
+    "name": "El Retiro",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 40.416447,
+    "lon": -3.684272,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 328,
+    "total_views": 706079,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Los Postres más virales de Madrid: unidades limitadas y con colas a diario. Se llama Trompe L…\"",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@cenandoconpablo",
+        "metric_label": "255.7K views",
+        "age": "2mo ago",
+        "excerpt": "Los Postres más virales de Madrid: unidades limitadas y con colas a diario. Se llama Trompe L'Oeil está al lado de El Retiro y Go…",
+        "url": "https://www.tiktok.com/@cenandoconpablo/video/7707241944925195542"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Locavore Eats",
+        "metric_label": "258K views",
+        "age": "2y ago",
+        "excerpt": "MADRID Food Guide | 15 Great Places to Eat!",
+        "url": "https://www.youtube.com/watch?v=JSwNkse83fQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (0.5mi · Plaza de la Independencia, s/n)",
+        "url": "https://www.instagram.com/explore/locations/67675713361/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-centro",
+    "matched_place_id": null,
+    "name": "Centro",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 40.415447,
+    "lon": -3.707336,
+    "buzz_score": 95,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 184,
+    "total_views": 687079,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"¡Venid a visitarnos, no os arrepentiréis! 🫶🏻🇰🇷💗 Os esperamos en nuestra cafetería coreana, do…\"",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@meriendamadrid",
+        "metric_label": "421.2K views",
+        "age": "3mo ago",
+        "excerpt": "¡Venid a visitarnos, no os arrepentiréis! 🫶🏻🇰🇷💗 Os esperamos en nuestra cafetería coreana, donde podréis disfrutar de deliciosa c…",
+        "url": "https://www.tiktok.com/@meriendamadrid/video/7694632739047214358"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Discover Ventures",
+        "metric_label": "179K views",
+        "age": "4w ago",
+        "excerpt": "MADRID! - I SEE WHY PEOPLE VISIT SPAIN - DOCUMENTARY VLOG",
+        "url": "https://www.youtube.com/watch?v=7a5pj9IChIE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@madrid.explore",
+        "metric_label": "15.5K views",
+        "age": "10mo ago",
+        "excerpt": "@foodietravellersguide shares the ultimate Madrid food journey with four must-try stops! 🇪🇸🍴 1️⃣ Start at a cozy tapas bar in La…",
+        "url": "https://www.instagram.com/reel/DVOGkL1DsiM/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-calle-de-la-cava-baja",
+    "matched_place_id": null,
+    "name": "Calle de la Cava Baja",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.412458,
+    "lon": -3.709046,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 304,
+    "total_views": 531449,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@traveltomadridd",
+        "metric_label": "50.6K views",
+        "age": "3mo ago",
+        "excerpt": "Tucked away in La Latina, the Jardín de las Vistillas is that little corner where Madrid takes a breather. From a bench, with the…",
+        "url": "https://www.tiktok.com/@traveltomadridd/video/7684327275906469152"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jon Barr",
+        "metric_label": "300.2K views",
+        "age": "2y ago",
+        "excerpt": "Madrid's ULTIMATE Street Food Tour (Spain's Best Tapas!)",
+        "url": "https://www.youtube.com/watch?v=iTUQHSb5qSA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (<0.1mi · Madrid, Spain)",
+        "url": "https://www.instagram.com/explore/locations/1450920611790010/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-la-perejila",
+    "matched_place_id": null,
+    "name": "La Perejila",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.41233,
+    "lon": -3.70924,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 833732,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@traveltomadridd",
+        "metric_label": "50.6K views",
+        "age": "3mo ago",
+        "excerpt": "Tucked away in La Latina, the Jardín de las Vistillas is that little corner where Madrid takes a breather. From a bench, with the…",
+        "url": "https://www.tiktok.com/@traveltomadridd/video/7684327275906469152"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Spain Revealed",
+        "metric_label": "682.3K views",
+        "age": "4y ago",
+        "excerpt": "EPIC Madrid Food Tour (Best Tapas, Street Food, Pastries & More)",
+        "url": "https://www.youtube.com/watch?v=vhqcaonPnCA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (<0.1mi · C/. Cava Baja 25)",
+        "url": "https://www.instagram.com/explore/locations/116839091715751/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-avila",
+    "matched_place_id": null,
+    "name": "Ávila",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.423533,
+    "lon": -3.684119,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 365330,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@cenandoconpablo",
+        "metric_label": "255.7K views",
+        "age": "2mo ago",
+        "excerpt": "Los Postres más virales de Madrid: unidades limitadas y con colas a diario. Se llama Trompe L'Oeil está al lado de El Retiro y Go…",
+        "url": "https://www.tiktok.com/@cenandoconpablo/video/7707241944925195542"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ru Vlogs",
+        "metric_label": "385 views",
+        "age": "4w ago",
+        "excerpt": "🇪🇸 Best Cafes & Restaurants in Madrid You Need to Try in 2026 ☕🥘 | Ru Vlogs",
+        "url": "https://www.youtube.com/watch?v=ps0jhuTExQs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/306655329396375/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-secretos-de-lola",
+    "matched_place_id": null,
+    "name": "Secretos de Lola",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.41245,
+    "lon": -3.709069,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 188312,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@traveltomadridd",
+        "metric_label": "50.6K views",
+        "age": "3mo ago",
+        "excerpt": "Tucked away in La Latina, the Jardín de las Vistillas is that little corner where Madrid takes a breather. From a bench, with the…",
+        "url": "https://www.tiktok.com/@traveltomadridd/video/7684327275906469152"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Angelica & Aileen Wanders",
+        "metric_label": "15.9K views",
+        "age": "4w ago",
+        "excerpt": "Madrid 2027 Travel Guide: Places to Visit & Things to Do • Itinerary & City Tour Tips • Spain Vlog",
+        "url": "https://www.youtube.com/watch?v=MOOEWc1mviY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (<0.1mi · Calle de la Cava Baja, 21)",
+        "url": "https://www.instagram.com/explore/locations/104269477901830/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-more-restaurante",
+    "matched_place_id": null,
+    "name": "More Restaurante",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.423791,
+    "lon": -3.68359,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 515881,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@danielasarmientoss",
+        "metric_label": "12.2K views",
+        "age": "3mo ago",
+        "excerpt": "The best bakery in Madrid🍰🍪 📍 Prímula Pastelería, C. de Jorge Juan, 65, Salamanca, 28009 Madrid #madrid #madridguide #madridfoodi…",
+        "url": "https://www.tiktok.com/@danielasarmientoss/video/7696195035939032341"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Great Big Story",
+        "metric_label": "402.9K views",
+        "age": "7mo ago",
+        "excerpt": "The Ultimate Tour of Madrid Restaurants (What to Eat)",
+        "url": "https://www.youtube.com/watch?v=l6FJf3hxx8E"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (<0.1mi · Calle Jorge Juan, 27)",
+        "url": "https://www.instagram.com/explore/locations/556074644489682/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-espana",
+    "matched_place_id": null,
+    "name": "España",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.416319,
+    "lon": -3.704967,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 368217,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Dear Hotel, you had me at hola 🇪🇸 A chic boutique hotel right on Gran Vía, with all the perks…\"",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mradventurez_",
+        "metric_label": "1.1K views",
+        "age": "2mo ago",
+        "excerpt": "Dear Hotel, you had me at hola 🇪🇸 A chic boutique hotel right on Gran Vía, with all the perks: ✨ A stunning rooftop with 360° cit…",
+        "url": "https://www.tiktok.com/@mradventurez_/video/7706393384503594248"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Locavore Eats",
+        "metric_label": "258K views",
+        "age": "2y ago",
+        "excerpt": "MADRID Food Guide | 15 Great Places to Eat!",
+        "url": "https://www.youtube.com/watch?v=JSwNkse83fQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (0.3mi · España)",
+        "url": "https://www.instagram.com/explore/locations/106812031238920/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-plaza-mayor-madrid",
+    "matched_place_id": null,
+    "name": "Plaza Mayor Madrid",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 40.415574,
+    "lon": -3.707371,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 334614,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@traveltomadridd",
+        "metric_label": "50.6K views",
+        "age": "3mo ago",
+        "excerpt": "Tucked away in La Latina, the Jardín de las Vistillas is that little corner where Madrid takes a breather. From a bench, with the…",
+        "url": "https://www.tiktok.com/@traveltomadridd/video/7684327275906469152"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Discover Ventures",
+        "metric_label": "179K views",
+        "age": "4w ago",
+        "excerpt": "MADRID! - I SEE WHY PEOPLE VISIT SPAIN - DOCUMENTARY VLOG",
+        "url": "https://www.youtube.com/watch?v=7a5pj9IChIE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (0.2mi · Plaza Mayor)",
+        "url": "https://www.instagram.com/explore/locations/100131775185828/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-ramon-freixa-tradicion",
+    "matched_place_id": null,
+    "name": "Ramón Freixa Tradición",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.424189,
+    "lon": -3.683768,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 186729,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@daniellelacoste",
+        "metric_label": "70.6K views",
+        "age": "5mo ago",
+        "excerpt": "AD ❤️ 5 spots in Madrid that feel like a little secret... Madrid is full of hidden corners if you know where to look: 📍La Terraza…",
+        "url": "https://www.tiktok.com/@daniellelacoste/video/7667214441716534559"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Open Kitchen",
+        "metric_label": "2.7K views",
+        "age": "4mo ago",
+        "excerpt": "The ULTIMATE Guide to Food in Madrid - Places You MUST Try",
+        "url": "https://www.youtube.com/watch?v=iAEjZuQyjk4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (0.2mi · Calle Velázquez, 24)",
+        "url": "https://www.instagram.com/explore/locations/702561499607189/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-jorge-juan",
+    "matched_place_id": null,
+    "name": "Jorge Juan",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.42393,
+    "lon": -3.683479,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 259690,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"The best bakery in Madrid🍰🍪 📍 Prímula Pastelería, C. de Jorge Juan, 65, Salamanca, 28009 Madr…\"",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@danielasarmientoss",
+        "metric_label": "12.2K views",
+        "age": "3mo ago",
+        "excerpt": "The best bakery in Madrid🍰🍪 📍 Prímula Pastelería, C. de Jorge Juan, 65, Salamanca, 28009 Madrid #madrid #madridguide #madridfoodi…",
+        "url": "https://www.tiktok.com/@danielasarmientoss/video/7696195035939032341"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Spain Revealed",
+        "metric_label": "142.5K views",
+        "age": "3y ago",
+        "excerpt": "BEST Food in ALL Madrid (Tapas, Churros, Paella, Desserts, Restaurants & More)",
+        "url": "https://www.youtube.com/watch?v=V7FTZA1fPes"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/107139696024673/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-parque-del-retiro",
+    "matched_place_id": null,
+    "name": "Parque del Retiro",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.415278,
+    "lon": -3.683889,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 244,
+    "total_views": 195926,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@danielasarmientoss",
+        "metric_label": "12.2K views",
+        "age": "3mo ago",
+        "excerpt": "The best bakery in Madrid🍰🍪 📍 Prímula Pastelería, C. de Jorge Juan, 65, Salamanca, 28009 Madrid #madrid #madridguide #madridfoodi…",
+        "url": "https://www.tiktok.com/@danielasarmientoss/video/7696195035939032341"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Nick Dompierre",
+        "metric_label": "49.3K views",
+        "age": "2mo ago",
+        "excerpt": "I Spent 48 Hours Eating in Madrid, Spain",
+        "url": "https://www.youtube.com/watch?v=F8_hs0M_rw8"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (0.6mi)",
+        "url": "https://www.instagram.com/explore/locations/106270711940069/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-retiro-park",
+    "matched_place_id": null,
+    "name": "Retiro Park",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 40.419042,
+    "lon": -3.681203,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 159,
+    "total_views": 233020,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Did you know this rooftop in Madrid? ✨🇪🇸 📍Circulo de Bellas Artes | Enjoy amazing views over…\"",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@diana_travels_europe",
+        "metric_label": "162.4K views",
+        "age": "2mo ago",
+        "excerpt": "Did you know this rooftop in Madrid? ✨🇪🇸 📍Circulo de Bellas Artes | Enjoy amazing views over Gran Via, Plaza de Cibeles and Retir…",
+        "url": "https://www.tiktok.com/@diana_travels_europe/video/7700177094398987542"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Laura Dolci Travels | Deep Travel x TCK",
+        "metric_label": "7.6K views",
+        "age": "4w ago",
+        "excerpt": "15 BEST Things to Do in Madrid, Spain | Insider Tips, Must-see, Hidden Gems",
+        "url": "https://www.youtube.com/watch?v=fcU1WI7y5OY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (0.4mi · 80 Calle de Alcalá, Madrid, Spain)",
+        "url": "https://www.instagram.com/explore/locations/390249450994471/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-almudena-cathedral",
+    "matched_place_id": null,
+    "name": "Almudena Cathedral",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 40.416481,
+    "lon": -3.714399,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 15,
+    "total_views": 509798,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Found a little gem in Madrid <3 📍Mirador de las Vistillas, a peaceful spot with a beautiful v…\"",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@zhanessss",
+        "metric_label": "498.6K views",
+        "age": "9d ago",
+        "excerpt": "Found a little gem in Madrid <3 📍Mirador de las Vistillas, a peaceful spot with a beautiful view of the Almudena Cathedral🤍 #madr…",
+        "url": "https://www.tiktok.com/@zhanessss/video/7721476371003837735"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Open Kitchen",
+        "metric_label": "2.7K views",
+        "age": "4mo ago",
+        "excerpt": "The ULTIMATE Guide to Food in Madrid - Places You MUST Try",
+        "url": "https://www.youtube.com/watch?v=iAEjZuQyjk4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#29 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (0.4mi · Mayor, 90-92)",
+        "url": "https://www.instagram.com/explore/locations/119477524764630/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-calle-velazquez-esquina-jorge-juan",
+    "matched_place_id": null,
+    "name": "Calle Velázquez Esquina Jorge Juan",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.42425,
+    "lon": -3.683993,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 254,
+    "total_views": 354553,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 27,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Locavore Eats",
+        "metric_label": "258K views",
+        "age": "2y ago",
+        "excerpt": "MADRID Food Guide | 15 Great Places to Eat!",
+        "url": "https://www.youtube.com/watch?v=JSwNkse83fQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/1259575737473368/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-plaza-de-espana",
+    "matched_place_id": "wd-madrid-plaza-de-espana",
+    "name": "Plaza de España",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Spain",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 40.423392,
+    "lon": -3.712233,
+    "buzz_score": 78,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 135,
+    "total_views": 71555,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Dear Hotel, you had me at hola 🇪🇸 A chic boutique hotel right on Gran Vía, with all the perks…\"",
+    "score_breakdown": {
+      "volume": 34,
+      "reach": 24,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mradventurez_",
+        "metric_label": "1.1K views",
+        "age": "2mo ago",
+        "excerpt": "Dear Hotel, you had me at hola 🇪🇸 A chic boutique hotel right on Gran Vía, with all the perks: ✨ A stunning rooftop with 360° cit…",
+        "url": "https://www.tiktok.com/@mradventurez_/video/7706393384503594248"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Angelica & Aileen Wanders",
+        "metric_label": "15.9K views",
+        "age": "4w ago",
+        "excerpt": "Madrid 2027 Travel Guide: Places to Visit & Things to Do • Itinerary & City Tour Tips • Spain Vlog",
+        "url": "https://www.youtube.com/watch?v=MOOEWc1mviY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca (0.5mi · Madrid, Spain)",
+        "url": "https://www.instagram.com/explore/locations/139992672693976/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-toto-ice-cream",
+    "matched_place_id": null,
+    "name": "TÖTO ICE CREAM",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Malasaña & Chueca",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 40.425183,
+    "lon": -3.701921,
+    "buzz_score": 76,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 254,
+    "total_views": 97509,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Malasaña & Chueca.",
+    "score_breakdown": {
+      "volume": 34,
+      "reach": 24,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "WalksDevour",
+        "metric_label": "909 views",
+        "age": "4w ago",
+        "excerpt": "Best Coffee in Madrid ☕ 3 Coffee Spots You Need to Try",
+        "url": "https://www.youtube.com/watch?v=jcwsoTtXZDw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca (<0.1mi · Corredera Alta de San Pablo 12)",
+        "url": "https://www.instagram.com/explore/locations/528516650672301/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-latina-madrid",
+    "matched_place_id": null,
+    "name": "Latina (Madrid)",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.41136,
+    "lon": -3.708417,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 241,
+    "total_views": 92400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/130295717006670/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-casa-lucio",
+    "matched_place_id": null,
+    "name": "Casa Lucio",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.412139,
+    "lon": -3.709601,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 229,
+    "total_views": 88200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (<0.1mi · Calle Cava Baja 35)",
+        "url": "https://www.instagram.com/explore/locations/182956648384907/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-okafu",
+    "matched_place_id": null,
+    "name": "Okafú",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.42382,
+    "lon": -3.68363,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 229,
+    "total_views": 88200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (<0.1mi · Jorge Juan 29)",
+        "url": "https://www.instagram.com/explore/locations/1606461892942355/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-centro-malasana",
+    "matched_place_id": null,
+    "name": "Centro Malasaña",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Malasaña & Chueca",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.425308,
+    "lon": -3.702375,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 217,
+    "total_views": 84000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Malasaña & Chueca.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca (<0.1mi · San Vicente Ferrer,10)",
+        "url": "https://www.instagram.com/explore/locations/135489716511427/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-la-latina-madrid",
+    "matched_place_id": null,
+    "name": "La Latina-Madrid",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.412082,
+    "lon": -3.709929,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 217,
+    "total_views": 84000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (<0.1mi · La Lati)",
+        "url": "https://www.instagram.com/explore/locations/299845500029283/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-ocafu-taberna-gallega",
+    "matched_place_id": null,
+    "name": "Ocafú Taberna Gallega",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.423815,
+    "lon": -3.683627,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (<0.1mi · Jorge Juan 27)",
+        "url": "https://www.instagram.com/explore/locations/2259250614294435/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-plaza-de-san-ildefonso",
+    "matched_place_id": null,
+    "name": "Plaza De San Ildefonso",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Malasaña & Chueca",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 40.42415,
+    "lon": -3.701883,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Malasaña & Chueca.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca (<0.1mi · Plaza San Ildefonso, 5)",
+        "url": "https://www.instagram.com/explore/locations/103590956863021/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-taberna-los-huevos-de-lucio",
+    "matched_place_id": null,
+    "name": "Taberna Los Huevos De Lucio",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.412219,
+    "lon": -3.709611,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (<0.1mi · Cava Baja, 30)",
+        "url": "https://www.instagram.com/explore/locations/116416268437330/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-puerta-del-sol",
+    "matched_place_id": "wd-madrid-puerta-del-sol",
+    "name": "Puerta del Sol",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Spain",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 40.41694,
+    "lon": -3.70361,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 8027,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Madrid is one of the greatest food cities in the world. Here are the 7 spots you need to know…\"",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 13,
+      "multi_platform": 10,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mradventurez_",
+        "metric_label": "1.1K views",
+        "age": "2mo ago",
+        "excerpt": "Dear Hotel, you had me at hola 🇪🇸 A chic boutique hotel right on Gran Vía, with all the perks: ✨ A stunning rooftop with 360° cit…",
+        "url": "https://www.tiktok.com/@mradventurez_/video/7706393384503594248"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Johlene Orton",
+        "metric_label": "1.3K views",
+        "age": "4w ago",
+        "excerpt": "The ONE Attraction You Can’t Miss When Traveling to Madrid Spain 🇪🇸🏰",
+        "url": "https://www.youtube.com/watch?v=5aeoIUjAjIs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@arisgoldberg",
+        "metric_label": "5.7K views",
+        "age": "8mo ago",
+        "excerpt": "Madrid is one of the greatest food cities in the world. Here are the 7 spots you need to know ranked: 7. Sala de Despiece. Blowto…",
+        "url": "https://www.instagram.com/reel/DXfiBhyxG7O/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-a-loja-do-gato-preto",
+    "matched_place_id": null,
+    "name": "A Loja do Gato Preto",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.424191,
+    "lon": -3.683884,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (<0.1mi · Velázquez, 24, Madrid)",
+        "url": "https://www.instagram.com/explore/locations/181096491902151/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-la-taperia-de-malasana",
+    "matched_place_id": null,
+    "name": "La Tapería de Malasaña",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Malasaña & Chueca",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.424942,
+    "lon": -3.701961,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Malasaña & Chueca.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca (<0.1mi · Cdra. Alta de San Pablo, 8 Bajo)",
+        "url": "https://www.instagram.com/explore/locations/102611781559216/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-taberna-casa-curro",
+    "matched_place_id": null,
+    "name": "Taberna Casa Curro",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.412364,
+    "lon": -3.709205,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (<0.1mi · La Cava Baja, 23)",
+        "url": "https://www.instagram.com/explore/locations/451623451534615/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-bel-mondo",
+    "matched_place_id": null,
+    "name": "Bel Mondo",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.426065,
+    "lon": -3.684198,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (0.1mi · Calle de Velázquez 39)",
+        "url": "https://www.instagram.com/explore/locations/101608878313132/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-hotel-riu-plaza-espana",
+    "matched_place_id": null,
+    "name": "Hotel Riu Plaza España",
+    "city_slug": "madrid",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Malasaña & Chueca",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 40.424027,
+    "lon": -3.711274,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Malasaña & Chueca.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca (0.5mi · Calle Gran Vía 84)",
+        "url": "https://www.instagram.com/explore/locations/646661225744577/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-buenasana",
+    "matched_place_id": null,
+    "name": "Buenasaña",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Malasaña & Chueca",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.425032,
+    "lon": -3.702023,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Malasaña & Chueca.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca (<0.1mi · Espíritu Santo, 2)",
+        "url": "https://www.instagram.com/explore/locations/376780675702192/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-albora",
+    "matched_place_id": null,
+    "name": "Álbora",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.423794,
+    "lon": -3.683249,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (<0.1mi · Calle Jorge Juan 33)",
+        "url": "https://www.instagram.com/explore/locations/410134489043449/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-barrio-de-la-latina",
+    "matched_place_id": null,
+    "name": "Barrio de La Latina",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.411843,
+    "lon": -3.707871,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/108053879215464/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-mao-cathy",
+    "matched_place_id": null,
+    "name": "Mao & Cathy",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Malasaña & Chueca",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.424856,
+    "lon": -3.701987,
+    "buzz_score": 54,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Malasaña & Chueca.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 19,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca (<0.1mi · Corredera Alta de San Pablo, 6)",
+        "url": "https://www.instagram.com/explore/locations/169640766409516/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-museo-de-historia-de-madrid",
+    "matched_place_id": null,
+    "name": "Museo de Historia de Madrid",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "Malasaña & Chueca",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 40.425,
+    "lon": -3.7018,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Malasaña & Chueca.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca",
+        "url": "https://www.instagram.com/explore/locations/279666895804087/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-plaza-mayor-city-central",
+    "matched_place_id": null,
+    "name": "Plaza Mayor City Central",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 40.415538,
+    "lon": -3.707315,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (0.2mi · Plaza Mayor, 24, Madrid, Madrid)",
+        "url": "https://www.instagram.com/explore/locations/605985529557237/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-plaza-de-colon",
+    "matched_place_id": null,
+    "name": "Plaza de Colón",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 40.424925,
+    "lon": -3.689439,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (0.3mi)",
+        "url": "https://www.instagram.com/explore/locations/129219363796905/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-lavoca",
+    "matched_place_id": null,
+    "name": "LaVoca",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.424005,
+    "lon": -3.684033,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/470213516351908/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-restaurante-botin",
+    "matched_place_id": null,
+    "name": "Restaurante Botin",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.414184,
+    "lon": -3.707989,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (0.1mi · C/ CUCHILLEROS 17)",
+        "url": "https://www.instagram.com/explore/locations/160766460657957/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-la-latina-plaza-de-san-andres",
+    "matched_place_id": null,
+    "name": "La Latina (Plaza de San Andres)",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 40.411877,
+    "lon": -3.710966,
+    "buzz_score": 49,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (<0.1mi · Madrid (Madrid, Spain))",
+        "url": "https://www.instagram.com/explore/locations/223485974354290/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-propaganda-jorge-juan",
+    "matched_place_id": null,
+    "name": "Propaganda Jorge Juan",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.423919,
+    "lon": -3.684773,
+    "buzz_score": 49,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (<0.1mi · Calle Jorge Juan  21)",
+        "url": "https://www.instagram.com/explore/locations/102055438343602/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-teatro-barcelo",
+    "matched_place_id": null,
+    "name": "Teatro Barceló",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Malasaña & Chueca",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.426936,
+    "lon": -3.699792,
+    "buzz_score": 49,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Malasaña & Chueca.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca (0.2mi · C/ Barceló, 11)",
+        "url": "https://www.instagram.com/explore/locations/239507545399/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-la-chata",
+    "matched_place_id": null,
+    "name": "La Chata",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.412518,
+    "lon": -3.709089,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 16,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (<0.1mi · Cava Baja, 24)",
+        "url": "https://www.instagram.com/explore/locations/207406882663223/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-madrizzzz",
+    "matched_place_id": null,
+    "name": "Madrizzzz",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Malasaña & Chueca",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.419963,
+    "lon": -3.705863,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Malasaña & Chueca.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 16,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca (0.4mi · Madrid, Spain)",
+        "url": "https://www.instagram.com/explore/locations/252734281503510/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-museo-nacional-del-prado",
+    "matched_place_id": null,
+    "name": "Museo Nacional del Prado",
+    "city_slug": "madrid",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 40.41379,
+    "lon": -3.692152,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 16,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (0.8mi)",
+        "url": "https://www.instagram.com/explore/locations/139425773362/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-casa-juan",
+    "matched_place_id": null,
+    "name": "CASA JUAN",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.412984,
+    "lon": -3.708644,
+    "buzz_score": 45,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 16,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (<0.1mi · Cava Baja, 12)",
+        "url": "https://www.instagram.com/explore/locations/183612792008105/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-la-catrina-cantina-mezcaleria",
+    "matched_place_id": null,
+    "name": "La Catrina Cantina Mezcalería",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Malasaña & Chueca",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.425223,
+    "lon": -3.701963,
+    "buzz_score": 45,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Malasaña & Chueca.",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 16,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Malasaña & Chueca",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Malasaña & Chueca (<0.1mi · Corredera Alta de San Pablo, 13)",
+        "url": "https://www.instagram.com/explore/locations/378836535525194/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-casa-victor",
+    "matched_place_id": null,
+    "name": "Casa Victor",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.41244,
+    "lon": -3.709191,
+    "buzz_score": 44,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 15,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (<0.1mi · Cava baja 26)",
+        "url": "https://www.instagram.com/explore/locations/242688812462866/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-numa-pompilio",
+    "matched_place_id": null,
+    "name": "Numa Pompilio",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Salamanca & Retiro",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.42338,
+    "lon": -3.684124,
+    "buzz_score": 44,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Salamanca & Retiro.",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 15,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Salamanca & Retiro",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Salamanca & Retiro (<0.1mi · Velázquez, 18)",
+        "url": "https://www.instagram.com/explore/locations/111133764134198/"
+      }
+    ]
+  },
+  {
+    "id": "madrid-el-rastro",
+    "matched_place_id": null,
+    "name": "El Rastro",
+    "city_slug": "madrid",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "La Latina & Sol",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 40.410827,
+    "lon": -3.707122,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around La Latina & Sol.",
+    "score_breakdown": {
+      "volume": 14,
+      "reach": 15,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in La Latina & Sol",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in La Latina & Sol (0.2mi)",
+        "url": "https://www.instagram.com/explore/locations/104050546299329/"
+      }
+    ]
+  }
+]

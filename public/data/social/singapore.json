@@ -1,0 +1,2577 @@
+[
+  {
+    "id": "singapore-haji-lane",
+    "matched_place_id": null,
+    "name": "Haji Lane",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kampong Glam & Haji Lane",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.300835,
+    "lon": 103.859049,
+    "buzz_score": 97,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 329,
+    "total_views": 2311709,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Kampong Glam & Haji Lane.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 34,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@foodtravelexplores",
+        "metric_label": "276.3K views",
+        "age": "6mo ago",
+        "excerpt": "Halal cafe in the north with a pool view just 7 minutes walk from Sembawang MRT 📍Community Brew 21 Canberra Link 02-02 Bukit Canb…",
+        "url": "https://www.tiktok.com/@foodtravelexplores/video/7663042645823950101"
+      },
+      {
+        "platform": "youtube",
+        "handle": "JOLLY",
+        "metric_label": "1.8M views",
+        "age": "4w ago",
+        "excerpt": "48 Hours Eating Only in Singapore’s Marina Bay Sands!",
+        "url": "https://www.youtube.com/watch?v=yfXUrLRbiyQ"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Kampong Glam & Haji Lane",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kampong Glam & Haji Lane (<0.1mi · HajiLane)",
+        "url": "https://www.instagram.com/explore/locations/940702002644451/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-tiong-bahru-club",
+    "matched_place_id": null,
+    "name": "Tiong Bahru Club",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.284947,
+    "lon": 103.833252,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 292,
+    "total_views": 286015,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@dugongeats",
+        "metric_label": "74.1K views",
+        "age": "2mo ago",
+        "excerpt": "btw u can use your cdc vouchers here!! it's a cute small space underneath a hdb block in tiong bahru. and the owner is very sweet…",
+        "url": "https://www.tiktok.com/@dugongeats/video/7705278897356606727"
+      },
+      {
+        "platform": "youtube",
+        "handle": "natty vlogs",
+        "metric_label": "31.3K views",
+        "age": "4w ago",
+        "excerpt": "singapore | new bahru's factory block, cute coffee shop and plant shopping",
+        "url": "https://www.youtube.com/watch?v=NrISzHQ1CCo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (<0.1mi · 57 Eng Hoon Street, #01-88, BUKIT MERAH)",
+        "url": "https://www.instagram.com/explore/locations/732346943481432/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-tiong-bahru-hawker-centre",
+    "matched_place_id": null,
+    "name": "Tiong Bahru Hawker Centre",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "street",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 1.285206,
+    "lon": 103.832684,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 316,
+    "total_views": 235615,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@dugongeats",
+        "metric_label": "74.1K views",
+        "age": "2mo ago",
+        "excerpt": "btw u can use your cdc vouchers here!! it's a cute small space underneath a hdb block in tiong bahru. and the owner is very sweet…",
+        "url": "https://www.tiktok.com/@dugongeats/video/7705278897356606727"
+      },
+      {
+        "platform": "youtube",
+        "handle": "natty vlogs",
+        "metric_label": "31.3K views",
+        "age": "4w ago",
+        "excerpt": "singapore | new bahru's factory block, cute coffee shop and plant shopping",
+        "url": "https://www.youtube.com/watch?v=NrISzHQ1CCo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (<0.1mi · 30 Seng Poh Road)",
+        "url": "https://www.instagram.com/explore/locations/119256278140660/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-tiong-bahru-market",
+    "matched_place_id": null,
+    "name": "Tiong Bahru Market",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "market",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 1.285127,
+    "lon": 103.832646,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 227215,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@dugongeats",
+        "metric_label": "74.1K views",
+        "age": "2mo ago",
+        "excerpt": "btw u can use your cdc vouchers here!! it's a cute small space underneath a hdb block in tiong bahru. and the owner is very sweet…",
+        "url": "https://www.tiktok.com/@dugongeats/video/7705278897356606727"
+      },
+      {
+        "platform": "youtube",
+        "handle": "natty vlogs",
+        "metric_label": "31.3K views",
+        "age": "4w ago",
+        "excerpt": "singapore | new bahru's factory block, cute coffee shop and plant shopping",
+        "url": "https://www.youtube.com/watch?v=NrISzHQ1CCo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (<0.1mi · 30 Seng Poh Road)",
+        "url": "https://www.instagram.com/explore/locations/301551723275766/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-masjid-sultan-singapore",
+    "matched_place_id": null,
+    "name": "Masjid Sultan Singapore",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kampong Glam & Haji Lane",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.302289,
+    "lon": 103.85923,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 473380,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Kampong Glam & Haji Lane.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@foodtravelexplores",
+        "metric_label": "276.3K views",
+        "age": "6mo ago",
+        "excerpt": "Halal cafe in the north with a pool view just 7 minutes walk from Sembawang MRT 📍Community Brew 21 Canberra Link 02-02 Bukit Canb…",
+        "url": "https://www.tiktok.com/@foodtravelexplores/video/7663042645823950101"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Maja Wróblewska",
+        "metric_label": "96.2K views",
+        "age": "4w ago",
+        "excerpt": "Solo Day in Singapore | Good Food, Cute Cafés, Wellness & Exploring Chinatown",
+        "url": "https://www.youtube.com/watch?v=3P8zhNeaBX0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Kampong Glam & Haji Lane",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kampong Glam & Haji Lane (<0.1mi · 3 Muscat Street)",
+        "url": "https://www.instagram.com/explore/locations/1267244579953436/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-tiong-bahru-contemporary",
+    "matched_place_id": null,
+    "name": "Tiong Bahru Contemporary",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.284664,
+    "lon": 103.832422,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 218815,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@dugongeats",
+        "metric_label": "74.1K views",
+        "age": "2mo ago",
+        "excerpt": "btw u can use your cdc vouchers here!! it's a cute small space underneath a hdb block in tiong bahru. and the owner is very sweet…",
+        "url": "https://www.tiktok.com/@dugongeats/video/7705278897356606727"
+      },
+      {
+        "platform": "youtube",
+        "handle": "natty vlogs",
+        "metric_label": "31.3K views",
+        "age": "4w ago",
+        "excerpt": "singapore | new bahru's factory block, cute coffee shop and plant shopping",
+        "url": "https://www.youtube.com/watch?v=NrISzHQ1CCo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (<0.1mi · 30 Seng Poh Road #01-92)",
+        "url": "https://www.instagram.com/explore/locations/106773121318411/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-one-click-studio",
+    "matched_place_id": null,
+    "name": "One Click Studio",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kampong Glam & Haji Lane",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.300825,
+    "lon": 103.858981,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 348379,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Kampong Glam & Haji Lane.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@forkinworthit",
+        "metric_label": "197K views",
+        "age": "4w ago",
+        "excerpt": "Eh, they haven’t even announced the official opening yet. How come already so packed? 👀 Still soft opening only, but the sticky d…",
+        "url": "https://www.tiktok.com/@forkinworthit/video/7713974091367124242"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Irene dear",
+        "metric_label": "59K views",
+        "age": "4w ago",
+        "excerpt": "My First Trip to Singapore: Was It Worth the Hype?",
+        "url": "https://www.youtube.com/watch?v=6BNgVHs7Lac"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Kampong Glam & Haji Lane",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kampong Glam & Haji Lane (<0.1mi · 33A Haji Lane Level 2)",
+        "url": "https://www.instagram.com/explore/locations/107867741649861/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-bobby-fabrics-singapore",
+    "matched_place_id": null,
+    "name": "Bobby Fabrics Singapore",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kampong Glam & Haji Lane",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.30095,
+    "lon": 103.859284,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 234043,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Kampong Glam & Haji Lane.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@travel360.explore",
+        "metric_label": "8.3K views",
+        "age": "6mo ago",
+        "excerpt": "🎆 Best Hotels & Rooftop Bars for Singapore NDP 2026 Fireworks 🇸🇬 Want one of the best views of the National Day fireworks? 👀 🏨 Fr…",
+        "url": "https://www.tiktok.com/@travel360.explore/video/7658910019550842132"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Tina Yong and Zenn",
+        "metric_label": "116.6K views",
+        "age": "8d ago",
+        "excerpt": "Eating My Way Through Singapore 🇸🇬",
+        "url": "https://www.youtube.com/watch?v=T33igK_S8KI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Kampong Glam & Haji Lane",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kampong Glam & Haji Lane (<0.1mi · 57 Arab Street)",
+        "url": "https://www.instagram.com/explore/locations/103064998203990/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-breakfast-hola",
+    "matched_place_id": null,
+    "name": "早餐好了！Breakfast Hola！",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 1.281553,
+    "lon": 103.844782,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 224394,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@homeswift.sg",
+        "metric_label": "10.6K views",
+        "age": "4mo ago",
+        "excerpt": "EP2: pearls hill terrace 🌿 Tucked right above Chinatown, this 1930s former police barracks and CID headquarters is now home to in…",
+        "url": "https://www.tiktok.com/@homeswift.sg/video/7676101529190878482"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Maja Wróblewska",
+        "metric_label": "96.2K views",
+        "age": "4w ago",
+        "excerpt": "Solo Day in Singapore | Good Food, Cute Cafés, Wellness & Exploring Chinatown",
+        "url": "https://www.youtube.com/watch?v=3P8zhNeaBX0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · 280 South Bridge Rd, Singapore, Singapore)",
+        "url": "https://www.instagram.com/explore/locations/111376344900089/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-buddha-tooth-relic-temple-and-museum",
+    "matched_place_id": null,
+    "name": "Buddha Tooth Relic Temple and Museum",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "museum",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 1.281487,
+    "lon": 103.844235,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 220194,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@homeswift.sg",
+        "metric_label": "10.6K views",
+        "age": "4mo ago",
+        "excerpt": "EP2: pearls hill terrace 🌿 Tucked right above Chinatown, this 1930s former police barracks and CID headquarters is now home to in…",
+        "url": "https://www.tiktok.com/@homeswift.sg/video/7676101529190878482"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Maja Wróblewska",
+        "metric_label": "96.2K views",
+        "age": "4w ago",
+        "excerpt": "Solo Day in Singapore | Good Food, Cute Cafés, Wellness & Exploring Chinatown",
+        "url": "https://www.youtube.com/watch?v=3P8zhNeaBX0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · 288 South Bridge Road, Singapore, Singapore 058840)",
+        "url": "https://www.instagram.com/explore/locations/199070010141241/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-eight-treasures-vegetarian-restaurant",
+    "matched_place_id": null,
+    "name": "Eight Treasures Vegetarian Restaurant",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.281497,
+    "lon": 103.844752,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 215994,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@homeswift.sg",
+        "metric_label": "10.6K views",
+        "age": "4mo ago",
+        "excerpt": "EP2: pearls hill terrace 🌿 Tucked right above Chinatown, this 1930s former police barracks and CID headquarters is now home to in…",
+        "url": "https://www.tiktok.com/@homeswift.sg/video/7676101529190878482"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Maja Wróblewska",
+        "metric_label": "96.2K views",
+        "age": "4w ago",
+        "excerpt": "Solo Day in Singapore | Good Food, Cute Cafés, Wellness & Exploring Chinatown",
+        "url": "https://www.youtube.com/watch?v=3P8zhNeaBX0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · 282A South Bridge Road)",
+        "url": "https://www.instagram.com/explore/locations/1669058296703436/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-well-loft",
+    "matched_place_id": null,
+    "name": "Well Loft",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 1.2815,
+    "lon": 103.844764,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 211794,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@homeswift.sg",
+        "metric_label": "10.6K views",
+        "age": "4mo ago",
+        "excerpt": "EP2: pearls hill terrace 🌿 Tucked right above Chinatown, this 1930s former police barracks and CID headquarters is now home to in…",
+        "url": "https://www.tiktok.com/@homeswift.sg/video/7676101529190878482"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Maja Wróblewska",
+        "metric_label": "96.2K views",
+        "age": "4w ago",
+        "excerpt": "Solo Day in Singapore | Good Food, Cute Cafés, Wellness & Exploring Chinatown",
+        "url": "https://www.youtube.com/watch?v=3P8zhNeaBX0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · Level 3, 282A South Bridge Road)",
+        "url": "https://www.instagram.com/explore/locations/878166058943304/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-old-shifu-charcoal-porridge",
+    "matched_place_id": null,
+    "name": "Old Shifu Charcoal Porridge",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.284763,
+    "lon": 103.832987,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 206215,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@dugongeats",
+        "metric_label": "74.1K views",
+        "age": "2mo ago",
+        "excerpt": "btw u can use your cdc vouchers here!! it's a cute small space underneath a hdb block in tiong bahru. and the owner is very sweet…",
+        "url": "https://www.tiktok.com/@dugongeats/video/7705278897356606727"
+      },
+      {
+        "platform": "youtube",
+        "handle": "natty vlogs",
+        "metric_label": "31.3K views",
+        "age": "4w ago",
+        "excerpt": "singapore | new bahru's factory block, cute coffee shop and plant shopping",
+        "url": "https://www.youtube.com/watch?v=NrISzHQ1CCo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (<0.1mi · 58 Seng Poh Road #01-17)",
+        "url": "https://www.instagram.com/explore/locations/109885594621707/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-whisk-cafe-sg",
+    "matched_place_id": null,
+    "name": "Whisk Cafe SG",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 1.284703,
+    "lon": 103.833057,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 202015,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@dugongeats",
+        "metric_label": "74.1K views",
+        "age": "2mo ago",
+        "excerpt": "btw u can use your cdc vouchers here!! it's a cute small space underneath a hdb block in tiong bahru. and the owner is very sweet…",
+        "url": "https://www.tiktok.com/@dugongeats/video/7705278897356606727"
+      },
+      {
+        "platform": "youtube",
+        "handle": "natty vlogs",
+        "metric_label": "31.3K views",
+        "age": "4w ago",
+        "excerpt": "singapore | new bahru's factory block, cute coffee shop and plant shopping",
+        "url": "https://www.youtube.com/watch?v=NrISzHQ1CCo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (<0.1mi · 58 Seng Poh Road #01-15)",
+        "url": "https://www.instagram.com/explore/locations/716490278423224/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-lee-tong-kee",
+    "matched_place_id": null,
+    "name": "Lee Tong Kee",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 1.281615,
+    "lon": 103.844775,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 203394,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@homeswift.sg",
+        "metric_label": "10.6K views",
+        "age": "4mo ago",
+        "excerpt": "EP2: pearls hill terrace 🌿 Tucked right above Chinatown, this 1930s former police barracks and CID headquarters is now home to in…",
+        "url": "https://www.tiktok.com/@homeswift.sg/video/7676101529190878482"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Maja Wróblewska",
+        "metric_label": "96.2K views",
+        "age": "4w ago",
+        "excerpt": "Solo Day in Singapore | Good Food, Cute Cafés, Wellness & Exploring Chinatown",
+        "url": "https://www.youtube.com/watch?v=3P8zhNeaBX0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · 278 South Bridge Road)",
+        "url": "https://www.instagram.com/explore/locations/176063162427043/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-nanyang-old-coffee",
+    "matched_place_id": null,
+    "name": "Nanyang Old Coffee",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 1.281843,
+    "lon": 103.844904,
+    "buzz_score": 89,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 199194,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@homeswift.sg",
+        "metric_label": "10.6K views",
+        "age": "4mo ago",
+        "excerpt": "EP2: pearls hill terrace 🌿 Tucked right above Chinatown, this 1930s former police barracks and CID headquarters is now home to in…",
+        "url": "https://www.tiktok.com/@homeswift.sg/video/7676101529190878482"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Maja Wróblewska",
+        "metric_label": "96.2K views",
+        "age": "4w ago",
+        "excerpt": "Solo Day in Singapore | Good Food, Cute Cafés, Wellness & Exploring Chinatown",
+        "url": "https://www.youtube.com/watch?v=3P8zhNeaBX0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · 268 SOUTH BRIDGE ROAD)",
+        "url": "https://www.instagram.com/explore/locations/974965472524453/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-marina-bay-sands",
+    "matched_place_id": "stay-overture-singapore-marina-bay-sands",
+    "name": "Marina Bay Sands",
+    "city_slug": "singapore",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "10 Bayfront Ave",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 1.283733,
+    "lon": 103.859173,
+    "buzz_score": 84,
+    "is_hot": false,
+    "creator_count": 4,
+    "video_count": 4,
+    "total_views": 1865349,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"48 Hours Eating Only in Singapore’s Marina Bay Sands\"",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 32,
+      "multi_platform": 8,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@mac.travels",
+        "metric_label": "5.2K views",
+        "age": "2mo ago",
+        "excerpt": "This has got to be the best rooftop bar for the views in Singapore 😍🇸🇬 #singapore #rooftop #bar #marinabaysands #bananaboat",
+        "url": "https://www.tiktok.com/@mac.travels/video/7707325071253064982"
+      },
+      {
+        "platform": "youtube",
+        "handle": "JOLLY",
+        "metric_label": "1.8M views",
+        "age": "4w ago",
+        "excerpt": "48 Hours Eating Only in Singapore’s Marina Bay Sands!",
+        "url": "https://www.youtube.com/watch?v=yfXUrLRbiyQ"
+      },
+      {
+        "platform": "youtube",
+        "handle": "emme zhou",
+        "metric_label": "38.7K views",
+        "age": "4w ago",
+        "excerpt": "WHAT I ATE (& things to do) in SINGAPORE!! 🍜🇸🇬✨ hawker centers, bfast buffets and cafes!",
+        "url": "https://www.youtube.com/watch?v=1RYlpUsbrNI"
+      }
+    ]
+  },
+  {
+    "id": "singapore-tong-heng",
+    "matched_place_id": null,
+    "name": "Tong Heng",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 1.281528,
+    "lon": 103.845118,
+    "buzz_score": 83,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 230,
+    "total_views": 184442,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 28,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Maja Wróblewska",
+        "metric_label": "96.2K views",
+        "age": "4w ago",
+        "excerpt": "Solo Day in Singapore | Good Food, Cute Cafés, Wellness & Exploring Chinatown",
+        "url": "https://www.youtube.com/watch?v=3P8zhNeaBX0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · 285 South Bridge Road, Singapore, Singapore)",
+        "url": "https://www.instagram.com/explore/locations/170993802947907/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-sevens-kissaten",
+    "matched_place_id": null,
+    "name": "Sevens Kissaten",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.284798,
+    "lon": 103.83308,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 242,
+    "total_views": 123715,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 27,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "natty vlogs",
+        "metric_label": "31.3K views",
+        "age": "4w ago",
+        "excerpt": "singapore | new bahru's factory block, cute coffee shop and plant shopping",
+        "url": "https://www.youtube.com/watch?v=NrISzHQ1CCo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/108760094902450/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-ya-kun-kaya-toast",
+    "matched_place_id": null,
+    "name": "Ya Kun Kaya Toast",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Chinatown",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 1.281362,
+    "lon": 103.844895,
+    "buzz_score": 78,
+    "is_hot": false,
+    "creator_count": 4,
+    "video_count": 4,
+    "total_views": 46157,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"3 Days in Singapore🍰☕️ Cafés, Cozy Neighborhood & the Best Kaya Toast\"",
+    "score_breakdown": {
+      "volume": 35,
+      "reach": 23,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@homeswift.sg",
+        "metric_label": "10.6K views",
+        "age": "4mo ago",
+        "excerpt": "EP2: pearls hill terrace 🌿 Tucked right above Chinatown, this 1930s former police barracks and CID headquarters is now home to in…",
+        "url": "https://www.tiktok.com/@homeswift.sg/video/7676101529190878482"
+      },
+      {
+        "platform": "youtube",
+        "handle": "pamela agatha",
+        "metric_label": "35.5K views",
+        "age": "4w ago",
+        "excerpt": "3 Days in Singapore🍰☕️ Cafés, Cozy Neighborhood & the Best Kaya Toast",
+        "url": "https://www.youtube.com/watch?v=HgkAS-Q2bjY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@livetotravelholidays",
+        "metric_label": "69 likes",
+        "age": "8mo ago",
+        "excerpt": "🇸🇬🍜 5 Must-Try Foods in Singapore That Every Foodie Will Love! 🍛🦀 From sizzling street food to comforting local breakfasts, Singa…",
+        "url": "https://www.instagram.com/p/DYFEI2WjZns/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-resorts-world-sentosa",
+    "matched_place_id": "stay-overture-singapore-resorts-world-sentosa",
+    "name": "Resorts World Sentosa",
+    "city_slug": "singapore",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Singapore",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 1.255178,
+    "lon": 103.821814,
+    "buzz_score": 78,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 577069,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"Everything I ate at the brand new POP BAKERY in Singapore! Including Twinkle Twinkle coconut…\"",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 31,
+      "multi_platform": 8,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@levinsonline",
+        "metric_label": "180.8K views",
+        "age": "5mo ago",
+        "excerpt": "Everything I ate at the brand new POP BAKERY in Singapore! Including Twinkle Twinkle coconut mousse, Pucky ice cream and popsicle…",
+        "url": "https://www.tiktok.com/@levinsonline/video/7667788887888235783"
+      },
+      {
+        "platform": "youtube",
+        "handle": "The Lost Ojisan",
+        "metric_label": "238.3K views",
+        "age": "4w ago",
+        "excerpt": "I Tried Every Michelin Stall at Singapore's NEW Food Court",
+        "url": "https://www.youtube.com/watch?v=mDVk7rzYQhM"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@deeniseglitz",
+        "metric_label": "158K views",
+        "age": "5mo ago",
+        "excerpt": "This is the cutest bakery in Singapore. 💕 📍POP BAKERY 26 Sentosa Gateway WEAVE at Resorts World Sentosa Unit 01-233 Singapore 098…",
+        "url": "https://www.tiktok.com/@deeniseglitz/video/7667621779262754068"
+      }
+    ]
+  },
+  {
+    "id": "singapore-the-fullerton-bay-hotel",
+    "matched_place_id": "svami-singapore-the-fullerton-bay-hotel",
+    "name": "The Fullerton Bay Hotel",
+    "city_slug": "singapore",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Singapore",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 1.30496,
+    "lon": 103.83742,
+    "buzz_score": 71,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 325589,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"The perfect rooftop bar with an insane view 📍Lantern, The Fullerton Bay Hotel, Singapore\"",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 27,
+      "multi_platform": 8,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@littlemissunheard",
+        "metric_label": "844 views",
+        "age": "5w ago",
+        "excerpt": "The perfect rooftop bar with an insane view 📍Lantern, The Fullerton Bay Hotel, Singapore #views#singapore #rooftopbar#fyp#viral",
+        "url": "https://www.tiktok.com/@littlemissunheard/video/7710993427827019041"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "324.5K views",
+        "age": "2mo ago",
+        "excerpt": "2 Days in Singapore Vlog 🇸🇬 Best Food, Cafes, Shopping & Things to Do | Singapore Travel Guide 2026",
+        "url": "https://www.youtube.com/watch?v=F1BOUlFssEc"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@cecetravels_",
+        "metric_label": "264 views",
+        "age": "6mo ago",
+        "excerpt": "Rooftop views that hit different 🌆✨ Lantern at The Fullerton Bay Hotel is THE Singapore skyline moment you need — think Marina Ba…",
+        "url": "https://www.tiktok.com/@cecetravels_/video/7659005921737133334"
+      }
+    ]
+  },
+  {
+    "id": "singapore-kim-zua-diam",
+    "matched_place_id": null,
+    "name": "KIM ZUA DIAM",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.284911,
+    "lon": 103.832595,
+    "buzz_score": 70,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 229,
+    "total_views": 88200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (<0.1mi · 30 Seng Poh Road #01-237/238/239)",
+        "url": "https://www.instagram.com/explore/locations/1125242634188002/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-singapura",
+    "matched_place_id": null,
+    "name": "Singapura",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kampong Glam & Haji Lane",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.28943,
+    "lon": 103.86343,
+    "buzz_score": 69,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 217,
+    "total_views": 84000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kampong Glam & Haji Lane.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Kampong Glam & Haji Lane",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kampong Glam & Haji Lane (0.8mi · Singapore)",
+        "url": "https://www.instagram.com/explore/locations/114069296823977/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-tiong-bahru-heritage-trail",
+    "matched_place_id": null,
+    "name": "Tiong Bahru Heritage Trail",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.284891,
+    "lon": 103.832896,
+    "buzz_score": 69,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 217,
+    "total_views": 84000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (<0.1mi · BUKIT MERAH)",
+        "url": "https://www.instagram.com/explore/locations/657099637679459/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-lny-hair-aesthetic",
+    "matched_place_id": null,
+    "name": "LNY Hair Aesthetic",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 1.281731,
+    "lon": 103.845096,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · 281 South Bridge Road  #03-01)",
+        "url": "https://www.instagram.com/explore/locations/1983436411906618/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-le-le-pot",
+    "matched_place_id": null,
+    "name": "Le Le Pot",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.284655,
+    "lon": 103.832933,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (<0.1mi · 58 Seng Poh Road #01-23)",
+        "url": "https://www.instagram.com/explore/locations/114120035294804/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-the-mad-sailors",
+    "matched_place_id": null,
+    "name": "The Mad Sailors",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Kampong Glam & Haji Lane",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 1.303556,
+    "lon": 103.859957,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kampong Glam & Haji Lane.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Kampong Glam & Haji Lane",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kampong Glam & Haji Lane (<0.1mi · 778 North Bridge Road)",
+        "url": "https://www.instagram.com/explore/locations/1540538322915787/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-chinatown-singapore",
+    "matched_place_id": null,
+    "name": "Chinatown Singapore",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.282138,
+    "lon": 103.844262,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · 7 Smith Street)",
+        "url": "https://www.instagram.com/explore/locations/355783418230983/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-ann-siang-hill",
+    "matched_place_id": null,
+    "name": "Ann Siang Hill",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.281622,
+    "lon": 103.845515,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · Outram)",
+        "url": "https://www.instagram.com/explore/locations/425072254233339/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-291a-south-bridge-road-singapore-058836",
+    "matched_place_id": null,
+    "name": "291A South Bridge Road Singapore 058836",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 1.281453,
+    "lon": 103.84493,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · 291A South Bridge Road)",
+        "url": "https://www.instagram.com/explore/locations/204839012948780/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-tiong-bahru-food-centre",
+    "matched_place_id": null,
+    "name": "Tiong Bahru Food Centre",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.285667,
+    "lon": 103.834197,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (<0.1mi · 3 Seng Poh Rd, Singapore)",
+        "url": "https://www.instagram.com/explore/locations/2577235579165932/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-li-ji-chuan-chuan-xiang",
+    "matched_place_id": null,
+    "name": "Li Ji Chuan Chuan Xiang",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 1.281452,
+    "lon": 103.844853,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (1.3mi · 295 South Bridge Road)",
+        "url": "https://www.instagram.com/explore/locations/1897259580543289/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-sri-mariamman-temple",
+    "matched_place_id": null,
+    "name": "Sri Mariamman Temple",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 1.282669,
+    "lon": 103.845235,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · 244 South Bridge Road)",
+        "url": "https://www.instagram.com/explore/locations/688091151051171/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-cad-cafe",
+    "matched_place_id": null,
+    "name": "CAD Cafe",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Kampong Glam & Haji Lane",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 1.300612,
+    "lon": 103.859109,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kampong Glam & Haji Lane.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Kampong Glam & Haji Lane",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kampong Glam & Haji Lane (<0.1mi · 23 Haji Lane)",
+        "url": "https://www.instagram.com/explore/locations/344803182315079/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-zion-road-big-prawn-noodle",
+    "matched_place_id": null,
+    "name": "Zion Road Big Prawn Noodle",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "ramen",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 1.281171,
+    "lon": 103.844283,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · 291 South Bridge Road)",
+        "url": "https://www.instagram.com/explore/locations/103867068384914/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-black-sheep-co",
+    "matched_place_id": null,
+    "name": "BLACK SHEEP & CO",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kampong Glam & Haji Lane",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.300741,
+    "lon": 103.859124,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kampong Glam & Haji Lane.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Kampong Glam & Haji Lane",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kampong Glam & Haji Lane (<0.1mi · 26 HAJI LANE)",
+        "url": "https://www.instagram.com/explore/locations/1604843533107431/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-joy-luck-teahouse",
+    "matched_place_id": null,
+    "name": "Joy Luck Teahouse",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 1.281632,
+    "lon": 103.8448,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · 274 South Bridge Road)",
+        "url": "https://www.instagram.com/explore/locations/361870851621390/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-tiongbahru-sg",
+    "matched_place_id": null,
+    "name": "TiongBahru.sg",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.28431,
+    "lon": 103.834396,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (0.1mi · Tiong Bahru Road)",
+        "url": "https://www.instagram.com/explore/locations/1008492912532330/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-ah-zhong-mian-xian",
+    "matched_place_id": null,
+    "name": "Ah Zhong Mian Xian",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 1.28161,
+    "lon": 103.8451,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (283 South Bridge Road Singapore)",
+        "url": "https://www.instagram.com/explore/locations/120107201178266/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-the-malayan-council",
+    "matched_place_id": null,
+    "name": "The Malayan Council",
+    "city_slug": "singapore",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Kampong Glam & Haji Lane",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 1.300885,
+    "lon": 103.86,
+    "buzz_score": 59,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 97,
+    "total_views": 42000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kampong Glam & Haji Lane.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#20 in Kampong Glam & Haji Lane",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kampong Glam & Haji Lane (<0.1mi · 22 Dunlop Street, 71 Bussorah Street, 10 Winstedt Road & 8 Raffles Avenue)",
+        "url": "https://www.instagram.com/explore/locations/1666198156933823/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-moosh-sg",
+    "matched_place_id": null,
+    "name": "Moosh.sg",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kampong Glam & Haji Lane",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.301018,
+    "lon": 103.858967,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kampong Glam & Haji Lane.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Kampong Glam & Haji Lane",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kampong Glam & Haji Lane (<0.1mi · 44 Haji Lane)",
+        "url": "https://www.instagram.com/explore/locations/2005685269456444/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-tea-time",
+    "matched_place_id": null,
+    "name": "Tea Time",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.281553,
+    "lon": 103.84478,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (0.2mi · 280A South Bridge Rd)",
+        "url": "https://www.instagram.com/explore/locations/101874564615855/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-we-need-a-hero",
+    "matched_place_id": null,
+    "name": "We Need A Hero",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.28483,
+    "lon": 103.83339,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (<0.1mi · 57 Eng Hoon Street, #01-86, Tiong Bahru Estate)",
+        "url": "https://www.instagram.com/explore/locations/187337258540054/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-jian-bo-shui-kueh",
+    "matched_place_id": null,
+    "name": "Jian Bo Shui Kueh",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 1.284886,
+    "lon": 103.832604,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (<0.1mi · Tiong Bahru Market & Food Centre #02-05)",
+        "url": "https://www.instagram.com/explore/locations/160199077390766/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-gui",
+    "matched_place_id": null,
+    "name": "GUI",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 1.281649,
+    "lon": 103.844775,
+    "buzz_score": 55,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 61,
+    "total_views": 29400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 21,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#23 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi · 278 South Bridge Road #01-01)",
+        "url": "https://www.instagram.com/explore/locations/159444147262691/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-south-bridge-singapore",
+    "matched_place_id": null,
+    "name": "South Bridge Singapore",
+    "city_slug": "singapore",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Chinatown & Maxwell",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 1.281453,
+    "lon": 103.84475,
+    "buzz_score": 52,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 49,
+    "total_views": 25200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Chinatown & Maxwell.",
+    "score_breakdown": {
+      "volume": 19,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#24 in Chinatown & Maxwell",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Chinatown & Maxwell (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/494267530591080/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-eden-cafe",
+    "matched_place_id": null,
+    "name": "Eden Café",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Singapore",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 1.33979,
+    "lon": 103.730855,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 196980,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Eh, they haven’t even announced the official opening yet. How come already so packed? 👀 Still…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@forkinworthit",
+        "metric_label": "197K views",
+        "age": "4w ago",
+        "excerpt": "Eh, they haven’t even announced the official opening yet. How come already so packed? 👀 Still soft opening only, but the sticky d…",
+        "url": "https://www.tiktok.com/@forkinworthit/video/7713974091367124242"
+      }
+    ]
+  },
+  {
+    "id": "singapore-madd-pizza",
+    "matched_place_id": null,
+    "name": "Madd Pizza",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "street",
+    "neighborhood": "Kampong Glam & Haji Lane",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 1.3006,
+    "lon": 103.859179,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 37,
+    "total_views": 21000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kampong Glam & Haji Lane.",
+    "score_breakdown": {
+      "volume": 18,
+      "reach": 20,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#25 in Kampong Glam & Haji Lane",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kampong Glam & Haji Lane (<0.1mi · 19 Haji Lane)",
+        "url": "https://www.instagram.com/explore/locations/106602017531872/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-sweet-cheeks-37-tai-thong-cres",
+    "matched_place_id": null,
+    "name": "Sweet Cheeks 37 Tai Thong Cres",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Singapore",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 1.328675,
+    "lon": 103.869888,
+    "buzz_score": 48,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 157946,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"to be honest i've only tried 2 other cookie gelatos so idk if im the best judge of this HAHA…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@dugongeats",
+        "metric_label": "157.9K views",
+        "age": "5w ago",
+        "excerpt": "to be honest i've only tried 2 other cookie gelatos so idk if im the best judge of this HAHA so im open to recs but im pretty muc…",
+        "url": "https://www.tiktok.com/@dugongeats/video/7711689449930771730"
+      }
+    ]
+  },
+  {
+    "id": "singapore-momolato-cafe",
+    "matched_place_id": null,
+    "name": "Momolato Cafe",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Kampong Glam & Haji Lane",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 1.30085,
+    "lon": 103.859059,
+    "buzz_score": 48,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 25,
+    "total_views": 16800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kampong Glam & Haji Lane.",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 18,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#26 in Kampong Glam & Haji Lane",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kampong Glam & Haji Lane (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/107029074852872/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-anatolia-restaurant",
+    "matched_place_id": null,
+    "name": "Anatolia Restaurant",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kampong Glam & Haji Lane",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.301035,
+    "lon": 103.859408,
+    "buzz_score": 46,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Kampong Glam & Haji Lane.",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#28 in Kampong Glam & Haji Lane",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kampong Glam & Haji Lane (<0.1mi · 58 Arab street)",
+        "url": "https://www.instagram.com/explore/locations/114905108197883/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-por-kee-restaurant",
+    "matched_place_id": null,
+    "name": "Por Kee Restaurant",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Tiong Bahru",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 1.284197,
+    "lon": 103.832839,
+    "buzz_score": 46,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 13,
+    "total_views": 8400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Tiong Bahru.",
+    "score_breakdown": {
+      "volume": 16,
+      "reach": 17,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#28 in Tiong Bahru",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Tiong Bahru (<0.1mi · #01-02, 69 Seng Poh Lane)",
+        "url": "https://www.instagram.com/explore/locations/182429915119012/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-tian-tian-hainanese-chicken-rice",
+    "matched_place_id": "mich-singapore-tian-tian-hainanese-chicken-rice",
+    "name": "Tian Tian Hainanese Chicken Rice",
+    "city_slug": "singapore",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "street",
+    "neighborhood": "#01-10/11",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 1.28049,
+    "lon": 103.844812,
+    "buzz_score": 45,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 223767,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Trending on Instagram: \"This is the only food guide you need to Singapore. I lived here for four years, so this one’s…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "@shaunbirley",
+        "metric_label": "223.8K views",
+        "age": "1y ago",
+        "excerpt": "This is the only food guide you need to Singapore. I lived here for four years, so this one’s personal. These are the places I gr…",
+        "url": "https://www.instagram.com/reel/DT0_GaiEwBi/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-raffles-marina",
+    "matched_place_id": null,
+    "name": "Raffles Marina",
+    "city_slug": "singapore",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "luxury",
+    "neighborhood": "Singapore",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "est_cost_usd": 680,
+    "lat": 1.342577,
+    "lon": 103.634771,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 66574,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"POV: You live in the West but had no idea this existed. 👀 Hidden at Raffles Marina is Fu Ning…\"",
+    "score_breakdown": {
+      "volume": 14,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@funingboat",
+        "metric_label": "66.6K views",
+        "age": "3mo ago",
+        "excerpt": "POV: You live in the West but had no idea this existed. 👀 Hidden at Raffles Marina is Fu Ning ⛵ — a traditional Chinese wooden sa…",
+        "url": "https://www.tiktok.com/@funingboat/video/7690595342097681716"
+      }
+    ]
+  }
+]

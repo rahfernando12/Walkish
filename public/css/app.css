@@ -44,9 +44,9 @@ body {
   right: 0;
   z-index: 60;
   height: var(--topbar-h);
-  background: rgba(249, 248, 246, 0.94);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border-soft);
 }
 
@@ -136,8 +136,8 @@ body.has-city .topbar-search {
 }
 
 .city-search-capsule:focus-within {
-  border-color: var(--brand-pine);
-  box-shadow: 0 0 0 3px var(--brand-pine-ring);
+  border-color: var(--accent-rose);
+  box-shadow: 0 0 0 3px var(--accent-rose-ring);
 }
 
 .city-search-input {
@@ -210,16 +210,16 @@ body.has-city .topbar-search {
 }
 
 .city-dd-item:hover,
-.city-dd-item.highlighted { background: var(--brand-pine-soft); }
+.city-dd-item.highlighted { background: var(--accent-rose-soft); }
 
-.city-dd-name { font-family: var(--font-display); font-weight: 600; color: var(--ink-primary); }
+.city-dd-name { font-family: var(--font-display); font-weight: 700; color: var(--ink-primary); }
 .city-dd-country { font-size: 12px; color: var(--ink-muted); margin-left: 6px; }
 .city-dd-counts {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
   font-size: 11px;
-  font-weight: 500;
-  color: var(--brand-pine);
+  font-weight: 600;
+  color: var(--accent-rose);
   white-space: nowrap;
 }
 
@@ -262,8 +262,8 @@ body.has-city .topbar-search {
 .nav-seg-btn:hover { color: var(--ink-primary); }
 .nav-seg-btn.active {
   background: var(--bg-surface);
-  color: var(--brand-pine);
-  box-shadow: var(--shadow-sm);
+  color: var(--ink-primary);
+  box-shadow: var(--shadow-xs);
 }
 
 .nav-badge {
@@ -274,8 +274,8 @@ body.has-city .topbar-search {
   height: 19px;
   padding: 0 5px;
   border-radius: var(--radius-pill);
-  background: var(--brand-pine-soft);
-  color: var(--brand-pine);
+  background: var(--bg-hover);
+  color: var(--ink-secondary);
   font-family: var(--font-mono);
   font-size: 10.5px;
   font-weight: 600;
@@ -283,7 +283,7 @@ body.has-city .topbar-search {
 }
 
 .nav-badge.has-items {
-  background: var(--brand-terracotta);
+  background: var(--accent-rose);
   color: #FFFFFF;
 }
 
@@ -421,14 +421,14 @@ body.has-city .topbar-search {
 @media (max-width: 767px) { #itineraryView.active { padding: 14px 0 36px; } }
 
 /* ==========================================================================
-   STATE 1: EMPTY 100% FULL-VIEWPORT 3D GLOBE LANDING
+   STATE 1: BRIGHT 100% FULL-VIEWPORT 3D SOCIAL GLOBE LANDING
    ========================================================================== */
 .globe-landing {
   position: relative;
   width: 100%;
   height: calc(100vh - var(--topbar-h));
   overflow: hidden;
-  background: radial-gradient(circle at 46% 42%, #1E463D 0%, #14322B 58%, #0B1D19 100%);
+  background: radial-gradient(circle at 50% 44%, #F6F8FC 0%, #EDF2F8 68%, #E4ECF6 100%);
   display: block;
 }
 
@@ -446,18 +446,18 @@ body.has-city .topbar-search {
 
 #globeCanvas:active { cursor: grabbing; }
 
-/* Floating Centered Hero Search Overlay on Empty Globe */
+/* Floating Centered Hero Search Overlay on Bright 3D Social Globe */
 .globe-hero-overlay {
   position: absolute;
   top: 18px;
   left: 50%;
   transform: translateX(-50%);
   z-index: 10;
-  width: min(540px, calc(100% - 28px));
+  width: min(560px, calc(100% - 28px));
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 9px;
+  gap: 10px;
   pointer-events: none;
 }
 
@@ -468,11 +468,10 @@ body.has-city .topbar-search {
 .hero-kicker {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  color: #F9F8F6;
-  text-shadow: 0 1px 10px rgba(8, 22, 18, 0.72);
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--ink-primary);
   text-align: center;
 }
 
@@ -485,20 +484,20 @@ body.has-city .topbar-search {
   display: flex;
   align-items: center;
   gap: 11px;
-  height: 52px;
+  height: 50px;
   padding: 0 18px;
   border-radius: var(--radius-pill);
   background: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(255, 255, 255, 0.65);
-  box-shadow: var(--shadow-lg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-md);
   transition: box-shadow 0.16s ease, border-color 0.16s ease;
 }
 
 .hero-search-capsule:focus-within {
-  border-color: var(--brand-pine);
-  box-shadow: 0 0 0 4px rgba(234, 243, 240, 0.45), var(--shadow-lg);
+  border-color: var(--accent-rose);
+  box-shadow: 0 0 0 4px var(--accent-rose-ring), var(--shadow-md);
 }
 
 .hero-search-input {
@@ -507,7 +506,7 @@ body.has-city .topbar-search {
   border: none;
   background: transparent;
   font-family: var(--font-body);
-  font-size: 15px;
+  font-size: 14.5px;
   font-weight: 500;
   color: var(--ink-primary);
   outline: none;
@@ -515,17 +514,18 @@ body.has-city .topbar-search {
 
 .hero-search-input::placeholder { color: var(--ink-muted); }
 
-/* Subtle Floating Region Jump Pills */
+/* Floating Light Region Jump Pills */
 .globe-region-bar {
   display: flex;
   align-items: center;
-  gap: 5px;
-  padding: 5px 7px;
+  gap: 4px;
+  padding: 4px 6px;
   border-radius: var(--radius-pill);
-  background: rgba(15, 38, 33, 0.62);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(233, 226, 212, 0.16);
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-sm);
   max-width: 100%;
   overflow-x: auto;
   scrollbar-width: none;
@@ -535,12 +535,12 @@ body.has-city .topbar-search {
 
 .globe-region-pill {
   flex-shrink: 0;
-  min-height: 29px;
-  padding: 0 11px;
+  min-height: 30px;
+  padding: 0 12px;
   border-radius: var(--radius-pill);
   border: none;
   background: transparent;
-  color: rgba(249, 248, 246, 0.84);
+  color: var(--ink-secondary);
   font-family: var(--font-display);
   font-size: 12px;
   font-weight: 600;
@@ -549,79 +549,135 @@ body.has-city .topbar-search {
   transition: all 0.14s ease;
 }
 
-.globe-region-pill:hover { background: rgba(255, 255, 255, 0.12); color: #FFFFFF; }
-.globe-region-pill.active { background: #FFFFFF; color: var(--brand-pine); }
+.globe-region-pill:hover { background: var(--bg-subtle); color: var(--ink-primary); }
+.globe-region-pill.active { background: var(--accent-dark); color: #FFFFFF; box-shadow: var(--shadow-xs); }
 
-/* Minimal Bottom-Center Popular Hub Discovery Strip */
-.globe-discovery-strip {
+/* Sleek Bottom-Center "Trending Now" Top 5 Cities Card Strip */
+.trending-strip-shell {
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
-  bottom: 24px;
+  bottom: 22px;
   z-index: 9;
   display: flex;
   align-items: center;
   gap: 8px;
-  max-width: calc(100% - 140px);
-  overflow-x: auto;
-  scrollbar-width: none;
-  padding: 6px 8px;
-  border-radius: var(--radius-pill);
-  background: rgba(14, 36, 31, 0.68);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(233, 226, 212, 0.18);
+  width: max-content;
+  max-width: min(1120px, calc(100% - 140px));
+  padding: 7px 10px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border-soft);
   box-shadow: var(--shadow-lg);
 }
 
-.globe-discovery-strip::-webkit-scrollbar { display: none; }
-
-.discovery-chip {
+.trending-strip-label {
   flex-shrink: 0;
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  min-height: 34px;
-  padding: 0 13px;
-  border-radius: var(--radius-pill);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  background: rgba(255, 255, 255, 0.94);
-  color: var(--ink-primary);
+  gap: 5px;
+  padding: 0 9px 0 4px;
   font-family: var(--font-display);
-  font-size: 12.5px;
-  font-weight: 600;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--accent-rose);
+  border-right: 1px solid var(--border-soft);
+}
+
+.trending-cards-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 1px;
+}
+
+.trending-cards-row::-webkit-scrollbar { display: none; }
+
+.trending-city-card {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: 13px;
+  border: 1px solid var(--border-soft);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
   cursor: pointer;
-  transition: transform 0.12s ease, background-color 0.14s ease, color 0.14s ease;
+  text-align: left;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
 }
 
-.discovery-chip:hover {
-  background: var(--brand-terracotta);
-  border-color: var(--brand-terracotta);
-  color: #FFFFFF;
-  transform: translateY(-1px);
+.trending-city-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-rose);
+  background: var(--accent-rose-soft);
+  box-shadow: var(--shadow-sm);
 }
 
-.discovery-chip:hover .discovery-chip-count { color: rgba(255, 255, 255, 0.9); }
+.trending-city-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
 
-.discovery-chip-count {
+.trending-city-name {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.trending-city-spots {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
-  font-size: 11px;
+  font-size: 10.5px;
   color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.trending-city-buzz {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 8px 3px 6px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-gradient);
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(255, 56, 92, 0.28);
+}
+
+.trending-city-buzz svg {
+  width: 11px;
+  height: 11px;
+  stroke: #FFFFFF;
 }
 
 /* Bottom-Right Floating Zoom Cluster on Globe */
 .globe-zoom-controls {
   position: absolute;
   right: 20px;
-  bottom: 24px;
+  bottom: 22px;
   z-index: 10;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 5px;
-  background: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
   border: 1px solid var(--border-soft);
   border-radius: 14px;
   padding: 6px;
@@ -633,7 +689,7 @@ body.has-city .topbar-search {
   font-variant-numeric: tabular-nums;
   font-size: 10.5px;
   font-weight: 600;
-  color: var(--brand-pine);
+  color: var(--ink-secondary);
   padding: 2px 4px;
 }
 
@@ -651,17 +707,17 @@ body.has-city .topbar-search {
   transition: all 0.14s ease;
 }
 
-.globe-zoom-btn:hover { background: var(--brand-pine-soft); color: var(--brand-pine); border-color: var(--brand-pine); }
+.globe-zoom-btn:hover { background: var(--accent-rose-soft); color: var(--accent-rose); border-color: var(--accent-rose); }
 
 .globe-tooltip {
   position: absolute;
   pointer-events: none;
   z-index: 12;
-  background: rgba(24, 34, 31, 0.94);
-  border: 1px solid rgba(233, 226, 212, 0.22);
+  background: rgba(17, 24, 39, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   color: #FFFFFF;
-  padding: 7px 11px;
-  border-radius: 10px;
+  padding: 8px 12px;
+  border-radius: 12px;
   font-size: 12px;
   white-space: nowrap;
   opacity: 0;
@@ -677,15 +733,25 @@ body.has-city .topbar-search {
   }
   .globe-hero-overlay { top: 12px; gap: 7px; }
   .hero-search-capsule { height: 46px; padding: 0 14px; }
-  .globe-discovery-strip {
-    left: 12px;
-    right: 12px;
+  .trending-strip-shell {
+    left: 10px;
+    right: 10px;
     transform: none;
     max-width: none;
-    bottom: 12px;
+    bottom: 10px;
+    padding: 8px 10px;
+    border-radius: 18px;
+    gap: 8px;
   }
-  .globe-zoom-controls { right: 12px; bottom: 72px; padding: 4px; gap: 4px; }
-  .globe-zoom-btn { width: 40px; height: 40px; }
+  .trending-strip-label {
+    display: none;
+  }
+  .trending-city-card {
+    padding: 7px 10px;
+    gap: 8px;
+  }
+  .globe-zoom-controls { right: 12px; bottom: 84px; padding: 4px; gap: 4px; }
+  .globe-zoom-btn { width: 38px; height: 38px; }
 }
 
 /* ==========================================================================
@@ -726,14 +792,14 @@ body.has-city .topbar-search {
   position: sticky;
   top: 0;
   z-index: 25;
-  background: rgba(249, 248, 246, 0.96);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: rgba(250, 250, 251, 0.96);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border-soft);
   padding: 18px 28px 14px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
 }
 
 .city-workspace.map-expanded .explorer-sticky-top {
@@ -750,11 +816,13 @@ body.has-city .topbar-search {
 }
 
 .city-kicker {
-  display: block;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   font-family: var(--font-display);
   font-size: 12px;
-  font-weight: 600;
-  color: var(--brand-pine);
+  font-weight: 700;
+  color: var(--accent-rose);
 }
 
 .city-title-line {
@@ -836,9 +904,46 @@ body.has-city .topbar-search {
 
 .cat-pill:hover { color: var(--ink-primary); }
 .cat-pill.active {
-  background: var(--brand-pine);
+  background: var(--accent-dark);
   color: #FFFFFF;
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--shadow-xs);
+}
+
+.platform-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.plat-filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 32px;
+  padding: 0 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-soft);
+  background: var(--bg-surface);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.14s ease;
+}
+
+.plat-filter-pill:hover {
+  border-color: var(--border-strong);
+  color: var(--ink-primary);
+  background: var(--bg-subtle);
+}
+
+.plat-filter-pill.active {
+  background: var(--accent-rose-soft);
+  border-color: var(--accent-rose);
+  color: var(--accent-rose);
 }
 
 .pill-count {
@@ -1358,7 +1463,7 @@ body.has-city .topbar-search {
   height: 100%;
   position: relative;
   overflow: hidden;
-  background: #EDEAE2;
+  background: #F3F4F6;
   transition: width 0.28s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -1581,19 +1686,25 @@ body.has-city .topbar-search {
   border: 1.75px solid var(--ink-primary);
 }
 
-/* Social Buzz Sunset Terracotta Flame Pills (Distinct from dark +N clusters) */
+/* Social Buzz 4-Tier Thermal Heat Flame Pills (Distinct from Charcoal #111827 +N clusters) */
+@keyframes buzzHotPulse {
+  0%   { box-shadow: 0 0 0 0 var(--buzz-hot-glow), 0 4px 12px rgba(239, 68, 68, 0.36); }
+  65%  { box-shadow: 0 0 0 7px rgba(239, 68, 68, 0), 0 4px 14px rgba(239, 68, 68, 0.42); }
+  100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0), 0 4px 12px rgba(239, 68, 68, 0.36); }
+}
+
 .walkish-pin.pin-buzz {
-  height: 26px;
-  padding: 0 8px 0 6px;
+  height: 28px;
+  padding: 0 9px 0 7px;
   border-radius: var(--radius-pill);
-  background: var(--brand-terracotta);
-  color: #FFFFFF;
+  background: var(--buzz-warm-bg);
+  color: var(--buzz-warm-ink);
   border: 2px solid #FFFFFF;
   gap: 3px;
   font-family: var(--font-display);
   font-size: 11px;
   font-weight: 700;
-  box-shadow: 0 3px 10px rgba(232, 106, 51, 0.34);
+  box-shadow: 0 4px 12px rgba(17, 24, 39, 0.22);
   transition: transform 0.14s ease, box-shadow 0.14s ease;
 }
 
@@ -1601,42 +1712,72 @@ body.has-city .topbar-search {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  color: inherit;
 }
 
 .walkish-pin.pin-buzz .pin-buzz-flame svg {
   width: 11px;
   height: 11px;
-  stroke: #FFFFFF;
+  stroke: currentColor;
 }
 
-.walkish-pin.pin-buzz.is-hot {
-  box-shadow: 0 0 0 5px rgba(232, 106, 51, 0.25), 0 4px 14px rgba(232, 106, 51, 0.42);
+/* 4-Tier Heat Colors */
+.walkish-pin.pin-buzz.buzz-tier-hot {
+  background: var(--buzz-hot-bg);
+  color: var(--buzz-hot-ink);
+  box-shadow: 0 0 0 4px var(--buzz-hot-glow), 0 4px 14px rgba(239, 68, 68, 0.42);
+  animation: buzzHotPulse 2.4s ease-out infinite;
 }
 
+.walkish-pin.pin-buzz.buzz-tier-warm {
+  background: var(--buzz-warm-bg);
+  color: var(--buzz-warm-ink);
+  box-shadow: 0 4px 12px rgba(249, 115, 22, 0.32);
+}
+
+.walkish-pin.pin-buzz.buzz-tier-mid {
+  background: var(--buzz-mid-bg);
+  color: var(--buzz-mid-ink);
+  box-shadow: 0 4px 12px rgba(17, 24, 39, 0.18);
+}
+
+.walkish-pin.pin-buzz.buzz-tier-cool {
+  background: var(--buzz-cool-bg);
+  color: var(--buzz-cool-ink);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.32);
+}
+
+/* Shortlisted Buzz Pins keep their heat fill, distinguished by dark outline + saved-heart dot */
 .walkish-pin.pin-buzz.is-saved {
-  border-color: #FACC15 !important;
-  box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.35), 0 4px 12px rgba(232, 106, 51, 0.38);
+  border-color: #111827;
+  box-shadow: 0 0 0 2px #FFFFFF, 0 5px 14px rgba(17, 24, 39, 0.30);
+  z-index: 22;
 }
 
-.walkish-pin.pin-buzz .pin-saved-dot {
+.walkish-pin.pin-buzz .pin-saved-heart {
   position: absolute;
-  top: -4px;
-  right: -4px;
-  width: 9px;
-  height: 9px;
+  top: -5px;
+  right: -5px;
+  width: 14px;
+  height: 14px;
   border-radius: 50%;
-  background: #FFFFFF;
-  border: 2px solid var(--brand-pine);
+  background: #111827;
+  color: #FF385C;
+  border: 1.5px solid #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(17, 24, 39, 0.28);
 }
 
 .walkish-pin.pin-buzz.is-hovered,
 .walkish-pin.pin-buzz:hover {
-  transform: scale(1.12);
-  background: var(--brand-terracotta-hover) !important;
-  box-shadow: 0 0 0 5px rgba(232, 106, 51, 0.28), 0 8px 20px rgba(232, 106, 51, 0.45);
+  transform: scale(1.13);
+  z-index: 32;
+  box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.18), 0 8px 20px rgba(17, 24, 39, 0.30);
 }
 
-/* Micro Map Legend Pill (Bottom-Left of 2D Map in Social Buzz Mode) */
+/* Frosted-White 4-Tier Thermal Heat Scale Legend Pill (Bottom-Left of 2D Map) */
 .social-map-legend {
   position: absolute;
   left: 14px;
@@ -1644,12 +1785,14 @@ body.has-city .topbar-search {
   z-index: 6;
   display: none;
   align-items: center;
-  gap: 8px;
+  flex-wrap: nowrap;
+  gap: 6px;
+  max-width: calc(100% - 76px);
   padding: 6px 11px;
   border-radius: var(--radius-pill);
   background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(24, 34, 31, 0.12);
+  border: 1px solid rgba(17, 24, 39, 0.12);
   box-shadow: var(--shadow-md);
   font-family: var(--font-display);
   font-size: 11px;
@@ -1670,21 +1813,22 @@ body.has-city .topbar-search {
 .legend-item {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 4px;
+  white-space: nowrap;
 }
 
-.legend-buzz-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 2px;
-  padding: 1px 6px 1px 4px;
-  border-radius: var(--radius-pill);
-  background: var(--brand-terracotta);
-  color: #FFFFFF;
-  font-family: var(--font-mono);
-  font-size: 10px;
-  font-weight: 700;
+.legend-heat-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 1px solid rgba(17, 24, 39, 0.14);
 }
+
+.legend-heat-dot.dot-hot  { background: var(--buzz-hot-bg); box-shadow: 0 0 0 2px var(--buzz-hot-glow); border-color: transparent; }
+.legend-heat-dot.dot-warm { background: var(--buzz-warm-bg); border-color: transparent; }
+.legend-heat-dot.dot-mid  { background: var(--buzz-mid-bg); border-color: rgba(17, 24, 39, 0.22); }
+.legend-heat-dot.dot-cool { background: var(--buzz-cool-bg); border-color: transparent; }
 
 .legend-cluster-pill {
   display: inline-flex;
@@ -1692,22 +1836,29 @@ body.has-city .topbar-search {
   justify-content: center;
   padding: 1px 6px;
   border-radius: var(--radius-pill);
-  background: var(--ink-primary);
-  color: #F9F8F6;
+  background: #111827;
+  color: #FFFFFF;
   font-family: var(--font-mono);
   font-size: 10px;
   font-weight: 700;
 }
 
-.legend-sep { opacity: 0.4; }
+.legend-sep { opacity: 0.35; }
 
 @media (max-width: 767px) {
   .social-map-legend {
     left: 10px;
+    right: 64px;
     bottom: 84px;
-    font-size: 10.5px;
+    max-width: calc(100% - 76px);
+    flex-wrap: wrap;
+    row-gap: 3px;
+    column-gap: 5px;
+    border-radius: 14px;
+    font-size: 10px;
     padding: 5px 9px;
   }
+  .legend-sep { display: none; }
 }
 
 /* Street-level micro-label (>= 15.2) */
@@ -1729,18 +1880,18 @@ body.has-city .topbar-search {
   box-shadow: 0 2px 6px rgba(24, 34, 31, 0.14);
 }
 
-/* Sunset Terracotta strictly for Saved, Hovered, or Active pins */
-.walkish-pin.is-saved,
-.walkish-pin.is-hovered,
-.walkish-pin:hover {
+/* Sunset Terracotta strictly for non-Buzz Saved, Hovered, or Active legacy pins */
+.walkish-pin:not(.pin-buzz).is-saved,
+.walkish-pin:not(.pin-buzz).is-hovered,
+.walkish-pin:not(.pin-buzz):hover {
   background: var(--brand-terracotta) !important;
   color: #FFFFFF !important;
   border-color: #FFFFFF !important;
 }
 
-.walkish-pin.is-saved { z-index: 20; }
-.walkish-pin.is-hovered,
-.walkish-pin:hover {
+.walkish-pin:not(.pin-buzz).is-saved { z-index: 20; }
+.walkish-pin:not(.pin-buzz).is-hovered,
+.walkish-pin:not(.pin-buzz):hover {
   z-index: 30;
   box-shadow: 0 6px 18px rgba(232, 106, 51, 0.42);
 }
@@ -2346,19 +2497,39 @@ body.has-city .topbar-search {
   display: inline-flex;
   align-items: center;
   gap: 3px;
-  padding: 2px 8px 2px 6px;
+  padding: 2.5px 8px 2.5px 6px;
   border-radius: var(--radius-pill);
-  background: var(--brand-terracotta-soft);
-  color: var(--brand-terracotta);
-  font-size: 10.5px;
+  background: var(--buzz-warm-bg);
+  color: var(--buzz-warm-ink);
+  font-size: 11px;
   font-weight: 700;
 }
 
-.buzz-badge svg { width: 10px; height: 10px; }
+.buzz-badge svg { width: 10.5px; height: 10.5px; stroke: currentColor; }
 
-.buzz-badge.hot {
-  background: var(--brand-terracotta);
-  color: #FFFFFF;
+.buzz-badge.buzz-tier-hot,
+.drawer-buzz-pill.buzz-tier-hot {
+  background: var(--buzz-hot-bg);
+  color: var(--buzz-hot-ink);
+  box-shadow: 0 2px 8px var(--buzz-hot-glow);
+}
+
+.buzz-badge.buzz-tier-warm,
+.drawer-buzz-pill.buzz-tier-warm {
+  background: var(--buzz-warm-bg);
+  color: var(--buzz-warm-ink);
+}
+
+.buzz-badge.buzz-tier-mid,
+.drawer-buzz-pill.buzz-tier-mid {
+  background: var(--buzz-mid-bg);
+  color: var(--buzz-mid-ink);
+}
+
+.buzz-badge.buzz-tier-cool,
+.drawer-buzz-pill.buzz-tier-cool {
+  background: var(--buzz-cool-bg);
+  color: var(--buzz-cool-ink);
 }
 
 .social-viral-hook {
@@ -2406,9 +2577,25 @@ body.has-city .topbar-search {
   justify-content: center;
 }
 
-.plat-dot.plat-tiktok { background: #F0F0F2; color: #18221F; }
-.plat-dot.plat-instagram { background: #FDF0F5; color: #B4376A; }
-.plat-dot.plat-reddit { background: #FDF0EA; color: #D25824; }
+.plat-dot.plat-tiktok { background: #F3F4F6; color: #111827; }
+.plat-dot.plat-instagram { background: #FFF1F4; color: #E1306C; }
+.plat-dot.plat-youtube { background: #FEF2F2; color: #DC2626; }
+.plat-dot.plat-reddit { background: #FFF7ED; color: #EA580C; }
+
+.plat-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.plat-badge-pill.plat-tiktok { background: #F3F4F6; color: #111827; }
+.plat-badge-pill.plat-instagram { background: #FFF1F4; color: #D62976; }
+.plat-badge-pill.plat-youtube { background: #FEF2F2; color: #DC2626; }
 
 .social-stats-txt {
   font-size: 11px;
@@ -2477,13 +2664,15 @@ body.has-city .topbar-search {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 4px 10px;
+  padding: 4px 11px;
   border-radius: var(--radius-pill);
-  background: var(--brand-terracotta);
-  color: #FFFFFF;
+  background: var(--buzz-warm-bg);
+  color: var(--buzz-warm-ink);
   font-size: 11.5px;
   font-weight: 700;
 }
+
+.drawer-buzz-pill svg { stroke: currentColor; }
 
 .drawer-social-stats {
   font-size: 11.5px;
@@ -2530,7 +2719,7 @@ body.has-city .topbar-search {
   display: block;
   height: 100%;
   border-radius: var(--radius-pill);
-  background: linear-gradient(90deg, var(--brand-pine), var(--brand-terracotta));
+  background: var(--accent-gradient);
 }
 
 .drawer-mentions-kicker {
@@ -2585,8 +2774,9 @@ body.has-city .topbar-search {
   color: var(--ink-primary);
 }
 
-.mention-plat-chip.plat-instagram { color: #B4376A; }
-.mention-plat-chip.plat-reddit { color: #D25824; }
+.mention-plat-chip.plat-instagram { color: #D62976; }
+.mention-plat-chip.plat-youtube { color: #DC2626; }
+.mention-plat-chip.plat-reddit { color: #EA580C; }
 
 .mention-metric {
   font-size: 11px;

@@ -1,9 +1,11 @@
 /**
- * Walkish Interactive 3D Orthographic Canvas Globe (D3 v7 + TopoJSON)
- * State 1 Full-Viewport Sunlit Cartography Palette:
- *   Ocean: Deep Slate-Pine (#1C423A -> #0E241F)
- *   Land:  Warm Parchment (#E9E2D4) with subtle stone borders
- *   Pins:  Deep Pine + Ivory hubs, Terracotta (#E86A33) pulse rings on hover
+ * Walkish MVP Interactive 3D Social Globe (D3 v7 + TopoJSON)
+ * Light Instagram / Pinterest Sky-Studio Cartography:
+ *   Background: Soft Sky-Studio Radial (#F6F8FC -> #EDF2F8)
+ *   Ocean:      Soft Cerulean-Ice Gradient (#EAF1F9 -> #D8E4F2)
+ *   Land:       Crisp White (#FFFFFF) with delicate Slate Borders (#CBD5E1)
+ *   Top 5 Pins: Prominent Coral-Rose (#FF385C) + animated pulsing radar rings + crisp white pill labels
+ *   Ranks 6-25: Understated Slate (#94A3B8) pins expanding on hover or zoom >= 1.5x
  */
 
 import { appState } from "./state.js";
@@ -11,12 +13,12 @@ import { appState } from "./state.js";
 const WORLD_ATLAS_URL = "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json";
 
 export const REGION_PRESETS = {
-  global:        { label: "Global",        lon: 18,   lat: 22,  zoom: 1.0 },
-  europe:        { label: "Europe",        lon: 10,   lat: 48,  zoom: 2.6 },
-  east_asia:     { label: "East Asia",     lon: 128,  lat: 34,  zoom: 2.6 },
-  se_asia:       { label: "SE Asia",       lon: 106,  lat: 10,  zoom: 2.7 },
-  middle_east:   { label: "Middle East",   lon: 50,   lat: 25,  zoom: 2.8 },
-  north_america: { label: "North America", lon: -96,  lat: 39,  zoom: 2.2 }
+  global:      { label: "Global",      lon: 18,   lat: 24,  zoom: 1.0 },
+  europe:      { label: "Europe",      lon: 8,    lat: 48,  zoom: 2.5 },
+  east_asia:   { label: "East Asia",   lon: 128,  lat: 34,  zoom: 2.5 },
+  se_asia:     { label: "SE Asia",     lon: 105,  lat: 10,  zoom: 2.6 },
+  americas:    { label: "Americas",    lon: -78,  lat: 22,  zoom: 1.7 },
+  middle_east: { label: "Middle East", lon: 48,   lat: 27,  zoom: 2.6 }
 };
 
 export class WalkishGlobe {
@@ -29,7 +31,7 @@ export class WalkishGlobe {
 
     this.land = null;
     this.borders = null;
-    this.rotation = [-18, -22, 0];
+    this.rotation = [-18, -24, 0];
     this.isDragging = false;
     this.ambientSpin = false;
     this.hoveredCity = null;
@@ -41,7 +43,7 @@ export class WalkishGlobe {
     this.height = 760;
     this.baseScale = 280;
     this.minZoom = 0.9;
-    this.maxZoom = 6.5;
+    this.maxZoom = 6.0;
     this.zoomFactor = 1.0;
 
     this.projection = null;
@@ -106,10 +108,10 @@ export class WalkishGlobe {
     this.canvas.height = Math.round(rect.height * dpr);
     this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-    this.baseScale = Math.min(this.width, this.height) * 0.39;
+    this.baseScale = Math.min(this.width, this.height) * 0.37;
     if (this.projection) {
       this.projection
-        .translate([this.width / 2, this.height / 2 + 12])
+        .translate([this.width / 2, this.height / 2 + 8])
         .scale(this.baseScale * this.zoomFactor);
     }
   }
@@ -148,7 +150,7 @@ export class WalkishGlobe {
   }
 
   resetView() {
-    return this.animateView({ targetRotation: [-18, -22, 0], targetZoom: 1.0, duration: 600 });
+    return this.animateView({ targetRotation: [-18, -24, 0], targetZoom: 1.0, duration: 600 });
   }
 
   focusRegion(regionKey) {
@@ -161,11 +163,11 @@ export class WalkishGlobe {
     });
   }
 
-  flyToCityForHandoff(city, duration = 350) {
+  flyToCityForHandoff(city, duration = 340) {
     if (!city || !window.d3 || !Number.isFinite(city.lon) || !Number.isFinite(city.lat)) {
       return Promise.resolve();
     }
-    const targetZoom = Math.min(this.maxZoom, Math.max(2.2, this.zoomFactor * 1.25));
+    const targetZoom = Math.min(this.maxZoom, Math.max(2.3, this.zoomFactor * 1.25));
     return this.animateView({
       targetRotation: [-city.lon, -city.lat, 0],
       targetZoom,
@@ -179,39 +181,22 @@ export class WalkishGlobe {
     return window.d3.geoDistance([lon, lat], center) < Math.PI / 2 - 0.04;
   }
 
+  /**
+   * Strictly Top 25 major global travel cities (zero minor/secondary town clutter).
+   */
   getRenderableCities() {
-    const z = this.zoomFactor;
-    const margin = 24;
-    const inViewport = (c) => {
-      if (!this.isPointVisible(c.lon, c.lat)) return false;
-      const pt = this.projection([c.lon, c.lat]);
-      if (!pt) return false;
-      return pt[0] >= -margin && pt[0] <= this.width + margin && pt[1] >= -margin && pt[1] <= this.height + margin;
-    };
+    const pool = appState.majorCities && appState.majorCities.length
+      ? appState.majorCities
+      : appState.cities.filter((c) => c.is_popular).slice(0, 25);
 
+    const margin = 28;
     const result = [];
-    const seen = new Set();
-    const pushCity = (c) => {
-      if (!seen.has(c.slug)) {
-        seen.add(c.slug);
+    for (const c of pool) {
+      if (!this.isPointVisible(c.lon, c.lat)) continue;
+      const pt = this.projection([c.lon, c.lat]);
+      if (!pt) continue;
+      if (pt[0] >= -margin && pt[0] <= this.width + margin && pt[1] >= -margin && pt[1] <= this.height + margin) {
         result.push(c);
-      }
-    };
-
-    if (z < 1.6) {
-      for (const c of appState.cities) {
-        if (c.is_popular && inViewport(c)) pushCity(c);
-      }
-      return result;
-    }
-
-    const minVol = z >= 3.5 ? 1 : (z >= 2.4 ? 3 : 10);
-    const maxPins = z >= 2.4 ? 220 : 110;
-
-    for (const c of appState.cities) {
-      if (result.length >= maxPins) break;
-      if ((c.is_popular || c.volume_score >= minVol) && inViewport(c)) {
-        pushCity(c);
       }
     }
     return result;
@@ -221,12 +206,13 @@ export class WalkishGlobe {
     if (!this.projection) return null;
     const cities = this.getRenderableCities();
     let best = null;
-    let bestDist = Math.max(15, 20 - this.zoomFactor * 0.6);
+    let bestDist = Math.max(18, 24 - this.zoomFactor * 0.6);
     for (const c of cities) {
       const pt = this.projection([c.lon, c.lat]);
       if (!pt) continue;
+      const hitBoost = c.is_featured_top5 ? 6 : 0;
       const d = Math.hypot(pt[0] - x, pt[1] - y);
-      if (d < bestDist) {
+      if (d < bestDist + hitBoost) {
         bestDist = d;
         best = c;
       }
@@ -239,16 +225,21 @@ export class WalkishGlobe {
       this.tooltipEl.classList.remove("visible");
       return;
     }
-    const cnt = city.counts || {};
-    const total = (cnt.hotels || 0) + (cnt.restaurants || 0) + (cnt.attractions || 0);
+    const hasSocial = Number(city.social_count || 0) > 0;
+    const sub = hasSocial
+      ? `Buzz ${city.top_buzz || 90} · ${city.social_count} trending spots`
+      : `Major travel city · Social feed syncing soon`;
     this.tooltipEl.innerHTML = `
-      <strong>${city.name}</strong> <span style="opacity:0.75">${city.country}</span>
-      <div class="telemetry-num" style="font-size:10.5px;opacity:0.88;margin-top:2px;">
-        ${total.toLocaleString()} curated picks
+      <div style="display:flex;align-items:center;gap:6px;">
+        <strong>${city.name}</strong>
+        <span style="opacity:0.7;font-size:11px;">${city.country}</span>
+      </div>
+      <div class="telemetry-num" style="font-size:10.5px;color:${hasSocial ? "#FF8A9E" : "#CBD5E1"};margin-top:2px;">
+        ${sub}
       </div>
     `;
-    const clampedX = Math.max(14, Math.min(this.width - 185, x + 14));
-    const clampedY = Math.max(120, Math.min(this.height - 90, y - 48));
+    const clampedX = Math.max(14, Math.min(this.width - 210, x + 14));
+    const clampedY = Math.max(120, Math.min(this.height - 110, y - 50));
     this.tooltipEl.style.left = `${clampedX}px`;
     this.tooltipEl.style.top = `${clampedY}px`;
     this.tooltipEl.classList.add("visible");
@@ -408,7 +399,7 @@ export class WalkishGlobe {
     const draw = (now) => {
       if (appState.selectedCitySlug === null) {
         if (this.ambientSpin && !this.isDragging) {
-          this.rotation = [this.rotation[0] + 0.14, this.rotation[1], 0];
+          this.rotation = [this.rotation[0] + 0.11, this.rotation[1], 0];
         }
         this.render(now);
       }
@@ -424,150 +415,216 @@ export class WalkishGlobe {
 
     const scaledRadius = this.baseScale * this.zoomFactor;
     const cx = this.width / 2;
-    const cy = this.height / 2 + 12;
+    const cy = this.height / 2 + 8;
 
     this.projection
       .translate([cx, cy])
       .scale(scaledRadius)
       .rotate(this.rotation);
 
-    // Atmospheric rim glow
-    const haloGrad = ctx.createRadialGradient(cx, cy, scaledRadius * 0.93, cx, cy, scaledRadius * 1.11);
-    haloGrad.addColorStop(0, "rgba(233, 226, 212, 0.16)");
-    haloGrad.addColorStop(1, "rgba(233, 226, 212, 0)");
+    // Soft Light Sky-Studio Drop Shadow & Rim Glow behind sphere
+    const shadowGrad = ctx.createRadialGradient(
+      cx,
+      cy + scaledRadius * 0.04,
+      scaledRadius * 0.88,
+      cx,
+      cy + scaledRadius * 0.04,
+      scaledRadius * 1.12
+    );
+    shadowGrad.addColorStop(0, "rgba(148, 163, 184, 0.24)");
+    shadowGrad.addColorStop(1, "rgba(148, 163, 184, 0)");
     ctx.beginPath();
-    ctx.arc(cx, cy, scaledRadius * 1.11, 0, Math.PI * 2);
-    ctx.fillStyle = haloGrad;
+    ctx.arc(cx, cy + scaledRadius * 0.04, scaledRadius * 1.12, 0, Math.PI * 2);
+    ctx.fillStyle = shadowGrad;
     ctx.fill();
 
-    // Ocean Sphere (#1C423A -> #0E241F)
+    // Soft Cerulean-Ice Ocean Sphere (#EAF1F9 -> #D8E4F2)
     const oceanGrad = ctx.createRadialGradient(
-      cx - scaledRadius * 0.28,
-      cy - scaledRadius * 0.28,
-      scaledRadius * 0.08,
+      cx - scaledRadius * 0.30,
+      cy - scaledRadius * 0.32,
+      scaledRadius * 0.06,
       cx,
       cy,
       scaledRadius
     );
-    oceanGrad.addColorStop(0, "#24544A");
-    oceanGrad.addColorStop(0.55, "#1C423A");
-    oceanGrad.addColorStop(1, "#0E241F");
+    oceanGrad.addColorStop(0, "#F4F8FE");
+    oceanGrad.addColorStop(0.55, "#EAF1F9");
+    oceanGrad.addColorStop(1, "#D8E4F2");
 
     ctx.beginPath();
     this.path({ type: "Sphere" });
     ctx.fillStyle = oceanGrad;
     ctx.fill();
     ctx.lineWidth = 1.4;
-    ctx.strokeStyle = "rgba(233, 226, 212, 0.30)";
+    ctx.strokeStyle = "rgba(148, 163, 184, 0.42)";
     ctx.stroke();
 
-    // Graticule
+    // Delicate Light Graticule
     ctx.beginPath();
     this.path(this.graticule);
     ctx.lineWidth = 0.55;
-    ctx.strokeStyle = "rgba(233, 226, 212, 0.10)";
+    ctx.strokeStyle = "rgba(148, 163, 184, 0.22)";
     ctx.stroke();
 
-    // Warm Parchment Landmasses (#E9E2D4)
+    // Crisp White Landmasses (#FFFFFF) with Slate Borders (#CBD5E1)
     if (this.land) {
       ctx.beginPath();
       this.path(this.land);
-      ctx.fillStyle = "#E9E2D4";
+      ctx.fillStyle = "#FFFFFF";
       ctx.fill();
-      ctx.lineWidth = 0.75;
-      ctx.strokeStyle = "rgba(24, 34, 31, 0.22)";
+      ctx.lineWidth = 0.85;
+      ctx.strokeStyle = "#CBD5E1";
       ctx.stroke();
     }
     if (this.borders) {
       ctx.beginPath();
       this.path(this.borders);
-      ctx.lineWidth = 0.55;
-      ctx.strokeStyle = "rgba(24, 34, 31, 0.15)";
+      ctx.lineWidth = 0.65;
+      ctx.strokeStyle = "rgba(203, 213, 225, 0.72)";
       ctx.stroke();
     }
 
-    // City Pins (Deep Pine + Ivory, Terracotta pulse ring on hovered)
+    // Separate Top 5 Trending Cities vs. Ranks 6-25 Major Cities
     const cities = this.getRenderableCities();
-    const zoomScaleBoost = Math.pow(this.zoomFactor, 0.2);
-    const projectedList = [];
+    const zoomScaleBoost = Math.pow(this.zoomFactor, 0.18);
+    const featuredEntries = [];
+    const standardEntries = [];
     let hoveredEntry = null;
 
     for (const c of cities) {
       const pt = this.projection([c.lon, c.lat]);
       if (!pt) continue;
+      const entry = { pt, city: c };
       if (this.hoveredCity && this.hoveredCity.slug === c.slug) {
-        hoveredEntry = { pt, city: c };
-        continue;
+        hoveredEntry = entry;
       }
+      if (c.is_featured_top5) featuredEntries.push(entry);
+      else standardEntries.push(entry);
+    }
 
-      const baseR = c.is_popular ? 4.3 : 2.8;
-      const r = Math.min(6.6, Math.max(2.3, baseR * zoomScaleBoost));
+    // 1. Ranks 6-25: Understated Slate Pins (#94A3B8), expanding gently on zoom
+    for (const { pt, city } of standardEntries) {
+      const isHover = hoveredEntry && hoveredEntry.city.slug === city.slug;
+      const r = isHover
+        ? Math.min(7.2, 5.8 * zoomScaleBoost)
+        : Math.min(5.2, (this.zoomFactor >= 1.5 ? 4.2 : 3.4) * zoomScaleBoost);
 
       ctx.beginPath();
       ctx.arc(pt[0], pt[1], r, 0, Math.PI * 2);
-      ctx.fillStyle = c.is_popular ? "#1E4D40" : "rgba(30, 77, 64, 0.72)";
+      ctx.fillStyle = isHover ? "#111827" : "#94A3B8";
       ctx.fill();
-      ctx.lineWidth = c.is_popular ? 1.6 : 1;
-      ctx.strokeStyle = "#F9F8F6";
-      ctx.stroke();
-
-      projectedList.push({ pt, city: c });
-    }
-
-    // Hovered Pin Terracotta Pulse Ring
-    if (hoveredEntry) {
-      const [px, py] = hoveredEntry.pt;
-      const pulse = ((now || 0) % 1500) / 1500;
-      const ringR = 6 + pulse * 16;
-      const ringAlpha = (1 - pulse) * 0.92;
-
-      ctx.beginPath();
-      ctx.arc(px, py, ringR, 0, Math.PI * 2);
-      ctx.lineWidth = 2.2;
-      ctx.strokeStyle = `rgba(232, 106, 51, ${ringAlpha.toFixed(2)})`;
-      ctx.stroke();
-
-      ctx.beginPath();
-      ctx.arc(px, py, Math.min(7, 5.5 * zoomScaleBoost), 0, Math.PI * 2);
-      ctx.fillStyle = "#E86A33";
-      ctx.fill();
-      ctx.lineWidth = 2;
+      ctx.lineWidth = isHover ? 2 : 1.4;
       ctx.strokeStyle = "#FFFFFF";
       ctx.stroke();
     }
 
-    // Collision-Avoided Crisp City Labels (zoom >= 1.5x)
-    if (this.zoomFactor >= 1.5) {
-      const placedBoxes = [];
-      const overlaps = (box) =>
-        placedBoxes.some((b) => !(box.x2 < b.x1 || box.x1 > b.x2 || box.y2 < b.y1 || box.y1 > b.y2));
+    // 2. Top 5 Featured Cities: Prominent Coral-Rose (#FF385C) Pins + Animated Pulsing Radar Rings
+    featuredEntries.forEach(({ pt, city }, idx) => {
+      const [px, py] = pt;
+      const isHover = hoveredEntry && hoveredEntry.city.slug === city.slug;
+      const phase = (((now || 0) + idx * 420) % 2100) / 2100;
+      const ringR = 6 + phase * (isHover ? 22 : 16);
+      const ringAlpha = (1 - phase) * (isHover ? 0.78 : 0.56);
 
-      projectedList.sort((a, b) => (b.city.volume_score || 0) - (a.city.volume_score || 0));
-      const labelCap = this.zoomFactor >= 2.5 ? 26 : 14;
-      let drawn = 0;
+      ctx.beginPath();
+      ctx.arc(px, py, ringR, 0, Math.PI * 2);
+      ctx.lineWidth = isHover ? 2.4 : 1.8;
+      ctx.strokeStyle = `rgba(255, 56, 92, ${ringAlpha.toFixed(2)})`;
+      ctx.stroke();
 
-      for (const item of projectedList) {
-        if (drawn >= labelCap) break;
-        const isPrimary = item.city.is_popular;
-        const fontSize = isPrimary ? 11.5 : 10.5;
-        ctx.font = `${isPrimary ? "600" : "500"} ${fontSize}px 'Outfit', sans-serif`;
-        const textW = ctx.measureText(item.city.name).width;
-        const lx = item.pt[0] + 9;
-        const ly = item.pt[1] + 4;
-        const box = { x1: lx - 4, y1: ly - fontSize - 2, x2: lx + textW + 5, y2: ly + 3 };
+      // Soft Coral-Rose halo
+      ctx.beginPath();
+      ctx.arc(px, py, isHover ? 11.5 : 9.2, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(255, 56, 92, 0.18)";
+      ctx.fill();
 
-        if (box.x2 > this.width - 70 || box.x1 < 12 || box.y1 < 118 || box.y2 > this.height - 84) continue;
-        if (overlaps(box)) continue;
-        placedBoxes.push(box);
+      // Core Coral-Rose pin
+      const r = isHover ? 7.4 : Math.min(7.2, 6.0 * zoomScaleBoost);
+      ctx.beginPath();
+      ctx.arc(px, py, r, 0, Math.PI * 2);
+      ctx.fillStyle = "#FF385C";
+      ctx.fill();
+      ctx.lineWidth = 2.2;
+      ctx.strokeStyle = "#FFFFFF";
+      ctx.stroke();
+    });
 
-        ctx.fillStyle = isPrimary ? "rgba(24, 34, 31, 0.88)" : "rgba(24, 34, 31, 0.72)";
+    // 3. Collision-Avoided Crisp White Pill Labels:
+    //    - Top 5 Featured Cities ALWAYS display floating white pills ("Tokyo · 95", "London · 90")
+    //    - Ranks 6-25 expand clean white labels as the user zooms in (zoom >= 1.5x)
+    const placedBoxes = [];
+    const overlaps = (box) =>
+      placedBoxes.some((b) => !(box.x2 < b.x1 || box.x1 > b.x2 || box.y2 < b.y1 || box.y1 > b.y2));
+
+    const drawPillLabel = (pt, text, buzzVal, isTop5) => {
+      const fontSize = isTop5 ? 12 : 11;
+      ctx.font = `${isTop5 ? "700" : "600"} ${fontSize}px 'Plus Jakarta Sans', sans-serif`;
+      const nameW = ctx.measureText(text).width;
+      let scoreW = 0;
+      const scoreStr = isTop5 && buzzVal ? ` · ${buzzVal}` : "";
+      if (scoreStr) {
+        ctx.font = `600 11px 'JetBrains Mono', monospace`;
+        scoreW = ctx.measureText(scoreStr).width;
+      }
+
+      const padX = isTop5 ? 10 : 8;
+      const dotSpace = isTop5 ? 10 : 0;
+      const pillW = padX * 2 + dotSpace + nameW + scoreW;
+      const pillH = isTop5 ? 24 : 21;
+      const lx = pt[0] + 11;
+      const ly = pt[1] - pillH / 2;
+      const box = { x1: lx, y1: ly, x2: lx + pillW, y2: ly + pillH };
+
+      // Keep clear of top search bar, bottom Trending Now strip, and right zoom controls
+      if (box.x2 > this.width - 74 || box.x1 < 12 || box.y1 < 138 || box.y2 > this.height - 104) return false;
+      if (overlaps(box)) return false;
+      placedBoxes.push({ x1: box.x1 - 4, y1: box.y1 - 4, x2: box.x2 + 4, y2: box.y2 + 4 });
+
+      ctx.save();
+      ctx.shadowColor = "rgba(17, 24, 39, 0.14)";
+      ctx.shadowBlur = 10;
+      ctx.shadowOffsetY = 3;
+      ctx.fillStyle = "rgba(255, 255, 255, 0.96)";
+      ctx.beginPath();
+      ctx.roundRect(box.x1, box.y1, pillW, pillH, 999);
+      ctx.fill();
+      ctx.restore();
+
+      ctx.lineWidth = isTop5 ? 1.25 : 1;
+      ctx.strokeStyle = isTop5 ? "rgba(255, 56, 92, 0.34)" : "rgba(17, 24, 39, 0.12)";
+      ctx.beginPath();
+      ctx.roundRect(box.x1, box.y1, pillW, pillH, 999);
+      ctx.stroke();
+
+      let curX = box.x1 + padX;
+      if (isTop5) {
         ctx.beginPath();
-        ctx.roundRect(box.x1, box.y1, box.x2 - box.x1, box.y2 - box.y1, 5);
+        ctx.arc(curX + 3, box.y1 + pillH / 2, 3.2, 0, Math.PI * 2);
+        ctx.fillStyle = "#FF385C";
         ctx.fill();
+        curX += dotSpace;
+      }
 
-        ctx.fillStyle = "#FFFFFF";
-        ctx.fillText(item.city.name, lx, ly);
-        drawn++;
+      ctx.font = `${isTop5 ? "700" : "600"} ${fontSize}px 'Plus Jakarta Sans', sans-serif`;
+      ctx.fillStyle = "#111827";
+      ctx.fillText(text, curX, box.y1 + pillH / 2 + 4);
+
+      if (scoreStr) {
+        ctx.font = `600 11px 'JetBrains Mono', monospace`;
+        ctx.fillStyle = "#FF385C";
+        ctx.fillText(scoreStr, curX + nameW, box.y1 + pillH / 2 + 4);
+      }
+      return true;
+    };
+
+    for (const { pt, city } of featuredEntries) {
+      drawPillLabel(pt, city.name, city.top_buzz || 92, true);
+    }
+
+    if (this.zoomFactor >= 1.5) {
+      const sortedRest = [...standardEntries].sort((a, b) => (b.city.social_count || b.city.volume_score || 0) - (a.city.social_count || a.city.volume_score || 0));
+      for (const { pt, city } of sortedRest) {
+        drawPillLabel(pt, city.name, city.top_buzz || null, false);
       }
     }
   }

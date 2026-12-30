@@ -1,58 +1,291 @@
 [
   {
-    "id": "paris-eiffel-tower",
-    "matched_place_id": "wd-paris-eiffel-tower",
-    "name": "Eiffel Tower",
+    "id": "paris-saint-germain-des-pres",
+    "matched_place_id": null,
+    "name": "Saint-Germain-des-Prés",
     "city_slug": "paris",
-    "category": "sight",
-    "subtype": "viewpoint",
-    "neighborhood": "Paris",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 48.858296,
-    "lon": 2.294479,
-    "buzz_score": 95,
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Saint-Germain",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.853889,
+    "lon": 2.334444,
+    "buzz_score": 97,
     "is_hot": true,
-    "creator_count": 4,
-    "video_count": 4,
-    "total_views": 0,
+    "creator_count": 3,
+    "video_count": 310,
+    "total_views": 1419369,
     "platforms": [
       "instagram",
-      "reddit",
-      "tiktok"
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "Iconic Landmark favorite on Instagram & Reddit & TikTok: \"The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next…\"",
-    "guide_match": "Iconic Landmark",
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Paris' Most Elegant Neighborhood (Saint-Germain-des-Prés)\"",
     "score_breakdown": {
-      "volume": 45,
+      "volume": 43,
       "reach": 34,
       "multi_platform": 10,
-      "recency": 6
+      "recency": 10
     },
     "top_mentions": [
       {
         "platform": "tiktok",
-        "handle": "@loveandparis",
-        "metric_label": "5.3K likes",
-        "age": "5mo ago",
-        "excerpt": "Is the viral Eiffel Tower croissant actually worth the hype? 🥐👀🇫🇷 We tried it, so you don’t have to 🥐 watch the video for the ver…",
-        "url": "https://www.tiktok.com/@loveandparis/video/7672810437875977494"
+        "handle": "@milesspeer",
+        "metric_label": "61.4K views",
+        "age": "3mo ago",
+        "excerpt": "Genuinely it was bigger than my whole head 🤣🤣🤣 #France#Paris#crossaint",
+        "url": "https://www.tiktok.com/@milesspeer/video/7689120001953074455"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Les Frenchies",
+        "metric_label": "761.5K views",
+        "age": "4w ago",
+        "excerpt": "Paris' Most Elegant Neighborhood (Saint-Germain-des-Prés)",
+        "url": "https://www.youtube.com/watch?v=64Prdx1Xx2Y"
       },
       {
         "platform": "instagram",
-        "handle": "@theasia.collective",
-        "metric_label": "27 comments",
-        "age": "3mo ago",
-        "excerpt": "The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next trip to the city of love Think soari…",
-        "url": "https://www.instagram.com/p/Dd6ATOAkcoO/"
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Saint-Germain",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Saint-Germain (119 Boulevard Saint-Germain)",
+        "url": "https://www.instagram.com/explore/locations/1040000612680963/"
+      }
+    ]
+  },
+  {
+    "id": "paris-les-deux-magots",
+    "matched_place_id": null,
+    "name": "Les Deux Magots",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Saint-Germain",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.854153,
+    "lon": 2.332972,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 330,
+    "total_views": 735593,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Saint-Germain.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@limitless.asa",
+        "metric_label": "89.1K views",
+        "age": "6mo ago",
+        "excerpt": "If you’re looking for an amazing French restaurant in Paris, you need to try Biche ✨ 📍 Biche, 129 Rue du Faubourg Saint-Honoré, 7…",
+        "url": "https://www.tiktok.com/@limitless.asa/video/7660462571098508576"
       },
       {
-        "platform": "reddit",
-        "handle": "r/TrueUnpopularOpinion",
-        "metric_label": "3 upvotes",
-        "age": "4mo ago",
-        "excerpt": "Paris as tourist city is overrated",
-        "url": "https://www.reddit.com/r/TrueUnpopularOpinion/comments/1vz60j1/paris_as_tourist_city_is_overrated/"
+        "platform": "youtube",
+        "handle": "Les Frenchies",
+        "metric_label": "251.7K views",
+        "age": "4w ago",
+        "excerpt": "Ranking Every Paris Attraction After 5 Years Living Here",
+        "url": "https://www.youtube.com/watch?v=Sp9B_3wYPOk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Saint-Germain",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Saint-Germain (6 Pl. Saint-Germain des Prés)",
+        "url": "https://www.instagram.com/explore/locations/308726892603536/"
+      }
+    ]
+  },
+  {
+    "id": "paris-le-marais-paris",
+    "matched_place_id": null,
+    "name": "Le Marais (Paris)",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Le Marais",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.85799,
+    "lon": 2.35841,
+    "buzz_score": 96,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 452641,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 43,
+      "reach": 33,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@evinne",
+        "metric_label": "159K views",
+        "age": "2mo ago",
+        "excerpt": "#foodspot #restaurant #bistro #adresse #paris",
+        "url": "https://www.tiktok.com/@evinne/video/7699186534087396641"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Condé Nast Traveler",
+        "metric_label": "171.8K views",
+        "age": "1y ago",
+        "excerpt": "A Pro Chef's Favorite Places to Eat in Paris | Where the Chefs Eat | Condé Nast Traveler",
+        "url": "https://www.youtube.com/watch?v=ucvDVRyHfVA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (Rue du Marché des Blancs Manteaux)",
+        "url": "https://www.instagram.com/explore/locations/159548960784218/"
+      }
+    ]
+  },
+  {
+    "id": "paris-rue-des-rosiers-75004-paris",
+    "matched_place_id": null,
+    "name": "Rue Des Rosiers 75004 Paris",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Le Marais",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.857375,
+    "lon": 2.359006,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 232,
+    "total_views": 753010,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@limitless.asa",
+        "metric_label": "331.7K views",
+        "age": "2mo ago",
+        "excerpt": "This is one must try spot in Paris! It’s got some of the best food in the brunch scene in the city 😍 📍 CULT, 13 Rue La Fayette, 7…",
+        "url": "https://www.tiktok.com/@limitless.asa/video/7697574490686917921"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Naick & Kim",
+        "metric_label": "291.1K views",
+        "age": "1y ago",
+        "excerpt": "The ULTIMATE Paris Food Tour - 18 Must-Try Dishes! (baguette, beef bourguignon, crepes & more)",
+        "url": "https://www.youtube.com/watch?v=e82fDlJnLSo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais",
+        "url": "https://www.instagram.com/explore/locations/1403464529876438/"
+      }
+    ]
+  },
+  {
+    "id": "paris-bouillon-pigalle",
+    "matched_place_id": null,
+    "name": "Bouillon Pigalle",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.882587,
+    "lon": 2.337407,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 538056,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Pigalle & Montmartre.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sophisticatedspreads",
+        "metric_label": "296.2K views",
+        "age": "5mo ago",
+        "excerpt": "If you want to experience Paris like a local, add Rue des Martyrs to your itinerary 🇫🇷 Running from the 9th arrondissement up tow…",
+        "url": "https://www.tiktok.com/@sophisticatedspreads/video/7672208202812935438"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Andrew Maddock",
+        "metric_label": "132.6K views",
+        "age": "4w ago",
+        "excerpt": "5 Days In Paris: museums, eating, shopping and more!",
+        "url": "https://www.youtube.com/watch?v=LPMbot6AfYY"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (22 Bd de Clichy)",
+        "url": "https://www.instagram.com/explore/locations/736117079859327/"
       }
     ]
   },
@@ -62,75 +295,113 @@
     "name": "Café de Flore",
     "city_slug": "paris",
     "category": "dining",
+    "sub_category": "cafes",
     "subtype": "cafe",
     "neighborhood": "Saint-Germain",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 12,
     "lat": 48.854085,
     "lon": 2.332585,
     "buzz_score": 94,
     "is_hot": true,
-    "creator_count": 1,
-    "video_count": 365,
-    "total_views": 0,
+    "creator_count": 3,
+    "video_count": 316,
+    "total_views": 472750,
     "platforms": [
-      "instagram"
+      "instagram",
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "High social check-in activity around Saint-Germain.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Saint-Germain.",
     "score_breakdown": {
-      "volume": 45,
-      "reach": 35,
-      "multi_platform": 4,
+      "volume": 43,
+      "reach": 31,
+      "multi_platform": 10,
       "recency": 10
     },
     "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@milesspeer",
+        "metric_label": "61.4K views",
+        "age": "3mo ago",
+        "excerpt": "Genuinely it was bigger than my whole head 🤣🤣🤣 #France#Paris#crossaint",
+        "url": "https://www.tiktok.com/@milesspeer/video/7689120001953074455"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Les Frenchies",
+        "metric_label": "251.7K views",
+        "age": "4w ago",
+        "excerpt": "Ranking Every Paris Attraction After 5 Years Living Here",
+        "url": "https://www.youtube.com/watch?v=Sp9B_3wYPOk"
+      },
       {
         "platform": "instagram",
         "handle": "Instagram Places",
         "metric_label": "#2 in Saint-Germain",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Saint-Germain (172 Bd Saint-Germain)",
+        "excerpt": "Top-tagged Instagram spot in Saint-Germain (172 Bd Saint-Germain)",
         "url": "https://www.instagram.com/explore/locations/1022212277857350/"
       }
     ]
   },
   {
-    "id": "paris-cafe-les-deux-magots",
+    "id": "paris-sexodrome",
     "matched_place_id": null,
-    "name": "Cafe Les Deux Magots",
+    "name": "Sexodrome",
     "city_slug": "paris",
     "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Saint-Germain",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 48.853944,
-    "lon": 2.333247,
-    "buzz_score": 93,
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.88245,
+    "lon": 2.336396,
+    "buzz_score": 94,
     "is_hot": true,
-    "creator_count": 1,
-    "video_count": 323,
-    "total_views": 0,
+    "creator_count": 3,
+    "video_count": 279,
+    "total_views": 398253,
     "platforms": [
-      "instagram"
+      "instagram",
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "High social check-in activity around Saint-Germain.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Pigalle & Montmartre.",
     "score_breakdown": {
-      "volume": 45,
-      "reach": 35,
-      "multi_platform": 3,
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
       "recency": 10
     },
     "top_mentions": [
       {
+        "platform": "tiktok",
+        "handle": "@aaaarmani",
+        "metric_label": "215.7K views",
+        "age": "2mo ago",
+        "excerpt": "SAUCE ⭐️ 57 Rue du Faubourg Montmartre where should i go next? #pariseats #parisfood",
+        "url": "https://www.tiktok.com/@aaaarmani/video/7705539877676305678"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Les Frenchies",
+        "metric_label": "77.6K views",
+        "age": "4d ago",
+        "excerpt": "We Tried 50 Paris Foods in 5 Years (These Are the Best)",
+        "url": "https://www.youtube.com/watch?v=mxmXVQZfqjQ"
+      },
+      {
         "platform": "instagram",
         "handle": "Instagram Places",
-        "metric_label": "#5 in Saint-Germain",
+        "metric_label": "#5 in Pigalle & Montmartre",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Saint-Germain",
-        "url": "https://www.instagram.com/explore/locations/108000653915221/"
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (23 Bd de Clichy)",
+        "url": "https://www.instagram.com/explore/locations/736586139745534/"
       }
     ]
   },
@@ -140,287 +411,113 @@
     "name": "Halle des Blancs Manteaux",
     "city_slug": "paris",
     "category": "sight",
-    "subtype": "landmark",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
     "neighborhood": "Le Marais",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 0,
     "lat": 48.858263,
     "lon": 2.358414,
-    "buzz_score": 93,
+    "buzz_score": 94,
     "is_hot": true,
-    "creator_count": 1,
-    "video_count": 323,
-    "total_views": 0,
+    "creator_count": 3,
+    "video_count": 280,
+    "total_views": 361146,
     "platforms": [
-      "instagram"
+      "instagram",
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "High social check-in activity around Le Marais.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 45,
-      "reach": 35,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#5 in Le Marais",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Le Marais (48 Rue Vieille du Temple)",
-        "url": "https://www.instagram.com/explore/locations/1831197333624085/"
-      }
-    ]
-  },
-  {
-    "id": "paris-au-petit-fer-a-cheval",
-    "matched_place_id": null,
-    "name": "Au Petit Fer à Cheval",
-    "city_slug": "paris",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "Le Marais",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 48.857409,
-    "lon": 2.35778,
-    "buzz_score": 90,
-    "is_hot": true,
-    "creator_count": 1,
-    "video_count": 225,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Le Marais.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Le Marais.",
     "score_breakdown": {
       "volume": 43,
-      "reach": 34,
-      "multi_platform": 3,
+      "reach": 31,
+      "multi_platform": 10,
       "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#12 in Le Marais",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Le Marais (30 Rue Vieille du Temple)",
-        "url": "https://www.instagram.com/explore/locations/160781567291824/"
-      }
-    ]
-  },
-  {
-    "id": "paris-les-philosophes",
-    "matched_place_id": null,
-    "name": "Les Philosophes",
-    "city_slug": "paris",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "Le Marais",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 48.857304,
-    "lon": 2.357475,
-    "buzz_score": 89,
-    "is_hot": true,
-    "creator_count": 1,
-    "video_count": 197,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Le Marais.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 42,
-      "reach": 34,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#14 in Le Marais",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Le Marais (28 Rue Vieille du Temple)",
-        "url": "https://www.instagram.com/explore/locations/1421350507927671/"
-      }
-    ]
-  },
-  {
-    "id": "paris-abbey-of-saint-germain-des-pres",
-    "matched_place_id": null,
-    "name": "Abbey of Saint-Germain-des-Prés",
-    "city_slug": "paris",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "Saint-Germain",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 48.853889,
-    "lon": 2.334444,
-    "buzz_score": 88,
-    "is_hot": true,
-    "creator_count": 1,
-    "video_count": 169,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Saint-Germain.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 42,
-      "reach": 33,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#16 in Saint-Germain",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Saint-Germain",
-        "url": "https://www.instagram.com/explore/locations/132683340100740/"
-      }
-    ]
-  },
-  {
-    "id": "paris-maison",
-    "matched_place_id": "mich-paris-maison",
-    "name": "Maison",
-    "city_slug": "paris",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Paris",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 48.863782,
-    "lon": 2.379287,
-    "buzz_score": 87,
-    "is_hot": true,
-    "creator_count": 2,
-    "video_count": 2,
-    "total_views": 0,
-    "platforms": [
-      "tiktok"
-    ],
-    "viral_hook": "Michelin Selected favorite on TikTok: \"Flying to Paris just to try these cookie croissants.. 🤤🍪🥐🇫🇷 📍 Maison Louvard\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 39,
-      "reach": 35,
-      "multi_platform": 9,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "tiktok",
-        "handle": "@naileditbeauty",
-        "metric_label": "91.2K likes",
-        "age": "3mo ago",
-        "excerpt": "Flying to Paris just to try these cookie croissants.. 🤤🍪🥐🇫🇷 📍 Maison Louvard",
-        "url": "https://www.tiktok.com/@naileditbeauty/video/7688326099008294176"
-      },
-      {
-        "platform": "tiktok",
-        "handle": "@gui.oliveira",
-        "metric_label": "5.1K likes",
-        "age": "5mo ago",
-        "excerpt": "Provando o melhor croissant do Mundo em Paris na La maison d’isabelle! 🇫🇷",
-        "url": "https://www.tiktok.com/@gui.oliveira/video/7672521087283924225"
-      }
-    ]
-  },
-  {
-    "id": "paris-le-cafe-de-flore",
-    "matched_place_id": null,
-    "name": "Le Café de Flore",
-    "city_slug": "paris",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Saint-Germain",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 48.854029,
-    "lon": 2.332655,
-    "buzz_score": 85,
-    "is_hot": true,
-    "creator_count": 1,
-    "video_count": 113,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Saint-Germain.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 39,
-      "reach": 33,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#20 in Saint-Germain",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Saint-Germain (172 Boulevard Saint-Germain)",
-        "url": "https://www.instagram.com/explore/locations/396713853728971/"
-      }
-    ]
-  },
-  {
-    "id": "paris-bistrot-paul-bert",
-    "matched_place_id": "mich-paris-bistrot-paul-bert",
-    "name": "Bistrot Paul Bert",
-    "city_slug": "paris",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Paris",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 48.852261,
-    "lon": 2.384821,
-    "buzz_score": 84,
-    "is_hot": false,
-    "creator_count": 2,
-    "video_count": 2,
-    "total_views": 0,
-    "platforms": [
-      "reddit",
-      "tiktok"
-    ],
-    "viral_hook": "Michelin Selected favorite on Reddit & TikTok: \"If there’s just one place in Paris you need to try a steak with pepper sauce it’s Bistrot Pau…\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 39,
-      "reach": 33,
-      "multi_platform": 8,
-      "recency": 4
     },
     "top_mentions": [
       {
         "platform": "tiktok",
         "handle": "@limitless.asa",
-        "metric_label": "1.6K likes",
+        "metric_label": "89.1K views",
         "age": "6mo ago",
-        "excerpt": "If there’s just one place in Paris you need to try a steak with pepper sauce it’s Bistrot Paul Bert. It’s iconic and honestly com…",
-        "url": "https://www.tiktok.com/@limitless.asa/video/7662313196484709665"
+        "excerpt": "If you’re looking for an amazing French restaurant in Paris, you need to try Biche ✨ 📍 Biche, 129 Rue du Faubourg Saint-Honoré, 7…",
+        "url": "https://www.tiktok.com/@limitless.asa/video/7660462571098508576"
       },
       {
-        "platform": "reddit",
-        "handle": "r/ParisTravelGuide",
-        "metric_label": "15 comments",
-        "age": "4mo ago",
-        "excerpt": "Best local bistro?",
-        "url": "https://www.reddit.com/r/ParisTravelGuide/comments/1w50doc/best_local_bistro/"
+        "platform": "youtube",
+        "handle": "Ainsley Durose",
+        "metric_label": "154.5K views",
+        "age": "4w ago",
+        "excerpt": "How to Spend a Perfect Day in Paris 🇫🇷 | Episode 1 | 5th Arrondissement (Latin Quarter Local Guide)",
+        "url": "https://www.youtube.com/watch?v=2rsHK_niXEs"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#5 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (48 Rue Vieille du Temple)",
+        "url": "https://www.instagram.com/explore/locations/1831197333624085/"
+      }
+    ]
+  },
+  {
+    "id": "paris-moulin-rouge",
+    "matched_place_id": null,
+    "name": "Moulin Rouge",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.882337,
+    "lon": 2.337459,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 185,
+    "total_views": 1059292,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Pigalle & Montmartre.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@themodernemuseletter",
+        "metric_label": "32.3K views",
+        "age": "6mo ago",
+        "excerpt": "Save this boutique hotel for your next trip to Paris! 📌 Hotel Massé in the 9th / Pigalle! My full review is on Substack! #paris #…",
+        "url": "https://www.tiktok.com/@themodernemuseletter/video/7661792298765798669"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Lucile",
+        "metric_label": "842.2K views",
+        "age": "2y ago",
+        "excerpt": "The 10 Best Foods You Need to Try in Paris (by a Local)!",
+        "url": "https://www.youtube.com/watch?v=C8nAEjhobgA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (82 Boulevard de Clichy)",
+        "url": "https://www.instagram.com/explore/locations/203354223037031/"
       }
     ]
   },
@@ -430,93 +527,1603 @@
     "name": "Le Relais de l'Entrecôte",
     "city_slug": "paris",
     "category": "dining",
+    "sub_category": "restaurants",
     "subtype": "bistro",
     "neighborhood": "Saint-Germain",
     "price_tier": 2,
     "price_label": "$$",
+    "est_cost_usd": 48,
     "lat": 48.854643,
     "lon": 2.332772,
-    "buzz_score": 83,
-    "is_hot": false,
-    "creator_count": 2,
-    "video_count": 2,
-    "total_views": 682,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 4,
+    "video_count": 124,
+    "total_views": 898555,
     "platforms": [
       "instagram",
-      "reddit"
+      "tiktok",
+      "youtube"
     ],
-    "viral_hook": "Noted on Instagram & Reddit: \"We’re not just a pretty face. We’re serving up some seriously good food too 💖✨🤌🏼\"",
-    "guide_match": null,
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"We’re not just a pretty face. We’re serving up some seriously good food too 💖✨🤌🏼 • • • …\"",
     "score_breakdown": {
-      "volume": 40,
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@francesurvivalguide",
+        "metric_label": "85.9K views",
+        "age": "4mo ago",
+        "excerpt": "Hotel Le Saint Gregoire, Paris 6ème ~ spacious rooms, impeccable service and amenities, and affordable! #paris #parishotel #bouti…",
+        "url": "https://www.tiktok.com/@francesurvivalguide/video/7684765913945558286"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Les Frenchies",
+        "metric_label": "761.5K views",
+        "age": "4w ago",
+        "excerpt": "Paris' Most Elegant Neighborhood (Saint-Germain-des-Prés)",
+        "url": "https://www.youtube.com/watch?v=64Prdx1Xx2Y"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@cafesainthonore",
+        "metric_label": "682 views",
+        "age": "4w ago",
+        "excerpt": "We’re not just a pretty face. We’re serving up some seriously good food too 💖✨🤌🏼 • • • #restaurant #foodie #Paris #entrecote #fre…",
+        "url": "https://www.instagram.com/reel/Dgib84hIvdX/"
+      }
+    ]
+  },
+  {
+    "id": "paris-pigalle",
+    "matched_place_id": null,
+    "name": "Pigalle",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.882255,
+    "lon": 2.337573,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 315,
+    "total_views": 542937,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Save this boutique hotel for your next trip to Paris! 📌 Hotel Massé in the 9th / Pigalle! My…\"",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@themodernemuseletter",
+        "metric_label": "32.3K views",
+        "age": "6mo ago",
+        "excerpt": "Save this boutique hotel for your next trip to Paris! 📌 Hotel Massé in the 9th / Pigalle! My full review is on Substack! #paris #…",
+        "url": "https://www.tiktok.com/@themodernemuseletter/video/7661792298765798669"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TOPJAW",
+        "metric_label": "393.1K views",
+        "age": "1y ago",
+        "excerpt": "I Tried to Find the Best Restaurant in Paris",
+        "url": "https://www.youtube.com/watch?v=flrDNc0Ts2Q"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre",
+        "url": "https://www.instagram.com/explore/locations/126526910724284/"
+      }
+    ]
+  },
+  {
+    "id": "paris-les-vedettes",
+    "matched_place_id": null,
+    "name": "Les Vedettes",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.88223,
+    "lon": 2.336788,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 471293,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Pigalle & Montmartre.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sophisticatedspreads",
+        "metric_label": "296.2K views",
+        "age": "5mo ago",
+        "excerpt": "If you want to experience Paris like a local, add Rue des Martyrs to your itinerary 🇫🇷 Running from the 9th arrondissement up tow…",
+        "url": "https://www.tiktok.com/@sophisticatedspreads/video/7672208202812935438"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Lucile",
+        "metric_label": "74.3K views",
+        "age": "4w ago",
+        "excerpt": "Ranking Every Classic French Food: Which is Best and Worst?",
+        "url": "https://www.youtube.com/watch?v=g_48DyyDTTU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (13 Pl. Pigalle)",
+        "url": "https://www.instagram.com/explore/locations/128080470578161/"
+      }
+    ]
+  },
+  {
+    "id": "paris-l-as-du-fallafel",
+    "matched_place_id": null,
+    "name": "L'As du Fallafel",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Le Marais",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.857422,
+    "lon": 2.359128,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 447978,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@loveandparis",
+        "metric_label": "180.4K views",
+        "age": "5mo ago",
+        "excerpt": "Is the viral Eiffel Tower croissant actually worth the hype? 🥐👀🇫🇷 We tried it, so you don’t have to 🥐 watch the video for the ver…",
+        "url": "https://www.tiktok.com/@loveandparis/video/7672810437875977494"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Les Frenchies",
+        "metric_label": "154.1K views",
+        "age": "5mo ago",
+        "excerpt": "These 17 Paris Restaurants Are Why Locals Love Their City",
+        "url": "https://www.youtube.com/watch?v=RG4Nn5mij1c"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (34 Rue des Rosiers)",
+        "url": "https://www.instagram.com/explore/locations/219467498071637/"
+      }
+    ]
+  },
+  {
+    "id": "paris-pigalle-metro-de-paris",
+    "matched_place_id": null,
+    "name": "Pigalle (métro de Paris)",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.881998,
+    "lon": 2.337646,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 243,
+    "total_views": 425598,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Pigalle & Montmartre.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@sophisticatedspreads",
+        "metric_label": "296.2K views",
+        "age": "5mo ago",
+        "excerpt": "If you want to experience Paris like a local, add Rue des Martyrs to your itinerary 🇫🇷 Running from the 9th arrondissement up tow…",
+        "url": "https://www.tiktok.com/@sophisticatedspreads/video/7672208202812935438"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Messinger Guides",
+        "metric_label": "37K views",
+        "age": "4mo ago",
+        "excerpt": "Don't Eat at Tourist Traps in Paris: Try These 9 Local Spots",
+        "url": "https://www.youtube.com/watch?v=MyY54ucOKWo"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (Blvd. de Clichy)",
+        "url": "https://www.instagram.com/explore/locations/157473780937585/"
+      }
+    ]
+  },
+  {
+    "id": "paris-yann-couvreur",
+    "matched_place_id": null,
+    "name": "Yann Couvreur",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Le Marais",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.85753,
+    "lon": 2.35874,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 328201,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@limitless.asa",
+        "metric_label": "89.1K views",
+        "age": "6mo ago",
+        "excerpt": "If you’re looking for an amazing French restaurant in Paris, you need to try Biche ✨ 📍 Biche, 129 Rue du Faubourg Saint-Honoré, 7…",
+        "url": "https://www.tiktok.com/@limitless.asa/video/7660462571098508576"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "129.9K views",
+        "age": "4w ago",
+        "excerpt": "3 Days in Paris 🇫🇷 Best Restaurants, Cafes, Bakeries, Shopping & Things to Do, 2026 Travel Vlog",
+        "url": "https://www.youtube.com/watch?v=deBinuhkm3Q"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (23bis Rue des Rosiers)",
+        "url": "https://www.instagram.com/explore/locations/835851309601724/"
+      }
+    ]
+  },
+  {
+    "id": "paris-place-pigalle",
+    "matched_place_id": null,
+    "name": "Place Pigalle",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.882157,
+    "lon": 2.337583,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 303,
+    "total_views": 300813,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Pigalle & Montmartre.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@themodernemuseletter",
+        "metric_label": "32.3K views",
+        "age": "6mo ago",
+        "excerpt": "Save this boutique hotel for your next trip to Paris! 📌 Hotel Massé in the 9th / Pigalle! My full review is on Substack! #paris #…",
+        "url": "https://www.tiktok.com/@themodernemuseletter/video/7661792298765798669"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Dots on a Map",
+        "metric_label": "155.2K views",
+        "age": "4w ago",
+        "excerpt": "THIS IS THE RIGHT WAY TO VISIT PARIS!",
+        "url": "https://www.youtube.com/watch?v=UaraXUHySs0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#3 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (1 Pl. Pigalle)",
+        "url": "https://www.instagram.com/explore/locations/108616387957929/"
+      }
+    ]
+  },
+  {
+    "id": "paris-chez-marianne",
+    "matched_place_id": null,
+    "name": "Chez Marianne",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Le Marais",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.857825,
+    "lon": 2.358705,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 267,
+    "total_views": 222135,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@limitless.asa",
+        "metric_label": "65K views",
+        "age": "3mo ago",
+        "excerpt": "This is one of the best bakeries in Paris without a doubt! It’a the perfect mix of French and Indonesian flavours 😍 📍 La Petite M…",
+        "url": "https://www.tiktok.com/@limitless.asa/video/7696457816785145121"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Arielle in Paris",
+        "metric_label": "56.3K views",
+        "age": "9mo ago",
+        "excerpt": "TOP 5 BUDGET FRIENDLY RESTAURANTS IN PARIS! (with pricing) | 2026 UPDATE",
+        "url": "https://www.youtube.com/watch?v=xLgKIiXW-gE"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#6 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (27 Rue des Rosiers)",
+        "url": "https://www.instagram.com/explore/locations/108450692551432/"
+      }
+    ]
+  },
+  {
+    "id": "paris-la-villa-royale-paris",
+    "matched_place_id": null,
+    "name": "La Villa Royale Paris",
+    "city_slug": "paris",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 48.882192,
+    "lon": 2.336769,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 254,
+    "total_views": 312291,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok favorite around Pigalle & Montmartre.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 32,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@aaaarmani",
+        "metric_label": "215.7K views",
+        "age": "2mo ago",
+        "excerpt": "SAUCE ⭐️ 57 Rue du Faubourg Montmartre where should i go next? #pariseats #parisfood",
+        "url": "https://www.tiktok.com/@aaaarmani/video/7705539877676305678"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (2 Rue Duperré)",
+        "url": "https://www.instagram.com/explore/locations/163328727015413/"
+      }
+    ]
+  },
+  {
+    "id": "paris-eiffel-tower",
+    "matched_place_id": "wd-paris-eiffel-tower",
+    "name": "Eiffel Tower",
+    "city_slug": "paris",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "France",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 48.858296,
+    "lon": 2.294479,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 4,
+    "video_count": 4,
+    "total_views": 193631,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Is the viral Eiffel Tower croissant actually worth the hype? 🥐👀🇫🇷 We tried it, so you don’t h…\"",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@loveandparis",
+        "metric_label": "180.4K views",
+        "age": "5mo ago",
+        "excerpt": "Is the viral Eiffel Tower croissant actually worth the hype? 🥐👀🇫🇷 We tried it, so you don’t have to 🥐 watch the video for the ver…",
+        "url": "https://www.tiktok.com/@loveandparis/video/7672810437875977494"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Always On Vacation",
+        "metric_label": "1.5K views",
+        "age": "4w ago",
+        "excerpt": "Long Vacation What To Do In Paris France, Best Restaurants, Cafes, Museums, Shopping & Bakeries",
+        "url": "https://www.youtube.com/watch?v=AKG42XfxQps"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@theasia.collective",
+        "metric_label": "0 likes",
+        "age": "3mo ago",
+        "excerpt": "The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next trip to the city of love Think soari…",
+        "url": "https://www.instagram.com/p/Dd6ATOAkcoO/"
+      }
+    ]
+  },
+  {
+    "id": "paris-damyel",
+    "matched_place_id": null,
+    "name": "Damyel",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Le Marais",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.857656,
+    "lon": 2.358623,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 242,
+    "total_views": 117059,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 37,
       "reach": 27,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Paris Top Tips",
+        "metric_label": "24.7K views",
+        "age": "1y ago",
+        "excerpt": "PARIS' 5 Most ICONIC Restaurants: Which is BEST?",
+        "url": "https://www.youtube.com/watch?v=fgQ5ZFa7kJ4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#8 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (46 Rue des Rosiers)",
+        "url": "https://www.instagram.com/explore/locations/234419370440072/"
+      }
+    ]
+  },
+  {
+    "id": "paris-le-rouge",
+    "matched_place_id": null,
+    "name": "Le Rouge",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.881942,
+    "lon": 2.33698,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 230,
+    "total_views": 103635,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & YouTube favorite around Pigalle & Montmartre.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 27,
+      "multi_platform": 8,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Paris Top Tips",
+        "metric_label": "15.4K views",
+        "age": "1w ago",
+        "excerpt": "Paris Bistros: From Comfort Food to Gourmet Dining",
+        "url": "https://www.youtube.com/watch?v=n1SCSJyBr4M"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (77 Rue Jean-Baptiste Pigalle)",
+        "url": "https://www.instagram.com/explore/locations/1543382869017816/"
+      }
+    ]
+  },
+  {
+    "id": "paris-maison",
+    "matched_place_id": "mich-paris-maison",
+    "name": "Maison",
+    "city_slug": "paris",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "France",
+    "price_tier": 4,
+    "price_label": "$$$$",
+    "est_cost_usd": 680,
+    "lat": 48.863782,
+    "lon": 2.379287,
+    "buzz_score": 79,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 1003729,
+    "platforms": [
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on TikTok & YouTube: \"Flying to Paris just to try these cookie croissants.. 🤤🍪🥐🇫🇷 📍 Maison Louvard …\"",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 32,
       "multi_platform": 8,
       "recency": 8
     },
     "top_mentions": [
       {
-        "platform": "instagram",
-        "handle": "@cafesainthonore",
-        "metric_label": "682 views",
-        "age": "3w ago",
-        "excerpt": "We’re not just a pretty face. We’re serving up some seriously good food too 💖✨🤌🏼 • • •",
-        "url": "https://www.instagram.com/reel/Dgib84hIvdX/"
+        "platform": "tiktok",
+        "handle": "@naileditbeauty",
+        "metric_label": "853.8K views",
+        "age": "3mo ago",
+        "excerpt": "Flying to Paris just to try these cookie croissants.. 🤤🍪🥐🇫🇷 📍 Maison Louvard #cookiecroissant #cookiecroissantparis #parisbakery…",
+        "url": "https://www.tiktok.com/@naileditbeauty/video/7688326099008294176"
       },
       {
-        "platform": "reddit",
-        "handle": "r/ParisTravelGuide",
-        "metric_label": "45 upvotes",
+        "platform": "youtube",
+        "handle": "World Wild Hearts",
+        "metric_label": "69.1K views",
         "age": "4w ago",
-        "excerpt": "My Paris Restaurant Ratings",
-        "url": "https://www.reddit.com/r/ParisTravelGuide/comments/1y6hcb8/my_paris_restaurant_ratings/"
+        "excerpt": "PARIS, FRANCE (2026) | 15 BEST Things To Do In Paris (+ Travel Tips)",
+        "url": "https://www.youtube.com/watch?v=LFZ3pZuXMEU"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "@gui.oliveira",
+        "metric_label": "80.8K views",
+        "age": "5mo ago",
+        "excerpt": "Provando o melhor croissant do Mundo em Paris na La maison d’isabelle! 🇫🇷",
+        "url": "https://www.tiktok.com/@gui.oliveira/video/7672521087283924225"
       }
     ]
   },
   {
-    "id": "paris-mamiche",
+    "id": "paris-monte-martre",
     "matched_place_id": null,
-    "name": "Mamiche",
+    "name": "Monte Martre",
     "city_slug": "paris",
     "category": "dining",
-    "subtype": "bakery",
-    "neighborhood": "9th Arr.",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 48.880108,
-    "lon": 2.343584,
-    "buzz_score": 82,
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.882344,
+    "lon": 2.3374,
+    "buzz_score": 69,
     "is_hot": false,
-    "creator_count": 2,
-    "video_count": 2,
-    "total_views": 0,
+    "creator_count": 1,
+    "video_count": 217,
+    "total_views": 84000,
     "platforms": [
-      "reddit",
-      "tiktok"
+      "instagram"
     ],
-    "viral_hook": "Noted on Reddit & TikTok: \"BEST BAKERY IN PARIS, MAMICHE 📍🥐\"",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Pigalle & Montmartre.",
     "score_breakdown": {
-      "volume": 40,
-      "reach": 30,
-      "multi_platform": 8,
-      "recency": 4
+      "volume": 30,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
     },
     "top_mentions": [
       {
-        "platform": "tiktok",
-        "handle": "@lilozworld",
-        "metric_label": "268 likes",
-        "age": "6mo ago",
-        "excerpt": "BEST BAKERY IN PARIS, MAMICHE 📍🥐",
-        "url": "https://www.tiktok.com/@lilozworld/video/7657979354302942482"
-      },
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre",
+        "url": "https://www.instagram.com/explore/locations/216695281744020/"
+      }
+    ]
+  },
+  {
+    "id": "paris-sacha-finkelsztajn",
+    "matched_place_id": null,
+    "name": "Sacha Finkelsztajn",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Le Marais",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.857642,
+    "lon": 2.358412,
+    "buzz_score": 69,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 217,
+    "total_views": 84000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 26,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
       {
-        "platform": "reddit",
-        "handle": "r/ParisTravelGuide",
-        "metric_label": "20 comments",
-        "age": "6mo ago",
-        "excerpt": "🥐 Best Baked Goods 🥐",
-        "url": "https://www.reddit.com/r/ParisTravelGuide/comments/1ul2kdf/best_baked_goods/"
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (27 Rue des Rosiers)",
+        "url": "https://www.instagram.com/explore/locations/272543389465235/"
+      }
+    ]
+  },
+  {
+    "id": "paris-folies-pigalle",
+    "matched_place_id": null,
+    "name": "Folies-Pigalle",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.882016,
+    "lon": 2.336949,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Pigalle & Montmartre.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (11 Pl. Pigalle)",
+        "url": "https://www.instagram.com/explore/locations/1526607864315850/"
+      }
+    ]
+  },
+  {
+    "id": "paris-rue-des-rosiers",
+    "matched_place_id": null,
+    "name": "Rue des Rosiers",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Le Marais",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.857307,
+    "lon": 2.359351,
+    "buzz_score": 68,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 205,
+    "total_views": 79800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 30,
+      "reach": 25,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (Rue des Rosiers)",
+        "url": "https://www.instagram.com/explore/locations/77902067599/"
+      }
+    ]
+  },
+  {
+    "id": "paris-au-petit-fer-a-cheval",
+    "matched_place_id": null,
+    "name": "Au Petit Fer à Cheval",
+    "city_slug": "paris",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Le Marais",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 48.857409,
+    "lon": 2.35778,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (30 Rue Vieille du Temple)",
+        "url": "https://www.instagram.com/explore/locations/160781567291824/"
+      }
+    ]
+  },
+  {
+    "id": "paris-place-juliette-greco",
+    "matched_place_id": null,
+    "name": "Place Juliette-Gréco",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Saint-Germain",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.854405,
+    "lon": 2.333808,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 193,
+    "total_views": 75600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Saint-Germain.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#12 in Saint-Germain",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Saint-Germain",
+        "url": "https://www.instagram.com/explore/locations/146202032089612/"
+      }
+    ]
+  },
+  {
+    "id": "paris-paris-quartier-le-marais",
+    "matched_place_id": null,
+    "name": "Paris Quartier Le Marais",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Le Marais",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.857693,
+    "lon": 2.357907,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 181,
+    "total_views": 71400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 29,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais",
+        "url": "https://www.instagram.com/explore/locations/343937655656890/"
+      }
+    ]
+  },
+  {
+    "id": "paris-les-philosophes",
+    "matched_place_id": null,
+    "name": "Les Philosophes",
+    "city_slug": "paris",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Le Marais",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 48.857304,
+    "lon": 2.357475,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (28 Rue Vieille du Temple)",
+        "url": "https://www.instagram.com/explore/locations/1421350507927671/"
+      }
+    ]
+  },
+  {
+    "id": "paris-pigalls-peep-show",
+    "matched_place_id": null,
+    "name": "Pigalls Peep-Show",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.882452,
+    "lon": 2.336158,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 169,
+    "total_views": 67200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Pigalle & Montmartre.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (43 Boulevard de Clichy)",
+        "url": "https://www.instagram.com/explore/locations/298261993619183/"
+      }
+    ]
+  },
+  {
+    "id": "paris-louis-vuitton",
+    "matched_place_id": null,
+    "name": "Louis Vuitton",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Saint-Germain",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.854087,
+    "lon": 2.333079,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Saint-Germain.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Saint-Germain",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Saint-Germain (170 boulevard Saint Germain)",
+        "url": "https://www.instagram.com/explore/locations/117771258293738/"
+      }
+    ]
+  },
+  {
+    "id": "paris-quartier-juif-rue-des-rosiers",
+    "matched_place_id": null,
+    "name": "Quartier Juif Rue des Rosiers",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Le Marais",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.857756,
+    "lon": 2.358338,
+    "buzz_score": 65,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 157,
+    "total_views": 63000,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 28,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (Rue des Rosiers)",
+        "url": "https://www.instagram.com/explore/locations/135980846503827/"
+      }
+    ]
+  },
+  {
+    "id": "paris-la-cigale",
+    "matched_place_id": null,
+    "name": "La Cigale",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.882308,
+    "lon": 2.340181,
+    "buzz_score": 64,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 145,
+    "total_views": 58800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Pigalle & Montmartre.",
+    "score_breakdown": {
+      "volume": 27,
+      "reach": 24,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (120 Boulevard de Rochechouart)",
+        "url": "https://www.instagram.com/explore/locations/106717262725889/"
+      }
+    ]
+  },
+  {
+    "id": "paris-rue-duperre",
+    "matched_place_id": null,
+    "name": "rue Duperré",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.882108,
+    "lon": 2.335679,
+    "buzz_score": 62,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 133,
+    "total_views": 54600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Pigalle & Montmartre.",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (7 Rue Duperré)",
+        "url": "https://www.instagram.com/explore/locations/200904446778282/"
+      }
+    ]
+  },
+  {
+    "id": "paris-chez-hanna",
+    "matched_place_id": null,
+    "name": "Chez Hanna",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Le Marais",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.857794,
+    "lon": 2.3582,
+    "buzz_score": 61,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 121,
+    "total_views": 50400,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 25,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#18 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (54 Rue des Rosiers)",
+        "url": "https://www.instagram.com/explore/locations/143135412396407/"
+      }
+    ]
+  },
+  {
+    "id": "paris-ariane",
+    "matched_place_id": null,
+    "name": "Ariane",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Saint-Germain",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.85384,
+    "lon": 2.333448,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Saint-Germain.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Saint-Germain",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Saint-Germain",
+        "url": "https://www.instagram.com/explore/locations/340845239276645/"
+      }
+    ]
+  },
+  {
+    "id": "paris-miznon",
+    "matched_place_id": null,
+    "name": "Miznon",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Le Marais",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.857174,
+    "lon": 2.358953,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (22 Rue des Écouffes)",
+        "url": "https://www.instagram.com/explore/locations/457854027664096/"
+      }
+    ]
+  },
+  {
+    "id": "paris-nouvelle",
+    "matched_place_id": null,
+    "name": "Nouvelle",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.882,
+    "lon": 2.33695,
+    "buzz_score": 60,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 109,
+    "total_views": 46200,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Pigalle & Montmartre.",
+    "score_breakdown": {
+      "volume": 24,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#19 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (11 Place Pigalle)",
+        "url": "https://www.instagram.com/explore/locations/1701545076783822/"
+      }
+    ]
+  },
+  {
+    "id": "paris-etoile-saint-germain-des-pres",
+    "matched_place_id": null,
+    "name": "Etoile Saint-Germain-des-Pres",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Saint-Germain",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.854683,
+    "lon": 2.333133,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Saint-Germain.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Saint-Germain",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Saint-Germain (22 Rue Guillaume Apollinaire)",
+        "url": "https://www.instagram.com/explore/locations/637917056245187/"
+      }
+    ]
+  },
+  {
+    "id": "paris-la-droguerie-du-marais",
+    "matched_place_id": null,
+    "name": "La Droguerie du marais",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Le Marais",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.85793,
+    "lon": 2.358064,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais",
+        "url": "https://www.instagram.com/explore/locations/345621242191376/"
+      }
+    ]
+  },
+  {
+    "id": "paris-theatre-la-cible",
+    "matched_place_id": null,
+    "name": "Théâtre La Cible",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.881564,
+    "lon": 2.336741,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 85,
+    "total_views": 37800,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Pigalle & Montmartre.",
+    "score_breakdown": {
+      "volume": 23,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#21 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (62B Rue Jean-Baptiste Pigalle)",
+        "url": "https://www.instagram.com/explore/locations/420871584727425/"
+      }
+    ]
+  },
+  {
+    "id": "paris-aux-noctambules",
+    "matched_place_id": null,
+    "name": "Aux Noctambules",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Pigalle & Montmartre",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.882645,
+    "lon": 2.337205,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Pigalle & Montmartre.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Pigalle & Montmartre",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (24 Bd de Clichy)",
+        "url": "https://www.instagram.com/explore/locations/385510745484006/"
+      }
+    ]
+  },
+  {
+    "id": "paris-jaja",
+    "matched_place_id": null,
+    "name": "Jaja",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Le Marais",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.85759,
+    "lon": 2.357336,
+    "buzz_score": 56,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 73,
+    "total_views": 33600,
+    "platforms": [
+      "instagram"
+    ],
+    "viral_hook": "Top-tagged Instagram favorite around Le Marais.",
+    "score_breakdown": {
+      "volume": 22,
+      "reach": 21,
+      "multi_platform": 3,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Le Marais",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (3 Rue Sainte-Croix de la Bretonnerie)",
+        "url": "https://www.instagram.com/explore/locations/157597844288951/"
       }
     ]
   },
@@ -526,25 +2133,26 @@
     "name": "Le Pigalle Hotel",
     "city_slug": "paris",
     "category": "stay",
+    "sub_category": "stays",
     "subtype": "boutique",
     "neighborhood": "Pigalle & Montmartre",
     "price_tier": 3,
     "price_label": "$$$",
+    "est_cost_usd": 390,
     "lat": 48.881648,
     "lon": 2.337245,
-    "buzz_score": 82,
+    "buzz_score": 55,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 71,
-    "total_views": 0,
+    "video_count": 61,
+    "total_views": 29400,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Pigalle & Montmartre.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Pigalle & Montmartre.",
     "score_breakdown": {
-      "volume": 37,
-      "reach": 32,
+      "volume": 21,
+      "reach": 21,
       "multi_platform": 3,
       "recency": 10
     },
@@ -554,8 +2162,48 @@
         "handle": "Instagram Places",
         "metric_label": "#23 in Pigalle & Montmartre",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Pigalle & Montmartre (9 Rue Frochot)",
+        "excerpt": "Top-tagged Instagram spot in Pigalle & Montmartre (9 Rue Frochot)",
         "url": "https://www.instagram.com/explore/locations/831056720264013/"
+      }
+    ]
+  },
+  {
+    "id": "paris-maison-louvard",
+    "matched_place_id": null,
+    "name": "Maison Louvard",
+    "city_slug": "paris",
+    "category": "stay",
+    "sub_category": "stays",
+    "subtype": "boutique",
+    "neighborhood": "Paris",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 390,
+    "lat": 48.875735,
+    "lon": 2.340597,
+    "buzz_score": 51,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 853769,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"Flying to Paris just to try these cookie croissants.. 🤤🍪🥐🇫🇷 📍 Maison Louvard …\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 29,
+      "multi_platform": 3,
+      "recency": 4
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@naileditbeauty",
+        "metric_label": "853.8K views",
+        "age": "3mo ago",
+        "excerpt": "Flying to Paris just to try these cookie croissants.. 🤤🍪🥐🇫🇷 📍 Maison Louvard #cookiecroissant #cookiecroissantparis #parisbakery…",
+        "url": "https://www.tiktok.com/@naileditbeauty/video/7688326099008294176"
       }
     ]
   },
@@ -565,25 +2213,26 @@
     "name": "Brasserie Lipp",
     "city_slug": "paris",
     "category": "dining",
+    "sub_category": "restaurants",
     "subtype": "bistro",
     "neighborhood": "Saint-Germain",
     "price_tier": 2,
     "price_label": "$$",
+    "est_cost_usd": 48,
     "lat": 48.853786,
     "lon": 2.332468,
-    "buzz_score": 81,
+    "buzz_score": 51,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 43,
-    "total_views": 0,
+    "video_count": 37,
+    "total_views": 21000,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Saint-Germain.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Saint-Germain.",
     "score_breakdown": {
-      "volume": 36,
-      "reach": 32,
+      "volume": 18,
+      "reach": 20,
       "multi_platform": 3,
       "recency": 10
     },
@@ -593,7 +2242,7 @@
         "handle": "Instagram Places",
         "metric_label": "#25 in Saint-Germain",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Saint-Germain (151 Bd Saint-Germain)",
+        "excerpt": "Top-tagged Instagram spot in Saint-Germain (151 Bd Saint-Germain)",
         "url": "https://www.instagram.com/explore/locations/730287640422424/"
       }
     ]
@@ -604,25 +2253,26 @@
     "name": "The Beef Marais Steakhouse",
     "city_slug": "paris",
     "category": "dining",
-    "subtype": "cafe",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
     "neighborhood": "Le Marais",
-    "price_tier": 1,
-    "price_label": "$",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
     "lat": 48.85783,
     "lon": 2.358029,
-    "buzz_score": 79,
+    "buzz_score": 48,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 29,
-    "total_views": 0,
+    "video_count": 25,
+    "total_views": 16800,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Le Marais.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Le Marais.",
     "score_breakdown": {
-      "volume": 35,
-      "reach": 31,
+      "volume": 17,
+      "reach": 18,
       "multi_platform": 3,
       "recency": 10
     },
@@ -632,8 +2282,88 @@
         "handle": "Instagram Places",
         "metric_label": "#26 in Le Marais",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Le Marais (33 Rue des Rosiers)",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (33 Rue des Rosiers)",
         "url": "https://www.instagram.com/explore/locations/108065240906333/"
+      }
+    ]
+  },
+  {
+    "id": "paris-la-petite-manis",
+    "matched_place_id": null,
+    "name": "La Petite Manis",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Paris",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 48.861856,
+    "lon": 2.340887,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 64994,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"This is one of the best bakeries in Paris without a doubt! It’a the perfect mix of French and…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@limitless.asa",
+        "metric_label": "65K views",
+        "age": "3mo ago",
+        "excerpt": "This is one of the best bakeries in Paris without a doubt! It’a the perfect mix of French and Indonesian flavours 😍 📍 La Petite M…",
+        "url": "https://www.tiktok.com/@limitless.asa/video/7696457816785145121"
+      }
+    ]
+  },
+  {
+    "id": "paris-cafe-max",
+    "matched_place_id": null,
+    "name": "Cafe Max",
+    "city_slug": "paris",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Paris",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 48.856525,
+    "lon": 2.309199,
+    "buzz_score": 47,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 58682,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"This is the kind of French restaurant you can’t miss when you’re in Paris! 🇫🇷 📍 Cafe Max, 7 A…\"",
+    "score_breakdown": {
+      "volume": 15,
+      "reach": 23,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@limitless.asa",
+        "metric_label": "58.7K views",
+        "age": "2mo ago",
+        "excerpt": "This is the kind of French restaurant you can’t miss when you’re in Paris! 🇫🇷 📍 Cafe Max, 7 Av. de la Motte-Picquet, 75007 Paris…",
+        "url": "https://www.tiktok.com/@limitless.asa/video/7702780387637873952"
       }
     ]
   },
@@ -643,25 +2373,26 @@
     "name": "Cafe Les 2 Magots",
     "city_slug": "paris",
     "category": "dining",
+    "sub_category": "cafes",
     "subtype": "cafe",
     "neighborhood": "Saint-Germain",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 12,
     "lat": 48.854001,
     "lon": 2.333175,
-    "buzz_score": 78,
+    "buzz_score": 46,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
+    "video_count": 13,
+    "total_views": 12600,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Saint-Germain.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Saint-Germain.",
     "score_breakdown": {
-      "volume": 35,
-      "reach": 30,
+      "volume": 16,
+      "reach": 17,
       "multi_platform": 3,
       "recency": 10
     },
@@ -671,7 +2402,7 @@
         "handle": "Instagram Places",
         "metric_label": "#27 in Saint-Germain",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Saint-Germain",
+        "excerpt": "Top-tagged Instagram spot in Saint-Germain",
         "url": "https://www.instagram.com/explore/locations/181321951976286/"
       }
     ]
@@ -682,25 +2413,26 @@
     "name": "Espace d'Animation des Blancs Manteaux",
     "city_slug": "paris",
     "category": "sight",
-    "subtype": "landmark",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
     "neighborhood": "Le Marais",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 0,
     "lat": 48.858195,
     "lon": 2.358578,
-    "buzz_score": 78,
+    "buzz_score": 46,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
+    "video_count": 13,
+    "total_views": 8400,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Le Marais.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Le Marais.",
     "score_breakdown": {
-      "volume": 35,
-      "reach": 30,
+      "volume": 16,
+      "reach": 17,
       "multi_platform": 3,
       "recency": 10
     },
@@ -710,47 +2442,8 @@
         "handle": "Instagram Places",
         "metric_label": "#30 in Le Marais",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Le Marais (48 Rue Vieille du Temple)",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (48 Rue Vieille du Temple)",
         "url": "https://www.instagram.com/explore/locations/157426570962788/"
-      }
-    ]
-  },
-  {
-    "id": "paris-espace-des-blancs-manteaux",
-    "matched_place_id": null,
-    "name": "Espace des Blancs Manteaux",
-    "city_slug": "paris",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "Le Marais",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 48.858203,
-    "lon": 2.358474,
-    "buzz_score": 78,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "High social check-in activity around Le Marais.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 35,
-      "reach": 30,
-      "multi_platform": 3,
-      "recency": 10
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "Instagram Places",
-        "metric_label": "#27 in Le Marais",
-        "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Le Marais (48 Rue Vieille du Temple)",
-        "url": "https://www.instagram.com/explore/locations/106683072828690/"
       }
     ]
   },
@@ -760,25 +2453,26 @@
     "name": "La Belle Hortense",
     "city_slug": "paris",
     "category": "sight",
-    "subtype": "landmark",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
     "neighborhood": "Le Marais",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 0,
     "lat": 48.857576,
     "lon": 2.357498,
-    "buzz_score": 78,
+    "buzz_score": 46,
     "is_hot": false,
     "creator_count": 1,
-    "video_count": 15,
-    "total_views": 0,
+    "video_count": 13,
+    "total_views": 8400,
     "platforms": [
       "instagram"
     ],
-    "viral_hook": "High social check-in activity around Le Marais.",
-    "guide_match": null,
+    "viral_hook": "Top-tagged Instagram favorite around Le Marais.",
     "score_breakdown": {
-      "volume": 35,
-      "reach": 30,
+      "volume": 16,
+      "reach": 17,
       "multi_platform": 3,
       "recency": 10
     },
@@ -788,7 +2482,7 @@
         "handle": "Instagram Places",
         "metric_label": "#29 in Le Marais",
         "age": "This week",
-        "excerpt": "Top-ranked Instagram location in Le Marais (31 Rue Vieille du Temple)",
+        "excerpt": "Top-tagged Instagram spot in Le Marais (31 Rue Vieille du Temple)",
         "url": "https://www.instagram.com/explore/locations/132302596816723/"
       }
     ]
@@ -799,33 +2493,34 @@
     "name": "Du Pain et des Idées",
     "city_slug": "paris",
     "category": "dining",
-    "subtype": "bakery",
+    "sub_category": "cafes",
+    "subtype": "cafe",
     "neighborhood": "Canal Saint-Martin",
     "price_tier": 1,
     "price_label": "$",
+    "est_cost_usd": 12,
     "lat": 48.871247,
     "lon": 2.362904,
-    "buzz_score": 78,
+    "buzz_score": 45,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
-    "total_views": 0,
+    "total_views": 61569,
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Noted on TikTok: \"My favorite pistachio pastry in Paris and my favorite spot to enjoy it away from crowds! One…\"",
-    "guide_match": null,
+    "viral_hook": "Trending on TikTok: \"My favorite pistachio pastry in Paris and my favorite spot to enjoy it away from crowds! One…\"",
     "score_breakdown": {
-      "volume": 34,
-      "reach": 35,
-      "multi_platform": 5,
+      "volume": 15,
+      "reach": 23,
+      "multi_platform": 3,
       "recency": 4
     },
     "top_mentions": [
       {
         "platform": "tiktok",
         "handle": "@nyc_yum",
-        "metric_label": "5.8K likes",
+        "metric_label": "61.6K views",
         "age": "3mo ago",
         "excerpt": "My favorite pistachio pastry in Paris and my favorite spot to enjoy it away from crowds! One of my favorite bakeries. Their plain…",
         "url": "https://www.tiktok.com/@nyc_yum/video/7689017655319153933"
@@ -833,314 +2528,42 @@
     ]
   },
   {
-    "id": "paris-il-ristorante-niko-romito",
-    "matched_place_id": "mich-paris-il-ristorante-niko-romito",
-    "name": "Il Ristorante - Niko Romito",
+    "id": "paris-bistrot-paul-bert",
+    "matched_place_id": "mich-paris-bistrot-paul-bert",
+    "name": "Bistrot Paul Bert",
     "city_slug": "paris",
     "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "30 avenue George-V",
-    "price_tier": 4,
-    "price_label": "$$$$",
-    "lat": 48.868371,
-    "lon": 2.301504,
-    "buzz_score": 76,
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "France",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 48.852261,
+    "lon": 2.384821,
+    "buzz_score": 42,
     "is_hot": false,
     "creator_count": 1,
     "video_count": 1,
-    "total_views": 0,
+    "total_views": 39479,
     "platforms": [
       "tiktok"
     ],
-    "viral_hook": "Michelin Selected favorite on TikTok: \"⚲ Il Ristorante – Niko Romito, Bvlgari Hotel Paris\"",
-    "guide_match": "Michelin Selected",
+    "viral_hook": "Trending on TikTok: \"If there’s just one place in Paris you need to try a steak with pepper sauce it’s Bistrot Pau…\"",
     "score_breakdown": {
-      "volume": 34,
-      "reach": 33,
+      "volume": 14,
+      "reach": 21,
       "multi_platform": 3,
-      "recency": 6
+      "recency": 4
     },
     "top_mentions": [
       {
         "platform": "tiktok",
-        "handle": "@carolina.ldno",
-        "metric_label": "1.2K likes",
-        "age": "7w ago",
-        "excerpt": "⚲ Il Ristorante – Niko Romito, Bvlgari Hotel Paris",
-        "url": "https://www.tiktok.com/@carolina.ldno/video/7706285246911630625"
-      }
-    ]
-  },
-  {
-    "id": "paris-boulangerie-utopie",
-    "matched_place_id": null,
-    "name": "Boulangerie Utopie",
-    "city_slug": "paris",
-    "category": "dining",
-    "subtype": "bakery",
-    "neighborhood": "11th Arr.",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 48.865336,
-    "lon": 2.368738,
-    "buzz_score": 73,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Noted on Reddit: \"I’ve tried the bakery « utopie » (Paris 11th district), best bakery I have ever tried in my life\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 34,
-      "reach": 30,
-      "multi_platform": 3,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/Not_a_pigeon",
-        "metric_label": "112 upvotes",
-        "age": "7w ago",
-        "excerpt": "I’ve tried the bakery « utopie » (Paris 11th district), best bakery I have ever tried in my life",
-        "url": "https://www.reddit.com/r/Not_a_pigeon/comments/1xtoem8/ive_tried_the_bakery_utopie_paris_11th_district/"
-      }
-    ]
-  },
-  {
-    "id": "paris-cafe-saint-honore",
-    "matched_place_id": null,
-    "name": "Café Saint Honoré",
-    "city_slug": "paris",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Paris",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 48.8626,
-    "lon": 2.33805,
-    "buzz_score": 73,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 682,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Noted on Instagram: \"We’re not just a pretty face. We’re serving up some seriously good food too 💖✨🤌🏼\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 35,
-      "reach": 27,
-      "multi_platform": 3,
-      "recency": 8
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@cafesainthonore",
-        "metric_label": "682 views",
-        "age": "3w ago",
-        "excerpt": "We’re not just a pretty face. We’re serving up some seriously good food too 💖✨🤌🏼 • • •",
-        "url": "https://www.instagram.com/reel/Dgib84hIvdX/"
-      }
-    ]
-  },
-  {
-    "id": "paris-occasion",
-    "matched_place_id": "mich-paris-occasion",
-    "name": "occasion.",
-    "city_slug": "paris",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Paris",
-    "price_tier": 3,
-    "price_label": "$$$",
-    "lat": 48.871253,
-    "lon": 2.369702,
-    "buzz_score": 72,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Michelin Selected favorite on Instagram: \"The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next…\"",
-    "guide_match": "Michelin Selected",
-    "score_breakdown": {
-      "volume": 35,
-      "reach": 28,
-      "multi_platform": 3,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@theasia.collective",
-        "metric_label": "27 comments",
-        "age": "3mo ago",
-        "excerpt": "The Most Beautiful Restaurants in Paris to Add to Your List ✨ 📌 Save this list for your next trip to the city of love Think soari…",
-        "url": "https://www.instagram.com/p/Dd6ATOAkcoO/"
-      }
-    ]
-  },
-  {
-    "id": "paris-angelina-paris",
-    "matched_place_id": null,
-    "name": "Angelina Paris",
-    "city_slug": "paris",
-    "category": "dining",
-    "subtype": "cafe",
-    "neighborhood": "Tuileries",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 48.865078,
-    "lon": 2.32841,
-    "buzz_score": 71,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Noted on Instagram: \"✨🇫🇷 WHERE TO EAT IN PARIS 🇫🇷 A little Paris food guide!! Croissants, buttery baguettes, steak…\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 35,
-      "reach": 27,
-      "multi_platform": 3,
-      "recency": 6
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@kenzingaround",
-        "metric_label": "19 comments",
-        "age": "6w ago",
-        "excerpt": "✨🇫🇷 WHERE TO EAT IN PARIS 🇫🇷 A little Paris food guide!! Croissants, buttery baguettes, steak tartare and chocolate mousse… basic…",
-        "url": "https://www.instagram.com/p/Df46_5Tgnqj/"
-      }
-    ]
-  },
-  {
-    "id": "paris-cedric-grolet-opera",
-    "matched_place_id": null,
-    "name": "Cédric Grolet Opéra",
-    "city_slug": "paris",
-    "category": "dining",
-    "subtype": "bakery",
-    "neighborhood": "Opéra",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 48.867957,
-    "lon": 2.333196,
-    "buzz_score": 70,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Active recent mentions across Reddit.",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 35,
-      "reach": 28,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/ParisTravelGuide",
-        "metric_label": "20 comments",
+        "handle": "@limitless.asa",
+        "metric_label": "39.5K views",
         "age": "6mo ago",
-        "excerpt": "🥐 Best Baked Goods 🥐",
-        "url": "https://www.reddit.com/r/ParisTravelGuide/comments/1ul2kdf/best_baked_goods/"
-      }
-    ]
-  },
-  {
-    "id": "paris-palais-garnier",
-    "matched_place_id": "wd-paris-palais-garnier",
-    "name": "Palais Garnier",
-    "city_slug": "paris",
-    "category": "sight",
-    "subtype": "landmark",
-    "neighborhood": "Paris",
-    "price_tier": 1,
-    "price_label": "$",
-    "lat": 48.871944,
-    "lon": 2.331667,
-    "buzz_score": 70,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "reddit"
-    ],
-    "viral_hook": "Top Attraction spot seeing strong recent mentions on Reddit.",
-    "guide_match": "Top Attraction",
-    "score_breakdown": {
-      "volume": 35,
-      "reach": 28,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "reddit",
-        "handle": "r/ParisTravelGuide",
-        "metric_label": "20 comments",
-        "age": "6mo ago",
-        "excerpt": "🥐 Best Baked Goods 🥐",
-        "url": "https://www.reddit.com/r/ParisTravelGuide/comments/1ul2kdf/best_baked_goods/"
-      }
-    ]
-  },
-  {
-    "id": "paris-paris-fashion-week",
-    "matched_place_id": null,
-    "name": "Paris Fashion Week",
-    "city_slug": "paris",
-    "category": "dining",
-    "subtype": "bistro",
-    "neighborhood": "Paris",
-    "price_tier": 2,
-    "price_label": "$$",
-    "lat": 48.85675,
-    "lon": 2.35073,
-    "buzz_score": 58,
-    "is_hot": false,
-    "creator_count": 1,
-    "video_count": 1,
-    "total_views": 0,
-    "platforms": [
-      "instagram"
-    ],
-    "viral_hook": "Noted on Instagram: \"From discreet lunch spots to the best late-night tables, these are five of the best restauran…\"",
-    "guide_match": null,
-    "score_breakdown": {
-      "volume": 39,
-      "reach": 12,
-      "multi_platform": 3,
-      "recency": 4
-    },
-    "top_mentions": [
-      {
-        "platform": "instagram",
-        "handle": "@aeworld_mag",
-        "metric_label": "0 comments",
-        "age": "3mo ago",
-        "excerpt": "From discreet lunch spots to the best late-night tables, these are five of the best restaurants to try during Paris Fashion Week.",
-        "url": "https://www.instagram.com/p/Dd1FUibiGLe/"
+        "excerpt": "If there’s just one place in Paris you need to try a steak with pepper sauce it’s Bistrot Paul Bert. It’s iconic and honestly com…",
+        "url": "https://www.tiktok.com/@limitless.asa/video/7662313196484709665"
       }
     ]
   }

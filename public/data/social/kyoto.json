@@ -1,0 +1,1300 @@
+[
+  {
+    "id": "kyoto-kumonocha-arashiyama",
+    "matched_place_id": null,
+    "name": "雲ノ茶kumonocha-嵐山店Arashiyama",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arashiyama",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.014342,
+    "lon": 135.677782,
+    "buzz_score": 94,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 316,
+    "total_views": 1019073,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Must-Try Japanese Street Food Hidden Gems in Kyoto Arashiyama\"",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@anastasiia_mossur",
+        "metric_label": "372.8K views",
+        "age": "3mo ago",
+        "excerpt": "part 1 ➤ share this with someone you’d love to visit all these places with ✦ all of these spots are located in the arashiyama are…",
+        "url": "https://www.tiktok.com/@anastasiia_mossur/video/7686512008824442134"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Paolo fromTOKYO",
+        "metric_label": "453.1K views",
+        "age": "3y ago",
+        "excerpt": "Must-Try Japanese Street Food Hidden Gems in Kyoto Arashiyama",
+        "url": "https://www.youtube.com/watch?v=b-EXMO4f0aw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#2 in Arashiyama",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arashiyama (<0.1mi · 右京区嵯峨天龍寺造路町20-13)",
+        "url": "https://www.instagram.com/explore/locations/103457735887443/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-arashiyama-bamboo-groove",
+    "matched_place_id": null,
+    "name": "Arashiyama Bamboo Groove",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arashiyama",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.009014,
+    "lon": 135.674844,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 935073,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Arashiyama.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 32,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@anastasiia_mossur",
+        "metric_label": "372.8K views",
+        "age": "3mo ago",
+        "excerpt": "part 1 ➤ share this with someone you’d love to visit all these places with ✦ all of these spots are located in the arashiyama are…",
+        "url": "https://www.tiktok.com/@anastasiia_mossur/video/7686512008824442134"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Paolo fromTOKYO",
+        "metric_label": "453.1K views",
+        "age": "3y ago",
+        "excerpt": "Must-Try Japanese Street Food Hidden Gems in Kyoto Arashiyama",
+        "url": "https://www.youtube.com/watch?v=b-EXMO4f0aw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Arashiyama",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arashiyama (0.4mi · 33 Nishigamo Chinjuancho, Kita-ku, Kyoto, 603-8846, Japán)",
+        "url": "https://www.instagram.com/explore/locations/1141782595922173/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-nishiki-market",
+    "matched_place_id": null,
+    "name": "Nishiki Market",
+    "city_slug": "kyoto",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "market",
+    "neighborhood": "Kawaramachi & Nishiki",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 35.005012,
+    "lon": 135.764793,
+    "buzz_score": 93,
+    "is_hot": true,
+    "creator_count": 8,
+    "video_count": 272,
+    "total_views": 932482,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"2 Days in Kyoto Japan Vlog 🇯🇵 Best Restaurants, Cafes, Nishiki Market Food, Japan Travel Guid…\"",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thrumylens4",
+        "metric_label": "48K views",
+        "age": "3w ago",
+        "excerpt": "Nishiki market. Name is Snoopy cha ya. Desserts were good. #kyoto #japan #dessert #snoopy #cafe",
+        "url": "https://www.tiktok.com/@thrumylens4/video/7715996272070528269"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "493.8K views",
+        "age": "1y ago",
+        "excerpt": "2 Days in Kyoto Japan Vlog 🇯🇵 Best Restaurants, Cafes, Nishiki Market Food, Japan Travel Guide 2025",
+        "url": "https://www.youtube.com/watch?v=-A5WZRWXusU"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@sunnyinkyoto_32",
+        "metric_label": "1.8K views",
+        "age": "4mo ago",
+        "excerpt": "If you’re exploring Kyoto, save this one! 🍜⛩️ Wondering where to eat lunch after visiting Kyoto’s most famous spots? I put togeth…",
+        "url": "https://www.instagram.com/reel/DcOfoofPp-G/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-yasaka-shrine",
+    "matched_place_id": null,
+    "name": "Yasaka Shrine",
+    "city_slug": "kyoto",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Gion & Higashiyama",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 35.003657,
+    "lon": 135.778612,
+    "buzz_score": 92,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 327,
+    "total_views": 421529,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Gion & Higashiyama.",
+    "score_breakdown": {
+      "volume": 42,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@cass_inthewild",
+        "metric_label": "72.9K views",
+        "age": "2mo ago",
+        "excerpt": "this place was good for my nervous system 🌿 tucked away in Kyoto’s historic Higashiyama district, this boutique hotel blends trad…",
+        "url": "https://www.tiktok.com/@cass_inthewild/video/7706032322411302174"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Ralph & Sam",
+        "metric_label": "226.8K views",
+        "age": "3mo ago",
+        "excerpt": "3 Days in Kyoto Japan 🇯🇵 Best Food, Cafes, Places to Visit & Things to Do | Kyoto Travel Guide 2026",
+        "url": "https://www.youtube.com/watch?v=R2-zdXxGqk0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#1 in Gion & Higashiyama",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gion & Higashiyama (<0.1mi · 祇園町北側625)",
+        "url": "https://www.instagram.com/explore/locations/139177006126586/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-arashiyama-bamboo-forest",
+    "matched_place_id": null,
+    "name": "Arashiyama Bamboo Forest",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arashiyama",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.017567,
+    "lon": 135.675881,
+    "buzz_score": 91,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 231,
+    "total_views": 826878,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Arashiyama.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@japan.food.map",
+        "metric_label": "285.6K views",
+        "age": "6d ago",
+        "excerpt": "Chocolate lovers, you might want to plan your Kyoto trip around this dessert! 🍫🇯🇵 In the heart of Arashiyama, Bread, Espresso & A…",
+        "url": "https://www.tiktok.com/@japan.food.map/video/7722465922065108242"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Paolo fromTOKYO",
+        "metric_label": "453.1K views",
+        "age": "3y ago",
+        "excerpt": "Must-Try Japanese Street Food Hidden Gems in Kyoto Arashiyama",
+        "url": "https://www.youtube.com/watch?v=b-EXMO4f0aw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#9 in Arashiyama",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arashiyama (0.3mi)",
+        "url": "https://www.instagram.com/explore/locations/2113551235324318/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-tenryu-ji",
+    "matched_place_id": null,
+    "name": "Tenryū-ji",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arashiyama",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.015805,
+    "lon": 135.673787,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 207,
+    "total_views": 818478,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Chocolate lovers, you might want to plan your Kyoto trip around this dessert! 🍫🇯🇵 In the hear…\"",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@japan.food.map",
+        "metric_label": "285.6K views",
+        "age": "6d ago",
+        "excerpt": "Chocolate lovers, you might want to plan your Kyoto trip around this dessert! 🍫🇯🇵 In the heart of Arashiyama, Bread, Espresso & A…",
+        "url": "https://www.tiktok.com/@japan.food.map/video/7722465922065108242"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Paolo fromTOKYO",
+        "metric_label": "453.1K views",
+        "age": "3y ago",
+        "excerpt": "Must-Try Japanese Street Food Hidden Gems in Kyoto Arashiyama",
+        "url": "https://www.youtube.com/watch?v=b-EXMO4f0aw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#11 in Arashiyama",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arashiyama (0.2mi · 68 Saga Tenryuji Susukinobaba-chō, Ukyō-ku,)",
+        "url": "https://www.instagram.com/explore/locations/109480905744075/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-maruyama-park",
+    "matched_place_id": null,
+    "name": "Maruyama Park",
+    "city_slug": "kyoto",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "garden",
+    "neighborhood": "Gion & Higashiyama",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 35.003571,
+    "lon": 135.780597,
+    "buzz_score": 90,
+    "is_hot": true,
+    "creator_count": 3,
+    "video_count": 291,
+    "total_views": 349414,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Gion & Higashiyama.",
+    "score_breakdown": {
+      "volume": 41,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hiro_no_tabi",
+        "metric_label": "21.3K views",
+        "age": "2w ago",
+        "excerpt": "Nobody tells you what to do in Kyoto once you've hit your personal limit of temples. Here are six things for a complete change of…",
+        "url": "https://www.tiktok.com/@hiro_no_tabi/video/7718771826331012359"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Experience JAPAN",
+        "metric_label": "219K views",
+        "age": "4w ago",
+        "excerpt": "Kyoto Street Food Tour 2026 | Nishiki Market 🦀🍗🐟🍣",
+        "url": "https://www.youtube.com/watch?v=31ks6E2LtEI"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#4 in Gion & Higashiyama",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gion & Higashiyama (0.1mi · 東山区円山町473, Kyoto, Japan)",
+        "url": "https://www.instagram.com/explore/locations/119617784763116/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-togetsukyo-bridge",
+    "matched_place_id": null,
+    "name": "Togetsukyo Bridge",
+    "city_slug": "kyoto",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "viewpoint",
+    "neighborhood": "Arashiyama",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 20,
+    "lat": 35.013365,
+    "lon": 135.678084,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 183,
+    "total_views": 571259,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Arashiyama.",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@w_kaveesha",
+        "metric_label": "46.8K views",
+        "age": "3w ago",
+        "excerpt": "Best accidental detour in Kyoto! 🚂🍁 I followed the crowd off at Hozukyo Station and ended up catching the famous Sagano Romantic…",
+        "url": "https://www.tiktok.com/@w_kaveesha/video/7717718847519771905"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Paolo fromTOKYO",
+        "metric_label": "453.1K views",
+        "age": "3y ago",
+        "excerpt": "Must-Try Japanese Street Food Hidden Gems in Kyoto Arashiyama",
+        "url": "https://www.youtube.com/watch?v=b-EXMO4f0aw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#13 in Arashiyama",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arashiyama (<0.1mi · 京都市)",
+        "url": "https://www.instagram.com/explore/locations/171790732842202/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-arashiyama-bamboo-grove",
+    "matched_place_id": null,
+    "name": "Arashiyama Bamboo Grove",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arashiyama",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.016816,
+    "lon": 135.671356,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 147,
+    "total_views": 434023,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Arashiyama.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 31,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@anastasiia_mossur",
+        "metric_label": "372.8K views",
+        "age": "3mo ago",
+        "excerpt": "part 1 ➤ share this with someone you’d love to visit all these places with ✦ all of these spots are located in the arashiyama are…",
+        "url": "https://www.tiktok.com/@anastasiia_mossur/video/7686512008824442134"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Aerin 에린",
+        "metric_label": "2.4K views",
+        "age": "4w ago",
+        "excerpt": "48 hours in kyoto 🍵 | cozy cafes, matcha, arashiyama, nishiki market, best sushi & nonstop eating",
+        "url": "https://www.youtube.com/watch?v=alWW_0Y0QI0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#16 in Arashiyama",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arashiyama (0.4mi · 京都市, 京都府)",
+        "url": "https://www.instagram.com/explore/locations/528774737503131/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-chion-in-temple",
+    "matched_place_id": null,
+    "name": "Chion-In Temple",
+    "city_slug": "kyoto",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Gion & Higashiyama",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 35.005283,
+    "lon": 135.783211,
+    "buzz_score": 88,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 255,
+    "total_views": 176316,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Gion & Higashiyama.",
+    "score_breakdown": {
+      "volume": 40,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hiro_no_tabi",
+        "metric_label": "21.3K views",
+        "age": "2w ago",
+        "excerpt": "Nobody tells you what to do in Kyoto once you've hit your personal limit of temples. Here are six things for a complete change of…",
+        "url": "https://www.tiktok.com/@hiro_no_tabi/video/7718771826331012359"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jay and Karolina",
+        "metric_label": "58.5K views",
+        "age": "4w ago",
+        "excerpt": "17 Things I Wish I Knew BEFORE Visiting Kyoto 🇯🇵",
+        "url": "https://www.youtube.com/watch?v=tjvSvS8HW20"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#7 in Gion & Higashiyama",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gion & Higashiyama (0.3mi · 東山区林下町４００, 林下町)",
+        "url": "https://www.instagram.com/explore/locations/657297327700155/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-svb-kyoto",
+    "matched_place_id": null,
+    "name": "Svb Kyoto",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kawaramachi & Nishiki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.005404,
+    "lon": 135.764871,
+    "buzz_score": 87,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 219,
+    "total_views": 134419,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Kawaramachi & Nishiki.",
+    "score_breakdown": {
+      "volume": 39,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thrumylens4",
+        "metric_label": "48K views",
+        "age": "3w ago",
+        "excerpt": "Nishiki market. Name is Snoopy cha ya. Desserts were good. #kyoto #japan #dessert #snoopy #cafe",
+        "url": "https://www.tiktok.com/@thrumylens4/video/7715996272070528269"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Aerin 에린",
+        "metric_label": "2.4K views",
+        "age": "4w ago",
+        "excerpt": "48 hours in kyoto 🍵 | cozy cafes, matcha, arashiyama, nishiki market, best sushi & nonstop eating",
+        "url": "https://www.youtube.com/watch?v=alWW_0Y0QI0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#10 in Kawaramachi & Nishiki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kawaramachi & Nishiki (<0.1mi · 中京区富小路通錦小路上ル高宮町587-2)",
+        "url": "https://www.instagram.com/explore/locations/1416383791809620/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-gion-shijo-kyoto",
+    "matched_place_id": null,
+    "name": "Gion-Shijo kyoto",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Gion & Higashiyama",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.003457,
+    "lon": 135.77792,
+    "buzz_score": 86,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 159,
+    "total_views": 165269,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Gion & Higashiyama.",
+    "score_breakdown": {
+      "volume": 38,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@cass_inthewild",
+        "metric_label": "72.9K views",
+        "age": "2mo ago",
+        "excerpt": "this place was good for my nervous system 🌿 tucked away in Kyoto’s historic Higashiyama district, this boutique hotel blends trad…",
+        "url": "https://www.tiktok.com/@cass_inthewild/video/7706032322411302174"
+      },
+      {
+        "platform": "youtube",
+        "handle": "TabiEats",
+        "metric_label": "29.4K views",
+        "age": "4w ago",
+        "excerpt": "10 Kyoto Food Spots We Almost Didn't Share",
+        "url": "https://www.youtube.com/watch?v=W6AGsl57ajA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#15 in Gion & Higashiyama",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gion & Higashiyama (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/499784570180220/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-yasaka-koshindo-temple",
+    "matched_place_id": null,
+    "name": "Yasaka Koshindo Temple",
+    "city_slug": "kyoto",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Gion & Higashiyama",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.998431,
+    "lon": 135.778746,
+    "buzz_score": 84,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 135,
+    "total_views": 155238,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Gion & Higashiyama.",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@cass_inthewild",
+        "metric_label": "72.9K views",
+        "age": "2mo ago",
+        "excerpt": "this place was good for my nervous system 🌿 tucked away in Kyoto’s historic Higashiyama district, this boutique hotel blends trad…",
+        "url": "https://www.tiktok.com/@cass_inthewild/video/7706032322411302174"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rion Ishida",
+        "metric_label": "27.7K views",
+        "age": "7mo ago",
+        "excerpt": "Kyoto 2026 Nishiki Market Spring Street Foods & Japan’s World Popular New Taiko Show Tao Ep.636",
+        "url": "https://www.youtube.com/watch?v=en7CVlEUZhA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Gion & Higashiyama",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gion & Higashiyama (0.4mi)",
+        "url": "https://www.instagram.com/explore/locations/332359720727449/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-snoopy",
+    "matched_place_id": null,
+    "name": "Snoopy茶屋",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Kawaramachi & Nishiki",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.004961,
+    "lon": 135.763844,
+    "buzz_score": 84,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 135,
+    "total_views": 130357,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"Nishiki market. Name is Snoopy cha ya. Desserts were good\"",
+    "score_breakdown": {
+      "volume": 36,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thrumylens4",
+        "metric_label": "48K views",
+        "age": "3w ago",
+        "excerpt": "Nishiki market. Name is Snoopy cha ya. Desserts were good. #kyoto #japan #dessert #snoopy #cafe",
+        "url": "https://www.tiktok.com/@thrumylens4/video/7715996272070528269"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Rion Ishida",
+        "metric_label": "27.7K views",
+        "age": "7mo ago",
+        "excerpt": "Kyoto 2026 Nishiki Market Spring Street Foods & Japan’s World Popular New Taiko Show Tao Ep.636",
+        "url": "https://www.youtube.com/watch?v=en7CVlEUZhA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#17 in Kawaramachi & Nishiki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kawaramachi & Nishiki (<0.1mi)",
+        "url": "https://www.instagram.com/explore/locations/1203286446381948/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-mendokoro-kobayashi",
+    "matched_place_id": null,
+    "name": "Mendokoro Kobayashi",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Arashiyama",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.014236,
+    "lon": 135.677833,
+    "buzz_score": 84,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 171,
+    "total_views": 90869,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Arashiyama.",
+    "score_breakdown": {
+      "volume": 37,
+      "reach": 27,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hiro_no_tabi",
+        "metric_label": "21.3K views",
+        "age": "2w ago",
+        "excerpt": "Nobody tells you what to do in Kyoto once you've hit your personal limit of temples. Here are six things for a complete change of…",
+        "url": "https://www.tiktok.com/@hiro_no_tabi/video/7718771826331012359"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Aerin 에린",
+        "metric_label": "2.4K views",
+        "age": "4w ago",
+        "excerpt": "48 hours in kyoto 🍵 | cozy cafes, matcha, arashiyama, nishiki market, best sushi & nonstop eating",
+        "url": "https://www.youtube.com/watch?v=alWW_0Y0QI0"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#14 in Arashiyama",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arashiyama (<0.1mi · Japan)",
+        "url": "https://www.instagram.com/explore/locations/245043876103181/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-ex-cafe-kyoto-arashiyama",
+    "matched_place_id": null,
+    "name": "eX cafe Kyoto Arashiyama",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "cafes",
+    "subtype": "cafe",
+    "neighborhood": "Arashiyama",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 12,
+    "lat": 35.01464,
+    "lon": 135.678037,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 15,
+    "total_views": 672522,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Arashiyama.",
+    "score_breakdown": {
+      "volume": 32,
+      "reach": 30,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@japan.food.map",
+        "metric_label": "206.9K views",
+        "age": "1w ago",
+        "excerpt": "Exploring Arashiyama? Save this traditional Japanese café for your afternoon break! 🍵🇯🇵 Tucked inside a charming old Japanese hou…",
+        "url": "https://www.tiktok.com/@japan.food.map/video/7720969865065942273"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Paolo fromTOKYO",
+        "metric_label": "453.1K views",
+        "age": "3y ago",
+        "excerpt": "Must-Try Japanese Street Food Hidden Gems in Kyoto Arashiyama",
+        "url": "https://www.youtube.com/watch?v=b-EXMO4f0aw"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#27 in Arashiyama",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Arashiyama (<0.1mi · 嵯峨天龍寺造路町35-3, 右京区)",
+        "url": "https://www.instagram.com/explore/locations/107205289369045/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-nishiki-food-market",
+    "matched_place_id": null,
+    "name": "Nishiki Food Market",
+    "city_slug": "kyoto",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "market",
+    "neighborhood": "Kawaramachi & Nishiki",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 35.005077,
+    "lon": 135.763388,
+    "buzz_score": 82,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 75,
+    "total_views": 106225,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"2 days in KYOTO 🍡 best restaurants, japan travel guide, nishiki food market, nara park\"",
+    "score_breakdown": {
+      "volume": 34,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@thrumylens4",
+        "metric_label": "48K views",
+        "age": "3w ago",
+        "excerpt": "Nishiki market. Name is Snoopy cha ya. Desserts were good. #kyoto #japan #dessert #snoopy #cafe",
+        "url": "https://www.tiktok.com/@thrumylens4/video/7715996272070528269"
+      },
+      {
+        "platform": "youtube",
+        "handle": "ella wang",
+        "metric_label": "24.6K views",
+        "age": "4w ago",
+        "excerpt": "2 days in KYOTO 🍡 best restaurants, japan travel guide, nishiki food market, nara park",
+        "url": "https://www.youtube.com/watch?v=fZri2F9TsaA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Kawaramachi & Nishiki",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Kawaramachi & Nishiki (<0.1mi · 中京区中魚屋町, Kyoto, Kyoto)",
+        "url": "https://www.instagram.com/explore/locations/120259004699712/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-saryo-tesshin",
+    "matched_place_id": "mich-kyoto-saryo-tesshin",
+    "name": "Saryo Tesshin",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "ramen",
+    "neighborhood": "Nakagyo-ku",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 35.014574,
+    "lon": 135.760261,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 253602,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"My TOP 10 Eats in Kyoto! 🤤 𝐓𝐚𝐢 𝐒𝐮𝐬𝐡𝐢 𝐑𝐨𝐤𝐮𝐣𝐮𝐚𝐧 @roku.juan 𝐌𝐞𝐧-𝐲𝐚 𝐈𝐧𝐨𝐢𝐜𝐡𝐢 @menya_inoich 𝐒𝐚𝐫𝐲𝐨 𝐓…\"",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 29,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@japan.food.map",
+        "metric_label": "110.9K views",
+        "age": "Today",
+        "excerpt": "Drinking matcha from a REAL bamboo cup in Kyoto?! 🍵🎋🇯🇵 Tucked away in Kyoto’s beautiful Pontocho area, CHAMON offers a unique Jap…",
+        "url": "https://www.tiktok.com/@japan.food.map/video/7724310135161490696"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Jeremy Jacobowitz",
+        "metric_label": "18K views",
+        "age": "6mo ago",
+        "excerpt": "9 MUST EAT Kyoto Japan Restaurants",
+        "url": "https://www.youtube.com/watch?v=mIYfODPkXTk"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@ankat_eats",
+        "metric_label": "124.7K views",
+        "age": "2mo ago",
+        "excerpt": "My TOP 10 Eats in Kyoto! 🤤 𝐓𝐚𝐢 𝐒𝐮𝐬𝐡𝐢 𝐑𝐨𝐤𝐮𝐣𝐮𝐚𝐧 @roku.juan 𝐌𝐞𝐧-𝐲𝐚 𝐈𝐧𝐨𝐢𝐜𝐡𝐢 @menya_inoich 𝐒𝐚𝐫𝐲𝐨 𝐓𝐞𝐬𝐬𝐡𝐢𝐧 @saryo_tessin 𝐖𝐚𝐛𝐢𝐲𝐚 𝐊𝐨𝐫𝐞𝐤𝐢𝐝𝐨…",
+        "url": "https://www.instagram.com/reel/DfPHBPcscxA/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-will",
+    "matched_place_id": null,
+    "name": "WILL",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Gion & Higashiyama",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 35.003513,
+    "lon": 135.775076,
+    "buzz_score": 80,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 75,
+    "total_views": 79309,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Top-tagged Instagram & TikTok & YouTube favorite around Gion & Higashiyama.",
+    "score_breakdown": {
+      "volume": 34,
+      "reach": 26,
+      "multi_platform": 10,
+      "recency": 10
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@hiro_no_tabi",
+        "metric_label": "21.3K views",
+        "age": "2w ago",
+        "excerpt": "Nobody tells you what to do in Kyoto once you've hit your personal limit of temples. Here are six things for a complete change of…",
+        "url": "https://www.tiktok.com/@hiro_no_tabi/video/7718771826331012359"
+      },
+      {
+        "platform": "youtube",
+        "handle": "Shizuka Anderson and The Onsen Guy",
+        "metric_label": "24.4K views",
+        "age": "1y ago",
+        "excerpt": "Kyoto's Hidden Machiya Food District | Restaurant-Hopping in Yoi no Komachi! 🍻",
+        "url": "https://www.youtube.com/watch?v=KzpnR2Nr_00"
+      },
+      {
+        "platform": "instagram",
+        "handle": "Instagram Places",
+        "metric_label": "#22 in Gion & Higashiyama",
+        "age": "This week",
+        "excerpt": "Top-tagged Instagram spot in Gion & Higashiyama (0.2mi · 京都市東山区富永町113 富永町大西ビル5F)",
+        "url": "https://www.instagram.com/explore/locations/1094703107338127/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-kiyomizu-dera",
+    "matched_place_id": "wd-kyoto-kiyomizu-dera",
+    "name": "Kiyomizu-dera",
+    "city_slug": "kyoto",
+    "category": "sight",
+    "sub_category": "things_to_do",
+    "subtype": "heritage",
+    "neighborhood": "Japan",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 0,
+    "lat": 34.994831,
+    "lon": 135.785003,
+    "buzz_score": 77,
+    "is_hot": false,
+    "creator_count": 3,
+    "video_count": 3,
+    "total_views": 322683,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & TikTok & YouTube: \"this place was good for my nervous system 🌿 tucked away in Kyoto’s historic Higashiyama distr…\"",
+    "score_breakdown": {
+      "volume": 31,
+      "reach": 28,
+      "multi_platform": 10,
+      "recency": 8
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@cass_inthewild",
+        "metric_label": "72.9K views",
+        "age": "2mo ago",
+        "excerpt": "this place was good for my nervous system 🌿 tucked away in Kyoto’s historic Higashiyama district, this boutique hotel blends trad…",
+        "url": "https://www.tiktok.com/@cass_inthewild/video/7706032322411302174"
+      },
+      {
+        "platform": "youtube",
+        "handle": "World Wild Hearts",
+        "metric_label": "248K views",
+        "age": "4w ago",
+        "excerpt": "KYOTO, JAPAN (2026) | 10 Best Things To Do In & Around Kyoto (+ Travel Tips)",
+        "url": "https://www.youtube.com/watch?v=aSksCBrDKO8"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@sunnyinkyoto_32",
+        "metric_label": "1.8K views",
+        "age": "4mo ago",
+        "excerpt": "If you’re exploring Kyoto, save this one! 🍜⛩️ Wondering where to eat lunch after visiting Kyoto’s most famous spots? I put togeth…",
+        "url": "https://www.instagram.com/reel/DcOfoofPp-G/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-wabiya",
+    "matched_place_id": "mich-kyoto-wabiya",
+    "name": "wabiya",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "bistro",
+    "neighborhood": "Shimogyo-ku",
+    "price_tier": 3,
+    "price_label": "$$$",
+    "est_cost_usd": 125,
+    "lat": 35.000238,
+    "lon": 135.761643,
+    "buzz_score": 66,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 2,
+    "total_views": 136524,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & YouTube: \"My TOP 10 Eats in Kyoto! 🤤 𝐓𝐚𝐢 𝐒𝐮𝐬𝐡𝐢 𝐑𝐨𝐤𝐮𝐣𝐮𝐚𝐧 @roku.juan 𝐌𝐞𝐧-𝐲𝐚 𝐈𝐧𝐨𝐢𝐜𝐡𝐢 @menya_inoich 𝐒𝐚𝐫𝐲𝐨 𝐓…\"",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 26,
+      "multi_platform": 8,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Kean Travel",
+        "metric_label": "11.8K views",
+        "age": "4mo ago",
+        "excerpt": "4 days of eating in kyoto | best restaurants, traditional snacks, cute cafes! | JAPAN VLOG",
+        "url": "https://www.youtube.com/watch?v=Ksun6QNWYX4"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@ankat_eats",
+        "metric_label": "124.7K views",
+        "age": "2mo ago",
+        "excerpt": "My TOP 10 Eats in Kyoto! 🤤 𝐓𝐚𝐢 𝐒𝐮𝐬𝐡𝐢 𝐑𝐨𝐤𝐮𝐣𝐮𝐚𝐧 @roku.juan 𝐌𝐞𝐧-𝐲𝐚 𝐈𝐧𝐨𝐢𝐜𝐡𝐢 @menya_inoich 𝐒𝐚𝐫𝐲𝐨 𝐓𝐞𝐬𝐬𝐡𝐢𝐧 @saryo_tessin 𝐖𝐚𝐛𝐢𝐲𝐚 𝐊𝐨𝐫𝐞𝐤𝐢𝐝𝐨…",
+        "url": "https://www.instagram.com/reel/DfPHBPcscxA/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-chao-chao-gyoza",
+    "matched_place_id": null,
+    "name": "Chao Chao Gyoza",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "restaurants",
+    "subtype": "ramen",
+    "neighborhood": "Kyoto",
+    "price_tier": 1,
+    "price_label": "$",
+    "est_cost_usd": 18,
+    "lat": 35.00284,
+    "lon": 135.769519,
+    "buzz_score": 57,
+    "is_hot": false,
+    "creator_count": 2,
+    "video_count": 2,
+    "total_views": 27746,
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
+    "viral_hook": "Trending on Instagram & YouTube: \"Kyoto food spots worth the hype 🇯🇵🍜 If you’re planning a Kyoto trip and wondering where to ea…\"",
+    "score_breakdown": {
+      "volume": 26,
+      "reach": 21,
+      "multi_platform": 8,
+      "recency": 2
+    },
+    "top_mentions": [
+      {
+        "platform": "youtube",
+        "handle": "Rion Ishida",
+        "metric_label": "27.7K views",
+        "age": "7mo ago",
+        "excerpt": "Kyoto 2026 Nishiki Market Spring Street Foods & Japan’s World Popular New Taiko Show Tao Ep.636",
+        "url": "https://www.youtube.com/watch?v=en7CVlEUZhA"
+      },
+      {
+        "platform": "instagram",
+        "handle": "@dashofyum_",
+        "metric_label": "242 likes",
+        "age": "8mo ago",
+        "excerpt": "Kyoto food spots worth the hype 🇯🇵🍜 If you’re planning a Kyoto trip and wondering where to eat, these are the food spots I actual…",
+        "url": "https://www.instagram.com/p/DXwXdbRDGGz/"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-bar-k36",
+    "matched_place_id": null,
+    "name": "Bar K36",
+    "city_slug": "kyoto",
+    "category": "dining",
+    "sub_category": "nightlife",
+    "subtype": "bar",
+    "neighborhood": "Kyoto",
+    "price_tier": 2,
+    "price_label": "$$",
+    "est_cost_usd": 48,
+    "lat": 34.997643,
+    "lon": 135.779587,
+    "buzz_score": 42,
+    "is_hot": false,
+    "creator_count": 1,
+    "video_count": 1,
+    "total_views": 2285,
+    "platforms": [
+      "tiktok"
+    ],
+    "viral_hook": "Trending on TikTok: \"The best rooftop bar in Kyoto with views of the city 🍸✨ Save this spot for your next Japan tr…\"",
+    "score_breakdown": {
+      "volume": 17,
+      "reach": 16,
+      "multi_platform": 3,
+      "recency": 6
+    },
+    "top_mentions": [
+      {
+        "platform": "tiktok",
+        "handle": "@taylorrblairr",
+        "metric_label": "2.3K views",
+        "age": "3mo ago",
+        "excerpt": "The best rooftop bar in Kyoto with views of the city 🍸✨ Save this spot for your next Japan trip! 📍Bar K36 (on top of The Hotel Se…",
+        "url": "https://www.tiktok.com/@taylorrblairr/video/7696679996882029837"
+      }
+    ]
+  }
+]
